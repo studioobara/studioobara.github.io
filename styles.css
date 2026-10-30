@@ -1461,3 +1461,36 @@ body {
     min-height: 0;
   }
 }
+
+
+/* Platform labels in product cards and product detail headings */
+.os-badge {
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
+  padding: 2px 9px;
+  border: 1px solid #dce4ec;
+  border-radius: 100px;
+  background: #f5f8fb;
+  color: #52677c;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .02em;
+  line-height: 1.6;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.os-badge-card {
+  margin-left: 9px;
+}
+
+.os-badge-detail {
+  margin-left: 12px;
+}
+
+@media (max-width: 640px) {
+  .os-badge-card { margin-left: 6px; }
+  .os-badge-detail { margin-left: 8px; }
+}

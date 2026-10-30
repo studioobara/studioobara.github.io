@@ -1,0 +1,15 @@
+# Local backups (not part of the site)
+backup/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Dependencies and OS junk
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

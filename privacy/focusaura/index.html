@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Privacy Policy | FocusAura</title>
+<style>:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light dark}body{margin:0;background:light-dark(#f8fafc,#10141b);color:light-dark(#243041,#e4e9f0);line-height:1.8}main{max-width:800px;margin:0 auto;padding:48px 24px 72px}h1{font-size:2rem;line-height:1.3;margin:0 0 32px}h2{font-size:1.2rem;margin:36px 0 12px;line-height:1.4}p{margin:0 0 16px}li{margin:0 0 10px}ul{padding-left:1.5rem}code{overflow-wrap:anywhere;background:light-dark(#e9eef5,#263140);padding:3px 6px;border-radius:4px}a{color:light-dark(#1558a6,#8cbcff)}@media(max-width:600px){main{padding:32px 18px 56px}h1{font-size:1.7rem}}</style></head><body><main><h1>Privacy Policy</h1><p>FocusAura (the “App”) respects your privacy and strives to protect personal information.</p>
+<p>This English text is the primary policy. The Japanese file is a translation.</p>
+<h2>1. Collection of personal information</h2>
+<p>The App does not collect personal information that identifies you.</p>
+<p>The App does not require account registration or ask you to enter personal details such as your name, address, phone number, or email address.</p>
+<h2>2. How data is handled</h2>
+<p>Settings (aura, neon ring, dimmer, language, startup, and related options) are stored on your computer at:</p>
+<p><code>%AppData%\Roaming\mobara\FocusAura\config.ini</code></p>
+<p>If you enable “Start with Windows,” a shortcut may be created in your Windows Startup folder (or a Store startup task when using the Microsoft Store edition).</p>
+<p>To determine the 15-day full-feature trial and optional local unlock flags, the App stores the first-launch date (and related trial flags) in the registry for that Windows user only. This data is not sent off the device by the App.</p>
+<p>If you enable debug logging in settings, a log file may be written in the same AppData folder on the device only. It is off by default.</p>
+<p>Aside from Microsoft Store purchase and license checks described below, the App does not send the data above from your device to the developer or to third-party servers.</p>
+<h2>3. Window focus, display, and input</h2>
+<p>The App draws visual overlays (aura, neon ring, desktop dimming) around the foreground window. To do this, it uses Windows APIs on your device only, including:</p>
+<ul>
+<li>Reading which window is in the foreground and its on-screen rectangle (WinEvent hooks, GetForegroundWindow, GetWindowRect, DWM extended frame bounds where available)</li>
+</ul>
+<ul>
+<li>Drawing transparent layered windows above the desktop</li>
+</ul>
+<ul>
+<li>Optional “chameleon” color sampling: when enabled, the App may read a single pixel color from the screen (GetPixel) near the window edge to tint the aura. It does not capture or save screenshots, window titles, or file contents.</li>
+</ul>
+<p>The App does not use low-level keyboard or mouse hooks (WH_KEYBOARD_LL / WH_MOUSE_LL), keyloggers, or IME integration to read typed characters.</p>
+<p>The App does not record passwords, clipboard contents, or the text inside windows, and does not send such data to the developer or third parties.</p>
+<h2>4. External services</h2>
+<p>Core features work offline. The App does not use separate analytics or advertising services to collect your personal information.</p>
+<p>When you choose to purchase full features or open a store link:</p>
+<ul>
+<li>Microsoft Store handles payment and license verification under Microsoft’s privacy policy. The developer does not directly receive or store payment details such as credit card numbers.</li>
+</ul>
+<ul>
+<li>The App may open your system browser or the Store for product pages or the publisher’s public pages (for example BOOTH).</li>
+</ul>
+<h2>5. Sharing with third parties</h2>
+<p>The developer does not provide, sell, or share information obtained by the App with third parties.</p>
+<p>Microsoft may process certain information as part of Microsoft Store purchases and licensing. Please refer to Microsoft’s privacy policy for details.</p>
+<h2>6. Changes to this policy</h2>
+<p>This policy may be updated as needed. When changes are made, the updated policy will be made available through the App or the App’s public pages.</p>
+<h2>7. Contact</h2>
+<p>For questions about this policy, contact the publisher at studiomobara@gmail.com.</p></main></body></html>

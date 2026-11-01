@@ -1,65 +1,35 @@
-# Store privacy policies
+# Privacy Policies
 
-Public privacy policy texts for Microsoft Store submissions (Studio M.Obara Architecture).
+Official privacy policies for Studio M.Obara Architecture applications published on the Microsoft Store.
 
-App source code stays in private repositories. This repo only hosts policy documents.
+All privacy policies are available in English on the official website.
 
-Use the blob links below in Partner Center (Privacy policy URL), or the repo home as an index.
+## Applications
 
-## DeskHarbor
+- **DeskHarbor**  
+  https://studioobara.pages.dev/privacy/deskharbor/
 
-- Japanese: [deskharbor/ja.txt](deskharbor/ja.txt)
-- English: [deskharbor/en.txt](deskharbor/en.txt)
+- **LazySwitch**  
+  https://studioobara.pages.dev/privacy/lazyswitch/
 
-https://github.com/OBARA-Makoto/store-privacy/blob/main/deskharbor/ja.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/deskharbor/en.txt
+- **MemoPalette (MemoPal)**  
+  https://studioobara.pages.dev/privacy/memopalette/
 
-## LazySwitch
+- **Vireluno**  
+  https://studioobara.pages.dev/privacy/vireluno/
 
-- Japanese: [lazyswitch/ja.txt](lazyswitch/ja.txt)
+- **CursorBeacon**  
+  https://studioobara.pages.dev/privacy/cursorbeacon/
 
-https://github.com/OBARA-Makoto/store-privacy/blob/main/lazyswitch/ja.txt
+- **FocusAura**  
+  https://studioobara.pages.dev/privacy/focusaura/
 
-## MemoPalette (MemoPal)
+## Official Website
 
-Store listing name: **MemoPalette**. Product / UI short name: **MemoPal**.
-
-- Japanese: [memopal/ja.txt](memopal/ja.txt)
-- English: [memopal/en.txt](memopal/en.txt)
-
-https://github.com/OBARA-Makoto/store-privacy/blob/main/memopal/ja.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/memopal/en.txt
-
-## Vireluno
-
-- Japanese: [vireluno/ja.txt](vireluno/ja.txt)
-- English: [vireluno/en.txt](vireluno/en.txt)
-
-https://github.com/OBARA-Makoto/store-privacy/blob/main/vireluno/ja.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/vireluno/en.txt
-
-## CursorBeacon
-
-English is the primary text. Japanese is a translation.
-
-- English: [cursorbeacon/en.txt](cursorbeacon/en.txt)
-- Japanese: [cursorbeacon/ja.txt](cursorbeacon/ja.txt)
-
-https://github.com/OBARA-Makoto/store-privacy/blob/main/cursorbeacon/en.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/cursorbeacon/ja.txt
-
-## FocusAura
-
-English is the primary text. Japanese is a translation.
-
-- English: [focusaura/en.txt](focusaura/en.txt)
-- Japanese: [focusaura/ja.txt](focusaura/ja.txt)
-
-https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/en.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/ja.txt
-
-Repo home: https://github.com/OBARA-Makoto/store-privacy
+https://studioobara.pages.dev/
 
 ## Contact
+
+For questions regarding our privacy policies, please contact:
 
 studiomobara@gmail.com

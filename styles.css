@@ -222,13 +222,10 @@ a:focus-visible {
   box-shadow: 0 10px 35px #31445b05;
   transition: transform .2s,box-shadow .2s,border-color .2s;
 }
-.app-card:nth-child(4),.app-card:nth-child(5) {
-  grid-column: span 3;
-}
-.app-card:nth-child(6) {
+.app-card:nth-child(7) {
   grid-column: 2/span 2;
 }
-.app-card:nth-child(7) {
+.app-card:nth-child(8) {
   grid-column: 4/span 2;
 }
 .app-card:hover {
@@ -554,9 +551,6 @@ a:focus-visible {
   .app-card {
     grid-column: span 3 !important;
   }
-  .app-card:nth-child(7) {
-    grid-column: 2/span 4 !important;
-  }
 }
 @media (max-width:640px) {
   .top {
@@ -603,7 +597,7 @@ a:focus-visible {
     grid-template-columns: 1fr;
     gap: 13px;
   }
-  .app-card,.app-card:nth-child(7) {
+  .app-card,.app-card:nth-child(7),.app-card:nth-child(8) {
     grid-column: auto !important;
     min-height: 230px;
   }
@@ -791,7 +785,7 @@ body {
   grid-template-columns: repeat(6,minmax(0,1fr));
   gap: 16px;
 }
-.app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7) {
+.app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7),.app-card:nth-child(8) {
   grid-column: span 2;
   min-height: 176px;
   display: grid;
@@ -804,16 +798,10 @@ body {
   box-shadow: 0 6px 21px rgba(46,65,88,.04);
   background: #fff;
 }
-.app-card:nth-child(4) {
-  grid-column: 2/span 2;
-}
-.app-card:nth-child(5) {
-  grid-column: 4/span 2;
-}
-.app-card:nth-child(6) {
-  grid-column: 2/span 2;
-}
 .app-card:nth-child(7) {
+  grid-column: 2/span 2;
+}
+.app-card:nth-child(8) {
   grid-column: 4/span 2;
 }
 .app-card.featured {
@@ -881,7 +869,7 @@ body {
   background: linear-gradient(115deg,#fafbfc,#f0f3f7);
 }
 @media (max-width:1050px) {
-  .app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7) {
+  .app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7),.app-card:nth-child(8) {
     grid-column: span 3;
   }
   .hero-grid {
@@ -927,7 +915,7 @@ body {
     display: grid;
     grid-template-columns: 1fr;
   }
-  .app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7) {
+  .app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7),.app-card:nth-child(8) {
     grid-column: 1 !important;
     min-height: 155px;
     grid-template-columns: 66px minmax(0,1fr) 26px;

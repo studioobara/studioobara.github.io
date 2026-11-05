@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="IconBlind Privacy Policy">
+<title>Privacy Policy | IconBlind</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}body{margin:0;background:light-dark(#f7f8fa,#15181d);color:light-dark(#202630,#e9edf3);line-height:1.75}.container{max-width:780px;margin:0 auto;padding:56px 24px 80px}h1{font-size:2rem;letter-spacing:-.025em;margin:0 0 12px}h2{font-size:1.15rem;margin:36px 0 10px}p{margin:10px 0}ul{padding-left:1.5rem;margin:10px 0}li{margin:6px 0}code{overflow-wrap:anywhere;background:light-dark(#e9eef5,#263140);padding:2px 6px;border-radius:4px}header{padding-bottom:25px;border-bottom:1px solid light-dark(#dde2e8,#353b45)}a{color:light-dark(#1763b1,#8abaff)}footer{margin-top:50px;padding-top:20px;border-top:1px solid light-dark(#dde2e8,#353b45);font-size:.85rem;opacity:.7}@media(max-width:600px){.container{padding:32px 20px 56px}h1{font-size:1.7rem}}
+</style>
+</head>
+<body><main class="container">
+<header><h1>Privacy Policy</h1><p>IconBlind (the “App”) respects users’ privacy and is committed to protecting their personal information.</p></header>
+<section><h2>1. Collection of Personal Information</h2><p>The App does not collect personally identifiable information from users.</p><p>The App does not require account registration or ask users to provide personal information such as name, address, phone number, or email address.</p></section>
+<section><h2>2. Data Handling</h2><p>The App’s settings (toggle methods, shortcut key, startup option, and UI language) are stored locally on the user’s computer at:</p><p><code>%AppData%\Roaming\mobara\IconBlind\config.ini</code></p><p>If “Start with Windows” is enabled, a shortcut is created in the Windows Startup folder (or a startup task when using a Store package).</p><p>The App does not transmit this data to the developer’s servers or any third-party servers.</p></section>
+<section><h2>3. Desktop, Mouse, and Keyboard Input</h2><p>The App toggles Windows’ built-in “Show desktop icons” shell setting on the user’s device only. It does not read, modify, or transmit the contents of files or folders on the desktop.</p><p>Input is processed solely on the user’s device as needed for the enabled toggle methods:</p><ul><li>When “Double-click on desktop” is enabled in Settings, the App uses a mouse hook (<code>WH_MOUSE_LL</code>) and desktop hit-testing to detect double-clicks on empty desktop space (and optionally checks whether the <code>Ctrl</code> key is held). When this option is turned off, no mouse hook is installed.</li><li>When “Shortcut key” is enabled in Settings, the App registers the configured global hotkey (<code>RegisterHotKey</code>). While assigning a shortcut in Settings, the App reads the pressed keys only to save that shortcut and does not log keystrokes.</li></ul><p>The App does not record typed characters, passwords, clipboard contents, or screen images, and does not send any input data off the device.</p></section>
+<section><h2>4. External Services</h2><p>All features of the App work offline. The App does not use analytics, telemetry, or advertising services to collect personal information.</p><p>Only when the user chooses to click “Official Site” or “Store Page” in the About window, the App opens the corresponding public web page in the system’s default browser.</p></section>
+<section><h2>5. Sharing Information with Third Parties</h2><p>The App does not provide, sell, or share user information with third parties.</p></section>
+<section><h2>6. Changes to This Privacy Policy</h2><p>This Privacy Policy may be updated as necessary. When changes are made, the updated policy will be made available through the App or its public pages.</p></section>
+<section><h2>7. Contact</h2><p>For questions regarding this Privacy Policy, please contact the publisher at <a href="mailto:studiomobara@gmail.com">studiomobara@gmail.com</a>.</p></section>
+<footer>IconBlind · Privacy Policy</footer>
+</main></body></html>

@@ -24,6 +24,9 @@ All privacy policies are available in English on the official website.
 - **FocusAura**  
   https://studioobara.pages.dev/privacy/focusaura/
 
+- **IconBlind**  
+  https://studioobara.pages.dev/privacy/iconblind/
+
 ## Official Website
 
 https://studioobara.pages.dev/

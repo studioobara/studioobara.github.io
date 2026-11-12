@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://studioobara.pages.dev/</loc></url>
-  <url><loc>https://studioobara.pages.dev/memopalette.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/cursorbeacon.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/vireluno.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/deskharbor.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/lazyswitch.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/focusaura.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/nightveil.html</loc></url>
-  <url><loc>https://studioobara.pages.dev/iconblind.html</loc></url>
+  <url><loc>https://studioobara.pages.dev/memopalette</loc></url>
+  <url><loc>https://studioobara.pages.dev/cursorbeacon</loc></url>
+  <url><loc>https://studioobara.pages.dev/vireluno</loc></url>
+  <url><loc>https://studioobara.pages.dev/deskharbor</loc></url>
+  <url><loc>https://studioobara.pages.dev/lazyswitch</loc></url>
+  <url><loc>https://studioobara.pages.dev/focusaura</loc></url>
+  <url><loc>https://studioobara.pages.dev/nightveil</loc></url>
+  <url><loc>https://studioobara.pages.dev/iconblind</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/deskharbor/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/lazyswitch/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/memopalette/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/vireluno/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/cursorbeacon/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/focusaura/</loc></url>
+  <url><loc>https://studioobara.pages.dev/privacy/iconblind/</loc></url>
 </urlset>

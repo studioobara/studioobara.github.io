@@ -1535,6 +1535,17 @@ body {
   font-size: 15px;
   line-height: 2;
 }
+.guide-copy h2 {
+  margin: 34px 0 12px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -.03em;
+  line-height: 1.5;
+}
+.guide-copy h2:first-child {
+  margin-top: 4px;
+}
 .guide-copy p {
   margin: 0 0 18px;
 }

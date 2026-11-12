@@ -4,14 +4,14 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="いま操作しているウィンドウを判別するときはFocusAuraが担当します。マウスカーソルを探すのはCursorBeaconで、別のアプリです。" name="description"/>
-  <title>Windowsでアクティブウィンドウを見やすくする方法 | Studio Obara</title>
+  <meta content="ウィンドウをいくつも開いて、いま触っているのがわからなくなったとき。窓を示すのは FocusAura です。" name="description"/>
+  <title>いまの窓が、わからない | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/guides/active-window"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="Windowsでアクティブウィンドウを見やすくする方法 | Studio Obara"/>
-  <meta property="og:description" content="いま操作しているウィンドウを判別するときはFocusAuraが担当します。マウスカーソルを探すのはCursorBeaconで、別のアプリです。"/>
+  <meta property="og:title" content="いまの窓が、わからない | Studio Obara"/>
+  <meta property="og:description" content="ウィンドウをいくつも開いて、いま触っているのがわからなくなったとき。窓を示すのは FocusAura です。"/>
   <meta property="og:url" content="https://studioobara.pages.dev/guides/active-window"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -44,9 +44,9 @@
     },
     {
       "@type": "WebPage",
-      "name": "Windowsでアクティブウィンドウを見やすくする方法",
+      "name": "いまの窓が、わからない",
       "url": "https://studioobara.pages.dev/guides/active-window",
-      "description": "いま操作しているウィンドウを判別するときはFocusAuraが担当します。マウスカーソルを探すのはCursorBeaconで、別のアプリです。",
+      "description": "ウィンドウをいくつも開いて、いま触っているのがわからなくなったとき。窓を示すのは FocusAura です。",
       "inLanguage": "ja",
       "isPartOf": {
         "@type": "WebSite",
@@ -76,13 +76,13 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "用途から探す",
+          "name": "こんなとき",
           "item": "https://studioobara.pages.dev/guides/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Windowsでアクティブウィンドウを見やすくする方法",
+          "name": "いまの窓が、わからない",
           "item": "https://studioobara.pages.dev/guides/active-window"
         }
       ]
@@ -92,34 +92,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "カーソルの位置もわかりますか。",
+          "name": "カーソルの位置もわかりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "わかりません。カーソルは CursorBeacon です。"
+            "text": "カーソルは CursorBeacon が見ます。FocusAura はウィンドウのほうです。"
           }
         },
         {
           "@type": "Question",
-          "name": "背景を暗くできますか。",
+          "name": "まわりを暗くできますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "作業中のウィンドウ以外を暗くする集中モードがあります。"
+            "text": "作業中のウィンドウ以外を暗くする集中モードがあります。光と暗さは、別々に調整できます。"
           }
         },
         {
           "@type": "Question",
-          "name": "表示は一種類ですか。",
+          "name": "光らせ方は一つですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "オーラと、輪郭を強調するネオンリングを選べます。"
+            "text": "オーラと、輪郭を強調するネオンリングから選べます。"
           }
         },
         {
           "@type": "Question",
-          "name": "オフにできますか。",
+          "name": "いったん消せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "タスクトレイから切り替えられます。"
+            "text": "タスクトレイから、表示のオンとオフを切り替えられます。"
           }
         }
       ]
@@ -145,7 +145,7 @@
       アプリ
      </a>
      <a href="/guides/">
-      用途から探す
+      こんなとき
      </a>
      <a href="/#about">
       Studio Obaraについて
@@ -168,11 +168,11 @@
       GUIDE
      </div>
      <h1>
-      Windowsでアクティブウィンドウを見やすくする方法
+      いまの窓が、わからない
      </h1>
      <div class="guide-copy">
-      <p>いくつもウィンドウを開いているときに、いま操作している窓を判別したい場合は、ウィンドウ側を強調します。マウスカーソルを探す機能では、この問題は解けません。担当は <a href="/focusaura">FocusAura</a> です。カーソル担当の <a href="/cursorbeacon">CursorBeacon</a> とは別のアプリです。カーソル側は <a href="/guides/find-cursor">マウスカーソルを見失わない方法</a> にまとめています。</p>
-      <p>Windows 標準では、タイトルバーなど既存の表示が、どの窓が手前かの手がかりです。FocusAura はそこに、オーラまたはネオンリングを足します。作業中以外を暗くする集中モードもあり、光と暗転はそれぞれ調整できます。複数のモニターでも、視線を向ける窓がわかりやすくなります。トレイから表示のオンとオフを切り替えられ、Windows 起動時の自動実行にも対応します。無料版と、機能を拡張した Pro 版があります。どの機能が Pro かは、Microsoft Store の説明を確認してください。</p>
+      <p>ウィンドウをいくつも開いていると、いま触っているのがどれか、わからなくなることがあります。カーソルの位置がわかっても、窓のほうは別です。窓を示すのは <a href="/focusaura">FocusAura</a>、カーソルは <a href="/cursorbeacon">CursorBeacon</a> です。</p>
+      <p>Windows では、タイトルバーの色で手前の窓がわかります。FocusAura はそこに、オーラかネオンリングを足します。作業中以外を暗くする集中モードもあり、光と暗さは別々に調整できます。表示のオンとオフはトレイから切り替えられ、Windows の起動時に自動で立ち上がるようにもできます。無料版と、機能を増やした Pro 版があります。どこからが Pro かは、Microsoft Store の説明を見てください。カーソル側の話は <a href="/guides/find-cursor">カーソルだけが、どこかへ消える</a> に書いてあります。</p>
      </div>
     </div>
    </section>
@@ -186,20 +186,20 @@
      </h2>
      <ul class="feature-list rich-features">
       <li>
-       <h3>カーソルの位置もわかりますか。</h3>
-       <p>わかりません。カーソルは CursorBeacon です。</p>
+       <h3>カーソルの位置もわかりますか？</h3>
+       <p>カーソルは CursorBeacon が見ます。FocusAura はウィンドウのほうです。</p>
       </li>
       <li>
-       <h3>背景を暗くできますか。</h3>
-       <p>作業中のウィンドウ以外を暗くする集中モードがあります。</p>
+       <h3>まわりを暗くできますか？</h3>
+       <p>作業中のウィンドウ以外を暗くする集中モードがあります。光と暗さは、別々に調整できます。</p>
       </li>
       <li>
-       <h3>表示は一種類ですか。</h3>
-       <p>オーラと、輪郭を強調するネオンリングを選べます。</p>
+       <h3>光らせ方は一つですか？</h3>
+       <p>オーラと、輪郭を強調するネオンリングから選べます。</p>
       </li>
       <li>
-       <h3>オフにできますか。</h3>
-       <p>タスクトレイから切り替えられます。</p>
+       <h3>いったん消せますか？</h3>
+       <p>タスクトレイから、表示のオンとオフを切り替えられます。</p>
       </li>
      </ul>
     </div>
@@ -211,7 +211,7 @@
        FocusAuraの機能を見る
       </h2>
       <p>
-       オーラ、ネオンリング、集中モードの詳細は製品ページにあります。
+       オーラ、ネオンリング、集中モードは、製品ページに書いてあります。
       </p>
      </div>
      <a class="button primary" href="/focusaura">

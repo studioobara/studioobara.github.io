@@ -80,6 +80,9 @@ a:focus-visible {
   font-size: 13px;
   color: #4c5b6a;
 }
+.top nav a[hreflang] {
+  font-weight: 700;
+}
 .top nav a:hover,.quiet-link:hover,.inline-link:hover {
   color: #15638c;
 }

@@ -27,6 +27,9 @@ All privacy policies are available in English on the official website.
 - **IconBlind**  
   https://studioobara.pages.dev/privacy/iconblind/
 
+- **NightVeil**  
+  https://studioobara.pages.dev/privacy/nightveil/
+
 ## Official Website
 
 https://studioobara.pages.dev/

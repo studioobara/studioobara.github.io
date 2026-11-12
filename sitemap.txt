@@ -7,6 +7,12 @@ https://studioobara.pages.dev/lazyswitch
 https://studioobara.pages.dev/focusaura
 https://studioobara.pages.dev/nightveil
 https://studioobara.pages.dev/iconblind
+https://studioobara.pages.dev/guides/
+https://studioobara.pages.dev/guides/find-cursor
+https://studioobara.pages.dev/guides/active-window
+https://studioobara.pages.dev/guides/desktop
+https://studioobara.pages.dev/guides/screenshot
+https://studioobara.pages.dev/guides/hot-corner
 https://studioobara.pages.dev/privacy/deskharbor/
 https://studioobara.pages.dev/privacy/lazyswitch/
 https://studioobara.pages.dev/privacy/memopalette/

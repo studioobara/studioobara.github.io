@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://studioobara.pages.dev/</loc></url>
-  <url><loc>https://studioobara.pages.dev/memopalette</loc></url>
-  <url><loc>https://studioobara.pages.dev/cursorbeacon</loc></url>
-  <url><loc>https://studioobara.pages.dev/vireluno</loc></url>
-  <url><loc>https://studioobara.pages.dev/deskharbor</loc></url>
-  <url><loc>https://studioobara.pages.dev/lazyswitch</loc></url>
-  <url><loc>https://studioobara.pages.dev/focusaura</loc></url>
-  <url><loc>https://studioobara.pages.dev/nightveil</loc></url>
-  <url><loc>https://studioobara.pages.dev/iconblind</loc></url>
+  <url><loc>https://studioobara.pages.dev/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/memopalette</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/cursorbeacon</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/vireluno</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/deskharbor</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/lazyswitch</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/focusaura</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/nightveil</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/iconblind</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/find-cursor</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/active-window</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/desktop</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/screenshot</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://studioobara.pages.dev/guides/hot-corner</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/privacy/deskharbor/</loc></url>
   <url><loc>https://studioobara.pages.dev/privacy/lazyswitch/</loc></url>
   <url><loc>https://studioobara.pages.dev/privacy/memopalette/</loc></url>

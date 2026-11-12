@@ -4,11 +4,125 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替え。用途に応じてPCの状態を管理できます。" name="description"/>
-  <title>
-   NightVeil | Studio Obara
-  </title>
+  <meta content="スリープ防止、アクティブ補助、黒画面、離席モードをタスクトレイから切り替えるWindowsアプリ。対象のモニターを選べます。" name="description"/>
+  <title>NightVeil | スリープ防止と黒画面 | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/nightveil"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="NightVeil | スリープ防止と黒画面 | Studio Obara"/>
+  <meta property="og:description" content="スリープ防止、アクティブ補助、黒画面、離席モードをタスクトレイから切り替えるWindowsアプリ。対象のモニターを選べます。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/nightveil"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/nightveil.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "NightVeil",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "ja",
+      "description": "スリープ防止、アクティブ補助、黒画面、離席モードをタスクトレイから切り替えるWindowsアプリ。対象のモニターを選べます。",
+      "url": "https://studioobara.pages.dev/nightveil",
+      "image": "https://studioobara.pages.dev/assets/icons/nightveil.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://makobara.booth.pm/items/8446382",
+      "featureList": [
+        "必要なときだけスリープ防止と画面オフ防止",
+        "入力が無いときのアクティブ補助",
+        "アプリを終了せず画面を黒くする。全モニターまたはカーソルのあるモニター",
+        "離席モード",
+        "トレイから切り替え。Windows起動時の自動実行"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "NightVeil",
+          "item": "https://studioobara.pages.dev/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "何を切り替えられますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "スリープ防止、入力が無いときのアクティブ補助、黒画面、離席モードです。タスクトレイから操作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "黒画面の対象は。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "すべてのモニター、またはカーソルのあるモニターを選べます。アプリを終了せず、画面だけを黒くできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どんな場面で使いますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "資料を見ているあいだのスリープや、仮想マシンとリモートデスクトップを行き来するときのロックを抑えたいときに使います。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どこで入手しますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BOOTH と Vector です。このページに Microsoft Store の製品リンクはありません。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link href="styles.css" rel="stylesheet"/>
 
 
@@ -70,6 +184,9 @@
     <nav aria-label="メインナビゲーション">
      <a href="/#apps">
       アプリ
+     </a>
+     <a href="/guides/">
+      用途から探す
      </a>
      <a href="/#about">
       Studio Obaraについて
@@ -248,6 +365,34 @@
        </figcaption>
       </figure>
      </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">
+      FAQ
+     </div>
+     <h2 id="faq-title">
+      よくある質問
+     </h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>何を切り替えられますか。</h3>
+       <p>スリープ防止、入力が無いときのアクティブ補助、黒画面、離席モードです。タスクトレイから操作します。</p>
+      </li>
+      <li>
+       <h3>黒画面の対象は。</h3>
+       <p>すべてのモニター、またはカーソルのあるモニターを選べます。アプリを終了せず、画面だけを黒くできます。</p>
+      </li>
+      <li>
+       <h3>どんな場面で使いますか。</h3>
+       <p>資料を見ているあいだのスリープや、仮想マシンとリモートデスクトップを行き来するときのロックを抑えたいときに使います。</p>
+      </li>
+      <li>
+       <h3>どこで入手しますか。</h3>
+       <p>BOOTH と Vector です。このページに Microsoft Store の製品リンクはありません。</p>
+      </li>
+     </ul>
     </div>
    </section>
    <section class="end-section">

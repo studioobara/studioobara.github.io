@@ -4,11 +4,109 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="Studio Obara。M.Obaraが制作するソフトウェアを紹介しています。" name="description"/>
-  <title>
-   Studio Obara
-  </title>
+  <meta content="マウスカーソル、アクティブウィンドウ、デスクトップ、画面キャプチャ、メモ、スリープ。Windows 10/11 向けの小さなユーティリティを、個人開発者 M.Obara が作っています。" name="description"/>
+  <title>Studio Obara | Windowsの作業を少し便利にするアプリ</title>
   <link rel="canonical" href="https://studioobara.pages.dev/"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Studio Obara | Windowsの作業を少し便利にするアプリ"/>
+  <meta property="og:description" content="マウスカーソル、アクティブウィンドウ、デスクトップ、画面キャプチャ、メモ、スリープ。Windows 10/11 向けの小さなユーティリティを、個人開発者 M.Obara が作っています。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Studio Obara の Windows アプリ",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MemoPalette",
+          "url": "https://studioobara.pages.dev/memopalette",
+          "item": "https://studioobara.pages.dev/memopalette"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CursorBeacon",
+          "url": "https://studioobara.pages.dev/cursorbeacon",
+          "item": "https://studioobara.pages.dev/cursorbeacon"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vireluno",
+          "url": "https://studioobara.pages.dev/vireluno",
+          "item": "https://studioobara.pages.dev/vireluno"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "DeskHarbor",
+          "url": "https://studioobara.pages.dev/deskharbor",
+          "item": "https://studioobara.pages.dev/deskharbor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/lazyswitch",
+          "item": "https://studioobara.pages.dev/lazyswitch"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "FocusAura",
+          "url": "https://studioobara.pages.dev/focusaura",
+          "item": "https://studioobara.pages.dev/focusaura"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "NightVeil",
+          "url": "https://studioobara.pages.dev/nightveil",
+          "item": "https://studioobara.pages.dev/nightveil"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "IconBlind",
+          "url": "https://studioobara.pages.dev/iconblind",
+          "item": "https://studioobara.pages.dev/iconblind"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link href="styles.css" rel="stylesheet"/>
   <meta name="google-site-verification" content="h6aLiFRBMtym4_XNfeTWtNq9zQugJ2jICwFSoDa7eiA" />
  </head>
@@ -26,6 +124,9 @@
     <nav aria-label="メインナビゲーション">
      <a href="/#apps">
       アプリ
+     </a>
+     <a href="/guides/">
+      用途から探す
      </a>
      <a href="/#about">
       Studio Obaraについて
@@ -310,6 +411,30 @@
        </span>
       </a>
      </div>
+    </div>
+   </section>
+   <!-- 用途から探す -->
+   <section class="use-section" id="guides" aria-labelledby="guides-title">
+    <div class="container">
+     <div class="section-heading">
+      <div>
+       <h2 id="guides-title">
+        用途から探す
+       </h2>
+      </div>
+     </div>
+     <p class="use-lead">
+      Studio Obara（Studio M.Obara Architecture）は、M.Obara が作る Windows 10/11 向けユーティリティのブランドです。目的ごとに、次のページから選べます。
+     </p>
+     <ul class="use-list">
+      <li>マウスカーソルを見失う → <a href="/guides/find-cursor">マウスカーソルを見失わない方法</a></li>
+      <li>いま操作しているウィンドウがわからない → <a href="/guides/active-window">アクティブウィンドウを見やすくする方法</a></li>
+      <li>デスクトップのアイコンを隠したい、または最小化せずに開きたい → <a href="/guides/desktop">デスクトップアイコンの扱い方</a></li>
+      <li>画面を撮って、伝わる画像にしたい → <a href="/guides/screenshot">画面キャプチャと注釈の選び方</a></li>
+      <li>画面の四隅から、メモやキャプチャやデスクトップを呼び出したい → <a href="/guides/hot-corner">ホットコーナーでアプリを呼び出す</a></li>
+      <li>思いついたらすぐメモしたい → <a href="/memopalette">MemoPalette</a></li>
+      <li>必要なあいだだけスリープや画面を止めたい → <a href="/nightveil">NightVeil</a></li>
+     </ul>
     </div>
    </section>
    <!-- 11言語対応：アプリ一覧の下に移動 -->

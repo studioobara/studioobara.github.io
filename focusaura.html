@@ -4,11 +4,125 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="アクティブなウィンドウの周囲をやわらかな光や枠線で強調。いくつも開いたウィンドウから、いま使っている画面を見つけやすくします。" name="description"/>
-  <title>
-   FocusAura | Studio Obara
-  </title>
+  <meta content="操作中のウィンドウをオーラや枠線で強調し、ほかの領域を暗くできるWindowsアプリ。いくつも開いたウィンドウから、いまの画面を見つけやすくします。" name="description"/>
+  <title>FocusAura | アクティブウィンドウを強調 | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/focusaura"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="FocusAura | アクティブウィンドウを強調 | Studio Obara"/>
+  <meta property="og:description" content="操作中のウィンドウをオーラや枠線で強調し、ほかの領域を暗くできるWindowsアプリ。いくつも開いたウィンドウから、いまの画面を見つけやすくします。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/focusaura"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/focusaura.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "FocusAura",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "ja",
+      "description": "操作中のウィンドウをオーラや枠線で強調し、ほかの領域を暗くできるWindowsアプリ。いくつも開いたウィンドウから、いまの画面を見つけやすくします。",
+      "url": "https://studioobara.pages.dev/focusaura",
+      "image": "https://studioobara.pages.dev/assets/icons/focusaura.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://apps.microsoft.com/detail/9NDJP29TJ205",
+      "featureList": [
+        "アクティブウィンドウをオーラや枠で強調",
+        "オーラとネオンリング",
+        "集中モードで作業中以外を暗くする",
+        "複数モニターに対応",
+        "トレイからオン・オフ。Windows起動時の自動実行"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FocusAura",
+          "item": "https://studioobara.pages.dev/focusaura"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "何を強調しますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "アクティブなウィンドウです。オーラ、またはネオンリングを選べます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "周囲を暗くできますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "作業中以外を暗くする集中モードがあります。光と暗転はそれぞれ調整できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "カーソルも見つかりますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "見つかりません。カーソルは CursorBeacon です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "版は分かれていますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "無料版と、機能を拡張した Pro 版があります。差の詳細は Microsoft Store のページで確認できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link href="styles.css" rel="stylesheet"/>
  </head>
  <body>
@@ -25,6 +139,9 @@
     <nav aria-label="メインナビゲーション">
      <a href="/#apps">
       アプリ
+     </a>
+     <a href="/guides/">
+      用途から探す
      </a>
      <a href="/#about">
       Studio Obaraについて
@@ -178,6 +295,46 @@
      </div>
     </div>
    </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">
+      FAQ
+     </div>
+     <h2 id="faq-title">
+      よくある質問
+     </h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>何を強調しますか。</h3>
+       <p>アクティブなウィンドウです。オーラ、またはネオンリングを選べます。</p>
+      </li>
+      <li>
+       <h3>周囲を暗くできますか。</h3>
+       <p>作業中以外を暗くする集中モードがあります。光と暗転はそれぞれ調整できます。</p>
+      </li>
+      <li>
+       <h3>カーソルも見つかりますか。</h3>
+       <p>見つかりません。カーソルは CursorBeacon です。</p>
+      </li>
+      <li>
+       <h3>版は分かれていますか。</h3>
+       <p>無料版と、機能を拡張した Pro 版があります。差の詳細は Microsoft Store のページで確認できます。</p>
+      </li>
+     </ul>
+    </div>
+    <div class="container related-block">
+     <div class="section-kicker">
+      RELATED
+     </div>
+     <h2>
+      関連するアプリ
+     </h2>
+     <ul class="use-list">
+      <li><a href="/cursorbeacon">CursorBeacon</a>は、マウスカーソルの位置を示します。ウィンドウの強調はしません。</li>
+      <li><a href="/guides/active-window">アクティブウィンドウを見やすくする方法</a></li>
+     </ul>
+    </div>
+   </section>
    <section class="end-section">
     <div class="container end-panel">
      <div>
@@ -206,6 +363,9 @@
     </div>
     <div class="footer-links">
       <a href="/" aria-label="HOME（トップページ）">HOME</a>
+     <a href="/privacy/focusaura/">
+      プライバシー
+     </a>
      <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
       Microsoft Store
      </a>

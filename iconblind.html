@@ -4,11 +4,124 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="デスクトップアイコンの表示と非表示を、トレイやショートカットからワンタッチで切り替える常駐アプリです。" name="description"/>
-  <title>
-   IconBlind | Studio Obara
-  </title>
+  <meta content="デスクトップアイコンの表示と非表示を、トレイ、ダブルクリック、ショートカットで切り替える常駐アプリ。Windows標準の表示設定を使うため、終了後も状態が残ります。" name="description"/>
+  <title>IconBlind | デスクトップアイコンの表示切替 | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/iconblind"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="IconBlind | デスクトップアイコンの表示切替 | Studio Obara"/>
+  <meta property="og:description" content="デスクトップアイコンの表示と非表示を、トレイ、ダブルクリック、ショートカットで切り替える常駐アプリ。Windows標準の表示設定を使うため、終了後も状態が残ります。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/iconblind"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/iconblind.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "IconBlind",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "ja",
+      "description": "デスクトップアイコンの表示と非表示を、トレイ、ダブルクリック、ショートカットで切り替える常駐アプリ。Windows標準の表示設定を使うため、終了後も状態が残ります。",
+      "url": "https://studioobara.pages.dev/iconblind",
+      "image": "https://studioobara.pages.dev/assets/icons/iconblind.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://apps.microsoft.com/detail/9PNQRCRPCW0M",
+      "featureList": [
+        "トレイの左クリックでデスクトップアイコンの表示を切り替え",
+        "デスクトップの空いている場所のダブルクリック",
+        "ショートカットキー。初期値は Ctrl + Alt + B",
+        "Windows標準の表示設定を使うため、終了後も状態が残る"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "IconBlind",
+          "item": "https://studioobara.pages.dev/iconblind"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "何をしますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "デスクトップアイコンの表示と非表示を切り替えます。それ以外の整理はしません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どうやって隠しますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "覆いを描くのではありません。Windows 標準の表示設定を切り替えます。終了しても、その表示のまま残ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "操作は。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "トレイアイコンの左クリック、デスクトップの空いている場所のダブルクリック、ショートカットキーです。初期値は Ctrl + Alt + B です。ダブルクリックは、Ctrl を押しているときだけにできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ファイルの中身を見ますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "見ません。表示設定だけを扱います。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link href="styles.css" rel="stylesheet"/>
  </head>
  <body>
@@ -25,6 +138,9 @@
     <nav aria-label="メインナビゲーション">
      <a href="/#apps">
       アプリ
+     </a>
+     <a href="/guides/">
+      用途から探す
      </a>
      <a href="/#about">
       Studio Obaraについて
@@ -158,6 +274,47 @@
      </div>
     </div>
    </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">
+      FAQ
+     </div>
+     <h2 id="faq-title">
+      よくある質問
+     </h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>何をしますか。</h3>
+       <p>デスクトップアイコンの表示と非表示を切り替えます。それ以外の整理はしません。</p>
+      </li>
+      <li>
+       <h3>どうやって隠しますか。</h3>
+       <p>覆いを描くのではありません。Windows 標準の表示設定を切り替えます。終了しても、その表示のまま残ります。</p>
+      </li>
+      <li>
+       <h3>操作は。</h3>
+       <p>トレイアイコンの左クリック、デスクトップの空いている場所のダブルクリック、ショートカットキーです。初期値は Ctrl + Alt + B です。ダブルクリックは、Ctrl を押しているときだけにできます。</p>
+      </li>
+      <li>
+       <h3>ファイルの中身を見ますか。</h3>
+       <p>見ません。表示設定だけを扱います。</p>
+      </li>
+     </ul>
+    </div>
+    <div class="container related-block">
+     <div class="section-kicker">
+      RELATED
+     </div>
+     <h2>
+      関連するアプリ
+     </h2>
+     <ul class="use-list">
+      <li><a href="/deskharbor">DeskHarbor</a>は、ウィンドウを最小化せず、デスクトップのファイルを開きます。</li>
+      <li><a href="/lazyswitch">LazySwitch</a>は、画面の四隅からアイコンの表示切替などを呼び出します。</li>
+      <li><a href="/guides/desktop">デスクトップアイコンの扱い方</a></li>
+     </ul>
+    </div>
+   </section>
    <section class="end-section">
     <div class="container end-panel">
      <div>
@@ -186,6 +343,9 @@
     </div>
     <div class="footer-links">
       <a href="/" aria-label="HOME（トップページ）">HOME</a>
+     <a href="/privacy/iconblind/">
+      プライバシー
+     </a>
      <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
       Microsoft Store
      </a>

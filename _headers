@@ -3,3 +3,6 @@
 
 /sitemap.txt
   Content-Type: text/plain; charset=utf-8
+
+/docs/*
+  X-Robots-Tag: noindex

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="マウスを画面の四隅へ移すと、タスクビューやDeskHarbor、MemoPalette、Vireluno Captureを呼び出せます。連携アプリは別途インストールします。" name="description"/>
+  <title>画面の四隅から、メモやデスクトップやキャプチャを呼び出す | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/guides/hot-corner"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="画面の四隅から、メモやデスクトップやキャプチャを呼び出す | Studio Obara"/>
+  <meta property="og:description" content="マウスを画面の四隅へ移すと、タスクビューやDeskHarbor、MemoPalette、Vireluno Captureを呼び出せます。連携アプリは別途インストールします。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/guides/hot-corner"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "画面の四隅から、メモやデスクトップやキャプチャを呼び出す",
+      "url": "https://studioobara.pages.dev/guides/hot-corner",
+      "description": "マウスを画面の四隅へ移すと、タスクビューやDeskHarbor、MemoPalette、Vireluno Captureを呼び出せます。連携アプリは別途インストールします。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/lazyswitch"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "用途から探す",
+          "item": "https://studioobara.pages.dev/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "画面の四隅から、メモやデスクトップやキャプチャを呼び出す",
+          "item": "https://studioobara.pages.dev/guides/hot-corner"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "インストールは LazySwitch だけで足りますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "連携先を使うなら、DeskHarbor、MemoPalette、Vireluno も別々にインストールします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "角に触れるとすぐ反応して困ります。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "その角を無効にするか、範囲と待ち時間を変えるか、Ctrl キーを押しているときだけ反応させます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "デスクトップを表示する操作と、DeskHarbor は同じですか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "違います。前者は Windows のデスクトップ表示、後者はウィンドウを最小化せずにパレットでアイコンを扱う機能です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "メモやキャプチャの中身も LazySwitch が持ちますか。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "持ちません。起動するだけです。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara トップ" class="brand" href="/">
+     <strong>
+      STUDIO OBARA
+     </strong>
+     <small>
+      INDEPENDENT SOFTWARE STUDIO
+     </small>
+    </a>
+    <nav aria-label="メインナビゲーション">
+     <a href="/#apps">
+      アプリ
+     </a>
+     <a href="/guides/">
+      用途から探す
+     </a>
+     <a href="/#about">
+      Studio Obaraについて
+     </a>
+     <a href="https://note.com/makobara/" rel="noopener noreferrer" target="_blank">
+      開発ノート
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/#apps">
+     &larr; アプリ一覧に戻る
+    </a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">
+      GUIDE
+     </div>
+     <h1>
+      画面の四隅から、メモやデスクトップやキャプチャを呼び出す
+     </h1>
+     <div class="guide-copy">
+      <p>マウスを画面の四隅へ移すだけで操作を実行したいときは、<a href="/lazyswitch">LazySwitch</a> を使います。四隅には別々の動作を置けます。使わない角は無効にできます。</p>
+      <p>置ける動作は、タスクビューの表示、デスクトップの表示、デスクトップアイコンの表示と非表示、そして Studio Obara の対応アプリです。対応アプリは、<a href="/deskharbor">DeskHarbor</a> のパレット、<a href="/memopalette">MemoPalette</a> のメモ画面、<a href="/vireluno">Vireluno Capture</a> です。この三つは LazySwitch に同梱されていません。呼び出すには、それぞれのアプリを別途インストールします。</p>
+      <p>反応する範囲と待ち時間は角ごとに調整できます。Ctrl キーを押しているときだけ反応させることもできます。</p>
+      <p>割り当て例です。左上をタスクビュー、右上を DeskHarbor、左下を MemoPalette、右下を Vireluno Capture。これは一例で、四隅すべてを使う必要はありません。</p>
+      <p>アイコンの表示を切り替える専用の常駐アプリが欲しいときは <a href="/iconblind">IconBlind</a>、パレットの中でのファイル操作は DeskHarbor、撮ったあとの注釈は Vireluno、メモの編集は MemoPalette が担当です。LazySwitch は、それらの呼び出し口です。アイコンを隠すことと開くことの違いは <a href="/guides/desktop">デスクトップアイコンの扱い方</a> にまとめています。</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">
+      FAQ
+     </div>
+     <h2 id="faq-title">
+      よくある質問
+     </h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>インストールは LazySwitch だけで足りますか。</h3>
+       <p>連携先を使うなら、DeskHarbor、MemoPalette、Vireluno も別々にインストールします。</p>
+      </li>
+      <li>
+       <h3>角に触れるとすぐ反応して困ります。</h3>
+       <p>その角を無効にするか、範囲と待ち時間を変えるか、Ctrl キーを押しているときだけ反応させます。</p>
+      </li>
+      <li>
+       <h3>デスクトップを表示する操作と、DeskHarbor は同じですか。</h3>
+       <p>違います。前者は Windows のデスクトップ表示、後者はウィンドウを最小化せずにパレットでアイコンを扱う機能です。</p>
+      </li>
+      <li>
+       <h3>メモやキャプチャの中身も LazySwitch が持ちますか。</h3>
+       <p>持ちません。起動するだけです。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>
+       LazySwitchの機能を見る
+      </h2>
+      <p>
+       四隅の設定と連携先は、製品ページにあります。
+      </p>
+     </div>
+     <a class="button primary" href="/lazyswitch">
+      LazySwitchを見る <span aria-hidden="true">&nearrow;</span>
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>
+      STUDIO OBARA
+     </strong>
+     <p>
+      Independent software by M.Obara
+     </p>
+    </div>
+    <div class="footer-links">
+     <a href="/" aria-label="HOME（トップページ）">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
+      Microsoft Store
+     </a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
+      Vector
+     </a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
+      BOOTH
+     </a>
+     <a href="mailto:studiomobara@gmail.com">
+      Contact
+     </a>
+    </div>
+   </div>
+   <div class="container copyright">
+    &copy; 2026 Studio Obara &middot; M.Obara
+   </div>
+  </footer>
+ </body>
+</html>

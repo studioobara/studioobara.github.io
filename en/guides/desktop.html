@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="IconBlind toggles Windows desktop icons. DeskHarbor opens the real desktop in a palette without minimizing your current app." name="description"/>
+  <meta content="Hide Windows desktop icons with IconBlind, or click the real icons without minimizing the app you are using with DeskHarbor. LazySwitch can put either one in a screen corner." name="description"/>
   <title>Desktop icons | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/guides/desktop"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/desktop"/>
@@ -14,23 +14,64 @@
   <meta property="og:locale" content="en_US"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Desktop icons | Studio Obara"/>
-  <meta property="og:description" content="IconBlind toggles Windows desktop icons. DeskHarbor opens the real desktop in a palette without minimizing your current app."/>
+  <meta property="og:description" content="Hide Windows desktop icons with IconBlind, or click the real icons without minimizing the app you are using with DeskHarbor. LazySwitch can put either one in a screen corner."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/guides/desktop"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Desktop icons",
-  "url": "https://studioobara.pages.dev/en/guides/desktop",
-  "description": "IconBlind toggles Windows desktop icons. DeskHarbor opens the real desktop in a palette without minimizing your current app.",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "Studio Obara",
-    "url": "https://studioobara.pages.dev/en/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Desktop icons",
+      "url": "https://studioobara.pages.dev/en/guides/desktop",
+      "description": "Hide Windows desktop icons with IconBlind, or click the real icons without minimizing the app you are using with DeskHarbor. LazySwitch can put either one in a screen corner.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/en/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "If I hide the icons, do the files disappear?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. IconBlind only changes whether Windows shows them, using a standard Windows feature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the icons come back when the app quits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They stay as they were. You can also change that from the desktop right-click menu, under View."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is DeskHarbor a launcher I have to fill in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It shows the real desktop, so you can use it right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need IconBlind, DeskHarbor, and LazySwitch together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IconBlind is enough if you only want to hide icons. DeskHarbor is what you need to click desktop icons without minimizing the app you are using. LazySwitch is worth adding in that case."
+          }
+        }
+      ]
+    }
+  ]
 }
   </script>
   <link href="/styles.css" rel="stylesheet"/>
@@ -52,16 +93,20 @@
   <main>
 <section class="guide-hero"><div class="container"><div class="section-kicker">GUIDE</div><h1>Desktop icons</h1><div class="guide-copy">
 <h2 id="hide">Hide the desktop icons</h2>
-<p>Sometimes you want only the wallpaper visible, and the icons when you need them. <a href="/en/iconblind">IconBlind</a> helps you show or hide the icons. You can toggle them with a left-click on the tray icon, a double-click where there is no desktop icon, or a shortcut. It uses the Windows feature “Show desktop icons.” The program is about 150 KB and puts almost no load on the OS.</p>
-<h2 id="open">Click a desktop icon without minimizing</h2>
-<p>Sometimes you want to click a desktop icon without interrupting what you are doing. Then it helps if you can click the icon without minimizing the app you are using. <a href="/en/deskharbor">DeskHarbor</a> helps then. You do not need a special folder, and you do not register the icons. The files and shortcuts on the desktop show up in the palette, and you can handle them almost the same way as on the desktop. Desktop files still open after you switch virtual desktops. The palette position and size are remembered per monitor. DeskSnap, included with DeskHarbor, can save and restore the current desktop icon layout. PinnedApps, also included, can open apps pinned to the taskbar. The Microsoft Store edition includes every feature for 15 days from the first launch.</p>
+<p>Sometimes you want only the wallpaper, and the icons when you need them. Sometimes it is the other way around: the icons stay visible until you want them gone for a moment. <a href="/en/iconblind">IconBlind</a> is the one to use. Toggle them with a left-click on the tray icon, a double-click where there is no icon, or a shortcut. It uses the Windows feature “Show desktop icons,” a setting Windows already provides. The program is about 150 KB and puts almost no load on the OS.</p>
+<p>It also fits when you need the icons gone in a hurry, or when you want a clean desktop on a stream. Using FocusAura and CursorBeacon with it makes that desktop look even better. DeskHarbor keeps the icons within reach, so hiding them does not get in the way.</p>
+<h2 id="open">Click a desktop icon right now</h2>
+<p>Sometimes you want to click a desktop icon without interrupting what you are doing. It is easier if you can do that without minimizing the app you are using. <a href="/en/deskharbor">DeskHarbor</a> is the one to use then. You do not need a special folder, and you do not register the icons. The files and shortcuts on the desktop come to the front, and you can handle them almost the same way as on the desktop. They still open after you switch virtual desktops. The palette position and size are remembered per monitor. DeskSnap, included with DeskHarbor, saves and restores the current icon layout. PinnedApps, also included, opens apps pinned to the taskbar. Both are in the palette’s right-click menu.</p>
 <p>If the icons are visible, DeskHarbor can open those files. This page does not claim it can open them while the icons stay hidden.</p>
-<p>To open from a screen corner, install <a href="/en/lazyswitch">LazySwitch</a> and <a href="/en/guides/hot-corner">assign an app to each corner</a>. <a href="/en/iconblind">IconBlind</a> helps when you want to show or hide the icons.</p>
+<p>With <a href="/en/lazyswitch">LazySwitch</a>, moving the pointer into a corner of the monitor can open DeskHarbor. <a href="/en/guides/hot-corner">Assign an app to each corner</a>. To show or hide the icons, <a href="/en/iconblind">IconBlind</a> is the one to use.</p>
 </div></div></section>
-<section class="features-section"><div class="container"><div class="section-kicker">FAQ</div><h2>Questions</h2><ul class="feature-list rich-features">
-<li><h3>Do files disappear when icons are hidden?</h3><p>No. IconBlind only changes the show/hide setting.</p></li>
-<li><h3>Do icons come back when the app quits?</h3><p>Not with IconBlind. They stay as they were when you quit.</p></li>
+<section class="features-section" id="faq"><div class="container"><div class="section-kicker">FAQ</div><h2>Questions</h2><ul class="feature-list rich-features">
+<li><h3>If I hide the icons, do the files disappear?</h3><p>No. IconBlind only changes whether Windows shows them, using a standard Windows feature.</p></li>
+<li><h3>Do the icons come back when the app quits?</h3><p>No. They stay as they were. You can also change that from the desktop right-click menu, under View.</p></li>
+<li><h3>Is DeskHarbor a launcher I have to fill in?</h3><p>No. It shows the real desktop, so you can use it right away.</p></li>
+<li><h3>Do I need IconBlind, DeskHarbor, and LazySwitch together?</h3><p>IconBlind is enough if you only want to hide icons. DeskHarbor is what you need to click desktop icons without minimizing the app you are using. LazySwitch is worth adding in that case.</p></li>
 </ul></div></section>
+<section class="end-section"><div class="container end-panel"><div><h2>See the apps</h2><p>IconBlind hides the icons. DeskHarbor lets you use them without minimizing the app you are using. LazySwitch is for an action in a screen corner.</p></div><a class="button primary" href="/en/#apps">See the apps <span aria-hidden="true">&nearrow;</span></a></div></section>
   </main>
   <footer class="footer">
    <div class="container footer-row">

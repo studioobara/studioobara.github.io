@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="Windows utility that shows a pulse, light scatter, or simple circle at the pointer when you shake the mouse or press a shortcut." name="description"/>
+  <meta content="Shake the mouse to find the pointer on a wide Windows desktop. Choose pulse, light scatter, a simple circle, or beacon flare. A shortcut can also call the pointer to the center of the current monitor." name="description"/>
   <title>CursorBeacon | Find the mouse cursor | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/cursorbeacon"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/cursorbeacon"/>
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="CursorBeacon | Find the mouse cursor | Studio Obara"/>
-  <meta property="og:description" content="Windows utility that shows a pulse, light scatter, or simple circle at the pointer when you shake the mouse or press a shortcut."/>
+  <meta property="og:description" content="Shake the mouse to find the pointer on a wide Windows desktop. Choose pulse, light scatter, a simple circle, or beacon flare. A shortcut can also call the pointer to the center of the current monitor."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/cursorbeacon"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -26,7 +26,7 @@
       "@type": "WebPage",
       "name": "CursorBeacon | Find the mouse cursor | Studio Obara",
       "url": "https://studioobara.pages.dev/en/cursorbeacon",
-      "description": "Windows utility that shows a pulse, light scatter, or simple circle at the pointer when you shake the mouse or press a shortcut.",
+      "description": "Shake the mouse to find the pointer on a wide Windows desktop. Choose pulse, light scatter, a simple circle, or beacon flare. A shortcut can also call the pointer to the center of the current monitor.",
       "inLanguage": "en"
     },
     {
@@ -40,6 +40,51 @@
         "@type": "Organization",
         "name": "M.Obara"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Nothing happens when I shake the mouse",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the shake sensitivity. If “only while Ctrl is held” is on, the effect waits until you hold Ctrl."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when I shake the mouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The effect you chose appears at the pointer. If you move the mouse while it plays, the effect follows. A few effects do not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much of the look can I change?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Effect, color, strength, and how fast a shake has to be. Effects differ in how much they stand out, so pick the one that suits you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it also show which window has focus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CursorBeacon finds the mouse pointer. When you cannot tell which window is active, use FocusAura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try it for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Microsoft Store edition includes every feature for 15 days from the first launch."
+          }
+        }
+      ]
     }
   ]
 }
@@ -92,13 +137,13 @@
     <div class="container">
      <div class="section-kicker">WHAT IT DOES</div>
      <h2>What CursorBeacon does</h2>
-     <p class="features-intro">Settings cover the effect, how you call it, and how sensitive a shake has to be.</p>
+     <p class="features-intro">Less time spent hunting for the pointer. The effect, how you call it, and how sensitive a shake has to be are all settings.</p>
      <ul class="feature-list rich-features">
       <li class="feature-highlight"><span class="feature-index">01</span><h3>Find the pointer by shaking</h3><p>Shake the mouse left-right or up-down and an effect appears at the pointer. Useful when you lose it on a wide desktop or more than one monitor.</p></li>
-      <li><span class="feature-index">02</span><h3>Several effects</h3><p>Choose the effect: pulse, light scatter, a simple circle, and others.</p></li>
-      <li><span class="feature-index">03</span><h3>Color, strength, and sensitivity</h3><p>Change the color, how strong the effect is, and how fast a shake has to be. Loud when you want it noticed, quiet when you do not.</p></li>
-      <li><span class="feature-index">04</span><h3>A keyboard shortcut too</h3><p>You can show the pointer with a shortcut, without shaking the mouse.</p></li>
-      <li><span class="feature-index">05</span><h3>Follow mode and startup</h3><p>You can keep the effect on the pointer, and start CursorBeacon with Windows.</p></li>
+      <li><span class="feature-index">02</span><h3>Effects that are easy to spot</h3><p>Choose pulse, light scatter, a simple circle, beacon flare, and others.</p></li>
+      <li><span class="feature-index">03</span><h3>Color, strength, and sensitivity</h3><p>Change the color, how strong the effect is, and how fast a shake has to be. Make it loud, or keep it quiet.</p></li>
+      <li><span class="feature-index">04</span><h3>Call it back from the keyboard</h3><p>A shortcut finds the pointer without a shake. It moves the pointer to the center of the current monitor and shows the effect there.</p></li>
+      <li><span class="feature-index">05</span><h3>Preview the settings</h3><p>In the settings window you can check the effect, color, and sensitivity before you leave the screen.</p></li>
      </ul>
     </div>
    </section>
@@ -123,18 +168,19 @@
      <div class="section-kicker">FAQ</div>
      <h2 id="faq-title">Questions</h2>
      <ul class="feature-list rich-features">
-      <li><h3>What appears when I shake the mouse?</h3><p>The effect you chose, at the pointer. A shortcut can show it too.</p></li>
-      <li><h3>How much of the look can I change?</h3><p>Effect, color, strength, and shake sensitivity. Always-follow and start with Windows are settings too.</p></li>
-      <li><h3>Does it highlight windows?</h3><p>No. <a href="/en/focusaura">FocusAura</a> helps when you cannot tell which window is active. CursorBeacon helps when you cannot find the pointer.</p></li>
-      <li><h3>Can I try it before buying?</h3><p>The Microsoft Store edition includes every feature for 15 days from the first launch.</p></li>
+      <li><h3>Nothing happens when I shake the mouse</h3><p>Check the shake sensitivity. If “only while Ctrl is held” is on, the effect waits until you hold Ctrl.</p></li>
+      <li><h3>What happens when I shake the mouse?</h3><p>The effect you chose appears at the pointer. If you move the mouse while it plays, the effect follows. A few effects do not.</p></li>
+      <li><h3>How much of the look can I change?</h3><p>Effect, color, strength, and how fast a shake has to be. Effects differ in how much they stand out, so pick the one that suits you.</p></li>
+      <li><h3>Does it also show which window has focus?</h3><p>CursorBeacon finds the mouse pointer. When you cannot tell which window is active, use <a href="/en/focusaura">FocusAura</a>.</p></li>
+      <li><h3>Can I try it for free?</h3><p>The Microsoft Store edition includes every feature for 15 days from the first launch.</p></li>
      </ul>
     </div>
     <div class="container related-block">
      <div class="section-kicker">RELATED</div>
      <h2>Related</h2>
      <ul class="use-list">
-      <li>When you cannot tell which window is active, <a href="/en/focusaura">FocusAura</a> helps. When you lose the pointer, <a href="/en/cursorbeacon">CursorBeacon</a> helps.</li>
-      <li>Windows can draw a circle when you press Ctrl. CursorBeacon helps when you shake the mouse. The difference is on <a href="/en/guides/find-cursor">You lost the mouse cursor</a>.</li>
+      <li>When you cannot tell which window is active, <a href="/en/focusaura">FocusAura</a> is the one to use. When you lose the pointer, CursorBeacon is the one to use.</li>
+      <li>See also <a href="/en/guides/find-cursor">You lost the mouse cursor</a>.</li>
      </ul>
     </div>
    </section>

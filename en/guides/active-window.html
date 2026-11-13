@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="When several windows are open, FocusAura marks the one you are using. Excel and similar apps do not change the title bar color, so the active window is hard to tell." name="description"/>
+  <meta content="With several windows open, especially Excel or other Office apps, it is hard to see which one has focus. FocusAura marks the active window with an aura or a neon ring, and can dim everything else." name="description"/>
   <title>Which window is active? | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/guides/active-window"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/active-window"/>
@@ -14,23 +14,64 @@
   <meta property="og:locale" content="en_US"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Which window is active? | Studio Obara"/>
-  <meta property="og:description" content="When several windows are open, FocusAura marks the one you are using. Excel and similar apps do not change the title bar color, so the active window is hard to tell."/>
+  <meta property="og:description" content="With several windows open, especially Excel or other Office apps, it is hard to see which one has focus. FocusAura marks the active window with an aura or a neon ring, and can dim everything else."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/guides/active-window"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Which window is active?",
-  "url": "https://studioobara.pages.dev/en/guides/active-window",
-  "description": "When several windows are open, FocusAura marks the one you are using. Excel and similar apps do not change the title bar color, so the active window is hard to tell.",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "Studio Obara",
-    "url": "https://studioobara.pages.dev/en/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Which window is active?",
+      "url": "https://studioobara.pages.dev/en/guides/active-window",
+      "description": "With several windows open, especially Excel or other Office apps, it is hard to see which one has focus. FocusAura marks the active window with an aura or a neon ring, and can dim everything else.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/en/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it show the pointer too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you lose the pointer, CursorBeacon is the one to use. When you cannot tell which window is active, FocusAura is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it dim everything except the app I am using?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Everything except the window you are using can be dimmed, on the current monitor only or on every monitor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there more than one way to light the window?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is an aura, and a neon ring on the window outline. There is more than one aura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I turn the highlight off without quitting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Turn it off from the tray for a while."
+          }
+        }
+      ]
+    }
+  ]
 }
   </script>
   <link href="/styles.css" rel="stylesheet"/>
@@ -51,10 +92,17 @@
   </header>
   <main>
 <section class="guide-hero"><div class="container"><div class="section-kicker">GUIDE</div><h1>Which window is active?</h1><div class="guide-copy">
-<p>With several windows open, it is easy to lose track of which one is active, and which one has focus. <a href="/en/focusaura">FocusAura</a> helps.</p>
-<p>Windows uses the title bar color to show which window is in front. Excel and some other apps do not change that title bar color, so several of them can look the same. FocusAura shows an aura and a neon ring around the active window. It can also dim everything else. You can turn the overlay off from the tray, and start it with Windows.</p>
-<p>The Microsoft Store edition includes every feature for 15 days from the first launch. After that the app stays installed. What remains is a blue full aura (standard spread and style), a thin blue neon ring, and a light dim on the front monitor only. In-app purchase unlocks other aura types (shadow, slanted light, focus frame, top accent), electric full aura, aura spread, gradient, colors (OS accent, white, black, and others), neon thickness and color, dim strength, and dimming every monitor. Those items show a key and cannot be selected.</p>
+<p>With several windows open, it is easy to lose track of which one is active, and which one has focus. <a href="/en/focusaura">FocusAura</a> is the one to use then.</p>
+<p>This is especially true with several Excel or other Office windows. FocusAura shows an aura or a neon ring around the active window, and it can dim everything else. You can turn the overlay on and off from the tray.</p>
+<p>Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.</p>
 </div></div></section>
+<section class="features-section" id="faq"><div class="container"><div class="section-kicker">FAQ</div><h2>Questions</h2><ul class="feature-list rich-features">
+<li><h3>Does it show the pointer too?</h3><p>When you lose the pointer, <a href="/en/cursorbeacon">CursorBeacon</a> is the one to use. When you cannot tell which window is active, FocusAura is.</p></li>
+<li><h3>Can it dim everything except the app I am using?</h3><p>Yes. Everything except the window you are using can be dimmed, on the current monitor only or on every monitor.</p></li>
+<li><h3>Is there more than one way to light the window?</h3><p>There is an aura, and a neon ring on the window outline. There is more than one aura.</p></li>
+<li><h3>Can I turn the highlight off without quitting?</h3><p>Yes. Turn it off from the tray for a while.</p></li>
+</ul></div></section>
+<section class="end-section"><div class="container end-panel"><div><h2>See what FocusAura does</h2><p>The details are on the FocusAura page.</p></div><a class="button primary" href="/en/focusaura">Open FocusAura <span aria-hidden="true">&nearrow;</span></a></div></section>
   </main>
   <footer class="footer">
    <div class="container footer-row">

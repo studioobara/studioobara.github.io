@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="Toggle Windows desktop icons from the tray, a double-click on empty desktop, or Ctrl+Alt+B. Files stay where they are." name="description"/>
+  <meta content="Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back." name="description"/>
   <title>IconBlind | Show or hide desktop icons | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/iconblind"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/iconblind"/>
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="en_US"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="IconBlind | Show or hide desktop icons | Studio Obara"/>
-  <meta property="og:description" content="Toggle Windows desktop icons from the tray, a double-click on empty desktop, or Ctrl+Alt+B. Files stay where they are."/>
+  <meta property="og:description" content="Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/iconblind"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -26,7 +26,7 @@
       "@type": "WebPage",
       "name": "IconBlind | Show or hide desktop icons | Studio Obara",
       "url": "https://studioobara.pages.dev/en/iconblind",
-      "description": "Toggle Windows desktop icons from the tray, a double-click on empty desktop, or Ctrl+Alt+B. Files stay where they are.",
+      "description": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back.",
       "inLanguage": "en"
     },
     {
@@ -40,6 +40,51 @@
         "@type": "Organization",
         "name": "M.Obara"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it only show and hide desktop icons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, only show and hide. That is why it is small to install and puts almost no load on Windows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it hide them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It does not draw anything over the icons. It uses the Windows feature “Show desktop icons.”"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Isn’t a desktop without icons awkward?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be. Turn on double-click on the desktop and switching them back is less of a nuisance. Try that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I toggle them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Left-click the tray icon, double-click an empty part of the desktop, or use a shortcut. Double-click can be set to work only while Ctrl is held."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hide desktop icons?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People hide them to see the wallpaper, to keep icons out of view at work or on a stream, or to keep the desktop simple."
+          }
+        }
+      ]
     }
   ]
 }
@@ -119,18 +164,19 @@
      <div class="section-kicker">FAQ</div>
      <h2>Questions</h2>
      <ul class="feature-list rich-features">
-      <li><h3>Does it only show and hide icons?</h3><p>Yes. It does not arrange or organize them.</p></li>
-      <li><h3>How does it hide them?</h3><p>It does not draw a sheet over the icons. It switches Windows’ “show desktop icons” setting. After you quit, they stay as you left them.</p></li>
-      <li><h3>How do I toggle them?</h3><p>Left-click the tray icon, double-click empty desktop, or use a shortcut. The first shortcut is Ctrl+Alt+B. Double-click can require Ctrl.</p></li>
-      <li><h3>Does it read my files?</h3><p>No. It only changes the show/hide setting.</p></li>
+      <li><h3>Does it only show and hide desktop icons?</h3><p>Yes, only show and hide. That is why it is small to install and puts almost no load on Windows.</p></li>
+      <li><h3>How does it hide them?</h3><p>It does not draw anything over the icons. It uses the Windows feature “Show desktop icons.”</p></li>
+      <li><h3>Isn’t a desktop without icons awkward?</h3><p>It can be. Turn on double-click on the desktop and switching them back is less of a nuisance. Try that.</p></li>
+      <li><h3>How do I toggle them?</h3><p>Left-click the tray icon, double-click an empty part of the desktop, or use a shortcut. Double-click can be set to work only while Ctrl is held.</p></li>
+      <li><h3>Why hide desktop icons?</h3><p>People hide them to see the wallpaper, to keep icons out of view at work or on a stream, or to keep the desktop simple.</p></li>
      </ul>
     </div>
     <div class="container related-block">
      <div class="section-kicker">RELATED</div>
      <h2>Related</h2>
      <ul class="use-list">
-      <li>Opening the desktop without minimizing is <a href="/en/deskharbor">DeskHarbor</a>.</li>
-      <li>Putting that toggle in a screen corner is <a href="/en/lazyswitch">LazySwitch</a>.</li>
+      <li>To reach desktop icons without minimizing, <a href="/en/deskharbor">DeskHarbor</a> is the one to use.</li>
+      <li>To open Task View from a screen corner, or minimize every window, <a href="/en/lazyswitch">LazySwitch</a> is the one to use.</li>
       <li><a href="/en/guides/desktop#hide">Hide the desktop icons</a></li>
      </ul>
     </div>

@@ -4,7 +4,7 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="On a large or multi-monitor Windows desktop, CursorBeacon puts an effect on the pointer when you shake the mouse or press a shortcut." name="description"/>
+  <meta content="Lost the mouse pointer on a large Windows desktop or across several monitors? Shake the mouse and CursorBeacon shows where it is. A shortcut can also call it to the center of the current monitor." name="description"/>
   <title>You lost the mouse cursor | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/guides/find-cursor"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/find-cursor"/>
@@ -14,23 +14,64 @@
   <meta property="og:locale" content="en_US"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="You lost the mouse cursor | Studio Obara"/>
-  <meta property="og:description" content="On a large or multi-monitor Windows desktop, CursorBeacon puts an effect on the pointer when you shake the mouse or press a shortcut."/>
+  <meta property="og:description" content="Lost the mouse pointer on a large Windows desktop or across several monitors? Shake the mouse and CursorBeacon shows where it is. A shortcut can also call it to the center of the current monitor."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/guides/find-cursor"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "You lost the mouse cursor",
-  "url": "https://studioobara.pages.dev/en/guides/find-cursor",
-  "description": "On a large or multi-monitor Windows desktop, CursorBeacon puts an effect on the pointer when you shake the mouse or press a shortcut.",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "Studio Obara",
-    "url": "https://studioobara.pages.dev/en/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "You lost the mouse cursor",
+      "url": "https://studioobara.pages.dev/en/guides/find-cursor",
+      "description": "Lost the mouse pointer on a large Windows desktop or across several monitors? Shake the mouse and CursorBeacon shows where it is. A shortcut can also call it to the center of the current monitor.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/en/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens when I shake the mouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The effect you chose appears at the pointer. If you move the mouse while it plays, the effect follows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I do this from the keyboard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The shortcut calls the pointer to the center of the monitor and shows the effect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it highlight windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When you cannot tell which window is active, FocusAura is the one to use. When you lose the pointer, CursorBeacon is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try it for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store."
+          }
+        }
+      ]
+    }
+  ]
 }
   </script>
   <link href="/styles.css" rel="stylesheet"/>
@@ -51,16 +92,16 @@
   </header>
   <main>
 <section class="guide-hero"><div class="container"><div class="section-kicker">GUIDE</div><h1>You lost the mouse cursor</h1><div class="guide-copy">
-<p>On a large display or several monitors, the pointer disappears. <a href="/en/cursorbeacon">CursorBeacon</a> helps when you cannot find it.</p>
-<p>Windows can draw a circle at the pointer when you press Ctrl. PowerToys has a similar option. CursorBeacon shows an effect at the pointer when you shake the mouse left-right or up-down. A shortcut can show it too.</p>
-<p>You can choose the effect: pulse, light scatter, a simple circle, and others. Color, strength, shake sensitivity, and always-follow are settings. The Microsoft Store edition includes every feature for 15 days from the first launch.</p>
-<p>If you can see the pointer but <a href="/en/guides/active-window">cannot tell which window is active</a>, <a href="/en/focusaura">FocusAura</a> helps.</p>
+<p>On a large display or several monitors, the pointer disappears. When you cannot tell where it is, <a href="/en/cursorbeacon">CursorBeacon</a> is the one to use.</p>
+<p>Windows can show the pointer when you press Ctrl. CursorBeacon shows it when you shake the mouse quickly. A shortcut can also move the pointer to the center of the current monitor and show the effect there.</p>
+<p>Choose the effect: pulse, light scatter, a simple circle, and others. Color, strength, shake sensitivity, and always-follow are settings. Every feature can be tried for 15 days from the first launch.</p>
+<p>If you can see the pointer but <a href="/en/guides/active-window">cannot tell which window is active</a>, <a href="/en/focusaura">FocusAura</a> is the one to use.</p>
 </div></div></section>
 <section class="features-section"><div class="container"><div class="section-kicker">FAQ</div><h2>Questions</h2><ul class="feature-list rich-features">
-<li><h3>What appears when I shake the mouse?</h3><p>The effect you chose, at the pointer.</p></li>
-<li><h3>Can I trigger it from the keyboard?</h3><p>Yes. Use the shortcut you set.</p></li>
-<li><h3>Does it highlight windows?</h3><p>No. <a href="/en/focusaura">FocusAura</a> helps when you cannot tell which window is active. CursorBeacon helps when you cannot find the pointer.</p></li>
-<li><h3>Can I try it before buying?</h3><p>The Microsoft Store edition includes every feature for 15 days from the first launch.</p></li>
+<li><h3>What happens when I shake the mouse?</h3><p>The effect you chose appears at the pointer. If you move the mouse while it plays, the effect follows.</p></li>
+<li><h3>Can I do this from the keyboard?</h3><p>Yes. The shortcut calls the pointer to the center of the monitor and shows the effect.</p></li>
+<li><h3>Does it highlight windows?</h3><p>When you cannot tell which window is active, <a href="/en/focusaura">FocusAura</a> is the one to use. When you lose the pointer, CursorBeacon is.</p></li>
+<li><h3>Can I try it for free?</h3><p>Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.</p></li>
 </ul></div></section>
 <section class="end-section"><div class="container end-panel"><div><h2>CursorBeacon</h2><p>Effects, color, sensitivity, and the shortcut are set in the app.</p></div><a class="button primary" href="/en/cursorbeacon">Open CursorBeacon <span aria-hidden="true">&nearrow;</span></a></div></section>
   </main>

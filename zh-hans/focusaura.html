@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="在 Windows 10/11 上，用柔和的光晕或霓虹边框高亮当前活动窗口，还可将其余屏幕调暗。窗口再多，也能一眼找到正在使用的那个。" name="description"/>
+  <title>FocusAura | Windows 活动窗口高亮工具 | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="FocusAura | Windows 活动窗口高亮工具 | Studio Obara"/>
+  <meta property="og:description" content="在 Windows 10/11 上，用柔和的光晕或霓虹边框高亮当前活动窗口，还可将其余屏幕调暗。窗口再多，也能一眼找到正在使用的那个。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/zh-hans/focusaura"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/focusaura.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "FocusAura",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "zh-Hans",
+      "description": "在 Windows 10/11 上，用柔和的光晕或霓虹边框高亮当前活动窗口，还可将其余屏幕调暗。窗口再多，也能一眼找到正在使用的那个。",
+      "url": "https://studioobara.pages.dev/zh-hans/focusaura",
+      "image": "https://studioobara.pages.dev/assets/icons/focusaura.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://apps.microsoft.com/detail/9NDJP29TJ205",
+      "featureList": [
+        "一眼分辨正在使用的窗口",
+        "光晕与霓虹边框",
+        "调暗桌面，专注当前窗口",
+        "支持多显示器",
+        "通知区域一键切换"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "FocusAura",
+          "item": "https://studioobara.pages.dev/zh-hans/focusaura"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "它会让什么发光？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会在当前正在使用的窗口周围发光，可选择光晕或霓虹边框。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以把周围调暗吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。除正在使用的窗口外，其余区域都能调暗，并可指定只调暗当前显示器还是所有显示器。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这只是装饰桌面的美化工具吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。当窗口相互重叠，或同时打开多个同类应用时，它能帮你减少点错位置、在错误窗口里输入内容的失误，是一款实用工具；在此基础上，你还可以按喜好自定义外观。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能找到鼠标指针的位置吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。FocusAura 高亮的是窗口。找不到鼠标指针时，推荐使用 CursorBeacon；不确定哪个窗口处于活动状态时，就用 FocusAura。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免费版和付费版有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "首次启动后的 15 天内可使用全部功能。试用期结束后如未购买，将以免费版运行，部分功能受限，但仍可继续使用。付费版可通过 Microsoft Store 应用内购买获得。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara 首页" class="brand" href="/en/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="主导航">
+     <a href="/en/#apps">应用</a>
+     <a href="/en/guides/">指南</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="语言: 简体中文"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="zh-Hans">简体中文</span></summary>
+       <ul class="lang-menu" aria-label="语言">
+       <li><a href="/focusaura" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/focusaura" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/focusaura" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/focusaura" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li>
+       <li><a href="/zh-hant/focusaura" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/focusaura" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/focusaura" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/focusaura" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/focusaura" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/focusaura" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/focusaura" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/en/#apps">&larr; 返回应用列表</a>
+   </div>
+   <section class="detail-hero">
+    <div class="container detail-grid">
+     <div class="detail-left">
+      <div class="detail-name">
+       <span class="detail-icon">
+        <img alt="FocusAura 图标" height="88" loading="lazy" src="/assets/icons/focusaura.png" width="88"/>
+       </span>
+       <span class="detail-category">窗口高亮 <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
+      </div>
+      <h1>FocusAura</h1>
+      <h2>让正在操作的窗口一目了然。</h2>
+      <p class="detail-lead">在活动窗口周围显示光晕或霓虹边框，同时打开多个窗口时，也能立刻找到当前正在使用的窗口。</p>
+      <div class="detail-buttons">
+       <a class="button primary" href="https://apps.microsoft.com/detail/9NDJP29TJ205" rel="noopener noreferrer" target="_blank">Microsoft Store &nearrow;</a>
+       <a class="quiet-link" href="#features">主要功能 &darr;</a>
+      </div>
+      <p class="detail-note">首次启动后的 15 天内可使用全部功能。试用期结束后如未购买，将以免费版运行，部分功能受限，但仍可继续使用。付费版可通过 Microsoft Store 应用内购买获得。</p>
+     </div>
+     <div class="detail-art">
+      <figure class="detail-preview">
+       <img alt="FocusAura 高亮 Excel 活动窗口并调暗其余屏幕的示例" loading="eager" src="/assets/screenshots/focusaura-excel.webp"/>
+       <figcaption>活动窗口高亮显示</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="features">
+    <div class="container">
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>FocusAura 的主要功能</h2>
+     <p class="features-intro">一种避免你找不到当前窗口的视觉辅助。既实用，也能让桌面更好看。</p>
+     <ul class="feature-list rich-features">
+      <li class="feature-highlight">
+       <span class="feature-index">01</span>
+       <h3>一眼分辨正在使用的窗口</h3>
+       <p>用光晕或边框光效高亮活动窗口。即使并排打开了相似的窗口，也能轻松找到当前的操作对象。</p>
+      </li>
+      <li>
+       <span class="feature-index">02</span>
+       <h3>光晕与霓虹边框</h3>
+       <p>可显示柔和的光晕，以及沿窗口轮廓的霓虹边框。光晕和霓虹边框可分别设置颜色。</p>
+      </li>
+      <li>
+       <span class="feature-index">03</span>
+       <h3>调暗桌面，专注当前窗口</h3>
+       <p>支持专注模式：除正在使用的窗口外，其余区域都会调暗。可选择只调暗当前显示器，或调暗所有显示器。</p>
+      </li>
+      <li>
+       <span class="feature-index">04</span>
+       <h3>支持多显示器</h3>
+       <p>即使有多个窗口和显示器，也能轻松看出应该关注哪块屏幕。</p>
+      </li>
+      <li>
+       <span class="feature-index">05</span>
+       <h3>通知区域一键切换</h3>
+       <p>可在任务栏通知区域（系统托盘）中开关效果、打开设置，并支持开机自动启动。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="screenshot-section">
+    <div class="container">
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>应用截图</h2>
+     <div class="shot-grid two-up">
+      <figure class="shot-card shot-primary">
+       <img alt="通过光晕和屏幕调暗来高亮活动窗口的示例" loading="lazy" src="/assets/screenshots/focusaura-window-highlight.webp"/>
+       <figcaption>用光效高亮正在使用的窗口，并调暗其余屏幕，让你更容易找到当前的操作对象。</figcaption>
+      </figure>
+      <figure class="shot-card">
+       <img alt="FocusAura 设置界面" loading="lazy" src="/assets/screenshots/focusaura-settings.webp"/>
+       <figcaption>可设置光晕的扩散范围和颜色、霓虹边框以及桌面调暗等选项。</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">常见问题</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>它会让什么发光？</h3>
+       <p>会在当前正在使用的窗口周围发光，可选择光晕或霓虹边框。</p>
+      </li>
+      <li>
+       <h3>可以把周围调暗吗？</h3>
+       <p>可以。除正在使用的窗口外，其余区域都能调暗，并可指定只调暗当前显示器还是所有显示器。</p>
+      </li>
+      <li>
+       <h3>这只是装饰桌面的美化工具吗？</h3>
+       <p>不是。当窗口相互重叠，或同时打开多个同类应用时，它能帮你减少点错位置、在错误窗口里输入内容的失误，是一款实用工具；在此基础上，你还可以按喜好自定义外观。</p>
+      </li>
+      <li>
+       <h3>能找到鼠标指针的位置吗？</h3>
+       <p>不能。FocusAura 高亮的是窗口。找不到鼠标指针时，推荐使用 <a href="/en/cursorbeacon" hreflang="en">CursorBeacon</a>；不确定哪个窗口处于活动状态时，就用 FocusAura。</p>
+      </li>
+      <li>
+       <h3>免费版和付费版有什么区别？</h3>
+       <p>首次启动后的 15 天内可使用全部功能。试用期结束后如未购买，将以免费版运行，部分功能受限，但仍可继续使用。付费版可通过 Microsoft Store 应用内购买获得。</p>
+      </li>
+     </ul>
+    </div>
+    <div class="container related-block">
+     <div class="section-kicker">RELATED</div>
+     <h2>相关应用</h2>
+     <ul class="use-list">
+      <li>找不到鼠标指针时，推荐使用 <a href="/en/cursorbeacon" hreflang="en">CursorBeacon</a>。不确定哪个窗口处于活动状态时，推荐使用 FocusAura。</li>
+      <li><a href="/en/guides/active-window" hreflang="en">分不清哪个窗口是活动窗口</a></li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>试用 FocusAura</h2>
+      <p>详细介绍和下载方式，请前往 Microsoft Store 页面查看。</p>
+     </div>
+     <a class="button primary" href="https://apps.microsoft.com/detail/9NDJP29TJ205" rel="noopener noreferrer" target="_blank">Microsoft Store &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/en/">首页</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/focusaura/" hreflang="en">隐私政策</a>
+     <a href="mailto:studiomobara@gmail.com">联系我们</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

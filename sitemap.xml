@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://studioobara.pages.dev/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/memopalette</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/cursorbeacon</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/vireluno</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/deskharbor</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://studioobara.pages.dev/lazyswitch</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://studioobara.pages.dev/focusaura</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/nightveil</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/iconblind</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://studioobara.pages.dev/guides/</loc><lastmod>2026-11-12</lastmod></url>
@@ -28,8 +26,6 @@
   <url><loc>https://studioobara.pages.dev/en/cursorbeacon</loc></url>
   <url><loc>https://studioobara.pages.dev/en/vireluno</loc></url>
   <url><loc>https://studioobara.pages.dev/en/deskharbor</loc></url>
-  <url><loc>https://studioobara.pages.dev/en/lazyswitch</loc></url>
-  <url><loc>https://studioobara.pages.dev/en/focusaura</loc></url>
   <url><loc>https://studioobara.pages.dev/en/nightveil</loc></url>
   <url><loc>https://studioobara.pages.dev/en/iconblind</loc></url>
   <url><loc>https://studioobara.pages.dev/en/guides/</loc></url>
@@ -38,5 +34,357 @@
   <url><loc>https://studioobara.pages.dev/en/guides/desktop</loc></url>
   <url><loc>https://studioobara.pages.dev/en/guides/screenshot</loc></url>
   <url><loc>https://studioobara.pages.dev/en/guides/hot-corner</loc></url>
+  <url>
+    <loc>https://studioobara.pages.dev/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/en/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/ko/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hans/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hant/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/fr/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/de/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/it/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/es/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pt-br/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pl/focusaura</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/focusaura"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/focusaura"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/en/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/ko/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hans/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hant/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/fr/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/de/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/it/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/es/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pt-br/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pl/lazyswitch</loc>
+    <lastmod>2026-11-13</lastmod>
+      <xhtml:link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/lazyswitch"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/lazyswitch"/>
+  </url>
 </urlset>
 

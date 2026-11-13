@@ -1561,3 +1561,149 @@ body {
     gap: 14px 18px;
   }
 }
+
+/* ==========================================================================
+   Multilingual support (11 languages): language switcher, fonts, text-length safety
+   ========================================================================== */
+
+/* --- Header: never a fixed height, so longer nav labels can wrap instead of overflowing --- */
+.top { height: auto; min-height: 70px; }
+.top-inner { height: auto; min-height: 69px; flex-wrap: wrap; row-gap: 8px; }
+.top nav { flex-wrap: wrap; row-gap: 8px; }
+.top nav > a { white-space: nowrap; }
+
+/* --- Language switcher (combo): <details> dropdown, no JS needed --- */
+.lang-switch { position: relative; }
+.lang-switch summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px 7px 11px;
+  border: 1px solid #dfe5ec;
+  border-radius: 100px;
+  background: #fff;
+  color: #3f5266;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: border-color .2s, color .2s;
+}
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 2px;
+  border-right: 1.6px solid currentColor;
+  border-bottom: 1.6px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform .2s;
+}
+.lang-switch details[open] > summary::after { transform: rotate(-135deg); margin-top: 3px; }
+.lang-switch summary:hover { border-color: #b9c7d6; color: #15638c; }
+.lang-switch summary:focus-visible { outline: 3px solid #8faecc; outline-offset: 3px; }
+.lang-switch summary svg { width: 16px; height: 16px; flex: none; }
+.lang-switch .lang-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 100;
+  min-width: 220px;
+  max-height: min(70vh, 460px);
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #e1e7ee;
+  border-radius: 14px;
+  box-shadow: 0 14px 34px #1f33481f;
+}
+.top .lang-switch .lang-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  color: #35465a;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.top .lang-switch .lang-menu a:hover { background: #f1f5f9; color: #15638c; }
+.top .lang-switch .lang-menu a[aria-current="true"] { background: #eaf1f8; color: #223a54; font-weight: 700; }
+.top .lang-switch .lang-menu a[aria-current="true"]::after {
+  content: "";
+  width: 5px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  flex: none;
+}
+
+/* --- Fonts: pick per-language stacks (CJK fonts come from the OS; no extra web-font download) --- */
+html:lang(en) body, html:lang(fr) body, html:lang(de) body, html:lang(it) body,
+html:lang(es) body, html:lang(pt) body, html:lang(pl) body {
+  font-family: "DM Sans", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+html:lang(ko) body {
+  font-family: "DM Sans", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  word-break: keep-all;
+}
+html:lang(zh-Hans) body {
+  font-family: "DM Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+}
+html:lang(zh-Hant) body {
+  font-family: "DM Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei UI", "Microsoft JhengHei", sans-serif;
+}
+
+/* --- Text-length safety: German / French / Spanish run much longer than Japanese --- */
+html:lang(en) body, html:lang(fr) body, html:lang(de) body, html:lang(it) body,
+html:lang(es) body, html:lang(pt) body, html:lang(pl) body {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.detail-left h1, .detail-left h2, .detail-lead, .detail-note, .detail-category,
+.features-intro, .feature-list h3, .feature-list p, .shot-card figcaption,
+.detail-preview figcaption, .use-list li, .end-panel h2, .end-panel p, .footer-links a {
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+/* Headings keep whole words readable; hyphenation is for body text only */
+.detail-left h1, .detail-left h2, .feature-list h3, .end-panel h2, .section-kicker, .top nav a {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+.button, .quiet-link { white-space: normal; text-align: center; line-height: 1.4; max-width: 100%; }
+.detail-buttons { row-gap: 14px; }
+.detail-category { display: inline-block; max-width: calc(100% - 100px); line-height: 1.6; }
+.footer-links { row-gap: 8px; }
+.end-panel { gap: 24px; }
+.end-panel > div { min-width: 0; }
+
+@media (max-width: 640px) {
+  .top-inner { align-items: stretch; }
+  .top nav { gap: 10px 14px; width: 100%; }
+  /* Menu spans the header width and lists languages in two columns on phones */
+  .lang-switch { position: static; margin-left: auto; }
+  .top-inner { position: relative; }
+  .lang-switch .lang-menu {
+    left: 20px;
+    right: 20px;
+    top: calc(100% - 6px);
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-height: 60vh;
+  }
+  .top .lang-switch .lang-menu a { white-space: normal; }
+  .detail-category { max-width: calc(100% - 94px); }
+  .end-panel .button { width: 100%; }
+}

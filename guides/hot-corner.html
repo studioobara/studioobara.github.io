@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="マウスを画面の四隅へ持っていくだけで、タスクビューやメモ、デスクトップ、キャプチャを開けます。呼び出すアプリは別にインストールします。" name="description"/>
-  <title>画面の四隅にマウスを置くだけでアプリを開きたい | Studio Obara</title>
+  <meta content="マウスを画面の四隅へ持っていくだけで、特定の操作をしたいときは、LazySwitch が便利です。連携アプリは別途インストールが必要です。" name="description"/>
+  <title>画面の四隅にマウスを移動するだけでアプリを開きたい | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/guides/hot-corner"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/hot-corner"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/hot-corner"/>
@@ -13,8 +13,8 @@
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="画面の四隅にマウスを置くだけでアプリを開きたい | Studio Obara"/>
-  <meta property="og:description" content="マウスを画面の四隅へ持っていくだけで、タスクビューやメモ、デスクトップ、キャプチャを開けます。呼び出すアプリは別にインストールします。"/>
+  <meta property="og:title" content="画面の四隅にマウスを移動するだけでアプリを開きたい | Studio Obara"/>
+  <meta property="og:description" content="マウスを画面の四隅へ持っていくだけで、特定の操作をしたいときは、LazySwitch が便利です。連携アプリは別途インストールが必要です。"/>
   <meta property="og:url" content="https://studioobara.pages.dev/guides/hot-corner"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -47,9 +47,9 @@
     },
     {
       "@type": "WebPage",
-      "name": "画面の四隅にマウスを置くだけでアプリを開きたい",
+      "name": "画面の四隅にマウスを移動するだけでアプリを開きたい",
       "url": "https://studioobara.pages.dev/guides/hot-corner",
-      "description": "マウスを画面の四隅へ持っていくだけで、タスクビューやメモ、デスクトップ、キャプチャを開けます。呼び出すアプリは別にインストールします。",
+      "description": "マウスを画面の四隅へ持っていくだけで、特定の操作をしたいときは、LazySwitch が便利です。連携アプリは別途インストールが必要です。",
       "inLanguage": "ja",
       "isPartOf": {
         "@type": "WebSite",
@@ -85,7 +85,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "画面の四隅にマウスを置くだけでアプリを開きたい",
+          "name": "画面の四隅にマウスを移動するだけでアプリを開きたい",
           "item": "https://studioobara.pages.dev/guides/hot-corner"
         }
       ]
@@ -95,18 +95,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "LazySwitch だけ入れれば足りますか？",
+          "name": "LazySwitch だけ入れればよいですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "連携先を使うなら、DeskHarbor、MemoPalette、Vireluno も別に入れます。"
+            "text": "タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示だけでよい場合は LazySwitch だけでよいです。連携アプリも呼び出したい場合は、DeskHarbor、MemoPalette、Vireluno を別途導入が必要です。"
           }
         },
         {
           "@type": "Question",
-          "name": "角に触れると、すぐ反応して困ります。",
+          "name": "意図せず反応して困ります。",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "その角をオフにするか、範囲と待ち時間を変えるか、Ctrl キーを押しているときだけ反応させてください。"
+            "text": "その角を無効（オフ）にするか、検出までの範囲、検出までの時間を変えてお試しください。また Ctrl キーを押しているときだけ反応する設定にすると誤動作は減ります。"
           }
         },
         {
@@ -119,10 +119,10 @@
         },
         {
           "@type": "Question",
-          "name": "メモやキャプチャの中身も、LazySwitch に入っていますか？",
+          "name": "メモ機能やキャプチャ機能も、LazySwitch に入っていますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "入っていません。開くのは、別のアプリの画面です。メモは MemoPalette、撮影は Vireluno です。"
+            "text": "入っていません。メモは MemoPalette、キャプチャは Vireluno を導入してください。"
           }
         }
       ]
@@ -166,14 +166,14 @@
       GUIDE
      </div>
      <h1>
-      画面の四隅にマウスを置くだけでアプリを開きたい
+      画面の四隅にマウスを移動するだけでアプリを開きたい
      </h1>
      <div class="guide-copy">
-      <p>マウスを画面の四隅へ持っていくだけで、決めた操作をしたいときは、<a href="/lazyswitch">LazySwitch</a> が便利です。四隅には別々の動作を置けて、使わない角はオフにできます。</p>
-      <p>置けるのは、タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示、そして <a href="/deskharbor">DeskHarbor</a> のパレット、<a href="/memopalette">MemoPalette</a> のメモ画面、<a href="/vireluno">Vireluno Capture</a> です。DeskHarbor、MemoPalette、Vireluno は LazySwitch に入っていません。呼び出すには、それぞれを別にインストールします。</p>
+      <p>マウスを画面の四隅へ持っていくだけで、特定の操作をしたいときは、<a href="/lazyswitch">LazySwitch</a> が便利です。四隅には別々の動作を設定可能で使わない角はオフにできます。</p>
+      <p>設定できるのは、タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示、そして <a href="/deskharbor">DeskHarbor</a> のパレット、<a href="/memopalette">MemoPalette</a> のメモ画面、<a href="/vireluno">Vireluno Capture</a> です。DeskHarbor、MemoPalette、Vireluno は LazySwitch に入っていませんので、別途インストールが必要です。</p>
       <p>反応する範囲と待ち時間は、角ごとに変えられます。Ctrl キーを押しているときだけ反応させることもできます。</p>
       <p>たとえば、左上をタスクビュー、右上を DeskHarbor、左下を MemoPalette、右下を Vireluno Capture。一例なので、四隅を全部使う必要はありません。</p>
-      <p><a href="/guides/desktop#hide">デスクトップのアイコンを隠したい</a>ときは、<a href="/iconblind">IconBlind</a> が便利です。<a href="/guides/desktop#open">今使っているアプリを最小化せずに、デスクトップのアイコンをクリックしたい</a>ときは、DeskHarbor が便利です。開いたあとのファイル操作には DeskHarbor、撮った画面の注釈には Vireluno、メモの編集には MemoPalette が便利です。LazySwitch は、マウスを四隅へ置くと、そのアプリを開きます。</p>
+      <p><a href="/guides/desktop#hide">デスクトップのアイコンを隠したい</a>ときは、<a href="/iconblind">IconBlind</a> が便利です。<a href="/guides/desktop#open">今すぐにデスクトップのアイコンをクリックしたい</a>ときは、DeskHarbor が便利です。開いたあとのファイル操作には DeskHarbor、撮った画面の注釈には Vireluno、メモの編集には MemoPalette が便利です。LazySwitch は、マウスを四隅へ置くと、そのアプリを開きます。</p>
      </div>
     </div>
    </section>
@@ -187,20 +187,20 @@
      </h2>
      <ul class="feature-list rich-features">
       <li>
-       <h3>LazySwitch だけ入れれば足りますか？</h3>
-       <p>連携先を使うなら、DeskHarbor、MemoPalette、Vireluno も別に入れます。</p>
+       <h3>LazySwitch だけ入れればよいですか？</h3>
+       <p>タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示だけでよい場合は LazySwitch だけでよいです。連携アプリも呼び出したい場合は、DeskHarbor、MemoPalette、Vireluno を別途導入が必要です。</p>
       </li>
       <li>
-       <h3>角に触れると、すぐ反応して困ります。</h3>
-       <p>その角をオフにするか、範囲と待ち時間を変えるか、Ctrl キーを押しているときだけ反応させてください。</p>
+       <h3>意図せず反応して困ります。</h3>
+       <p>その角を無効（オフ）にするか、検出までの範囲、検出までの時間を変えてお試しください。また Ctrl キーを押しているときだけ反応する設定にすると誤動作は減ります。</p>
       </li>
       <li>
        <h3>「デスクトップを表示」と DeskHarbor は同じですか？</h3>
        <p>違います。Windows のデスクトップ表示と、DeskHarbor のパレットは別の動作です。パレットは、ウィンドウを最小化せずにアイコンを扱います。</p>
       </li>
       <li>
-       <h3>メモやキャプチャの中身も、LazySwitch に入っていますか？</h3>
-       <p>入っていません。開くのは、別のアプリの画面です。メモは MemoPalette、撮影は Vireluno です。</p>
+       <h3>メモ機能やキャプチャ機能も、LazySwitch に入っていますか？</h3>
+       <p>入っていません。メモは MemoPalette、キャプチャは Vireluno を導入してください。</p>
       </li>
      </ul>
     </div>
@@ -212,7 +212,7 @@
        LazySwitchの機能を見る
       </h2>
       <p>
-       四隅ごとに、開くアプリと待ち時間を決められます。
+       四隅ごとに、動作のほか、検出までの範囲、検出までの時間を指定できます。
       </p>
      </div>
      <a class="button primary" href="/lazyswitch">

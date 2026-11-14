@@ -3,7 +3,7 @@
 //   node docs/i18n/build.mjs
 //
 // Output:  /<slug>.html (ja)   /en/<slug>.html   /ko/…  /zh-hans/…  /zh-hant/…  /fr/…  /de/…  /it/…  /es/…  /pt-br/…  /pl/…
-// Also rewrites sitemap.xml / sitemap.txt for the generated pages (with hreflang alternates).
+// Also rewrites sitemap.xml for the generated pages (with hreflang alternates).
 //
 // Page types (see docs/i18n/README.md):
 //   product  pages/<slug>.mjs            product detail page (type omitted = product)
@@ -626,11 +626,6 @@ for (const p of pageList) {
 }
 xml = xml.replace("</urlset>", entries.join("\n") + "\n</urlset>");
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
-
-const txt = fs.readFileSync(path.join(ROOT, "sitemap.txt"), "utf8").replace(/\r\n/g, "\n").split("\n").filter(Boolean);
-const seen = new Set(txt);
-for (const u of generatedLocs) if (!seen.has(u)) txt.push(u);
-fs.writeFileSync(path.join(ROOT, "sitemap.txt"), txt.join("\n") + "\n", "utf8");
 
 console.log(`Generated ${written.length} pages (${pageList.length} pages x ${LANGS.length} languages).`);
 

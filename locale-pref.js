@@ -63,6 +63,14 @@
     return code;
   }
 
+  function isCrawler() {
+    var ua = (navigator.userAgent || "").toLowerCase();
+    if (typeof navigator.webdriver === "boolean" && navigator.webdriver) return true;
+    return /googlebot|google-inspectiontool|googleother|google-extended|adsbot-google|mediapartners-google|storebot-google|bingbot|applebot|duckduckbot|yandex|baiduspider|slurp|facebot|facebookexternalhit|twitterbot|linkedinbot|discordbot|semrushbot|ahrefsbot|bytespider|gptbot|chatgpt-user|claudebot|anthropic-ai|petalbot|ia_archiver/.test(
+      ua
+    );
+  }
+
   function detectBrowser() {
     var list =
       (typeof navigator !== "undefined" && navigator.languages && navigator.languages.length
@@ -118,6 +126,8 @@
   var target = stored;
   if (!target) {
     if (current.code !== "ja") return;
+    /* Google renders with en-US; auto-redirect from /slug to /en/slug hides JA URLs from indexing. */
+    if (isCrawler()) return;
     target = detectBrowser();
   }
 

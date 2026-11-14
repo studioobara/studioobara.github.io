@@ -3,4 +3,3 @@ Allow: /
 Disallow: /docs/
 
 Sitemap: https://studioobara.pages.dev/sitemap.xml
-Sitemap: https://studioobara.pages.dev/sitemap.txt

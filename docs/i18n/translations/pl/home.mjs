@@ -1,0 +1,86 @@
+export default {
+  title: "Studio Obara | Małe aplikacje dla Windows",
+  desc: "Małe aplikacje dla Windows, które usuwają drobne uciążliwości w codziennej pracy: znajdź kursor myszy, zobacz aktywne okno, ukryj ikony pulpitu i dodaj adnotacje do zrzutów ekranu.",
+  h1: [
+    "Na co dzień",
+    "trochę wygodniej.",
+  ],
+  heroP: [
+    "W Studio Obara tworzymy oprogramowanie, które wychodzi od drobnych uciążliwości w codziennej pracy i pomysłów typu „fajnie byłoby mieć taką funkcję”.",
+    "Stawiamy na własne pomysły, które nie trzymają się utartych schematów, oraz na staranne dopracowanie szczegółów — wszystko po to, by aplikacje były wygodne i naprawdę użyteczne.",
+  ],
+  heroBtn: "Zobacz aplikacje",
+  compassAlt: "Trzy cyrkle kreślarskie",
+  appsH2: "Aplikacje dla Windows",
+  appsSub: "Drobne usprawnienia, dzięki którym codzienna praca idzie sprawniej.",
+  apps: [
+    {
+      key: "memopalette",
+      meta: "Szybkie notatki",
+      p: "Jeden plik tekstowy działa jak wiele notatek. Zmienisz klawisz wywołania, przeskoczysz do nagłówka lub go zwiniesz, a notatki zobaczysz i uzupełnisz też ze smartfona.",
+    },
+    {
+      key: "cursorbeacon",
+      meta: "Znajdź kursor",
+      p: "Potrząśnij myszą, a efekt wskaże położenie kursora. Do wyboru impuls, rozbłysk i inne efekty, z regulacją koloru i czułości; kursor wywołasz też skrótem klawiszowym.",
+    },
+    {
+      key: "vireluno",
+      meta: "Zrzuty i adnotacje",
+      p: "Zrzuty ekranu, adnotacje (strzałki, numeracja), edycja obrazów, OCR i import plików PDF. W formacie Vireluno PNG adnotacje można edytować także po zapisaniu.",
+    },
+    {
+      key: "deskharbor",
+      meta: "Dostęp do pulpitu",
+      p: "Obsługuj prawdziwe ikony pulpitu bez minimalizowania okien: uruchamiaj, kopiuj i zmieniaj nazwy. Działa z pulpitami wirtualnymi i wieloma monitorami.",
+    },
+    {
+      key: "lazyswitch",
+      meta: "Aktywne rogi",
+      p: "Widok zadań, Pokaż pulpit oraz pokazywanie i ukrywanie ikon pulpitu — samą myszą. Można też otwierać inne aplikacje Studio Obara.",
+    },
+    {
+      key: "focusaura",
+      meta: "Aktywne okno",
+      p: "Okno, w którym pracujesz, wyróżnia poświata lub neonowa obwódka. Tryb skupienia przyciemnia resztę, więc praca z wieloma oknami jest czytelniejsza.",
+    },
+    {
+      key: "nightveil",
+      meta: "Uśpienie i ekran",
+      p: "Blokowanie uśpienia, utrzymywanie aktywności, czarny ekran i tryb nieobecności — wszystko z obszaru powiadomień. Wybierzesz też monitory, których to dotyczy.",
+    },
+    {
+      key: "iconblind",
+      meta: "Ikony pulpitu",
+      p: "Pokazuj i ukrywaj ikony pulpitu jednym ruchem: kliknięciem lub dwukliknięciem ikony w obszarze powiadomień albo skrótem klawiszowym — dokładnie wtedy, gdy trzeba.",
+    },
+  ],
+  guidesH2: "Poradniki",
+  guidesLead: "Dla tych, którzy chcą urządzić pulpit Windows po swojemu i uczynić go ładniejszym, ale bez utraty wygody…",
+  guideLinks: [
+    "<a href=\"@guides/find-cursor\">Zgubiłem kursor myszy</a>",
+    "<a href=\"@guides/active-window\">Nie wiem, które okno jest aktywne</a>",
+    "<a href=\"@guides/desktop#hide\">Chcę ukryć ikony na pulpicie</a>",
+    "<a href=\"@guides/desktop#open\">Chcę od razu kliknąć ikonę na pulpicie</a>",
+    "<a href=\"@guides/desktop#hide\">Chcę cieszyć się tapetą bez ikon na wierzchu</a>",
+    "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>",
+    "<a href=\"@guides/hot-corner\">Chcę otwierać aplikację, przesuwając mysz do rogu ekranu</a>",
+    "<a href=\"@memopalette\">Chcę od razu zapisać to, co przyszło mi do głowy</a>",
+    "<a href=\"@guides/desktop#hide\">Jestem streamerem i chcę mieć czysty pulpit</a>",
+    "<a href=\"@vireluno#features\">Chcę wysłać zrzut ekranu, ale obawiam się o bezpieczeństwo</a>",
+    "<a href=\"@nightveil\">Chcę blokować uśpienie tylko podczas pracy lub zaczernić ekran</a>",
+  ],
+  langH2: "Dostępne w 11 językach",
+  langP: "Wszystkie aplikacje Studio Obara są dostępne w 11 językach, a ta strona również.",
+  aboutKicker: "O STUDIO OBARA",
+  aboutH2: [
+    "Z myślą o użytkowniku,",
+    "krok po kroku.",
+  ],
+  aboutP: [
+    "Studio Obara to marka oprogramowania niezależnego twórcy M.Obara z Nagaoki w prefekturze Niigata w Japonii.",
+    "Od pomysłu, przez projekt i programowanie, po rozwój po premierze — wszystkim zajmuje się jedna osoba. Tworzę rzeczy, z których sam chciałbym korzystać, i stopniowo dopracowuję funkcje oraz wygodę obsługi.",
+    "Oprócz aplikacji dla Windows powstają makra do edytora Hidemaru Editor, makra do Excela i gry przeglądarkowe, które są dostępne m.in. w Microsoft Store, Vector i BOOTH.",
+  ],
+  disclaimer: "Microsoft, Windows, Excel, Hidemaru Editor i inne wymienione nazwy produktów oraz usług są znakami towarowymi lub zastrzeżonymi znakami towarowymi ich właścicieli.",
+};

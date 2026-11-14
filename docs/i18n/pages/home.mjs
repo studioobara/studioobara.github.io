@@ -1,0 +1,176 @@
+// home page copy (see docs/i18n/README.md).
+export default {
+  "key": "",
+  "type": "home",
+  "langs": {
+    "ja": {
+      "title": "Studio Obara | 日常を少し、便利で快適に。",
+      "desc": "日常の作業で不便に感じることを、小さなWindowsアプリにしています。",
+      "h1": [
+        "日常を少し、",
+        "便利で快適に。"
+      ],
+      "heroP": [
+        "Studio Obaraでは、日常の作業で不便に感じることや、「こんな機能があったら便利」というアイデアを出発点に、ソフトウェアを開発しています。",
+        "既存の方法や常識にとらわれない独自の発想と、細部までこだわる丁寧なものづくりを大切にしながら、使いやすさと実用性を追求しています。"
+      ],
+      "heroBtn": "アプリを見る",
+      "compassAlt": "製図用の3本のコンパス",
+      "appsH2": "Windowsアプリ一覧",
+      "appsSub": "小さな工夫で、いつもの作業をもっと快適に。",
+      "apps": [
+        {
+          "key": "memopalette",
+          "meta": "クイックメモ",
+          "p": "1つのテキストファイルを複数メモのように管理。呼び出しキーの変更、見出しへのジャンプや折りたたみ、スマートフォンからの参照・追記にも対応します。"
+        },
+        {
+          "key": "cursorbeacon",
+          "meta": "カーソル強調",
+          "p": "マウスを振るとカーソルの位置をエフェクトで強調。パルスや光の飛散などの表示効果、色や感度を調整でき、ショートカットでもマウスカーソルを呼び出せます。"
+        },
+        {
+          "key": "vireluno",
+          "meta": "キャプチャ・画像注釈",
+          "p": "画面キャプチャ、矢印や連番などの注釈、画像編集、OCR、PDFの読み込みまで対応。Vireluno PNGなら保存後も注釈を再編集できます。"
+        },
+        {
+          "key": "deskharbor",
+          "meta": "デスクトップアクセス",
+          "p": "ウィンドウを最小化せず、実際のデスクトップのアイコンをそのまま操作。起動・コピー・名前変更に加え、仮想デスクトップや複数モニターにも対応します。"
+        },
+        {
+          "key": "lazyswitch",
+          "meta": "ホットコーナー",
+          "p": "マウスでタスクビューの表示・デスクトップの表示・デスクトップアイコンの表示/非表示を呼び出し。Studio Obaraの対応アプリとの連携もできます。"
+        },
+        {
+          "key": "focusaura",
+          "meta": "ウィンドウ強調",
+          "p": "操作中のウィンドウをオーラやネオンリングで強調。作業中のウィンドウ以外を暗くする集中モードも備え、複数ウィンドウでの作業を見やすくします。"
+        },
+        {
+          "key": "nightveil",
+          "meta": "スリープ・画面管理",
+          "p": "スリープ防止やアクティブ補助、黒画面、離席モードをタスクトレイから切り替え。対象モニターも選べ、状況に応じて画面を管理できます。"
+        },
+        {
+          "key": "iconblind",
+          "meta": "アイコン表示",
+          "p": "デスクトップアイコンの表示と非表示をワンタッチで切り替え。トレイのクリック、ダブルクリック、ショートカットキー、必要なときに瞬時に実行できます。"
+        }
+      ],
+      "guidesH2": "ガイド",
+      "guidesLead": "Windows のデスクトップ環境を自分好みに楽しみたい。美しくしたい。しかしそのために不便になることは避けたい人へ…",
+      "guideLinks": [
+        "<a href=\"@guides/find-cursor\">マウスカーソルを見失った</a>",
+        "<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>",
+        "<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠したい</a>",
+        "<a href=\"@guides/desktop#open\">今すぐにデスクトップのアイコンをクリックしたい</a>",
+        "<a href=\"@guides/desktop#hide\">壁紙をアイコンに邪魔されず楽しみたい</a>",
+        "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>",
+        "<a href=\"@guides/hot-corner\">画面の四隅にマウスを移動するだけでアプリを開きたい</a>",
+        "<a href=\"@memopalette\">思いついたことをすぐメモしたい</a>",
+        "<a href=\"@guides/desktop#hide\">配信者なのでデスクトップを綺麗に見せたい</a>",
+        "<a href=\"@vireluno#features\">キャプチャした画像を送付したいがセキュリティが心配</a>",
+        "<a href=\"@nightveil\">作業中だけスリープを防ぎたい、画面を黒くしたい</a>"
+      ],
+      "langH2": "11言語に対応",
+      "langP": "Studio Obaraのすべてのアプリは、11言語に対応しています。",
+      "aboutKicker": "ABOUT STUDIO OBARA",
+      "aboutH2": [
+        "使う人の目線で、",
+        "ひとつずつ。"
+      ],
+      "aboutP": [
+        "Studio Obaraは、日本・新潟県長岡市を拠点に活動する個人開発者M.Obaraによるソフトウェア制作のブランドです。",
+        "企画から設計、開発、公開後の改善まで、一人で取り組んでいます。自分自身が使いたいと思えるものを大切にしながら、機能や操作性を少しずつ磨き続けています。",
+        "Windows向けアプリのほか、秀丸エディタ用マクロやExcelマクロ、ブラウザゲームなどを開発しており、Microsoft Store、Vector、BOOTHなどで公開しています。"
+      ],
+      "disclaimer": "Microsoft、Windows、Excel、秀丸エディタなど、記載されている各社の製品名・サービス名は、それぞれの所有者の商標または登録商標です。"
+    },
+    "en": {
+      "title": "Studio Obara | Small Windows utilities",
+      "desc": "Small Windows apps for a desktop you can shape without making work harder. Find the cursor, see the active window, hide icons, annotate screenshots, and open desktop files without minimizing.",
+      "h1": [
+        "Small Windows utilities",
+        "for everyday work."
+      ],
+      "heroP": [
+        "Studio Obara builds Windows apps around things that get in the way: a cursor you cannot find, a window you cannot tell is active, icons you want out of the way, a desktop you do not want to minimize for, a screenshot you still need to mark up."
+      ],
+      "heroBtn": "See the apps",
+      "compassAlt": "Three drawing compasses",
+      "appsH2": "Windows apps",
+      "appsSub": "Eight utilities. Each one does a narrow job.",
+      "apps": [
+        {
+          "key": "memopalette",
+          "meta": "Quick notes",
+          "p": "One text file, used like several notes. Change the shortcut, jump to headings and fold them, and read or add from a phone."
+        },
+        {
+          "key": "cursorbeacon",
+          "meta": "Find the cursor",
+          "p": "Shake the mouse and an effect marks the pointer. Pulse, light scatter, and other effects. Color and sensitivity are adjustable, and a shortcut can call the pointer too."
+        },
+        {
+          "key": "vireluno",
+          "meta": "Capture and markup",
+          "p": "Screen capture, arrows and numbers, image edits, OCR, and PDF import. A Vireluno PNG stays editable after you save it."
+        },
+        {
+          "key": "deskharbor",
+          "meta": "Desktop without minimizing",
+          "p": "Use the real desktop icons without minimizing. Open, copy, and rename. Virtual desktops and several monitors are included."
+        },
+        {
+          "key": "lazyswitch",
+          "meta": "Hot corners",
+          "p": "Move the pointer to show Task View, the desktop, or desktop icons. It can also open other Studio Obara apps."
+        },
+        {
+          "key": "focusaura",
+          "meta": "Active window",
+          "p": "An aura or neon ring on the window you are using, plus a mode that dims everything else, so a stack of windows is easier to read."
+        },
+        {
+          "key": "nightveil",
+          "meta": "Sleep and a black screen",
+          "p": "Sleep prevention, keep-active, a black screen, and away mode, from the tray. You can choose which monitors."
+        },
+        {
+          "key": "iconblind",
+          "meta": "Hide desktop icons",
+          "p": "Show or hide desktop icons in one step: tray click, double-click, or a shortcut, only when you need them."
+        }
+      ],
+      "guidesH2": "Guides",
+      "guidesLead": "You want a Windows desktop that looks the way you like, and stays easy to use.",
+      "guideLinks": [
+        "<a href=\"@guides/find-cursor\">You lost the mouse cursor</a>",
+        "<a href=\"@guides/active-window\">You cannot tell which window is active</a>",
+        "<a href=\"@guides/desktop#hide\">You want the desktop icons hidden</a>",
+        "<a href=\"@guides/desktop#open\">You want to click a desktop icon right now</a>",
+        "<a href=\"@guides/desktop#hide\">You want the wallpaper without the icons in the way</a>",
+        "<a href=\"@guides/screenshot\">You want arrows or text on a screenshot</a>",
+        "<a href=\"@guides/hot-corner\">You want an app by moving the mouse to a screen corner</a>",
+        "<a href=\"@memopalette\">You want to write something down as soon as you think of it</a>",
+        "<a href=\"@guides/desktop#hide\">You stream, and you want a clean desktop</a>",
+        "<a href=\"@vireluno#features\">You want to send a screenshot, and you worry about security</a>",
+        "<a href=\"@nightveil\">You want to stop sleep while you work, or black out the screen</a>"
+      ],
+      "langH2": "Available in 11 languages",
+      "langP": "Every Studio Obara app can switch its own interface among these languages, and this website is available in all of them.",
+      "aboutKicker": "ABOUT",
+      "aboutH2": [
+        "Studio Obara"
+      ],
+      "aboutP": [
+        "Studio Obara is the software brand of M.Obara, an independent developer in Nagaoka, Niigata, Japan. Planning, design, development, and later fixes are done by one person. On Microsoft Store the publisher name is M.Obara.",
+        "Besides the Windows apps, there are Hidemaru Editor macros, Excel macros, and browser games. They are published on Microsoft Store, Vector, and BOOTH.",
+        "Publisher page: <a href=\"https://apps.microsoft.com/search/publisher?name=M.Obara\">Microsoft Store</a>"
+      ]
+    }
+  }
+};

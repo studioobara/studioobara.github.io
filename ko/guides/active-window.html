@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="창을 여러 개 열어 두면 어느 창이 활성 창인지, 어느 창에 포커스가 있는지 헷갈릴 때가 있습니다. 그럴 때는 FocusAura가 편리합니다." name="description"/>
+  <title>어느 창이 활성 창인지 모르겠어요 | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/ko/guides/active-window"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/active-window"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/active-window"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/active-window"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/active-window"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/active-window"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/active-window"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/active-window"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/active-window"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/active-window"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/active-window"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="어느 창이 활성 창인지 모르겠어요 | Studio Obara"/>
+  <meta property="og:description" content="창을 여러 개 열어 두면 어느 창이 활성 창인지, 어느 창에 포커스가 있는지 헷갈릴 때가 있습니다. 그럴 때는 FocusAura가 편리합니다."/>
+  <meta property="og:url" content="https://studioobara.pages.dev/ko/guides/active-window"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "어느 창이 활성 창인지 모르겠어요",
+      "url": "https://studioobara.pages.dev/ko/guides/active-window",
+      "description": "창을 여러 개 열어 두면 어느 창이 활성 창인지, 어느 창에 포커스가 있는지 헷갈릴 때가 있습니다. 그럴 때는 FocusAura가 편리합니다.",
+      "inLanguage": "ko",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/ko/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "FocusAura",
+          "url": "https://studioobara.pages.dev/ko/focusaura"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://studioobara.pages.dev/ko/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "어느 창이 활성 창인지 모르겠어요",
+          "item": "https://studioobara.pages.dev/ko/guides/active-window"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "커서 위치도 알 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "마우스 커서를 놓쳤을 때는 CursorBeacon이 편리합니다. 어느 창이 활성 창인지 모르겠을 때는 FocusAura가 편리합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "다른 앱 등 지금 쓰는 앱 외의 부분을 어둡게 할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "작업 중인 창 외의 화면을 어둡게 할 수 있습니다. 현재 모니터만 어둡게 하거나 모든 모니터를 어둡게 할 수도 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "강조 방식이 여러 가지인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "오라와, 창 테두리를 강조하는 네온 링이 있습니다. 오라도 여러 종류가 준비되어 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "앱을 종료하지 않고 창 강조를 끌 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "시스템 트레이에서 일시적으로 끌 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara 홈" class="brand" href="/ko/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="메인 메뉴">
+     <a href="/ko/#apps">앱</a>
+     <a href="/ko/guides/">가이드</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="언어: 한국어"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ko">한국어</span></summary>
+       <ul class="lang-menu" aria-label="언어">
+       <li><a href="/guides/active-window" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/active-window" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/active-window" lang="ko" hreflang="ko" aria-current="true">한국어</a></li>
+       <li><a href="/zh-hans/guides/active-window" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/active-window" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/active-window" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/active-window" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/active-window" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/active-window" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/active-window" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/active-window" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/ko/#apps">&larr; 앱 목록으로 돌아가기</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>어느 창이 활성 창인지 모르겠어요</h1>
+     <div class="guide-copy">
+      <p>창을 여러 개 열어 두면 어느 창이 활성 창인지, 어느 창에 포커스가 있는지 헷갈릴 때가 있습니다. 그럴 때는 <a href="/ko/focusaura">FocusAura</a>가 편리합니다.</p>
+      <p>특히 Excel 같은 Office 제품을 여러 개 열어 두면 어느 것이 활성 창인지 알기 어렵습니다. FocusAura는 활성 창 주위에 오라나 네온 링을 표시합니다. 작업 중인 창 외의 부분을 어둡게 할 수도 있습니다. 표시 켜기/끄기는 트레이에서도 간단히 전환할 수 있습니다.</p>
+      <p>처음 실행한 날부터 15일 동안 모든 기능을 사용할 수 있습니다. 체험 기간이 끝난 뒤 구매하지 않으면 무료 버전으로 동작하며, 일부 기능이 제한되지만 계속 사용할 수 있습니다. 유료 버전은 Microsoft Store에서 앱 내 구매로 이용할 수 있습니다.</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">자주 묻는 질문</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>커서 위치도 알 수 있나요?</h3>
+       <p>마우스 커서를 놓쳤을 때는 CursorBeacon이 편리합니다. 어느 창이 활성 창인지 모르겠을 때는 FocusAura가 편리합니다.</p>
+      </li>
+      <li>
+       <h3>다른 앱 등 지금 쓰는 앱 외의 부분을 어둡게 할 수 있나요?</h3>
+       <p>작업 중인 창 외의 화면을 어둡게 할 수 있습니다. 현재 모니터만 어둡게 하거나 모든 모니터를 어둡게 할 수도 있습니다.</p>
+      </li>
+      <li>
+       <h3>강조 방식이 여러 가지인가요?</h3>
+       <p>오라와, 창 테두리를 강조하는 네온 링이 있습니다. 오라도 여러 종류가 준비되어 있습니다.</p>
+      </li>
+      <li>
+       <h3>앱을 종료하지 않고 창 강조를 끌 수 있나요?</h3>
+       <p>시스템 트레이에서 일시적으로 끌 수 있습니다.</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>FocusAura 기능 보기</h2>
+      <p>자세한 내용은 FocusAura 페이지를 확인해 주세요.</p>
+     </div>
+     <a class="button primary" href="/ko/focusaura">FocusAura 보기 &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/ko/">홈</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">문의</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

@@ -1,0 +1,104 @@
+// vireluno — pt-BR
+export default {
+  title: "Vireluno | Captura de tela com anotações para Windows | Studio Obara",
+  desc: "Capture a tela e anote com setas e texto que você pode editar depois. Mosaico e tarja preta ficam gravados na imagem, o OCR roda no PC e as páginas de PDF são escolhidas por miniaturas.",
+  category: "Captura e anotações",
+  tagline: "Capture a tela e crie uma imagem que explica por si só.",
+  lead: "Da captura de tela às anotações, edição de imagem e OCR. O Vireluno PNG continua sendo um PNG comum, e você ainda pode editar as anotações.",
+  note: "Todos os recursos ficam disponíveis por 15 dias a partir da primeira execução. Se você não comprar ao fim desse período, o aplicativo continua como versão gratuita: alguns recursos ficam limitados, mas você pode continuar usando. A versão paga é adquirida dentro do aplicativo, pela Microsoft Store.",
+  heroAlt: "Imagem com setas e texto criada no Vireluno",
+  heroCap: "Setas e texto para uma imagem que se explica",
+  featuresIntro: "Captura, anotações, edição, leitura de texto e salvamento: tudo o que uma imagem explicativa precisa em uma única ferramenta. A praticidade de adicionar setas e texto na hora se inspira no Skitch.",
+  features: [
+    {
+      h: "Vários tipos de captura de tela",
+      p: "Região, janela, tela inteira, forma livre e captura com rolagem. Também dá para capturar com atraso e incluir o ponteiro do mouse, escolhendo o modo ideal para cada situação.",
+    },
+    {
+      h: "Anotações e edição de imagem",
+      p: "Setas, texto, formas, balões, numeração, realce, desenho livre e ampliação de trechos. Também é possível recortar, redimensionar, girar, aplicar transparência, mosaico e tarja preta.",
+    },
+    {
+      h: "Continue editando as anotações, ainda em PNG",
+      p: "O Vireluno PNG é uma imagem PNG comum, que outros aplicativos abrem e compartilham normalmente. Abra no Vireluno de novo e edite as anotações salvas.",
+      hl: true,
+    },
+    {
+      h: "Leia texto, códigos QR e códigos de barras",
+      p: "O OCR copia o texto de uma imagem. Também lê códigos QR e os principais códigos de barras. O OCR é processado no próprio PC, sem enviar nada para serviços externos.",
+    },
+    {
+      h: "Tudo local, inclusive o OCR",
+      p: "Captura, edição de imagem e OCR são feitos no seu PC. Imagens e textos reconhecidos não são enviados a servidores externos, o que facilita usar com documentos de trabalho. Também não é preciso criar conta nem fazer login.",
+    },
+    {
+      h: "Prático até o acabamento",
+      p: "As guias inteligentes alinham as anotações e mantêm o espaçamento uniforme. Além de PNG e JPEG, salve também em formatos como WebP, AVIF e PDF.",
+    },
+  ],
+  shots: [
+    {
+      alt: "Exemplo de anotações em uma captura de e-mail no Vireluno",
+      cap: "Setas, realce e molduras destacam com clareza o ponto que você quer mostrar.",
+    },
+    {
+      alt: "Barra normal e barra compacta do Vireluno Capture",
+      cap: "A barra normal, para escolher o modo de captura, e a barra compacta.",
+    },
+  ],
+  gallery: {
+    h: "PDF e OCR",
+    shots: [
+      {
+        alt: "Seleção de páginas de PDF por miniaturas",
+        cap: "Veja as páginas do PDF em miniaturas e escolha quais importar.",
+      },
+      {
+        alt: "Abertura de um PDF protegido por senha",
+        cap: "PDFs protegidos por senha também podem ser abertos.",
+      },
+      {
+        alt: "Leitura de texto com OCR usando o PP-OCRv6 Small",
+        cap: "Leia o texto exibido na tela com OCR e copie-o como texto.",
+      },
+    ],
+  },
+  faq: [
+    {
+      q: "Quais modos de captura de tela são compatíveis?",
+      a: "Seleção de uma região com o mouse, janela específica, tela inteira, região em forma livre e captura com rolagem automática. Também dá para esperar um instante antes de capturar e incluir o ponteiro do mouse.",
+    },
+    {
+      q: "Posso corrigir as anotações depois de salvar?",
+      a: "Se você salvar como Vireluno PNG, poderá editá-las nas próximas vezes. O Vireluno PNG também funciona como um PNG comum para exibir e editar em outros aplicativos. Se o arquivo for salvo por outro aplicativo, os dados das anotações são perdidos e elas deixam de poder ser editadas.",
+    },
+    {
+      q: "Se eu enviar uma imagem com mosaico ou tarja preta para alguém que usa o Vireluno, dá para desfazer?",
+      a: "Pode ficar tranquilo. O mosaico e a tarja preta são gravados na própria imagem, não como objetos, então não é possível restaurar o conteúdo original.",
+    },
+    {
+      q: "Ele pode substituir o Skitch?",
+      a: "Ele foi criado para ocupar esse lugar. Capture a tela e desenhe setas e texto na hora, de forma simples.",
+    },
+    {
+      q: "O reconhecimento de texto envia dados para a internet?",
+      a: "Não. Tudo é processado apenas no seu PC, e não é preciso ter conta.",
+    },
+    {
+      q: "Ele abre arquivos PDF?",
+      a: "Sim. Veja as miniaturas, escolha as páginas e importe. PDFs protegidos por senha também podem ser abertos.",
+    },
+    {
+      q: "Tem numeração automática?",
+      a: "Sim. Ao pressionar a tecla Shift, as guias inteligentes aparecem e ajudam a alinhar melhor os números.",
+    },
+    {
+      q: "Posso testar de graça?",
+      a: "@note",
+    },
+  ],
+  related: [
+    "Pelos cantos ativos do <a href=\"@lazyswitch\">LazySwitch</a>, você abre o Vireluno Capture para fazer capturas.",
+    "<a href=\"@guides/screenshot\">Como escrever setas e texto em uma captura de tela</a>",
+  ],
+};

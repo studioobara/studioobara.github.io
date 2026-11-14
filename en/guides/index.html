@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/en/guides/"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="en_US"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Guides | Studio Obara"/>
   <meta property="og:description" content="A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner."/>
@@ -21,16 +40,105 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Guides",
-  "url": "https://studioobara.pages.dev/en/guides/",
-  "description": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner.",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "Studio Obara",
-    "url": "https://studioobara.pages.dev/en/"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Guides",
+      "url": "https://studioobara.pages.dev/en/guides/",
+      "description": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/en/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "CursorBeacon",
+          "url": "https://studioobara.pages.dev/en/cursorbeacon"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "FocusAura",
+          "url": "https://studioobara.pages.dev/en/focusaura"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "IconBlind",
+          "url": "https://studioobara.pages.dev/en/iconblind"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "DeskHarbor",
+          "url": "https://studioobara.pages.dev/en/deskharbor"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/en/lazyswitch"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Vireluno",
+          "url": "https://studioobara.pages.dev/en/vireluno"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "MemoPalette",
+          "url": "https://studioobara.pages.dev/en/memopalette"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "NightVeil",
+          "url": "https://studioobara.pages.dev/en/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://studioobara.pages.dev/en/guides/"
+        }
+      ]
+    }
+  ]
 }
   </script>
   <link href="/styles.css" rel="stylesheet"/>
@@ -38,33 +146,68 @@
  <body>
   <header class="top">
    <div class="container top-inner">
-    <a class="brand" href="/en/" aria-label="Studio Obara home">
+    <a aria-label="Studio Obara home" class="brand" href="/en/">
      <strong>STUDIO OBARA</strong>
      <small>SOFTWARE PRODUCTS</small>
     </a>
     <nav aria-label="Main">
      <a href="/en/#apps">Apps</a>
      <a href="/en/guides/">Guides</a>
-     <a href="/guides/" hreflang="ja">日本語</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Language: English"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="en">English</span></summary>
+       <ul class="lang-menu" aria-label="Language">
+       <li><a href="/guides/" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/" lang="en" hreflang="en" aria-current="true">English</a></li>
+       <li><a href="/ko/guides/" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
-<section class="guide-hero"><div class="container"><div class="section-kicker">GUIDE</div><h1>Guides</h1><div class="guide-copy">
-<ul class="use-list">
-<li><a href="/en/guides/desktop#hide">You want the wallpaper without the icons in the way</a></li>
-<li><a href="/en/memopalette">You want to write something down as soon as you think of it</a></li>
-<li><a href="/en/guides/desktop#open">You want to click a desktop icon right now</a></li>
-<li><a href="/en/guides/screenshot">You want arrows or text on a screenshot</a></li>
-<li><a href="/en/nightveil">You want to stop sleep while you work, or black out the screen</a></li>
-<li><a href="/en/guides/active-window">You cannot tell which window is active</a></li>
-<li><a href="/en/guides/desktop#hide">You want the desktop icons hidden</a></li>
-<li><a href="/en/vireluno#features">You want to send a screenshot, and you worry about security</a></li>
-<li><a href="/en/guides/hot-corner">You want an app by moving the mouse to a screen corner</a></li>
-<li><a href="/en/guides/find-cursor">You lost the mouse cursor</a></li>
-<li><a href="/en/guides/desktop#hide">You stream, and you want a clean desktop</a></li>
-</ul></div></div></section>
-<section class="end-section"><div class="container end-panel"><div><h2>See the apps</h2><p>A clearer Windows desktop, without making it harder to use.</p></div><a class="button primary" href="/en/#apps">See the apps <span aria-hidden="true">&nearrow;</span></a></div></section>
+   <div class="container">
+    <a class="back-link" href="/en/#apps">&larr; Back to apps</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>Guides</h1>
+     <div class="guide-copy">
+      <ul class="use-list">
+       <li><a href="/en/guides/desktop#hide">You want the wallpaper without the icons in the way</a></li>
+       <li><a href="/en/memopalette">You want to write something down as soon as you think of it</a></li>
+       <li><a href="/en/guides/desktop#open">You want to click a desktop icon right now</a></li>
+       <li><a href="/en/guides/screenshot">You want arrows or text on a screenshot</a></li>
+       <li><a href="/en/nightveil">You want to stop sleep while you work, or black out the screen</a></li>
+       <li><a href="/en/guides/active-window">You cannot tell which window is active</a></li>
+       <li><a href="/en/guides/desktop#hide">You want the desktop icons hidden</a></li>
+       <li><a href="/en/vireluno#features">You want to send a screenshot, and you worry about security</a></li>
+       <li><a href="/en/guides/hot-corner">You want an app by moving the mouse to a screen corner</a></li>
+       <li><a href="/en/guides/find-cursor">You lost the mouse cursor</a></li>
+       <li><a href="/en/guides/desktop#hide">You stream, and you want a clean desktop</a></li>
+      </ul>
+     </div>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>See the apps</h2>
+      <p>A clearer Windows desktop, without making it harder to use.</p>
+     </div>
+     <a class="button primary" href="/en/#apps">See the apps &nearrow;</a>
+    </div>
+   </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
@@ -82,5 +225,6 @@
    </div>
    <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>

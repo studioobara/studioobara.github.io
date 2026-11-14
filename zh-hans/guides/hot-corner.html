@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="想把鼠标移到屏幕四角就执行特定操作，可以用 LazySwitch，为 Windows 添加触发角（热角）。联动的应用需要另外安装。" name="description"/>
+  <title>Windows 触发角：鼠标移到屏幕四角就打开应用 | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/zh-hans/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/hot-corner"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/hot-corner"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/hot-corner"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/hot-corner"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/hot-corner"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/hot-corner"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/hot-corner"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Windows 触发角：鼠标移到屏幕四角就打开应用 | Studio Obara"/>
+  <meta property="og:description" content="想把鼠标移到屏幕四角就执行特定操作，可以用 LazySwitch，为 Windows 添加触发角（热角）。联动的应用需要另外安装。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/zh-hans/guides/hot-corner"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "想把鼠标移到屏幕四角就打开应用",
+      "url": "https://studioobara.pages.dev/zh-hans/guides/hot-corner",
+      "description": "想把鼠标移到屏幕四角就执行特定操作，可以用 LazySwitch，为 Windows 添加触发角（热角）。联动的应用需要另外安装。",
+      "inLanguage": "zh-Hans",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/zh-hans/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/zh-hans/lazyswitch"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://studioobara.pages.dev/zh-hans/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "想把鼠标移到屏幕四角就打开应用",
+          "item": "https://studioobara.pages.dev/zh-hans/guides/hot-corner"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "只安装 LazySwitch 就够了吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果只需要任务视图、显示桌面、显示和隐藏桌面图标，只装 LazySwitch 就够了。如果还想呼出联动的应用，则需要另外安装 DeskHarbor、MemoPalette、Vireluno。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "总是不小心触发，很困扰。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "请尝试关闭那个角落，或者修改触发范围和触发前的等待时间。另外，设置为仅在按住 Ctrl 键时才响应，也能减少误触。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "“显示桌面”和 DeskHarbor 是一回事吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。Windows 的显示桌面，与 DeskHarbor 的面板是不同的操作。面板可以在不最小化窗口的情况下操作图标。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LazySwitch 里也包含便笺和截图功能吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不包含。便笺请安装 MemoPalette，截图请安装 Vireluno。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara 首页" class="brand" href="/zh-hans/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="主导航">
+     <a href="/zh-hans/#apps">应用</a>
+     <a href="/zh-hans/guides/">指南</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="语言: 简体中文"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="zh-Hans">简体中文</span></summary>
+       <ul class="lang-menu" aria-label="语言">
+       <li><a href="/guides/hot-corner" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/hot-corner" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/hot-corner" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/hot-corner" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li>
+       <li><a href="/zh-hant/guides/hot-corner" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/hot-corner" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/hot-corner" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/hot-corner" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/hot-corner" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/hot-corner" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/hot-corner" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/zh-hans/#apps">&larr; 返回应用列表</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>想把鼠标移到屏幕四角就打开应用</h1>
+     <div class="guide-copy">
+      <p>想把鼠标移到屏幕四角就执行特定操作，推荐使用 <a href="/zh-hans/lazyswitch">LazySwitch</a>。四个角落可以分别设置不同的操作，不用的角落可以关闭。</p>
+      <p>可以设置的有：任务视图、显示桌面、显示和隐藏桌面图标，以及 <a href="/zh-hans/deskharbor">DeskHarbor</a> 的面板、<a href="/zh-hans/memopalette">MemoPalette</a> 的便笺窗口、<a href="/zh-hans/vireluno">Vireluno Capture</a>。DeskHarbor、MemoPalette 和 Vireluno 并不包含在 LazySwitch 中，需要另外安装。</p>
+      <p>触发范围和等待时间，可以按角落分别调整。也可以设置为仅在按住 Ctrl 键时才响应。</p>
+      <p>例如：左上角打开任务视图，右上角打开 DeskHarbor，左下角打开 MemoPalette，右下角打开 Vireluno Capture。这只是一个例子，并不需要把四个角都用上。</p>
+      <p>想<a href="/zh-hans/guides/desktop#hide">隐藏桌面图标</a>时，推荐使用 <a href="/zh-hans/iconblind">IconBlind</a>。想<a href="/zh-hans/guides/desktop#open">马上点一下桌面上的图标</a>时，推荐使用 DeskHarbor。打开之后，操作文件用 DeskHarbor，给截图加标注用 Vireluno，编辑便笺用 MemoPalette 都很方便。而 LazySwitch，则是在你把鼠标移到屏幕角落时，打开对应的应用。</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">常见问题</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>只安装 LazySwitch 就够了吗？</h3>
+       <p>如果只需要任务视图、显示桌面、显示和隐藏桌面图标，只装 LazySwitch 就够了。如果还想呼出联动的应用，则需要另外安装 DeskHarbor、MemoPalette、Vireluno。</p>
+      </li>
+      <li>
+       <h3>总是不小心触发，很困扰。</h3>
+       <p>请尝试关闭那个角落，或者修改触发范围和触发前的等待时间。另外，设置为仅在按住 Ctrl 键时才响应，也能减少误触。</p>
+      </li>
+      <li>
+       <h3>“显示桌面”和 DeskHarbor 是一回事吗？</h3>
+       <p>不是。Windows 的显示桌面，与 DeskHarbor 的面板是不同的操作。面板可以在不最小化窗口的情况下操作图标。</p>
+      </li>
+      <li>
+       <h3>LazySwitch 里也包含便笺和截图功能吗？</h3>
+       <p>不包含。便笺请安装 MemoPalette，截图请安装 Vireluno。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>了解 LazySwitch 的功能</h2>
+      <p>每个角落除了可以设置操作，还可以设置触发范围和触发前的等待时间。</p>
+     </div>
+     <a class="button primary" href="/zh-hans/lazyswitch">查看 LazySwitch &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/zh-hans/">首页</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">联系我们</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

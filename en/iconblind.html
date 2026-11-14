@@ -9,37 +9,99 @@
   <link rel="canonical" href="https://studioobara.pages.dev/en/iconblind"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/iconblind"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/iconblind"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/iconblind"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/iconblind"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/iconblind"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/iconblind"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/iconblind"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/iconblind"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/iconblind"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/iconblind"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/iconblind"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/iconblind"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="en_US"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="IconBlind | Show or hide desktop icons | Studio Obara"/>
   <meta property="og:description" content="Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/iconblind"/>
-  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/iconblind.png"/>
   <meta name="twitter:card" content="summary"/>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
-      "name": "IconBlind | Show or hide desktop icons | Studio Obara",
-      "url": "https://studioobara.pages.dev/en/iconblind",
-      "description": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back.",
-      "inLanguage": "en"
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
     },
     {
       "@type": "SoftwareApplication",
       "name": "IconBlind",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "en",
+      "description": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back.",
       "url": "https://studioobara.pages.dev/en/iconblind",
-      "installUrl": "https://apps.microsoft.com/detail/9PNQRCRPCW0M",
+      "image": "https://studioobara.pages.dev/assets/icons/iconblind.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
       "publisher": {
-        "@type": "Organization",
-        "name": "M.Obara"
-      }
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://apps.microsoft.com/detail/9PNQRCRPCW0M",
+      "featureList": [
+        "Left-click the tray icon",
+        "Double-click the desktop",
+        "A shortcut"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "IconBlind",
+          "item": "https://studioobara.pages.dev/en/iconblind"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -94,24 +156,45 @@
  <body>
   <header class="top">
    <div class="container top-inner">
-    <a class="brand" href="/en/" aria-label="Studio Obara home">
+    <a aria-label="Studio Obara home" class="brand" href="/en/">
      <strong>STUDIO OBARA</strong>
      <small>SOFTWARE PRODUCTS</small>
     </a>
     <nav aria-label="Main">
      <a href="/en/#apps">Apps</a>
      <a href="/en/guides/">Guides</a>
-     <a href="/iconblind" hreflang="ja">日本語</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Language: English"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="en">English</span></summary>
+       <ul class="lang-menu" aria-label="Language">
+       <li><a href="/iconblind" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/iconblind" lang="en" hreflang="en" aria-current="true">English</a></li>
+       <li><a href="/ko/iconblind" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/iconblind" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/iconblind" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/iconblind" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/iconblind" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/iconblind" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/iconblind" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/iconblind" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/iconblind" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
-   <div class="container"><a class="back-link" href="/en/#apps">&larr; Back to apps</a></div>
+   <div class="container">
+    <a class="back-link" href="/en/#apps">&larr; Back to apps</a>
+   </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
-       <span class="detail-icon"><img alt="IconBlind icon" height="88" loading="lazy" src="/assets/icons/iconblind.png" width="88"/></span>
+       <span class="detail-icon">
+        <img alt="IconBlind icon" height="88" loading="lazy" src="/assets/icons/iconblind.png" width="88"/>
+       </span>
        <span class="detail-category">Desktop icons <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
       <h1>IconBlind</h1>
@@ -134,56 +217,86 @@
    <section class="features-section" id="features">
     <div class="container">
      <div class="section-kicker">WHAT IT DOES</div>
-     <h2>What IconBlind does</h2>
-     <p class="features-intro">It only toggles desktop icons. Three ways to do it.<br/>It does not draw a cover over the icons. It switches Windows’ built-in show/hide setting, so icons stay shown or hidden after you quit.</p>
+     <h2>IconBlind features</h2>
+     <p class="features-intro">It only toggles desktop icons. Three ways to do it. It does not draw a cover over the icons. It switches Windows’ built-in show/hide setting, so icons stay shown or hidden after you quit.</p>
      <ul class="feature-list rich-features">
-      <li class="feature-highlight"><span class="feature-index">01</span><h3>Left-click the tray icon</h3><p>One left-click flips desktop icons on or off. While they are hidden, you see the wallpaper.</p></li>
-      <li><span class="feature-index">02</span><h3>Double-click the desktop</h3><p>Double-click empty desktop to toggle. You can require Ctrl. While this option is off, it does not sit waiting for clicks.</p></li>
-      <li><span class="feature-index">03</span><h3>A shortcut</h3><p>The first shortcut is Ctrl+Alt+B. You can change the keys and use it while another app is in front.</p></li>
+      <li class="feature-highlight">
+       <span class="feature-index">01</span>
+       <h3>Left-click the tray icon</h3>
+       <p>One left-click flips desktop icons on or off. While they are hidden, you see the wallpaper.</p>
+      </li>
+      <li>
+       <span class="feature-index">02</span>
+       <h3>Double-click the desktop</h3>
+       <p>Double-click empty desktop to toggle. You can require Ctrl. While this option is off, it does not sit waiting for clicks.</p>
+      </li>
+      <li>
+       <span class="feature-index">03</span>
+       <h3>A shortcut</h3>
+       <p>The first shortcut is Ctrl+Alt+B. You can change the keys and use it while another app is in front.</p>
+      </li>
      </ul>
     </div>
    </section>
    <section class="screenshot-section">
     <div class="container">
      <div class="section-kicker">PRODUCT PREVIEW</div>
-     <h2>On screen</h2>
+     <h2>Screenshots</h2>
      <div class="shot-grid two-up">
       <figure class="shot-card shot-primary">
-       <img alt="IconBlind settings, with icons shown and hidden" height="682" loading="lazy" src="/assets/screenshots/iconblind-overview.webp" width="1024"/>
+       <img alt="IconBlind settings, with icons shown and hidden" height="682" width="1024" loading="lazy" src="/assets/screenshots/iconblind-overview.webp"/>
        <figcaption>Double-click and the shortcut are chosen in settings.</figcaption>
       </figure>
       <figure class="shot-card">
-       <img alt="IconBlind tray menu on a desktop with icons hidden" height="682" loading="lazy" src="/assets/screenshots/iconblind-tray.webp" width="1024"/>
+       <img alt="IconBlind tray menu on a desktop with icons hidden" height="682" width="1024" loading="lazy" src="/assets/screenshots/iconblind-tray.webp"/>
        <figcaption>Right-click the tray icon to toggle, open settings, or quit.</figcaption>
       </figure>
      </div>
     </div>
    </section>
-   <section class="features-section" id="faq">
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
     <div class="container">
      <div class="section-kicker">FAQ</div>
-     <h2>Questions</h2>
+     <h2 id="faq-title">Frequently asked questions</h2>
      <ul class="feature-list rich-features">
-      <li><h3>Does it only show and hide desktop icons?</h3><p>Yes, only show and hide. That is why it is small to install and puts almost no load on Windows.</p></li>
-      <li><h3>How does it hide them?</h3><p>It does not draw anything over the icons. It uses the Windows feature “Show desktop icons.”</p></li>
-      <li><h3>Isn’t a desktop without icons awkward?</h3><p>It can be. Turn on double-click on the desktop and switching them back is less of a nuisance. Try that.</p></li>
-      <li><h3>How do I toggle them?</h3><p>Left-click the tray icon, double-click an empty part of the desktop, or use a shortcut. Double-click can be set to work only while Ctrl is held.</p></li>
-      <li><h3>Why hide desktop icons?</h3><p>People hide them to see the wallpaper, to keep icons out of view at work or on a stream, or to keep the desktop simple.</p></li>
+      <li>
+       <h3>Does it only show and hide desktop icons?</h3>
+       <p>Yes, only show and hide. That is why it is small to install and puts almost no load on Windows.</p>
+      </li>
+      <li>
+       <h3>How does it hide them?</h3>
+       <p>It does not draw anything over the icons. It uses the Windows feature “Show desktop icons.”</p>
+      </li>
+      <li>
+       <h3>Isn’t a desktop without icons awkward?</h3>
+       <p>It can be. Turn on double-click on the desktop and switching them back is less of a nuisance. Try that.</p>
+      </li>
+      <li>
+       <h3>How do I toggle them?</h3>
+       <p>Left-click the tray icon, double-click an empty part of the desktop, or use a shortcut. Double-click can be set to work only while Ctrl is held.</p>
+      </li>
+      <li>
+       <h3>Why hide desktop icons?</h3>
+       <p>People hide them to see the wallpaper, to keep icons out of view at work or on a stream, or to keep the desktop simple.</p>
+      </li>
      </ul>
     </div>
     <div class="container related-block">
      <div class="section-kicker">RELATED</div>
-     <h2>Related</h2>
+     <h2>Related apps</h2>
      <ul class="use-list">
-      <li>To reach desktop icons without minimizing, <a href="/en/deskharbor">DeskHarbor</a> is the one to use.</li>
-      <li>To open Task View from a screen corner, or minimize every window, <a href="/en/lazyswitch">LazySwitch</a> is the one to use.</li>
+      <li>To reach desktop icons without minimizing, <a href="/en/deskharbor">DeskHarbor</a> is the app for that.</li>
+      <li>To open Task View from a screen corner, or minimize every window, <a href="/en/lazyswitch">LazySwitch</a> is the app for that.</li>
       <li><a href="/en/guides/desktop#hide">Hide the desktop icons</a></li>
      </ul>
     </div>
    </section>
    <section class="end-section">
     <div class="container end-panel">
-     <div><h2>Try IconBlind</h2><p>Details and download links are on the store page. <a href="/privacy/iconblind/">Privacy policy</a></p></div>
+     <div>
+      <h2>Get IconBlind</h2>
+      <p>Details and download links are on the Microsoft Store page.</p>
+     </div>
      <a class="button primary" href="https://apps.microsoft.com/detail/9PNQRCRPCW0M" rel="noopener noreferrer" target="_blank">Microsoft Store &nearrow;</a>
     </div>
    </section>
@@ -199,10 +312,12 @@
      <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
      <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
      <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/iconblind/" hreflang="en">Privacy</a>
      <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
    <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>

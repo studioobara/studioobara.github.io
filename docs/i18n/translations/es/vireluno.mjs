@@ -1,0 +1,103 @@
+export default {
+  "title": "Vireluno | Anota capturas de pantalla en Windows | Studio Obara",
+  "desc": "Captura de pantalla, anotaciones, edición de imágenes y OCR. Compatible con Vireluno PNG, un PNG normal cuyas anotaciones puedes volver a editar.",
+  "category": "Capturas y anotaciones",
+  "tagline": "Captura la pantalla. Crea imágenes que se entienden.",
+  "lead": "De la captura de pantalla a las anotaciones, la edición de imágenes y el OCR. Compatible con Vireluno PNG: un PNG normal cuyas anotaciones puedes volver a editar.",
+  "note": "Durante 15 días desde el primer inicio puedes usar todas las funciones. Si no compras la aplicación al terminar ese periodo, funcionará como versión gratuita: algunas funciones quedan limitadas, pero puedes seguir usándola. La versión de pago se adquiere con una compra desde la aplicación en Microsoft Store.",
+  "heroAlt": "Imagen con flechas y texto creada en Vireluno",
+  "heroCap": "Crea imágenes claras con flechas y texto",
+  "featuresIntro": "De la captura a las anotaciones, la edición, el reconocimiento de texto y el guardado: todo lo que necesitas para una imagen explicativa, en una sola herramienta. La rapidez para añadir flechas y texto se inspira en Skitch.",
+  "features": [
+    {
+      "h": "Muchas formas de capturar la pantalla",
+      "p": "Admite captura de una región, de una ventana, de pantalla completa, de forma libre y con desplazamiento. También puedes capturar con retraso o incluyendo el puntero del mouse, y elegir el método según lo que necesites."
+    },
+    {
+      "h": "Anotaciones y edición de imágenes",
+      "p": "Coloca flechas, texto, formas, bocadillos, numeración, resaltados, trazos a mano alzada y ampliaciones de zonas. También puedes recortar, cambiar el tamaño, girar, hacer transparente, pixelar o tapar con negro."
+    },
+    {
+      "h": "Vuelve a editar las anotaciones sin dejar de ser PNG",
+      "p": "Un Vireluno PNG es una imagen PNG normal, así que otras aplicaciones pueden mostrarla y compartirla sin problema. Si la abres de nuevo en Vireluno, podrás volver a editar las anotaciones guardadas.",
+      "hl": true
+    },
+    {
+      "h": "Lee texto, códigos QR y códigos de barras",
+      "p": "El OCR copia como texto lo que aparece en la imagen. También lee códigos QR y los principales códigos de barras. El OCR se procesa en tu PC, así que no se envía nada a servicios externos."
+    },
+    {
+      "h": "Todo funciona en local, incluido el OCR",
+      "p": "La captura de pantalla, la edición de imágenes y el OCR se procesan por completo en tu PC. Las imágenes y el texto reconocido no se envían a ningún servidor externo, un diseño apto también para documentos de trabajo. Tampoco hace falta registrarse ni iniciar sesión."
+    },
+    {
+      "h": "Cómodo hasta el último paso",
+      "p": "Las guías inteligentes alinean las anotaciones y las distribuyen con el mismo espacio. Además de PNG y JPEG, admite formatos como WebP, AVIF y PDF, para guardar según el uso."
+    }
+  ],
+  "shots": [
+    {
+      "alt": "Ejemplo de una captura de un correo con anotaciones en Vireluno",
+      "cap": "Con flechas, resaltados, marcos y más, indicas con claridad la parte que quieres mostrar."
+    },
+    {
+      "alt": "Barra normal y barra compacta de Vireluno Capture",
+      "cap": "La barra normal, donde eliges el método de captura, y la barra compacta."
+    }
+  ],
+  "gallery": {
+    "h": "Pantallas de PDF y OCR",
+    "shots": [
+      {
+        "alt": "Selección de páginas de un PDF mediante miniaturas",
+        "cap": "Mira las páginas del PDF en miniatura y elige las que quieres importar."
+      },
+      {
+        "alt": "Apertura de un PDF protegido con contraseña",
+        "cap": "También se pueden abrir PDF protegidos con contraseña."
+      },
+      {
+        "alt": "Reconocimiento de texto con PP-OCRv6 Small",
+        "cap": "Lee con OCR el texto que aparece en pantalla y cópialo como texto."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "¿Qué métodos de captura admite?",
+      "a": "Puedes seleccionar una región con el mouse, elegir una ventana, capturar la pantalla completa, delimitar un área libremente o usar la captura con desplazamiento automático. También puedes esperar unos segundos antes de capturar e incluir el puntero del mouse en la imagen."
+    },
+    {
+      "q": "¿Se pueden corregir más tarde las anotaciones guardadas?",
+      "a": "Si guardas como Vireluno PNG, podrás modificarlas la próxima vez. Un Vireluno PNG también se puede ver y editar en otras aplicaciones como un archivo PNG normal. Si guardas el archivo desde otra aplicación, se pierde la información de las anotaciones y ya no podrás editarlas."
+    },
+    {
+      "q": "Si envío una imagen con pixelado o tapada con negro a alguien que usa Vireluno, ¿puede deshacerlo?",
+      "a": "Puedes estar tranquilo. El pixelado y el tapado en negro se aplican a la propia imagen, no como objetos, de modo que no se pueden recuperar."
+    },
+    {
+      "q": "¿Sirve como alternativa a Skitch?",
+      "a": "Se creó con la idea de ser una alternativa a Skitch. Captura la pantalla y dibuja flechas y texto al instante, sin complicaciones."
+    },
+    {
+      "q": "¿El reconocimiento de texto se envía a internet?",
+      "a": "No. Se procesa solo en tu PC. Tampoco hace falta una cuenta."
+    },
+    {
+      "q": "¿También funciona con PDF?",
+      "a": "Puedes elegir e importar páginas viendo las miniaturas del PDF. También se abren los PDF protegidos con contraseña."
+    },
+    {
+      "q": "¿Hay función de numeración?",
+      "a": "Sí. Si mantienes pulsada la tecla Mayús aparecen las guías inteligentes, para colocar los números con más precisión."
+    },
+    {
+      "q": "¿Puedo probarla gratis?",
+      "a": "@note"
+    }
+  ],
+  "related": [
+    "Desde las esquinas activas de <a href=\"@lazyswitch\">LazySwitch</a> puedes abrir Vireluno Capture para hacer capturas.",
+    "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>"
+  ]
+};

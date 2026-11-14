@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/guides/"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="ガイド | Studio Obara"/>
   <meta property="og:description" content="Windows をもっと快適に、もっと便利に。"/>
@@ -128,100 +147,84 @@
   <header class="top">
    <div class="container top-inner">
     <a aria-label="Studio Obara トップ" class="brand" href="/">
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <small>
-      INDEPENDENT SOFTWARE STUDIO
-     </small>
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
     </a>
     <nav aria-label="メインナビゲーション">
-     <a href="/#apps">
-      Apps
-     </a>
-     <a href="/guides/">
-      Guides
-     </a>
-     <a href="/en/guides/" hreflang="en">English</a>
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/guides/" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/guides/" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
    <div class="container">
-    <a class="back-link" href="/#apps">
-     &larr; アプリ一覧に戻る
-    </a>
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
    </div>
    <section class="guide-hero">
     <div class="container">
-     <div class="section-kicker">
-      GUIDE
-     </div>
-     <h1>
-      ガイド
-     </h1>
+     <div class="section-kicker">GUIDE</div>
+     <h1>ガイド</h1>
      <div class="guide-copy">
-     <ul class="use-list">
-      <li><a href="/guides/desktop#hide">壁紙をアイコンに邪魔されず楽しみたい</a></li>
-      <li><a href="/memopalette">思いついたことをすぐメモしたい</a></li>
-      <li><a href="/guides/desktop#open">今すぐにデスクトップのアイコンをクリックしたい</a></li>
-      <li><a href="/guides/screenshot">キャプチャした画像に矢印や文字を書き込みたい</a></li>
-      <li><a href="/nightveil">作業中だけスリープを防ぎたい、画面を黒くしたい</a></li>
-      <li><a href="/guides/active-window">どのウィンドウがアクティブかわからない</a></li>
-      <li><a href="/guides/desktop#hide">デスクトップのアイコンを隠したい</a></li>
-      <li><a href="/vireluno#features">キャプチャした画像を送付したいがセキュリティが心配</a></li>
-      <li><a href="/guides/hot-corner">画面の四隅にマウスを移動するだけでアプリを開きたい</a></li>
-      <li><a href="/guides/find-cursor">マウスカーソルを見失った</a></li>
-      <li><a href="/guides/desktop#hide">配信者なのでデスクトップを綺麗に見せたい</a></li>
-     </ul>
+      <ul class="use-list">
+       <li><a href="/guides/desktop#hide">壁紙をアイコンに邪魔されず楽しみたい</a></li>
+       <li><a href="/memopalette">思いついたことをすぐメモしたい</a></li>
+       <li><a href="/guides/desktop#open">今すぐにデスクトップのアイコンをクリックしたい</a></li>
+       <li><a href="/guides/screenshot">キャプチャした画像に矢印や文字を書き込みたい</a></li>
+       <li><a href="/nightveil">作業中だけスリープを防ぎたい、画面を黒くしたい</a></li>
+       <li><a href="/guides/active-window">どのウィンドウがアクティブかわからない</a></li>
+       <li><a href="/guides/desktop#hide">デスクトップのアイコンを隠したい</a></li>
+       <li><a href="/vireluno#features">キャプチャした画像を送付したいがセキュリティが心配</a></li>
+       <li><a href="/guides/hot-corner">画面の四隅にマウスを移動するだけでアプリを開きたい</a></li>
+       <li><a href="/guides/find-cursor">マウスカーソルを見失った</a></li>
+       <li><a href="/guides/desktop#hide">配信者なのでデスクトップを綺麗に見せたい</a></li>
+      </ul>
      </div>
     </div>
    </section>
    <section class="end-section">
     <div class="container end-panel">
      <div>
-      <h2>
-       アプリの一覧へ
-      </h2>
-      <p>
-       Windows をもっと快適に、もっと便利に。
-      </p>
+      <h2>アプリの一覧へ</h2>
+      <p>Windows をもっと快適に、もっと便利に。</p>
      </div>
-     <a class="button primary" href="/#apps">
-      アプリ一覧を見る <span aria-hidden="true">&nearrow;</span>
-     </a>
+     <a class="button primary" href="/#apps">アプリ一覧を見る &nearrow;</a>
     </div>
    </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
     <div>
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <p>
-      Independent software by M.Obara
-     </p>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
     </div>
     <div class="footer-links">
-     <a href="/" aria-label="HOME（トップページ）">HOME</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
-      Microsoft Store
-     </a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-      Vector
-     </a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
-      BOOTH
-     </a>
-     <a href="mailto:studiomobara@gmail.com">
-      Contact
-     </a>
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
-   <div class="container copyright">
-    &copy; 2026 Studio Obara &middot; M.Obara
-   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>

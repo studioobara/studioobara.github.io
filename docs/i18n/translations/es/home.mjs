@@ -1,0 +1,86 @@
+export default {
+  "title": "Studio Obara | Pequeñas utilidades para Windows",
+  "desc": "Pequeñas aplicaciones para Windows: encuentra el puntero del mouse, identifica la ventana activa, oculta los iconos del escritorio y anota tus capturas de pantalla.",
+  "h1": [
+    "Tu día a día,",
+    "un poco más cómodo."
+  ],
+  "heroP": [
+    "En Studio Obara desarrollamos software a partir de las molestias del trabajo diario y de ideas del tipo «sería genial tener esta función».",
+    "Apostamos por ideas propias, sin ceñirnos a los métodos de siempre, y por un trabajo cuidado hasta el último detalle, siempre en busca de facilidad de uso y utilidad real."
+  ],
+  "heroBtn": "Ver las aplicaciones",
+  "compassAlt": "Tres compases de dibujo técnico",
+  "appsH2": "Aplicaciones para Windows",
+  "appsSub": "Pequeños detalles que hacen más cómodo el trabajo de siempre.",
+  "apps": [
+    {
+      "key": "memopalette",
+      "meta": "Notas rápidas",
+      "p": "Gestiona un único archivo de texto como si fueran varias notas. Cambia la tecla de acceso, salta a los encabezados o contráelos, y consulta o añade notas desde el teléfono."
+    },
+    {
+      "key": "cursorbeacon",
+      "meta": "Resaltar el puntero",
+      "p": "Agita el mouse y el puntero se resalta con un efecto. Elige entre pulso, destellos de luz y otros efectos, ajusta el color y la sensibilidad, y llama al puntero también con un atajo."
+    },
+    {
+      "key": "vireluno",
+      "meta": "Capturas y anotaciones",
+      "p": "Captura de pantalla, anotaciones como flechas y numeración, edición de imágenes, OCR e importación de PDF. Con Vireluno PNG puedes volver a editar las anotaciones incluso después de guardar."
+    },
+    {
+      "key": "deskharbor",
+      "meta": "Acceso al escritorio",
+      "p": "Usa los iconos reales del escritorio sin minimizar las ventanas: abrir, copiar y cambiar el nombre, con compatibilidad con escritorios virtuales y varios monitores."
+    },
+    {
+      "key": "lazyswitch",
+      "meta": "Esquinas activas",
+      "p": "Abre la Vista de tareas, Mostrar escritorio o muestra y oculta los iconos del escritorio con el mouse. También se integra con las aplicaciones compatibles de Studio Obara."
+    },
+    {
+      "key": "focusaura",
+      "meta": "Resaltado de ventana",
+      "p": "Resalta la ventana en uso con un halo o un anillo de neón. Incluye un modo de concentración que atenúa todo lo demás, para ver con más claridad cuando trabajas con varias ventanas."
+    },
+    {
+      "key": "nightveil",
+      "meta": "Suspensión y pantalla",
+      "p": "Evita la suspensión, mantén el equipo activo, pon la pantalla en negro o usa el modo ausente, todo desde el área de notificaciones. Elige los monitores y gestiona la pantalla según la situación."
+    },
+    {
+      "key": "iconblind",
+      "meta": "Iconos del escritorio",
+      "p": "Muestra u oculta los iconos del escritorio con un solo toque: clic o doble clic en el área de notificaciones, atajo de teclado, al instante cuando lo necesites."
+    }
+  ],
+  "guidesH2": "Guías",
+  "guidesLead": "Para quienes quieren personalizar y embellecer el escritorio de Windows, pero sin que eso lo haga menos cómodo…",
+  "guideLinks": [
+    "<a href=\"@guides/find-cursor\">He perdido de vista el puntero del mouse</a>",
+    "<a href=\"@guides/active-window\">No sé qué ventana está activa</a>",
+    "<a href=\"@guides/desktop#hide\">Quiero ocultar los iconos del escritorio</a>",
+    "<a href=\"@guides/desktop#open\">Quiero hacer clic ya mismo en un icono del escritorio</a>",
+    "<a href=\"@guides/desktop#hide\">Quiero disfrutar del fondo de pantalla sin que los iconos estorben</a>",
+    "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>",
+    "<a href=\"@guides/hot-corner\">Quiero abrir una aplicación con solo mover el mouse a una esquina de la pantalla</a>",
+    "<a href=\"@memopalette\">Quiero anotar al instante lo que se me ocurre</a>",
+    "<a href=\"@guides/desktop#hide\">Hago streaming y quiero un escritorio limpio</a>",
+    "<a href=\"@vireluno#features\">Quiero enviar una captura de pantalla, pero me preocupa la seguridad</a>",
+    "<a href=\"@nightveil\">Quiero evitar la suspensión solo mientras trabajo, o poner la pantalla en negro</a>"
+  ],
+  "langH2": "Disponible en 11 idiomas",
+  "langP": "Todas las aplicaciones de Studio Obara están disponibles en 11 idiomas, y este sitio web también se puede leer en todos ellos.",
+  "aboutKicker": "ACERCA DE STUDIO OBARA",
+  "aboutH2": [
+    "Desde la mirada de quien lo usa,",
+    "una cosa a la vez."
+  ],
+  "aboutP": [
+    "Studio Obara es la marca de software de M.Obara, desarrollador independiente con sede en Nagaoka, prefectura de Niigata (Japón).",
+    "Planificación, diseño, desarrollo y mejoras posteriores a la publicación: todo corre a cargo de una sola persona. Se da prioridad a lo que uno mismo querría usar, y se van puliendo poco a poco las funciones y el manejo.",
+    "Además de aplicaciones para Windows, se desarrollan macros para Hidemaru Editor y Excel, y juegos de navegador, publicados en Microsoft Store, Vector, BOOTH y otras plataformas."
+  ],
+  "disclaimer": "Microsoft, Windows, Excel, Hidemaru Editor y el resto de nombres de productos y servicios mencionados son marcas comerciales o marcas registradas de sus respectivos propietarios."
+};

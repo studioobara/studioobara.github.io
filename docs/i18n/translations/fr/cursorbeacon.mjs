@@ -1,0 +1,70 @@
+export default {
+  title: `CursorBeacon | Retrouver le curseur de la souris | Studio Obara`,
+  desc: `Secouez la souris et un effet visuel indique où se trouve le curseur. Utile sur un grand écran ou avec plusieurs écrans, sous Windows 10 et 11.`,
+  category: `Curseur repérable`,
+  tagline: `Secouez la souris, retrouvez le curseur.`,
+  lead: `Secouez rapidement la souris et un effet visuel signale la position du curseur. Idéal sur un grand écran ou avec plusieurs écrans.`,
+  note: `La version du Microsoft Store donne accès à toutes les fonctions pendant 15 jours à partir du premier lancement.`,
+  heroAlt: `Présentation des effets Pulse, Hole et Beacon flare (image d’illustration)`,
+  heroCap: `Exemple de l’effet Hole`,
+  featuresIntro: `Passez moins de temps à chercher le curseur : du type d’effet à la façon de le rappeler, tout se règle en détail.`,
+  features: [
+    {
+      h: `Secouez la souris, le curseur réapparaît`,
+      p: `Secouez rapidement la souris de gauche à droite ou de haut en bas : un effet s’affiche à l’emplacement du curseur. Pratique quand vous le perdez sur un grand écran ou avec plusieurs écrans.`,
+      hl: true,
+    },
+    {
+      h: `Des effets variés, faciles à repérer`,
+      p: `Choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, Beacon flare, etc.`,
+    },
+    {
+      h: `Couleur, intensité et sensibilité réglables`,
+      p: `Modifiez la couleur, l’intensité de l’effet et la sensibilité de détection de la secousse, pour un résultat très visible ou plus discret.`,
+    },
+    {
+      h: `Rappel du curseur au clavier`,
+      p: `Un raccourci clavier permet aussi de retrouver le curseur sans secouer la souris : il le ramène au centre de l’écran avec un effet visuel.`,
+    },
+    {
+      h: `Aperçu direct des réglages`,
+      p: `Dans la fenêtre des paramètres, vous voyez immédiatement le rendu de l’effet, de la couleur et de la sensibilité.`,
+    },
+  ],
+  shots: [
+    {
+      alt: `Les effets visuels de CursorBeacon`,
+      cap: `Beacon flare, dispersion lumineuse, phare, pulsation… de nombreux effets, avec des réglages détaillés.`,
+    },
+    {
+      alt: `Paramètres de CursorBeacon`,
+      cap: `Type d’effet, couleur, intensité, sensibilité de la secousse, etc.`,
+    },
+  ],
+  faq: [
+    {
+      q: `Rien ne se passe quand je secoue la souris`,
+      a: `Vérifiez la sensibilité de la secousse. Si l’option « uniquement lorsque Ctrl est enfoncée » est activée, l’effet ne se déclenche que si vous maintenez la touche Ctrl.`,
+    },
+    {
+      q: `Que se passe-t-il quand je secoue la souris ?`,
+      a: `L’effet choisi s’affiche à l’emplacement du curseur. Si vous déplacez la souris pendant ce temps, l’effet suit le curseur (sauf pour certains effets).`,
+    },
+    {
+      q: `Dans quelle mesure l’apparence est-elle personnalisable ?`,
+      a: `Vous pouvez modifier le type d’effet, la couleur, l’intensité et la sensibilité à la vitesse de secousse. Comme chaque effet est plus ou moins visible, choisissez celui qui vous convient le mieux.`,
+    },
+    {
+      q: `Permet-il aussi de voir quelle fenêtre a le focus ?`,
+      a: `CursorBeacon sert à retrouver le pointeur de la souris. Quand vous ne savez plus quelle fenêtre est active, utilisez FocusAura.`,
+    },
+    {
+      q: `Puis-je l’essayer gratuitement ?`,
+      a: `@note`,
+    },
+  ],
+  related: [
+    `Quand vous ne savez plus quelle fenêtre est active, utilisez <a href="@focusaura">FocusAura</a>. Pour retrouver le pointeur de la souris, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,
+    `Voir aussi : <a href="@guides/find-cursor">Je ne retrouve plus le curseur de la souris</a>.`,
+  ],
+};

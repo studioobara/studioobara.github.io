@@ -241,3 +241,19 @@ export const ADDRESS = {
   ja: { addressLocality: "長岡市", addressRegion: "新潟県", addressCountry: "JP" },
   other: { addressLocality: "Nagaoka", addressRegion: "Niigata", addressCountry: "JP" },
 };
+
+// Additional strings used by the home page, guide pages and non-Microsoft-Store products.
+const EXTRA = {
+  ja: { vector: "Vectorも見る", booth: "BOOTHで見る", learnMore: "詳しく見る", toApps: "アプリの一覧へ", viewApps: "アプリ一覧を見る" },
+  en: { vector: "Vector", booth: "BOOTH", learnMore: "Learn more", toApps: "See the apps", viewApps: "See the apps" },
+  ko: { vector: "Vector", booth: "BOOTH", learnMore: "자세히 보기", toApps: "앱 목록으로", viewApps: "앱 목록 보기" },
+  "zh-Hans": { vector: "Vector", booth: "BOOTH", learnMore: "了解更多", toApps: "前往应用列表", viewApps: "查看应用列表" },
+  "zh-Hant": { vector: "Vector", booth: "BOOTH", learnMore: "瞭解更多", toApps: "前往應用程式列表", viewApps: "查看應用程式列表" },
+  fr: { vector: "Vector", booth: "BOOTH", learnMore: "En savoir plus", toApps: "Voir les applications", viewApps: "Voir les applications" },
+  de: { vector: "Vector", booth: "BOOTH", learnMore: "Mehr erfahren", toApps: "Zu den Apps", viewApps: "Alle Apps ansehen" },
+  it: { vector: "Vector", booth: "BOOTH", learnMore: "Scopri di più", toApps: "Vai alle app", viewApps: "Vedi tutte le app" },
+  es: { vector: "Vector", booth: "BOOTH", learnMore: "Más información", toApps: "Ir a las aplicaciones", viewApps: "Ver las aplicaciones" },
+  "pt-BR": { vector: "Vector", booth: "BOOTH", learnMore: "Saiba mais", toApps: "Ir para os aplicativos", viewApps: "Ver os aplicativos" },
+  pl: { vector: "Vector", booth: "BOOTH", learnMore: "Dowiedz się więcej", toApps: "Przejdź do aplikacji", viewApps: "Zobacz aplikacje" },
+};
+for (const [code, extra] of Object.entries(EXTRA)) Object.assign(CHROME[code], extra);

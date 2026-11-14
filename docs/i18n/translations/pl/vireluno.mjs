@@ -1,0 +1,103 @@
+export default {
+  title: "Vireluno | Zrzuty ekranu z adnotacjami w Windows | Studio Obara",
+  desc: "Zrzuty ekranu, adnotacje, edycja obrazów i OCR w jednym narzędziu. Format Vireluno PNG to zwykły plik PNG, w którym adnotacje można później dalej edytować.",
+  category: "Zrzuty i adnotacje",
+  tagline: "Zrób zrzut ekranu. Niech obraz sam wszystko wyjaśni.",
+  lead: "Od zrzutu ekranu przez adnotacje i edycję obrazu po OCR. Obsługuje też Vireluno PNG — zwykły plik PNG, w którym adnotacje nadal można edytować.",
+  note: "Przez 15 dni od pierwszego uruchomienia dostępne są wszystkie funkcje. Jeśli po tym czasie nie dokonasz zakupu, aplikacja działa jako wersja bezpłatna: niektóre funkcje są ograniczone, ale możesz z niej nadal korzystać. Wersję płatną kupisz w aplikacji w Microsoft Store.",
+  heroAlt: "Zrzut ekranu ze strzałkami i tekstem w Vireluno",
+  heroCap: "Strzałki i tekst na zrzucie ekranu",
+  featuresIntro: "Zrzut, adnotacje, edycja, odczyt tekstu i zapis — w jednym narzędziu. Szybkie dodawanie strzałek i tekstu wzorowano na Skitch.",
+  features: [
+    {
+      h: "Różne sposoby wykonywania zrzutów",
+      p: "Obszar, okno, pełny ekran, dowolny kształt i zrzut z przewijaniem. Możesz opóźnić zrzut i uwzględnić wskaźnik myszy, a sposób przechwytywania dobrać do sytuacji.",
+    },
+    {
+      h: "Adnotacje i edycja obrazu",
+      p: "Strzałki, tekst, kształty, dymki, numeracja, zakreślacz, rysowanie odręczne i powiększenie fragmentu. Do tego przycinanie, zmiana rozmiaru, obracanie, przezroczystość, mozaika i zaczernienie.",
+    },
+    {
+      h: "Adnotacje do edycji nawet w pliku PNG",
+      p: "Vireluno PNG to zwykły obraz PNG, więc inne aplikacje bez problemu go wyświetlą, a ty możesz go udostępnić. Po ponownym otwarciu w Vireluno adnotacje znów można edytować.",
+      hl: true,
+    },
+    {
+      h: "Odczyt tekstu, kodów QR i kodów kreskowych",
+      p: "OCR kopiuje tekst z obrazu jako tekst. Odczytuje też kody QR i najpopularniejsze kody kreskowe. OCR działa lokalnie na komputerze, więc nic nie jest wysyłane do zewnętrznych usług.",
+    },
+    {
+      h: "W pełni lokalnie, także OCR",
+      p: "Zrzuty ekranu, edycja obrazów i OCR odbywają się na komputerze. Obrazy ani rozpoznany tekst nie trafiają na zewnętrzne serwery, więc narzędzie dobrze sprawdza się przy dokumentach służbowych. Nie trzeba zakładać konta ani się logować.",
+    },
+    {
+      h: "Wygoda aż do zapisu",
+      p: "Inteligentne prowadnice wyrównują adnotacje i równo rozmieszczają je w odstępach. Oprócz PNG i JPEG zapiszesz też w formatach WebP, AVIF i PDF.",
+    },
+  ],
+  shots: [
+    {
+      alt: "Adnotacje na zrzucie ekranu wiadomości e-mail w Vireluno",
+      cap: "Strzałki, zakreślacz i ramki wyraźnie pokazują miejsce, na które chcesz zwrócić uwagę.",
+    },
+    {
+      alt: "Zwykły pasek i kompaktowy pasek Vireluno Capture",
+      cap: "Zwykły pasek z wyborem sposobu przechwytywania i pasek kompaktowy.",
+    },
+  ],
+  gallery: {
+    h: "PDF i OCR w praktyce",
+    shots: [
+      {
+        alt: "Wybór stron pliku PDF na miniaturach",
+        cap: "Strony pliku PDF przeglądasz na miniaturach i wybierasz te, które chcesz zaimportować.",
+      },
+      {
+        alt: "Otwieranie pliku PDF chronionego hasłem",
+        cap: "Otworzysz też pliki PDF chronione hasłem.",
+      },
+      {
+        alt: "Odczyt tekstu z ekranu za pomocą PP-OCRv6 Small",
+        cap: "OCR odczytuje tekst z ekranu, a ty możesz go skopiować.",
+      },
+    ],
+  },
+  faq: [
+    {
+      q: "Jakie sposoby wykonywania zrzutów są dostępne?",
+      a: "Zaznaczenie obszaru myszą, wybór okna, pełny ekran, dowolny kształt obszaru oraz zrzut z automatycznym przewijaniem. Zrzut można opóźnić i uwzględnić w nim wskaźnik myszy.",
+    },
+    {
+      q: "Czy zapisane adnotacje można później poprawić?",
+      a: "Zapisz plik jako Vireluno PNG, a adnotacje będzie można edytować także później. Inne aplikacje otworzą go jak zwykły plik PNG. Jeśli zapiszesz plik w innej aplikacji, dane adnotacji zostaną utracone i nie da się ich już edytować.",
+    },
+    {
+      q: "Czy jeśli wyślę obraz z mozaiką lub zaczernieniem komuś, kto ma Vireluno, da się je cofnąć?",
+      a: "Nie. Mozaika i zaczernienie są zapisywane w samym obrazie, a nie jako osobne obiekty, więc nie da się ich odtworzyć.",
+    },
+    {
+      q: "Czy to zamiennik Skitch?",
+      a: "Powstał jako jego zamiennik. Robisz zrzut ekranu i od razu dorysowujesz strzałki oraz tekst.",
+    },
+    {
+      q: "Czy rozpoznawanie tekstu korzysta z internetu?",
+      a: "Nie. Wszystko dzieje się na komputerze. Konto nie jest potrzebne.",
+    },
+    {
+      q: "Czy obsługuje pliki PDF?",
+      a: "Strony wybierasz na miniaturach PDF-a, także w plikach chronionych hasłem.",
+    },
+    {
+      q: "Czy jest numeracja?",
+      a: "Tak. Po wciśnięciu klawisza Shift pojawiają się inteligentne prowadnice, dzięki którym numery ułożysz równiej.",
+    },
+    {
+      q: "Czy mogę wypróbować za darmo?",
+      a: "@note",
+    },
+  ],
+  related: [
+    "Z aktywnego rogu w <a href=\"@lazyswitch\">LazySwitch</a> otworzysz Vireluno Capture do robienia zrzutów.",
+    "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>",
+  ],
+};

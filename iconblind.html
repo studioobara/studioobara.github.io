@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
  <head>
   <meta charset="utf-8"/>
@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/iconblind"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/iconblind"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/iconblind"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/iconblind"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/iconblind"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/iconblind"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/iconblind"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/iconblind"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/iconblind"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/iconblind"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/iconblind"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/iconblind"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/iconblind"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="IconBlind | アイコンは、必要なときだけ。 | Studio Obara"/>
   <meta property="og:description" content="デスクトップアイコンの表示と非表示をワンタッチで切り替えます。普段は壁紙をすっきり見せて、必要なときだけアイコンを呼び出せます。"/>
@@ -62,10 +81,9 @@
       },
       "installUrl": "https://apps.microsoft.com/detail/9PNQRCRPCW0M",
       "featureList": [
-        "トレイの左クリックでデスクトップアイコンの表示を切り替え",
-        "デスクトップの空いている場所のダブルクリック",
-        "ショートカットキー。初期値は Ctrl + Alt + B",
-        "Windows標準の表示設定を使うため、終了後も状態が残る"
+        "トレイの左クリックで切り替え",
+        "デスクトップのダブルクリック",
+        "ショートカットキー"
       ]
     },
     {
@@ -133,161 +151,113 @@
   ]
 }
   </script>
-  <link href="styles.css" rel="stylesheet"/>
+  <link href="/styles.css" rel="stylesheet"/>
  </head>
  <body>
   <header class="top">
    <div class="container top-inner">
     <a aria-label="Studio Obara トップ" class="brand" href="/">
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <small>
-      INDEPENDENT SOFTWARE STUDIO
-     </small>
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
     </a>
     <nav aria-label="メインナビゲーション">
-     <a href="/#apps">
-      アプリ
-     </a>
-     <a href="/guides/">
-      ガイド
-     </a>
-     <a href="/en/iconblind" hreflang="en">English</a>
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/iconblind" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/iconblind" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/iconblind" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/iconblind" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/iconblind" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/iconblind" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/iconblind" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/iconblind" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/iconblind" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/iconblind" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/iconblind" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
    <div class="container">
-    <a class="back-link" href="/#apps">
-     &larr; アプリ一覧に戻る
-    </a>
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
    </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
        <span class="detail-icon">
-        <img alt="IconBlindのアイコン" height="88" loading="lazy" src="assets/icons/iconblind.png" width="88"/>
+        <img alt="IconBlindのアイコン" height="88" loading="lazy" src="/assets/icons/iconblind.png" width="88"/>
        </span>
-       <span class="detail-category">
-        アイコン表示
-       <span class="os-badge os-badge-detail">Windows 10 / 11</span>
-</span>
+       <span class="detail-category">アイコン表示 <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
-      <h1>
-       IconBlind
-      </h1>
-      <h2>
-       アイコンは、必要なときだけ。
-      </h2>
-      <p class="detail-lead">
-       デスクトップアイコンの表示と非表示をワンタッチで切り替えます。普段は壁紙をすっきり見せて、必要なときだけアイコンを呼び出せます。
-      </p>
+      <h1>IconBlind</h1>
+      <h2>アイコンは、必要なときだけ。</h2>
+      <p class="detail-lead">デスクトップアイコンの表示と非表示をワンタッチで切り替えます。普段は壁紙をすっきり見せて、必要なときだけアイコンを呼び出せます。</p>
       <div class="detail-buttons">
-       <a class="button primary" href="https://apps.microsoft.com/detail/9PNQRCRPCW0M" rel="noopener noreferrer" target="_blank">
-        Microsoft Storeで見る &nearrow;
-       </a>
-       <a class="quiet-link" href="#features">
-        主な機能 &darr;
-       </a>
+       <a class="button primary" href="https://apps.microsoft.com/detail/9PNQRCRPCW0M" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
+       <a class="quiet-link" href="#features">主な機能 &darr;</a>
       </div>
-      <p class="detail-note">
-       実行ファイルはおよそ150KBの、小さな常駐アプリです。
-      </p>
+      <p class="detail-note">実行ファイルはおよそ150KBの、小さな常駐アプリです。</p>
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
-       <img alt="アイコンを隠したデスクトップと、IconBlindのトレイメニュー" loading="eager" src="assets/screenshots/iconblind-tray.webp"/>
-       <figcaption>
-        アイコンを隠したデスクトップとトレイメニュー
-       </figcaption>
+       <img alt="アイコンを隠したデスクトップと、IconBlindのトレイメニュー" loading="eager" src="/assets/screenshots/iconblind-tray.webp"/>
+       <figcaption>アイコンを隠したデスクトップとトレイメニュー</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="features">
     <div class="container">
-     <div class="section-kicker">
-      WHAT IT DOES
-     </div>
-     <h2>
-      IconBlindの主な機能
-     </h2>
-     <p class="features-intro">
-      やることは、デスクトップアイコンの表示を切り替えることだけ。操作は三つから選べます。
-      <br/>
-      アイコンを一時的に覆い隠すのではなく、Windows標準機能を利用して表示・非表示を切り替えます。そのためアプリを終了しても、出したまま・隠したままが続きます。
-     </p>
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>IconBlindの主な機能</h2>
+     <p class="features-intro">やることは、デスクトップアイコンの表示を切り替えることだけ。操作は三つから選べます。 アイコンを一時的に覆い隠すのではなく、Windows標準機能を利用して表示・非表示を切り替えます。そのためアプリを終了しても、出したまま・隠したままが続きます。</p>
      <ul class="feature-list rich-features">
       <li class="feature-highlight">
-       <span class="feature-index">
-        01
-       </span>
-       <h3>
-        トレイの左クリックで切り替え
-       </h3>
-       <p>
-        トレイアイコンを左クリックすると、デスクトップアイコンの表示と非表示が反転します。隠しているあいだは、壁紙だけが見えます。
-       </p>
+       <span class="feature-index">01</span>
+       <h3>トレイの左クリックで切り替え</h3>
+       <p>トレイアイコンを左クリックすると、デスクトップアイコンの表示と非表示が反転します。隠しているあいだは、壁紙だけが見えます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        02
-       </span>
-       <h3>
-        デスクトップのダブルクリック
-       </h3>
-       <p>
-        アイコンのない場所をダブルクリックして切り替えられます。Ctrlキーを押しているときだけ反応させることもできます。この機能をオフにしているあいだは、待機中の余分な処理は動きません。
-       </p>
+       <span class="feature-index">02</span>
+       <h3>デスクトップのダブルクリック</h3>
+       <p>アイコンのない場所をダブルクリックして切り替えられます。Ctrlキーを押しているときだけ反応させることもできます。この機能をオフにしているあいだは、待機中の余分な処理は動きません。</p>
       </li>
       <li>
-       <span class="feature-index">
-        03
-       </span>
-       <h3>
-        ショートカットキー
-       </h3>
-       <p>
-        初期値は Ctrl + Alt + B。好きなキーの組み合わせに変更でき、ほかの作業中でも切り替えられます。
-       </p>
+       <span class="feature-index">03</span>
+       <h3>ショートカットキー</h3>
+       <p>初期値は Ctrl + Alt + B。好きなキーの組み合わせに変更でき、ほかの作業中でも切り替えられます。</p>
       </li>
      </ul>
     </div>
    </section>
    <section class="screenshot-section">
     <div class="container">
-     <div class="section-kicker">
-      PRODUCT PREVIEW
-     </div>
-     <h2>
-      アプリの画面
-     </h2>
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>アプリの画面</h2>
      <div class="shot-grid two-up">
       <figure class="shot-card shot-primary">
-       <img alt="IconBlindの設定画面。アイコンを表示したデスクトップと隠したデスクトップを並べた紹介画像" height="682" loading="lazy" src="assets/screenshots/iconblind-overview.webp" width="1024"/>
-       <figcaption>
-        ダブルクリックとショートカットキーは、設定画面で選べます。
-       </figcaption>
+       <img alt="IconBlindの設定画面。アイコンを表示したデスクトップと隠したデスクトップを並べた紹介画像" height="682" width="1024" loading="lazy" src="/assets/screenshots/iconblind-overview.webp"/>
+       <figcaption>ダブルクリックとショートカットキーは、設定画面で選べます。</figcaption>
       </figure>
       <figure class="shot-card">
-       <img alt="アイコンを非表示にしたデスクトップで開いたIconBlindのトレイメニュー" height="682" loading="lazy" src="assets/screenshots/iconblind-tray.webp" width="1024"/>
-       <figcaption>
-        右クリックメニューから、切り替え・設定・終了を選べます。
-       </figcaption>
+       <img alt="アイコンを非表示にしたデスクトップで開いたIconBlindのトレイメニュー" height="682" width="1024" loading="lazy" src="/assets/screenshots/iconblind-tray.webp"/>
+       <figcaption>右クリックメニューから、切り替え・設定・終了を選べます。</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="faq" aria-labelledby="faq-title">
     <div class="container">
-     <div class="section-kicker">
-      FAQ
-     </div>
-     <h2 id="faq-title">
-      よくある質問
-     </h2>
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
      <ul class="feature-list rich-features">
       <li>
        <h3>できることは、デスクトップのアイコンの表示の切り替えだけですか？</h3>
@@ -312,12 +282,8 @@
      </ul>
     </div>
     <div class="container related-block">
-     <div class="section-kicker">
-      RELATED
-     </div>
-     <h2>
-      関連するアプリ
-     </h2>
+     <div class="section-kicker">RELATED</div>
+     <h2>関連するアプリ</h2>
      <ul class="use-list">
       <li>ウィンドウを最小化せずにデスクトップアイコンを表示するには、<a href="/deskharbor">DeskHarbor</a>が便利です。</li>
       <li>画面の隅からタスクビューを表示したり、すべてのアプリを最小化するには、<a href="/lazyswitch">LazySwitch</a>が便利です。</li>
@@ -328,51 +294,30 @@
    <section class="end-section">
     <div class="container end-panel">
      <div>
-      <h2>
-       IconBlindを使ってみる
-      </h2>
-      <p>
-       詳しい説明や配布情報は、公開先のページでご確認ください。
-      </p>
+      <h2>IconBlindを使ってみる</h2>
+      <p>詳しい説明や配布情報は、公開先のページでご確認ください。</p>
      </div>
-     <a class="button primary" href="https://apps.microsoft.com/detail/9PNQRCRPCW0M" rel="noopener noreferrer" target="_blank">
-      Microsoft Storeで見る &nearrow;
-     </a>
+     <a class="button primary" href="https://apps.microsoft.com/detail/9PNQRCRPCW0M" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
     </div>
    </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
     <div>
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <p>
-      Independent software by M.Obara
-     </p>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
     </div>
     <div class="footer-links">
-      <a href="/" aria-label="HOME（トップページ）">HOME</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
-      Microsoft Store
-     </a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-      Vector
-     </a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
-      BOOTH
-     </a>
-     <a href="/privacy/iconblind/">
-      Privacy
-     </a>
-     <a href="mailto:studiomobara@gmail.com">
-      Contact
-     </a>
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/iconblind/" hreflang="en">Privacy</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
-   <div class="container copyright">
-    &copy; 2026 Studio Obara &middot; M.Obara
-   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>

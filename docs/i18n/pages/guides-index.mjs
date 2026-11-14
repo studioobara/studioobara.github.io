@@ -1,0 +1,69 @@
+// guides-index: guide page copy (see docs/i18n/README.md).
+export default {
+  "key": "guides/",
+  "type": "guide",
+  "about": [
+    "CursorBeacon",
+    "FocusAura",
+    "IconBlind",
+    "DeskHarbor",
+    "LazySwitch",
+    "Vireluno",
+    "MemoPalette",
+    "NightVeil"
+  ],
+  "langs": {
+    "ja": {
+      "title": "ガイド | Studio Obara",
+      "desc": "Windows をもっと快適に、もっと便利に。",
+      "h1": "ガイド",
+      "body": [
+        {
+          "list": [
+            "<a href=\"@guides/desktop#hide\">壁紙をアイコンに邪魔されず楽しみたい</a>",
+            "<a href=\"@memopalette\">思いついたことをすぐメモしたい</a>",
+            "<a href=\"@guides/desktop#open\">今すぐにデスクトップのアイコンをクリックしたい</a>",
+            "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>",
+            "<a href=\"@nightveil\">作業中だけスリープを防ぎたい、画面を黒くしたい</a>",
+            "<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>",
+            "<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠したい</a>",
+            "<a href=\"@vireluno#features\">キャプチャした画像を送付したいがセキュリティが心配</a>",
+            "<a href=\"@guides/hot-corner\">画面の四隅にマウスを移動するだけでアプリを開きたい</a>",
+            "<a href=\"@guides/find-cursor\">マウスカーソルを見失った</a>",
+            "<a href=\"@guides/desktop#hide\">配信者なのでデスクトップを綺麗に見せたい</a>"
+          ]
+        }
+      ],
+      "end": {
+        "p": "Windows をもっと快適に、もっと便利に。",
+        "to": "#apps"
+      }
+    },
+    "en": {
+      "title": "Guides | Studio Obara",
+      "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner.",
+      "h1": "Guides",
+      "body": [
+        {
+          "list": [
+            "<a href=\"@guides/desktop#hide\">You want the wallpaper without the icons in the way</a>",
+            "<a href=\"@memopalette\">You want to write something down as soon as you think of it</a>",
+            "<a href=\"@guides/desktop#open\">You want to click a desktop icon right now</a>",
+            "<a href=\"@guides/screenshot\">You want arrows or text on a screenshot</a>",
+            "<a href=\"@nightveil\">You want to stop sleep while you work, or black out the screen</a>",
+            "<a href=\"@guides/active-window\">You cannot tell which window is active</a>",
+            "<a href=\"@guides/desktop#hide\">You want the desktop icons hidden</a>",
+            "<a href=\"@vireluno#features\">You want to send a screenshot, and you worry about security</a>",
+            "<a href=\"@guides/hot-corner\">You want an app by moving the mouse to a screen corner</a>",
+            "<a href=\"@guides/find-cursor\">You lost the mouse cursor</a>",
+            "<a href=\"@guides/desktop#hide\">You stream, and you want a clean desktop</a>"
+          ]
+        }
+      ],
+      "end": {
+        "p": "A clearer Windows desktop, without making it harder to use.",
+        "to": "#apps"
+      }
+    }
+  }
+};

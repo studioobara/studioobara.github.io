@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
  <head>
   <meta charset="utf-8"/>
@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/deskharbor"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/deskharbor"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/deskharbor"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/deskharbor"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/deskharbor"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/deskharbor"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/deskharbor"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/deskharbor"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/deskharbor"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/deskharbor"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/deskharbor"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/deskharbor"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/deskharbor"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="DeskHarbor | いまの画面をそのままに、デスクトップへ。 | Studio Obara"/>
   <meta property="og:description" content="ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。"/>
@@ -62,12 +81,12 @@
       },
       "installUrl": "https://apps.microsoft.com/detail/9N962RJW7KPM",
       "featureList": [
-        "実際のデスクトップアイコンをそのまま表示。登録は不要",
-        "最小化せずに起動、コピー、名前の変更、ドラッグ＆ドロップ",
-        "仮想デスクトップに対応",
-        "複数モニターでパレットの位置とサイズを記憶",
-        "ホットキーやマウスで呼び出し",
-        "DeskSnapで配置を保存・復元。PinnedAppsでピン留めアプリを起動"
+        "デスクトップのアイコンをそのまま表示",
+        "最小化せずに、ファイルを操作",
+        "仮想デスクトップでも使える",
+        "マルチモニターを活かした操作",
+        "好みの呼び出し方・閉じ方",
+        "デスクトップの整理にも役立つ"
       ]
     },
     {
@@ -135,7 +154,7 @@
           "name": "無料で試せますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用できます。有料版は Microsoft Store でアプリ内購入できます。"
+            "text": "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。"
           }
         }
       ]
@@ -143,192 +162,128 @@
   ]
 }
   </script>
-  <link href="styles.css" rel="stylesheet"/>
+  <link href="/styles.css" rel="stylesheet"/>
  </head>
  <body>
   <header class="top">
    <div class="container top-inner">
     <a aria-label="Studio Obara トップ" class="brand" href="/">
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <small>
-      INDEPENDENT SOFTWARE STUDIO
-     </small>
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
     </a>
     <nav aria-label="メインナビゲーション">
-     <a href="/#apps">
-      アプリ
-     </a>
-     <a href="/guides/">
-      ガイド
-     </a>
-     <a href="/en/deskharbor" hreflang="en">English</a>
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/deskharbor" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/deskharbor" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/deskharbor" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/deskharbor" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/deskharbor" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/deskharbor" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/deskharbor" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/deskharbor" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/deskharbor" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/deskharbor" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/deskharbor" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
    <div class="container">
-    <a class="back-link" href="/#apps">
-     &larr; アプリ一覧に戻る
-    </a>
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
    </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
        <span class="detail-icon">
-        <img alt="DeskHarborのアイコン" height="88" loading="lazy" src="assets/icons/deskharbor.png" width="88"/>
+        <img alt="DeskHarborのアイコン" height="88" loading="lazy" src="/assets/icons/deskharbor.png" width="88"/>
        </span>
-       <span class="detail-category">
-        デスクトップアクセス
-       <span class="os-badge os-badge-detail">Windows 10 / 11</span>
-</span>
+       <span class="detail-category">デスクトップアクセス <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
-      <h1>
-       DeskHarbor
-      </h1>
-      <h2>
-       いまの画面をそのままに、デスクトップへ。
-      </h2>
-      <p class="detail-lead">
-       ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。
-      </p>
+      <h1>DeskHarbor</h1>
+      <h2>いまの画面をそのままに、デスクトップへ。</h2>
+      <p class="detail-lead">ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。</p>
       <div class="detail-buttons">
-       <a class="button primary" href="https://apps.microsoft.com/detail/9N962RJW7KPM" rel="noopener noreferrer" target="_blank">
-        Microsoft Storeで見る &nearrow;
-       </a>
-       <a class="quiet-link" href="#features">
-        主な機能 &darr;
-       </a>
+       <a class="button primary" href="https://apps.microsoft.com/detail/9N962RJW7KPM" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
+       <a class="quiet-link" href="#features">主な機能 &darr;</a>
       </div>
-      <p class="detail-note">
-       Microsoft Store 版は、初回起動から15日間、全機能を試せます。
-      </p>
+      <p class="detail-note">Microsoft Store 版は、初回起動から15日間、全機能を試せます。</p>
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
-       <img alt="デスクトップを最小化せずに操作" loading="eager" src="assets/screenshots/deskharbor-light.webp"/>
-       <figcaption>
-        デスクトップを最小化せずに操作
-       </figcaption>
+       <img alt="デスクトップを最小化せずに操作" loading="eager" src="/assets/screenshots/deskharbor-light.webp"/>
+       <figcaption>デスクトップを最小化せずに操作</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="features">
     <div class="container">
-     <div class="section-kicker">
-      WHAT IT DOES
-     </div>
-     <h2>
-      DeskHarborの主な機能
-     </h2>
-     <p class="features-intro">
-      ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。
-     </p>
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>DeskHarborの主な機能</h2>
+     <p class="features-intro">ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。</p>
      <ul class="feature-list rich-features">
       <li class="feature-highlight">
-       <span class="feature-index">
-        01
-       </span>
-       <h3>
-        デスクトップのアイコンをそのまま表示
-       </h3>
-       <p>
-        専用フォルダの作成やアイコンの登録は不要。実際のデスクトップにあるファイルやショートカットを表示し、追加・削除にも追随します。
-       </p>
+       <span class="feature-index">01</span>
+       <h3>デスクトップのアイコンをそのまま表示</h3>
+       <p>専用フォルダの作成やアイコンの登録は不要。実際のデスクトップにあるファイルやショートカットを表示し、追加・削除にも追随します。</p>
       </li>
       <li>
-       <span class="feature-index">
-        02
-       </span>
-       <h3>
-        最小化せずに、ファイルを操作
-       </h3>
-       <p>
-        別の作業を続けながらパレットを開き、ファイルの起動、コピー、名前変更、ドラッグ＆ドロップなどを行えます。
-       </p>
+       <span class="feature-index">02</span>
+       <h3>最小化せずに、ファイルを操作</h3>
+       <p>別の作業を続けながらパレットを開き、ファイルの起動、コピー、名前変更、ドラッグ＆ドロップなどを行えます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        03
-       </span>
-       <h3>
-        仮想デスクトップでも使える
-       </h3>
-       <p>
-        Windowsの仮想デスクトップを切り替えても、デスクトップに置いたファイルやショートカットへアクセスできます。
-       </p>
+       <span class="feature-index">03</span>
+       <h3>仮想デスクトップでも使える</h3>
+       <p>Windowsの仮想デスクトップを切り替えても、デスクトップに置いたファイルやショートカットへアクセスできます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        04
-       </span>
-       <h3>
-        マルチモニターを活かした操作
-       </h3>
-       <p>
-        メインモニターで作業しながら、サブモニターに表示したDeskHarborでデスクトップのファイルを操作できます。パレットの位置やサイズもモニターごとに記憶します。
-       </p>
+       <span class="feature-index">04</span>
+       <h3>マルチモニターを活かした操作</h3>
+       <p>メインモニターで作業しながら、サブモニターに表示した DeskHarbor でデスクトップのファイルを操作できます。パレットの位置やサイズもモニターごとに記憶します。</p>
       </li>
       <li>
-       <span class="feature-index">
-        05
-       </span>
-       <h3>
-        好みの呼び出し方・閉じ方
-       </h3>
-       <p>
-        ホットキーやマウス操作でパレットを呼び出し、ファイルやアプリを開く。操作後はパレットが自動で閉じる設定も可能です。Escキーや中クリックでも閉じられます。
-       </p>
+       <span class="feature-index">05</span>
+       <h3>好みの呼び出し方・閉じ方</h3>
+       <p>ホットキーやマウス操作でパレットを呼び出し、ファイルやアプリを開く。操作後はパレットが自動で閉じる設定も可能です。Escキーや中クリックでも閉じられます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        06
-       </span>
-       <h3>
-        デスクトップの整理にも役立つ
-       </h3>
-       <p>
-        付属のDeskSnapでデスクトップアイコンの配置を保存・復元。PinnedAppsからはタスクバーにピン留めしたアプリを起動できます。どちらもパネルの右クリックメニューから行えます。
-       </p>
+       <span class="feature-index">06</span>
+       <h3>デスクトップの整理にも役立つ</h3>
+       <p>付属のDeskSnapでデスクトップアイコンの配置を保存・復元。PinnedAppsからはタスクバーにピン留めしたアプリを起動できます。どちらもパネルの右クリックメニューから行えます。</p>
       </li>
      </ul>
     </div>
    </section>
    <section class="screenshot-section">
     <div class="container">
-     <div class="section-kicker">
-      PRODUCT PREVIEW
-     </div>
-     <h2>
-      アプリの画面
-     </h2>
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>アプリの画面</h2>
      <div class="shot-grid two-up">
       <figure class="shot-card shot-primary">
-       <img alt="DeskHarborのライト表示と操作メニュー" loading="lazy" src="assets/screenshots/deskharbor-excel-Maximize.webp"/>
-       <figcaption>
-        Excelなどのアプリを最大化したまま、デスクトップのアイコンを操作できます。作業中のウィンドウを最小化する必要はありません。
-       </figcaption>
+       <img alt="DeskHarborのライト表示と操作メニュー" loading="lazy" src="/assets/screenshots/deskharbor-excel-Maximize.webp"/>
+       <figcaption>Excelなどのアプリを最大化したまま、デスクトップのアイコンを操作できます。作業中のウィンドウを最小化する必要はありません。</figcaption>
       </figure>
       <figure class="shot-card">
-       <img alt="DeskHarborのダーク表示とデスクトップ右クリックメニュー" loading="lazy" src="assets/screenshots/deskharbor-dark-menu.webp"/>
-       <figcaption>
-        ライト・ダークの表示切り替えに対応。右クリックメニューからファイル操作や表示設定など、さまざまな機能を利用できます。
-       </figcaption>
+       <img alt="DeskHarborのダーク表示とデスクトップ右クリックメニュー" loading="lazy" src="/assets/screenshots/deskharbor-dark-menu.webp"/>
+       <figcaption>ライト・ダークの表示切り替えに対応。右クリックメニューからファイル操作や表示設定など、さまざまな機能を利用できます。</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="faq" aria-labelledby="faq-title">
     <div class="container">
-     <div class="section-kicker">
-      FAQ
-     </div>
-     <h2 id="faq-title">
-      よくある質問
-     </h2>
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
      <ul class="feature-list rich-features">
       <li>
        <h3>アイコンを登録する必要はありますか？</h3>
@@ -352,17 +307,13 @@
       </li>
       <li>
        <h3>無料で試せますか？</h3>
-       <p>初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用できます。有料版は Microsoft Store でアプリ内購入できます。</p>
+       <p>初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。</p>
       </li>
      </ul>
     </div>
     <div class="container related-block">
-     <div class="section-kicker">
-      RELATED
-     </div>
-     <h2>
-      関連するアプリ
-     </h2>
+     <div class="section-kicker">RELATED</div>
+     <h2>関連するアプリ</h2>
      <ul class="use-list">
       <li>アイコンの表示を切り替えるのは、<a href="/iconblind">IconBlind</a>です。</li>
       <li>画面の隅からパレットを開くのは、<a href="/lazyswitch">LazySwitch</a>です。</li>
@@ -373,52 +324,30 @@
    <section class="end-section">
     <div class="container end-panel">
      <div>
-      <h2>
-       DeskHarborを使ってみる
-      </h2>
-      <p>
-       詳しい説明や配布情報は、公開先のページでご確認ください。
-      </p>
+      <h2>DeskHarborを使ってみる</h2>
+      <p>詳しい説明や配布情報は、公開先のページでご確認ください。</p>
      </div>
-     <a class="button primary" href="https://apps.microsoft.com/detail/9N962RJW7KPM" rel="noopener noreferrer" target="_blank">
-      Microsoft Storeで見る &nearrow;
-     </a>
+     <a class="button primary" href="https://apps.microsoft.com/detail/9N962RJW7KPM" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
     </div>
    </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
     <div>
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <p>
-      Independent software by M.Obara
-     </p>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
     </div>
     <div class="footer-links">
-      <a href="/" aria-label="HOME（トップページ）">HOME</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
-      Microsoft Store
-     </a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-      Vector
-     </a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
-      BOOTH
-     </a>
-     <a href="/privacy/deskharbor/">
-      Privacy
-     </a>
-     <a href="mailto:studiomobara@gmail.com">
-      Contact
-     </a>
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/deskharbor/" hreflang="en">Privacy</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
-   <div class="container copyright">
-    &copy; 2026 Studio Obara &middot; M.Obara
-   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>
-

@@ -74,11 +74,11 @@ export default {
         { q: `What does it light up?`, a: `The area around the window you are working in. Choose an aura or a neon ring.` },
         { q: `Can it dim the rest of the screen?`, a: `Yes. Everything except the active window can be dimmed, on the current monitor only or on all monitors.` },
         { q: `Is this just a way to decorate the desktop?`, a: `No. When windows overlap, or you have several similar apps open, it makes a mis-click or typing into the wrong window less likely. On top of that, you can customize how it looks.` },
-        { q: `Does it show where the mouse pointer is?`, a: `No. FocusAura highlights windows. If you lose the mouse pointer, <a href="@cursorbeacon">CursorBeacon</a> is the one to use. FocusAura is for when you cannot tell which window is active.` },
+        { q: `Does it show where the mouse pointer is?`, a: `No. FocusAura highlights windows. If you lose the mouse pointer, <a href="@cursorbeacon">CursorBeacon</a> is the app for that. FocusAura is for when you cannot tell which window is active.` },
         { q: `What is the difference between the free and paid versions?`, a: `@note` },
       ],
       related: [
-        `When you lose the mouse pointer, <a href="@cursorbeacon">CursorBeacon</a> is the one to use. When you cannot tell which window is active, FocusAura is the one to use.`,
+        `When you lose the mouse pointer, <a href="@cursorbeacon">CursorBeacon</a> is the app for that. When you cannot tell which window is active, FocusAura is the app for that.`,
         `<a href="@guides/active-window">Which window is active?</a>`,
       ],
     },

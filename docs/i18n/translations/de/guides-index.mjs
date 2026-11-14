@@ -1,0 +1,26 @@
+export default {
+  "title": "Anleitungen | Studio Obara",
+  "desc": "Windows komfortabler und praktischer nutzen: Desktopsymbole ausblenden, Mauszeiger finden, aktives Fenster erkennen, Screenshots beschriften und mehr.",
+  "h1": "Anleitungen",
+  "body": [
+    {
+      "list": [
+        "<a href=\"@guides/desktop#hide\">Hintergrundbild ohne störende Desktopsymbole genießen</a>",
+        "<a href=\"@memopalette\">Einfälle sofort notieren</a>",
+        "<a href=\"@guides/desktop#open\">Jetzt sofort auf ein Desktopsymbol klicken</a>",
+        "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>",
+        "<a href=\"@nightveil\">Energiesparmodus nur während der Arbeit verhindern, Bildschirm schwarz schalten</a>",
+        "<a href=\"@guides/active-window\">Aktives Fenster nicht erkennbar</a>",
+        "<a href=\"@guides/desktop#hide\">Desktopsymbole ausblenden</a>",
+        "<a href=\"@vireluno#features\">Screenshots versenden, aber Datenschutz im Blick behalten</a>",
+        "<a href=\"@guides/hot-corner\">Apps per Mausbewegung in die Bildschirmecke öffnen</a>",
+        "<a href=\"@guides/find-cursor\">Mauszeiger verloren</a>",
+        "<a href=\"@guides/desktop#hide\">Als Streamer einen aufgeräumten Desktop zeigen</a>"
+      ]
+    }
+  ],
+  "end": {
+    "p": "Windows komfortabler und praktischer nutzen.",
+    "to": "#apps"
+  }
+};

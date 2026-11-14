@@ -1,0 +1,26 @@
+export default {
+  title: "Poradniki | Studio Obara",
+  desc: "Czytelniejszy pulpit Windows bez utraty wygody: ukrywanie ikon, szukanie wskaźnika, oznaczanie aktywnego okna, adnotacje na zrzucie albo otwieranie aplikacji z rogu ekranu.",
+  h1: "Poradniki",
+  body: [
+    {
+      list: [
+        `<a href="@guides/desktop#hide">Chcę oglądać tapetę bez ikon, które ją zasłaniają</a>`,
+        `<a href="@memopalette">Chcę od razu zapisać to, co przyszło mi do głowy</a>`,
+        `<a href="@guides/desktop#open">Chcę od razu kliknąć ikonę na pulpicie</a>`,
+        `<a href="@guides/screenshot">Chcę dodać strzałki i tekst do zrzutu ekranu</a>`,
+        `<a href="@nightveil">Chcę zatrzymać uśpienie tylko na czas pracy albo zaciemnić ekran</a>`,
+        `<a href="@guides/active-window">Nie wiem, które okno jest aktywne</a>`,
+        `<a href="@guides/desktop#hide">Chcę ukryć ikony pulpitu</a>`,
+        `<a href="@vireluno#features">Muszę wysłać zrzut ekranu, ale martwię się o bezpieczeństwo</a>`,
+        `<a href="@guides/hot-corner">Chcę otworzyć aplikację, przesuwając mysz w róg ekranu</a>`,
+        `<a href="@guides/find-cursor">Zgubiłem wskaźnik myszy</a>`,
+        `<a href="@guides/desktop#hide">Prowadzę transmisję i chcę schludny pulpit</a>`,
+      ],
+    },
+  ],
+  end: {
+    p: "Pulpit Windows wygodniejszy, bez rezygnowania z tego, co już działa.",
+    to: "#apps",
+  },
+};

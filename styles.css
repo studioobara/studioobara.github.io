@@ -1707,3 +1707,42 @@ html:lang(es) body, html:lang(pt) body, html:lang(pl) body {
   .detail-category { max-width: calc(100% - 94px); }
   .end-panel .button { width: 100%; }
 }
+
+/* Concept / use-case cards (MemoPalette, NightVeil) and multi-paragraph hero copy */
+.memo-concept {
+  padding: 66px 0 72px;
+  background: #f7f9fb;
+  border-bottom: 1px solid #e8ebef;
+}
+.memo-concept-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 24px;
+}
+.memo-concept-card {
+  padding: 30px 32px;
+  border: 1px solid #e6ebf0;
+  border-radius: 17px;
+  background: #fff;
+}
+.memo-concept-card h3 {
+  margin: 0 0 15px;
+  font-size: 21px;
+  line-height: 1.55;
+  letter-spacing: -.025em;
+}
+.memo-concept-card p {
+  margin: 0 0 13px;
+  color: #657181;
+  font-size: 13px;
+  line-height: 2;
+}
+.memo-concept-card p:last-child { margin-bottom: 0; }
+@media (max-width: 700px) {
+  .memo-concept { padding: 52px 0 56px; }
+  .memo-concept-grid { grid-template-columns: 1fr; gap: 14px; }
+  .memo-concept-card { padding: 24px 22px; }
+  .memo-concept-card h3 { font-size: 19px; }
+}
+.hero-copy p + p { margin-top: 1.1em; }

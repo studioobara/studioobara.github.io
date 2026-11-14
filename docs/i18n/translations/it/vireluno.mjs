@@ -1,0 +1,103 @@
+export default {
+  title: `Vireluno | Screenshot con annotazioni per Windows | Studio Obara`,
+  desc: `Cattura lo schermo e aggiungi frecce, testo, pixelatura e OCR. Con Vireluno PNG le annotazioni restano modificabili, anche se il file è un normale PNG.`,
+  category: `Cattura e annotazioni`,
+  tagline: `Cattura lo schermo. Rendi l’immagine chiara.`,
+  lead: `Dalla cattura dello schermo alle annotazioni, dalla modifica delle immagini all’OCR. Vireluno PNG è un normale PNG e le annotazioni restano modificabili.`,
+  note: `Per 15 giorni dal primo avvio tutte le funzioni sono disponibili. Se al termine non acquisti l’app, continua a funzionare come versione gratuita: alcune funzioni sono limitate, ma puoi continuare a usarla. La versione a pagamento si acquista dall’app tramite il Microsoft Store.`,
+  heroAlt: `Screenshot con frecce e testo creato con Vireluno`,
+  heroCap: `Frecce e testo per un’immagine chiara`,
+  featuresIntro: `Cattura, annotazioni, modifica, lettura del testo e salvataggio: tutto quello che serve a un’immagine esplicativa in un unico strumento. La rapidità con cui si aggiungono frecce e testo si ispira a Skitch.`,
+  features: [
+    {
+      h: `Tanti modi per catturare lo schermo`,
+      p: `Cattura di un’area, di una finestra, a schermo intero, a mano libera e con scorrimento. Puoi anche ritardare lo scatto e includere il puntatore del mouse, scegliendo il metodo più adatto.`,
+    },
+    {
+      h: `Annotazioni e modifica delle immagini`,
+      p: `Inserisci frecce, testo, forme, fumetti, numeri progressivi, evidenziatore, disegno a mano libera e ingrandimenti. E ancora ritaglio, ridimensionamento, rotazione, trasparenza, pixelatura e oscuramento con riquadri neri.`,
+    },
+    {
+      h: `Annotazioni sempre modificabili, in formato PNG`,
+      p: `Vireluno PNG è un normale file PNG: lo visualizzi e lo condividi con qualsiasi altra app. Riaprilo con Vireluno e potrai modificare di nuovo le annotazioni salvate.`,
+      hl: true,
+    },
+    {
+      h: `Leggi testo, codici QR e codici a barre`,
+      p: `L’OCR (riconoscimento del testo) copia il testo contenuto in un’immagine. Sono supportati anche i codici QR e i principali codici a barre. Anche l’OCR viene eseguito sul PC: non serve inviare nulla a servizi esterni.`,
+    },
+    {
+      h: `Tutto in locale, OCR compreso`,
+      p: `Cattura, modifica delle immagini e OCR si svolgono interamente sul PC. Immagini e testo riconosciuto non vengono inviati a server esterni: una scelta pensata anche per i documenti di lavoro. Non servono né account né accesso.`,
+    },
+    {
+      h: `Comodo fino al salvataggio`,
+      p: `Le guide intelligenti allineano le annotazioni e le distanziano in modo uniforme. Oltre a PNG e JPEG, puoi salvare in WebP, AVIF, PDF e altri formati, in base all’uso.`,
+    },
+  ],
+  shots: [
+    {
+      alt: `Esempio di annotazioni su uno screenshot di e-mail con Vireluno`,
+      cap: `Frecce, evidenziatore e riquadri indicano con chiarezza il punto che vuoi mostrare.`,
+    },
+    {
+      alt: `Barra normale e barra compatta di Vireluno Capture`,
+      cap: `La barra normale, con cui scegli il metodo di cattura, e la barra compatta.`,
+    },
+  ],
+  gallery: {
+    h: `PDF e OCR in azione`,
+    shots: [
+      {
+        alt: `Selezione delle pagine di un PDF dalle miniature`,
+        cap: `Controlli le pagine del PDF nelle miniature e scegli quelle da importare.`,
+      },
+      {
+        alt: `Apertura di un PDF protetto da password`,
+        cap: `Si possono aprire anche i PDF protetti da password.`,
+      },
+      {
+        alt: `Lettura del testo con PP-OCRv6 Small`,
+        cap: `Leggi con l’OCR il testo presente sullo schermo e lo copi come testo.`,
+      },
+    ],
+  },
+  faq: [
+    {
+      q: `Quali metodi di cattura sono disponibili?`,
+      a: `Puoi selezionare un’area con il mouse, scegliere una finestra, catturare l’intero schermo, disegnare un’area a mano libera o usare la cattura con scorrimento automatico. Puoi anche attendere qualche istante prima dello scatto e includere il puntatore del mouse nell’immagine.`,
+    },
+    {
+      q: `Posso modificare le annotazioni dopo aver salvato?`,
+      a: `Se salvi come Vireluno PNG, potrai modificarle anche in seguito. Vireluno PNG è un normale file PNG, quindi si può visualizzare e modificare anche con altre app. Se però lo salvi con un’altra app, le informazioni sulle annotazioni vanno perse e non potrai più modificarle.`,
+    },
+    {
+      q: `Se invio a chi usa Vireluno un’immagine con pixelatura o oscuramento nero, può annullarli?`,
+      a: `Puoi stare tranquillo. Pixelatura e oscuramento non sono oggetti separati ma vengono applicati all’immagine stessa, quindi non si possono ripristinare.`,
+    },
+    {
+      q: `Può sostituire Skitch?`,
+      a: `È nato proprio con l’idea di prendere il posto di Skitch: catturi lo schermo e aggiungi subito frecce e testo in modo semplice.`,
+    },
+    {
+      q: `Il riconoscimento del testo (OCR) invia dati a internet?`,
+      a: `No. Tutto viene elaborato solo sul tuo PC. Non serve nemmeno un account.`,
+    },
+    {
+      q: `Posso usarlo anche con i PDF?`,
+      a: `Sì: scegli le pagine da importare guardando le miniature del PDF. Si aprono anche i PDF protetti da password.`,
+    },
+    {
+      q: `C’è la numerazione progressiva?`,
+      a: `Sì. Tenendo premuto Maiusc compaiono le guide intelligenti, che ti aiutano a disporre i numeri in modo più ordinato.`,
+    },
+    {
+      q: `Posso provarlo gratis?`,
+      a: `@note`,
+    },
+  ],
+  related: [
+    `Dagli angoli attivi di <a href="@lazyswitch">LazySwitch</a> puoi aprire Vireluno Capture per catturare lo schermo.`,
+    `<a href="@guides/screenshot">Voglio aggiungere frecce e testo a uno screenshot</a>`,
+  ],
+};

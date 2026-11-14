@@ -1,12 +1,15 @@
-// Generates the product pages for all 11 languages from one template + per-language copy.
+// Generates every page of the site in all 11 languages from three templates + per-language copy.
 //
 //   node docs/i18n/build.mjs
 //
 // Output:  /<slug>.html (ja)   /en/<slug>.html   /ko/…  /zh-hans/…  /zh-hant/…  /fr/…  /de/…  /it/…  /es/…  /pt-br/…  /pl/…
-// Also updates sitemap.xml / sitemap.txt for the generated pages (with hreflang alternates).
+// Also rewrites sitemap.xml / sitemap.txt for the generated pages (with hreflang alternates).
 //
-// To add a page:  create docs/i18n/pages/<slug>.mjs (see focusaura.mjs), then re-run the build.
-// To add UI text: edit docs/i18n/chrome.mjs.  Layout/markup lives in this file only.
+// Page types (see docs/i18n/README.md):
+//   product  pages/<slug>.mjs            product detail page (type omitted = product)
+//   guide    pages/guides-*.mjs          type: "guide"
+//   home     pages/home.mjs              type: "home"
+// To add UI text: edit chrome.mjs.  Layout/markup lives in this file only.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -17,18 +20,35 @@ import { CHROME, ADDRESS } from "./chrome.mjs";
 const ROOT = path.resolve(import.meta.dirname, "..", "..");
 const PAGES_DIR = path.join(import.meta.dirname, "pages");
 const byCode = Object.fromEntries(LANGS.map((l) => [l.code, l]));
+const APP_NAMES = {
+  memopalette: "MemoPalette", cursorbeacon: "CursorBeacon", vireluno: "Vireluno", deskharbor: "DeskHarbor",
+  lazyswitch: "LazySwitch", focusaura: "FocusAura", nightveil: "NightVeil", iconblind: "IconBlind",
+};
 
 // ---------- load page data ----------
-const pages = {};
+const pages = {}; // keyed by URL key: "" | "guides/" | "guides/desktop" | "focusaura" …
 for (const f of fs.readdirSync(PAGES_DIR).filter((f) => f.endsWith(".mjs")).sort()) {
   const mod = await import(pathToFileURL(path.join(PAGES_DIR, f)).href);
-  pages[mod.default.key] = mod.default;
+  const p = mod.default;
+  p.file = f;
+  // Additional languages live in translations/<lang>/<same file name> (default export = that language's copy).
+  for (const l of LANGS) {
+    const tf = path.join(import.meta.dirname, "translations", l.code, f);
+    if (!p.langs[l.code] && fs.existsSync(tf)) p.langs[l.code] = (await import(pathToFileURL(tf).href)).default;
+  }
+  pages[p.key] = p;
 }
+const pageList = [
+  ...["", "memopalette", "cursorbeacon", "vireluno", "deskharbor", "lazyswitch", "focusaura", "nightveil", "iconblind",
+    "guides/", "guides/find-cursor", "guides/active-window", "guides/desktop", "guides/screenshot", "guides/hot-corner"]
+    .filter((k) => pages[k]).map((k) => pages[k]),
+];
+for (const k of Object.keys(pages)) if (!pageList.includes(pages[k])) pageList.push(pages[k]);
 
 // ---------- helpers ----------
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const plain = (html) => html.replace(/<[^>]+>/g, "");
+const plain = (html) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
 /** Does a translated page exist for (lang, key)? ja and en always exist for every site page. */
 const exists = (code, key) => code === "ja" || code === "en" || Boolean(pages[key]?.langs?.[code]);
@@ -43,83 +63,52 @@ const href = (code, key) => urlPath(exists(code, key) ? code : "en", key);
 
 const outFile = (code, key) => {
   const p = byCode[code].prefix;
-  return path.join(ROOT, ...(p ? [p] : []), `${key}.html`);
+  const name = key === "" ? "index" : key.endsWith("/") ? key + "index" : key;
+  return path.join(ROOT, ...(p ? [p] : []), `${name}.html`);
 };
 
-/** <a href="@slug"> → localized href (adds hreflang="en" when it falls back to English). */
+/** <a href="@slug#hash"> → localized href (adds hreflang="en" when it falls back to English). */
 const linkify = (html, code) =>
-  html.replace(/<a href="@([^"]+)">/g, (_, key) => {
+  html.replace(/<a href="@([^"#]*)(#[^"]*)?">/g, (_, key, hash = "") => {
     const ok = exists(code, key);
-    return `<a href="${urlPath(ok ? code : "en", key)}"${!ok && code !== "en" ? ' hreflang="en"' : ""}>`;
+    return `<a href="${urlPath(ok ? code : "en", key)}${hash}"${!ok && code !== "en" ? ' hreflang="en"' : ""}>`;
   });
 
 const GLOBE =
   '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg>';
+const ARROW = "&nearrow;";
 
-// ---------- page template ----------
-function renderProduct(page, code) {
-  const t = page.langs[code];
-  const c = CHROME[code];
-  const lang = byCode[code];
-  const name = page.name;
-  const url = ORIGIN + urlPath(code, page.key);
-  const available = LANGS.filter((l) => exists(l.code, page.key));
-  const tr = (html) => linkify(html.replace(/^@note$/, t.note), code);
-
-  // ---- structured data ----
-  const addr = code === "ja" ? ADDRESS.ja : ADDRESS.other;
-  const ld = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": `${ORIGIN}/#org`,
-        name: "Studio Obara",
-        alternateName: ["Studio M.Obara Architecture", "M.Obara"],
-        url: `${ORIGIN}/`,
-        email: "studiomobara@gmail.com",
-        address: { "@type": "PostalAddress", ...addr },
-        sameAs: [
-          "https://note.com/makobara/",
-          "https://apps.microsoft.com/search/publisher?name=M.Obara",
-          "https://www.vector.co.jp/vpack/browse/person/an037452.html",
-          "https://makobara.booth.pm/",
-        ],
-      },
-      {
-        "@type": "SoftwareApplication",
-        name,
-        applicationCategory: "UtilitiesApplication",
-        operatingSystem: "Windows 10, Windows 11",
-        inLanguage: code,
-        description: t.desc,
-        url,
-        image: `${ORIGIN}/assets/icons/${page.icon}`,
-        author: { "@id": `${ORIGIN}/#org` },
-        publisher: { "@id": `${ORIGIN}/#org` },
-        installUrl: `https://apps.microsoft.com/detail/${page.storeId}`,
-        featureList: t.features.map((f) => f.h),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          // Home pages exist only in ja/en for now; href() falls back to the existing home.
-          { "@type": "ListItem", position: 1, name: "Studio Obara", item: ORIGIN + href(code, "") },
-          { "@type": "ListItem", position: 2, name, item: url },
-        ],
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: t.faq.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: plain(f.a === "@note" ? t.note : f.a) },
-        })),
-      },
+// ---------- shared fragments ----------
+function orgNode(code) {
+  return {
+    "@type": "Organization",
+    "@id": `${ORIGIN}/#org`,
+    name: "Studio Obara",
+    alternateName: ["Studio M.Obara Architecture", "M.Obara"],
+    url: `${ORIGIN}/`,
+    email: "studiomobara@gmail.com",
+    address: { "@type": "PostalAddress", ...(code === "ja" ? ADDRESS.ja : ADDRESS.other) },
+    sameAs: [
+      "https://note.com/makobara/",
+      "https://apps.microsoft.com/search/publisher?name=M.Obara",
+      "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+      "https://makobara.booth.pm/",
     ],
   };
+}
+const faqNode = (faq, note) => ({
+  "@type": "FAQPage",
+  mainEntity: faq.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: plain(f.a === "@note" ? note : f.a) },
+  })),
+});
 
-  // ---- head: hreflang for every available language + x-default ----
+function head(page, code, { title, desc, ld, image, extraHead = "" }) {
+  const lang = byCode[code];
+  const url = ORIGIN + urlPath(code, page.key);
+  const available = LANGS.filter((l) => exists(l.code, page.key));
   const alternates = available
     .map((l) => `  <link rel="alternate" hreflang="${l.code}" href="${ORIGIN + urlPath(l.code, page.key)}"/>`)
     .join("\n");
@@ -127,55 +116,12 @@ function renderProduct(page, code) {
     .filter((l) => l.code !== code)
     .map((l) => `  <meta property="og:locale:alternate" content="${l.og}"/>`)
     .join("\n");
-
-  // ---- language switcher (details/summary: works without JS, links are crawlable) ----
-  const langItems = available
-    .map((l) => {
-      const cur = l.code === code ? ' aria-current="true"' : "";
-      return `       <li><a href="${urlPath(l.code, page.key)}" lang="${l.code}" hreflang="${l.code}"${cur}>${esc(l.name)}</a></li>`;
-    })
-    .join("\n");
-
-  const features = t.features
-    .map(
-      (f, i) => `      <li${f.hl ? ' class="feature-highlight"' : ""}>
-       <span class="feature-index">${String(i + 1).padStart(2, "0")}</span>
-       <h3>${esc(f.h)}</h3>
-       <p>${linkify(f.p, code)}</p>
-      </li>`
-    )
-    .join("\n");
-
-  const shots = page.shots
-    .map((s, i) => {
-      const size = s.w ? ` height="${s.h}" width="${s.w}"` : "";
-      return `      <figure class="shot-card${i === 0 ? " shot-primary" : ""}">
-       <img alt="${esc(t.shots[i].alt)}"${size} loading="lazy" src="/assets/screenshots/${s.src}"/>
-       <figcaption>${esc(t.shots[i].cap)}</figcaption>
-      </figure>`;
-    })
-    .join("\n");
-
-  const faq = t.faq
-    .map((f) => `      <li>
-       <h3>${esc(f.q)}</h3>
-       <p>${tr(f.a)}</p>
-      </li>`)
-    .join("\n");
-
-  const related = t.related.map((r) => `      <li>${linkify(r, code)}</li>`).join("\n");
-
-  const home = href(code, "");
-  const storeUrl = `https://apps.microsoft.com/detail/${page.storeId}`;
-
-  return `<!DOCTYPE html>
-<html lang="${code}">
- <head>
+  return `<head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="${esc(t.desc)}" name="description"/>
-  <title>${esc(t.title)}</title>
+  <meta content="${esc(desc)}" name="description"/>
+  <title>${esc(title)}</title>
   <link rel="canonical" href="${url}"/>
 ${alternates}
   <link rel="alternate" hreflang="x-default" href="${ORIGIN + urlPath("ja", page.key)}"/>
@@ -183,18 +129,30 @@ ${alternates}
   <meta property="og:locale" content="${lang.og}"/>
 ${ogAlt}
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="${esc(t.title)}"/>
-  <meta property="og:description" content="${esc(t.desc)}"/>
+  <meta property="og:title" content="${esc(title)}"/>
+  <meta property="og:description" content="${esc(desc)}"/>
   <meta property="og:url" content="${url}"/>
-  <meta property="og:image" content="${ORIGIN}/assets/icons/${page.icon}"/>
+  <meta property="og:image" content="${ORIGIN}${image}"/>
   <meta name="twitter:card" content="summary"/>
   <script type="application/ld+json">
-${JSON.stringify(ld, null, 2)}
+${JSON.stringify({ "@context": "https://schema.org", "@graph": ld }, null, 2)}
   </script>
-  <link href="/styles.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="top">
+  <link href="/styles.css" rel="stylesheet"/>${extraHead}
+ </head>`;
+}
+
+function header(page, code) {
+  const c = CHROME[code];
+  const lang = byCode[code];
+  const available = LANGS.filter((l) => exists(l.code, page.key));
+  const home = href(code, "");
+  const items = available
+    .map((l) => {
+      const cur = l.code === code ? ' aria-current="true"' : "";
+      return `       <li><a href="${urlPath(l.code, page.key)}" lang="${l.code}" hreflang="${l.code}"${cur}>${esc(l.name)}</a></li>`;
+    })
+    .join("\n");
+  return `<header class="top">
    <div class="container top-inner">
     <a aria-label="${esc(c.brandAria)}" class="brand" href="${home}">
      <strong>STUDIO OBARA</strong>
@@ -207,23 +165,177 @@ ${JSON.stringify(ld, null, 2)}
       <details>
        <summary aria-label="${esc(c.language)}: ${esc(lang.name)}">${GLOBE}<span lang="${code}">${esc(lang.name)}</span></summary>
        <ul class="lang-menu" aria-label="${esc(c.language)}">
-${langItems}
+${items}
        </ul>
       </details>
      </div>
     </nav>
    </div>
-  </header>
+  </header>`;
+}
+
+function footer(code, { privacyKey, isHome, disclaimer } = {}) {
+  const c = CHROME[code];
+  const first = isHome
+    ? `<a href="#top">TOP &uarr;</a>`
+    : `<a href="${href(code, "")}">${esc(c.home)}</a>`;
+  const privacy = privacyKey ? `\n     <a href="/privacy/${privacyKey}/" hreflang="en">${esc(c.privacy)}</a>` : "";
+  const dis = disclaimer
+    ? `\n    <p style="margin: 6px 0 0; font-size: 10px; line-height: 1.8; color: #9da6af;">${esc(disclaimer)}</p>\n   `
+    : "";
+  return `<footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     ${first}
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>${privacy}
+     <a href="mailto:studiomobara@gmail.com">${esc(c.contact)}</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara${dis}</div>
+  </footer>`;
+}
+
+function page(pageObj, code, body, headInfo, { bodyId, htmlExtra } = {}) {
+  return `<!DOCTYPE html>
+<html lang="${code}">
+ ${head(pageObj, code, headInfo)}
+ <body${bodyId ? ` id="${bodyId}"` : ""}>
+  ${header(pageObj, code)}
   <main>
-   <div class="container">
-    <a class="back-link" href="${home}#apps">&larr; ${esc(c.back)}</a>
+${body}
+  </main>
+  ${footer(code, htmlExtra)}
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>
+`;
+}
+
+const faqSection = (t, c, code, { relatedHtml = "" } = {}) => {
+  const items = t.faq
+    .map((f) => `      <li>
+       <h3>${esc(f.q)}</h3>
+       <p>${linkify(f.a === "@note" ? t.note : f.a, code)}</p>
+      </li>`)
+    .join("\n");
+  return `   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">${esc(c.faq)}</h2>
+     <ul class="feature-list rich-features">
+${items}
+     </ul>
+    </div>${relatedHtml}
+   </section>`;
+};
+
+const figure = (src, s, { primary = false, size } = {}) => {
+  const dim = size?.w ? ` height="${size.h}" width="${size.w}"` : "";
+  return `      <figure class="shot-card${primary ? " shot-primary" : ""}">
+       <img alt="${esc(s.alt)}"${dim} loading="lazy" src="/assets/screenshots/${src}"/>
+       <figcaption>${esc(s.cap)}</figcaption>
+      </figure>`;
+};
+
+// ---------- product page ----------
+function renderProduct(p, code) {
+  const t = p.langs[code];
+  const c = CHROME[code];
+  const name = p.name;
+  const url = ORIGIN + urlPath(code, p.key);
+  const booth = p.storeKind === "booth";
+  const storeUrl = p.storeUrl || `https://apps.microsoft.com/detail/${p.storeId}`;
+  const storeLabel = booth ? c.booth : c.store;
+
+  const ld = [
+    orgNode(code),
+    {
+      "@type": "SoftwareApplication",
+      name,
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Windows 10, Windows 11",
+      inLanguage: code,
+      description: t.desc,
+      url,
+      image: `${ORIGIN}/assets/icons/${p.icon}`,
+      author: { "@id": `${ORIGIN}/#org` },
+      publisher: { "@id": `${ORIGIN}/#org` },
+      installUrl: storeUrl,
+      featureList: t.features.map((f) => f.h),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Studio Obara", item: ORIGIN + href(code, "") },
+        { "@type": "ListItem", position: 2, name, item: url },
+      ],
+    },
+    faqNode(t.faq, t.note),
+  ];
+
+  const concept = t.concept
+    ? `
+   <section class="memo-concept" aria-labelledby="concept-title">
+    <div class="container">
+     <div class="section-kicker">${p.conceptKicker || "OUR CONCEPT"}</div>
+     <h2 id="concept-title">${esc(t.concept.h)}</h2>
+     <div class="memo-concept-grid">
+${t.concept.cards
+  .map((card) => `      <article class="memo-concept-card">
+       <h3>${esc(card.h)}</h3>
+${card.p.map((x) => `       <p>${linkify(x, code)}</p>`).join("\n")}
+      </article>`)
+  .join("\n")}
+     </div>
+    </div>
+   </section>`
+    : "";
+
+  const features = t.features
+    .map((f, i) => `      <li${f.hl ? ' class="feature-highlight"' : ""}>
+       <span class="feature-index">${String(i + 1).padStart(2, "0")}</span>
+       <h3>${esc(f.h)}</h3>
+       <p>${linkify(f.p, code)}</p>
+      </li>`)
+    .join("\n");
+
+  const shots = p.shots.map((s, i) => figure(s.src, t.shots[i], { primary: i === 0, size: s })).join("\n");
+  const gallery = p.gallery
+    ? `
+     <div class="supplementary-gallery">
+      <h3>${esc(t.gallery.h)}</h3>
+      <div class="shot-grid extra-shots">
+${p.gallery.map((s, i) => figure(s.src, t.gallery.shots[i])).join("\n")}
+      </div>
+     </div>`
+    : "";
+
+  const related = t.related
+    ? `
+    <div class="container related-block">
+     <div class="section-kicker">RELATED</div>
+     <h2>${esc(c.related)}</h2>
+     <ul class="use-list">
+${t.related.map((r) => `      <li>${linkify(r, code)}</li>`).join("\n")}
+     </ul>
+    </div>`
+    : "";
+
+  const body = `   <div class="container">
+    <a class="back-link" href="${href(code, "")}#apps">&larr; ${esc(c.back)}</a>
    </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
        <span class="detail-icon">
-        <img alt="${esc(c.iconAlt(name))}" height="88" loading="lazy" src="/assets/icons/${page.icon}" width="88"/>
+        <img alt="${esc(c.iconAlt(name))}" height="88" loading="lazy" src="/assets/icons/${p.icon}" width="88"/>
        </span>
        <span class="detail-category">${esc(t.category)} <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
@@ -231,19 +343,21 @@ ${langItems}
       <h2>${esc(t.tagline)}</h2>
       <p class="detail-lead">${esc(t.lead)}</p>
       <div class="detail-buttons">
-       <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(c.store)} &nearrow;</a>
-       <a class="quiet-link" href="#features">${esc(c.features)} &darr;</a>
+       <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
+       ${p.altLink
+         ? `<a class="quiet-link" href="${p.altLink}" rel="noopener noreferrer" target="_blank">${esc(c.vector)} ${ARROW}</a>`
+         : `<a class="quiet-link" href="#features">${esc(c.features)} &darr;</a>`}
       </div>
       <p class="detail-note">${esc(t.note)}</p>
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
-       <img alt="${esc(t.heroAlt)}" loading="eager" src="/assets/screenshots/${page.hero.src}"/>
+       <img alt="${esc(t.heroAlt)}" loading="eager" src="/assets/screenshots/${p.hero.src}"/>
        <figcaption>${esc(t.heroCap)}</figcaption>
       </figure>
      </div>
     </div>
-   </section>
+   </section>${concept}
    <section class="features-section" id="features">
     <div class="container">
      <div class="section-kicker">WHAT IT DOES</div>
@@ -260,110 +374,262 @@ ${features}
      <h2>${esc(c.shots)}</h2>
      <div class="shot-grid two-up">
 ${shots}
-     </div>
+     </div>${gallery}
     </div>
    </section>
-   <section class="features-section" id="faq" aria-labelledby="faq-title">
-    <div class="container">
-     <div class="section-kicker">FAQ</div>
-     <h2 id="faq-title">${esc(c.faq)}</h2>
-     <ul class="feature-list rich-features">
-${faq}
-     </ul>
-    </div>
-    <div class="container related-block">
-     <div class="section-kicker">RELATED</div>
-     <h2>${esc(c.related)}</h2>
-     <ul class="use-list">
-${related}
-     </ul>
-    </div>
-   </section>
+${faqSection(t, c, code, { relatedHtml: related })}
    <section class="end-section">
     <div class="container end-panel">
      <div>
       <h2>${esc(c.endTitle(name))}</h2>
       <p>${esc(c.endText)}</p>
      </div>
-     <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(c.store)} &nearrow;</a>
+     <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
+    </div>
+   </section>`;
+
+  return page(p, code, body, { title: t.title, desc: t.desc, ld, image: `/assets/icons/${p.icon}` }, { htmlExtra: { privacyKey: p.key } });
+}
+
+// ---------- guide page ----------
+function renderGuide(p, code) {
+  const t = p.langs[code];
+  const c = CHROME[code];
+  const url = ORIGIN + urlPath(code, p.key);
+  const isIndex = p.key === "guides/";
+
+  const about = (p.about || []).map((n) => ({
+    "@type": "SoftwareApplication",
+    name: n,
+    url: ORIGIN + href(code, n.toLowerCase()),
+  }));
+  const crumbs = [
+    { "@type": "ListItem", position: 1, name: "Studio Obara", item: ORIGIN + href(code, "") },
+    { "@type": "ListItem", position: 2, name: c.guides, item: ORIGIN + href(code, "guides/") },
+  ];
+  if (!isIndex) crumbs.push({ "@type": "ListItem", position: 3, name: t.h1, item: url });
+  const ld = [
+    orgNode(code),
+    {
+      "@type": "WebPage",
+      name: t.h1,
+      url,
+      description: t.desc,
+      inLanguage: code,
+      isPartOf: { "@type": "WebSite", name: "Studio Obara", url: ORIGIN + href(code, "") },
+      publisher: { "@id": `${ORIGIN}/#org` },
+      ...(about.length ? { about } : {}),
+    },
+    { "@type": "BreadcrumbList", itemListElement: crumbs },
+    ...(t.faq ? [faqNode(t.faq, "")] : []),
+  ];
+
+  const copy = t.body
+    .map((b) => {
+      if (typeof b === "string") return `      <p>${linkify(b, code)}</p>`;
+      if (b.h2) return `      <h2${b.id ? ` id="${b.id}"` : ""}>${esc(b.h2)}</h2>`;
+      if (b.list) return `      <ul class="use-list">\n${b.list.map((x) => `       <li>${linkify(x, code)}</li>`).join("\n")}\n      </ul>`;
+      throw new Error(`${p.key}: unknown body item`);
+    })
+    .join("\n");
+
+  const end = t.end || {};
+  const to = end.to ?? "#apps";
+  const toIsApp = !to.startsWith("#") && to !== "";
+  const endHref = linkify(`<a href="@${to}">`, code).match(/href="([^"]+)"/)[1];
+  const endH2 = end.h2 ?? c.toApps;
+  const endBtn = end.btn ?? c.viewApps;
+
+  const body = `   <div class="container">
+    <a class="back-link" href="${href(code, "")}#apps">&larr; ${esc(c.back)}</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>${esc(t.h1)}</h1>
+     <div class="guide-copy">
+${copy}
+     </div>
+    </div>
+   </section>${t.faq ? "\n" + faqSection(t, c, code) : ""}
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>${esc(endH2)}</h2>
+      <p>${esc(end.p)}</p>
+     </div>
+     <a class="button primary" href="${endHref}">${esc(endBtn)} ${ARROW}</a>
+    </div>
+   </section>`;
+
+  return page(p, code, body, { title: t.title, desc: t.desc, ld, image: "/assets/brand/compass-complete.png" });
+}
+
+// ---------- home page ----------
+function renderHome(p, code) {
+  const t = p.langs[code];
+  const c = CHROME[code];
+
+  const ld = [
+    orgNode(code),
+    {
+      "@type": "ItemList",
+      name: `${t.appsH2} | Studio Obara`,
+      itemListElement: t.apps.map((a, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: APP_NAMES[a.key],
+        url: ORIGIN + href(code, a.key),
+        item: ORIGIN + href(code, a.key),
+      })),
+    },
+  ];
+
+  const cards = t.apps
+    .map((a) => `      <a class="app-card${a.key === "vireluno" || a.key === "deskharbor" ? " featured" : ""}" href="${href(code, a.key)}">
+       <div class="app-head">
+        <span class="app-icon"><img alt="${esc(c.iconAlt(APP_NAMES[a.key]))}" height="88" loading="lazy" src="/assets/icons/${a.key}.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">${ARROW}</span>
+       </div>
+       <div class="card-meta">${esc(a.meta)}</div>
+       <h3>${APP_NAMES[a.key]}</h3>
+       <p>${esc(a.p)}</p>
+       <span class="card-cta">${esc(c.learnMore)} <span aria-hidden="true">&rarr;</span></span>
+      </a>`)
+    .join("\n");
+
+  const langList = LANGS.map((l) => `<span>${esc(l.name)}</span>`).join("");
+
+  const body = `   <section class="hero">
+    <div class="container hero-grid">
+     <div class="hero-copy">
+      <div class="hero-eyebrow">INDEPENDENT SOFTWARE STUDIO</div>
+      <h1>${t.h1.map(esc).join("<br/>")}</h1>
+${t.heroP.map((x) => `      <p>${esc(x)}</p>`).join("\n")}
+      <div class="hero-actions">
+       <a class="button primary" href="#apps">${esc(t.heroBtn)} <span aria-hidden="true">${ARROW}</span></a>
+      </div>
+     </div>
+     <div class="hero-visual">
+      <div class="compass-lockup">
+       <img alt="${esc(t.compassAlt)}" class="compass-graphic" height="628" src="/assets/brand/compass-complete.png" width="1015"/>
+       <div class="compass-wordmark"><strong>STUDIO OBARA</strong><span>ARCHITECTURE</span></div>
+      </div>
+     </div>
     </div>
    </section>
-  </main>
-  <footer class="footer">
-   <div class="container footer-row">
-    <div>
-     <strong>STUDIO OBARA</strong>
-     <p>Independent software by M.Obara</p>
+   <section class="app-section" id="apps">
+    <div class="container">
+     <div class="section-heading">
+      <div>
+       <h2>${esc(t.appsH2)}</h2>
+       <p>${esc(t.appsSub)}</p>
+      </div>
+      <span class="app-count">8 APPS</span>
+     </div>
+     <div class="app-grid">
+${cards}
+     </div>
     </div>
-    <div class="footer-links">
-     <a href="${home}">${esc(c.home)}</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
-     <a href="/privacy/${page.key}/" hreflang="en">${esc(c.privacy)}</a>
-     <a href="mailto:studiomobara@gmail.com">${esc(c.contact)}</a>
+   </section>
+   <section class="use-section" id="guides" aria-labelledby="guides-title">
+    <div class="container">
+     <div class="section-heading">
+      <div>
+       <h2 id="guides-title">${esc(t.guidesH2)}</h2>
+      </div>
+     </div>
+     <p class="use-lead">${esc(t.guidesLead)}</p>
+     <ul class="use-list">
+${t.guideLinks.map((x) => `      <li>${linkify(x, code)}</li>`).join("\n")}
+     </ul>
     </div>
-   </div>
-   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
-  </footer>
-  <script src="/lang-switch.js" defer></script>
- </body>
-</html>
-`;
+   </section>
+   <section aria-labelledby="languages-title" class="languages-section">
+    <div class="container">
+     <div class="languages-box">
+      <h2 id="languages-title">${esc(t.langH2)}</h2>
+      <p>${esc(t.langP)}</p>
+      <div class="language-list">${langList}</div>
+     </div>
+    </div>
+   </section>
+   <section class="about-section" id="about">
+    <div class="container about-grid">
+     <div>
+      <div class="section-kicker">${esc(t.aboutKicker)}</div>
+      <h2>${t.aboutH2.map(esc).join("<br/>")}</h2>
+     </div>
+     <div class="about-copy">
+${t.aboutP.map((x) => `      <p>${x}</p>`).join("\n")}
+     </div>
+    </div>
+   </section>`;
+
+  return page(
+    p, code, body,
+    {
+      title: t.title,
+      desc: t.desc,
+      ld,
+      image: "/assets/brand/compass-complete.png",
+      extraHead: code === "ja"
+        ? `\n  <meta name="google-site-verification" content="h6aLiFRBMtym4_XNfeTWtNq9zQugJ2jICwFSoDa7eiA" />`
+        : "",
+    },
+    { bodyId: "top", htmlExtra: { isHome: true, disclaimer: t.disclaimer } }
+  );
 }
+
+const RENDER = { product: renderProduct, guide: renderGuide, home: renderHome };
+const typeOf = (p) => p.type || "product";
 
 // ---------- write pages ----------
 const written = [];
-for (const page of Object.values(pages)) {
+for (const p of pageList) {
   for (const l of LANGS) {
-    if (!page.langs[l.code]) {
-      throw new Error(`${page.key}: missing copy for ${l.code}`);
+    if (!p.langs[l.code]) {
+      if (process.env.PARTIAL) continue;
+      throw new Error(`${p.key || "(home)"}: missing copy for ${l.code}`);
     }
-    const file = outFile(l.code, page.key);
+    const file = outFile(l.code, p.key);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, renderProduct(page, l.code), "utf8");
+    fs.writeFileSync(file, RENDER[typeOf(p)](p, l.code), "utf8");
     written.push(path.relative(ROOT, file));
   }
 }
 
 // ---------- sitemap ----------
 const today = new Date().toISOString().slice(0, 10);
-const generatedKeys = Object.keys(pages);
-const isGeneratedLoc = (loc) =>
-  generatedKeys.some((k) => LANGS.some((l) => loc === ORIGIN + urlPath(l.code, k)));
+const generatedLocs = new Set();
+for (const p of pageList) for (const l of LANGS) if (p.langs[l.code]) generatedLocs.add(ORIGIN + urlPath(l.code, p.key));
 
-// sitemap.xml: rewrite entries for generated pages, adding xhtml:link alternates
 let xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
-if (!xml.includes('xmlns:xhtml')) {
+if (!xml.includes("xmlns:xhtml")) {
   xml = xml.replace(
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
   );
 }
-xml = xml.replace(/[ \t]*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>\r?\n/g, (m, loc) => (isGeneratedLoc(loc) ? "" : m));
+xml = xml.replace(/[ \t]*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>\r?\n/g, (m, loc) => (generatedLocs.has(loc) ? "" : m));
 const entries = [];
-for (const page of Object.values(pages)) {
-  const alts = LANGS.map(
-    (l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN + urlPath(l.code, page.key)}"/>`
+for (const p of pageList) {
+  const have = LANGS.filter((l) => p.langs[l.code]);
+  const alts = have.map(
+    (l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN + urlPath(l.code, p.key)}"/>`
   ).join("\n");
-  const xd = `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN + urlPath("ja", page.key)}"/>`;
-  for (const l of LANGS) {
-    entries.push(`  <url>\n    <loc>${ORIGIN + urlPath(l.code, page.key)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n${xd}\n  </url>`);
+  const xd = `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN + urlPath("ja", p.key)}"/>`;
+  for (const l of have) {
+    entries.push(`  <url>\n    <loc>${ORIGIN + urlPath(l.code, p.key)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n${xd}\n  </url>`);
   }
 }
 xml = xml.replace("</urlset>", entries.join("\n") + "\n</urlset>");
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 
-// sitemap.txt: ensure every generated URL is listed once
-let txt = fs.readFileSync(path.join(ROOT, "sitemap.txt"), "utf8").replace(/\r\n/g, "\n").split("\n").filter(Boolean);
-const have = new Set(txt);
-for (const page of Object.values(pages)) {
-  for (const l of LANGS) {
-    const u = ORIGIN + urlPath(l.code, page.key);
-    if (!have.has(u)) txt.push(u);
-  }
-}
+const txt = fs.readFileSync(path.join(ROOT, "sitemap.txt"), "utf8").replace(/\r\n/g, "\n").split("\n").filter(Boolean);
+const seen = new Set(txt);
+for (const u of generatedLocs) if (!seen.has(u)) txt.push(u);
 fs.writeFileSync(path.join(ROOT, "sitemap.txt"), txt.join("\n") + "\n", "utf8");
 
-console.log(`Generated ${written.length} pages:`);
-for (const w of written) console.log("  " + w.replace(/\\/g, "/"));
+console.log(`Generated ${written.length} pages (${pageList.length} pages x ${LANGS.length} languages).`);
+

@@ -1,0 +1,41 @@
+export default {
+  title: `Aggiungere frecce e testo a uno screenshot | Studio Obara`,
+  desc: `Vuoi disegnare frecce e linee precise su uno screenshot e poterle correggere in un secondo momento? Vireluno è nato per offrire la stessa semplicità di Skitch, su Windows.`,
+  h1: `Aggiungere frecce e testo a uno screenshot`,
+  body: [
+    `Se ti basta catturare lo schermo, evidenziare qualcosa con la penna e usare subito l’immagine, puoi farlo anche con lo Strumento di cattura di Windows, oppure modificarla con Paint. Ma se vuoi frecce e linee ben fatte e poter correggere in seguito frecce e numeri, <a href="@vireluno">Vireluno</a> è la soluzione giusta.`,
+    `<a href="@vireluno">Vireluno</a> è nato con l’obiettivo di offrire la stessa semplicità d’uso di Skitch.`,
+    `I metodi di cattura sono: area selezionata, finestra, schermo intero, mano libera e scorrimento automatico. Puoi anche attendere qualche istante prima dello scatto e includere il puntatore del mouse. Tra le annotazioni trovi frecce, testo, forme, fumetti, numeri progressivi, evidenziatore, disegno a mano libera e ingrandimenti, oltre a ritaglio, ridimensionamento, rotazione, trasparenza, pixelatura, oscuramento con riquadri neri e altro ancora.`,
+    `Vireluno PNG è un normale file PNG, un formato che moltissime app sanno visualizzare, quindi puoi aprirlo e condividerlo anche con altre app. Riaprendolo con Vireluno puoi modificare di nuovo le annotazioni che hai inserito. OCR, codici QR e principali codici a barre vengono letti sul PC e non inviati a internet; non serve nemmeno un account. Puoi salvare in PNG e JPEG, ma anche in WebP, AVIF, PDF e altri formati. I PDF si importano scegliendo le pagine dalle miniature, e si aprono anche quelli protetti da password. Per 15 giorni dal primo avvio tutte le funzioni sono disponibili. Se al termine non acquisti l’app, continua a funzionare come versione gratuita: alcune funzioni sono limitate, ma puoi continuare a usarla. La versione a pagamento si acquista dall’app tramite il Microsoft Store.`,
+    `Vireluno Capture, la parte dedicata alla cattura, si può avviare anche da <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">voglio aprire un’app spostando il mouse negli angoli dello schermo</a>).`,
+    `Anche lo Strumento di cattura di Windows fa molte cose, ma Vireluno ha dalla sua le annotazioni, in particolare la possibilità di correggerle in seguito e di disporle in modo più ordinato, oltre a cattura con scorrimento, modifica delle immagini e importazione di PDF, senza registrazione e senza comunicazioni verso l’esterno.`,
+  ],
+  faq: [
+    {
+      q: `Può sostituire Skitch?`,
+      a: `Catturi lo schermo, aggiungi subito frecce e testo e puoi correggere le annotazioni in seguito. L’obiettivo è piacere a chi vuole annotare con la stessa semplicità di Skitch.`,
+    },
+    {
+      q: `Se le annotazioni sono incorporate nell’immagine, non si possono più modificare?`,
+      a: `Se salvi come Vireluno PNG, puoi riaprire il file e correggere le annotazioni. Anche altre app lo visualizzano come un normale file PNG.`,
+    },
+    {
+      q: `L’OCR funziona online?`,
+      a: `No: non viene inviato nulla a internet. Tutto viene elaborato solo sul PC.`,
+    },
+    {
+      q: `Posso usare solo la cattura dello schermo?`,
+      a: `Sì, puoi usare soltanto Vireluno Capture.`,
+    },
+    {
+      q: `Serve un account?`,
+      a: `No.`,
+    },
+  ],
+  end: {
+    h2: `Scopri le funzioni di Vireluno`,
+    p: `Con Vireluno aggiungi frecce e testo alle immagini, leggi il testo e importi PDF, tutto in locale.`,
+    btn: `Vai a Vireluno`,
+    to: `vireluno`,
+  },
+};

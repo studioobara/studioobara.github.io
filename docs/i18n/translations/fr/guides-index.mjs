@@ -1,0 +1,26 @@
+export default {
+  title: `Guides | Studio Obara`,
+  desc: `Rendez Windows plus confortable et plus pratique.`,
+  h1: `Guides`,
+  body: [
+    {
+      list: [
+        `<a href="@guides/desktop#hide">Je veux profiter de mon fond d’écran sans icônes</a>`,
+        `<a href="@memopalette">Je veux noter une idée tout de suite</a>`,
+        `<a href="@guides/desktop#open">Je veux cliquer sur une icône du Bureau tout de suite</a>`,
+        `<a href="@guides/screenshot">Je veux ajouter des flèches et du texte à une capture d’écran</a>`,
+        `<a href="@nightveil">Je veux empêcher la mise en veille ou noircir l’écran pendant que je travaille</a>`,
+        `<a href="@guides/active-window">Je ne sais pas quelle fenêtre est active</a>`,
+        `<a href="@guides/desktop#hide">Je veux masquer les icônes du Bureau</a>`,
+        `<a href="@vireluno#features">Je veux envoyer une capture d’écran, mais la sécurité m’inquiète</a>`,
+        `<a href="@guides/hot-corner">Je veux ouvrir une application en amenant la souris dans un coin de l’écran</a>`,
+        `<a href="@guides/find-cursor">Je ne retrouve plus le curseur de la souris</a>`,
+        `<a href="@guides/desktop#hide">Je fais du streaming et je veux un Bureau propre</a>`,
+      ],
+    },
+  ],
+  end: {
+    p: `Rendez Windows plus confortable et plus pratique.`,
+    to: `#apps`,
+  },
+};

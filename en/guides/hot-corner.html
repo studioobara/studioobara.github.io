@@ -4,17 +4,36 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="Move the mouse into a corner of the screen to open Task View, show the desktop, or launch another app. DeskHarbor, MemoPalette, and Vireluno are separate installs." name="description"/>
+  <meta content="Hot corners for Windows: move the mouse into a screen corner to open Task View, show the desktop, or launch another app with LazySwitch. DeskHarbor, MemoPalette, and Vireluno are separate installs." name="description"/>
   <title>Open an app by moving the mouse to a screen corner | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/en/guides/hot-corner"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/hot-corner"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/hot-corner"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/hot-corner"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/hot-corner"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/hot-corner"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/hot-corner"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/hot-corner"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="en_US"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Open an app by moving the mouse to a screen corner | Studio Obara"/>
-  <meta property="og:description" content="Move the mouse into a corner of the screen to open Task View, show the desktop, or launch another app. DeskHarbor, MemoPalette, and Vireluno are separate installs."/>
+  <meta property="og:description" content="Hot corners for Windows: move the mouse into a screen corner to open Task View, show the desktop, or launch another app with LazySwitch. DeskHarbor, MemoPalette, and Vireluno are separate installs."/>
   <meta property="og:url" content="https://studioobara.pages.dev/en/guides/hot-corner"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -23,16 +42,72 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
       "@type": "WebPage",
       "name": "Open an app by moving the mouse to a screen corner",
       "url": "https://studioobara.pages.dev/en/guides/hot-corner",
-      "description": "Move the mouse into a corner of the screen to open Task View, show the desktop, or launch another app. DeskHarbor, MemoPalette, and Vireluno are separate installs.",
+      "description": "Hot corners for Windows: move the mouse into a screen corner to open Task View, show the desktop, or launch another app with LazySwitch. DeskHarbor, MemoPalette, and Vireluno are separate installs.",
       "inLanguage": "en",
       "isPartOf": {
         "@type": "WebSite",
         "name": "Studio Obara",
         "url": "https://studioobara.pages.dev/en/"
-      }
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/en/lazyswitch"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://studioobara.pages.dev/en/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Open an app by moving the mouse to a screen corner",
+          "item": "https://studioobara.pages.dev/en/guides/hot-corner"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -79,32 +154,84 @@
  <body>
   <header class="top">
    <div class="container top-inner">
-    <a class="brand" href="/en/" aria-label="Studio Obara home">
+    <a aria-label="Studio Obara home" class="brand" href="/en/">
      <strong>STUDIO OBARA</strong>
      <small>SOFTWARE PRODUCTS</small>
     </a>
     <nav aria-label="Main">
      <a href="/en/#apps">Apps</a>
      <a href="/en/guides/">Guides</a>
-     <a href="/guides/hot-corner" hreflang="ja">日本語</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Language: English"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="en">English</span></summary>
+       <ul class="lang-menu" aria-label="Language">
+       <li><a href="/guides/hot-corner" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/hot-corner" lang="en" hreflang="en" aria-current="true">English</a></li>
+       <li><a href="/ko/guides/hot-corner" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/hot-corner" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/hot-corner" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/hot-corner" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/hot-corner" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/hot-corner" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/hot-corner" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/hot-corner" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/hot-corner" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
-<section class="guide-hero"><div class="container"><div class="section-kicker">GUIDE</div><h1>Open an app by moving the mouse to a screen corner</h1><div class="guide-copy">
-<p>When you want a chosen action just by moving the pointer into a corner, <a href="/en/lazyswitch">LazySwitch</a> is the one to use. Each corner can do something different, and unused corners can be off.</p>
-<p>You can set Task View, show desktop, show or hide desktop icons, the <a href="/en/deskharbor">DeskHarbor</a> palette, the <a href="/en/memopalette">MemoPalette</a> note, and <a href="/en/vireluno">Vireluno Capture</a>. DeskHarbor, MemoPalette, and Vireluno are not inside LazySwitch. Install each one you want to open.</p>
-<p>How far into the corner the pointer must go, and how long it must stay, can differ per corner. You can also require Ctrl.</p>
-<p>One layout: Task View top-left, DeskHarbor top-right, MemoPalette bottom-left, Vireluno Capture bottom-right. You do not have to use every corner.</p>
-<p>When you want to <a href="/en/guides/desktop#hide">hide desktop icons</a>, <a href="/en/iconblind">IconBlind</a> is the one to use. When you want to <a href="/en/guides/desktop#open">click a desktop icon right now</a>, DeskHarbor is. DeskHarbor is also the one for working with the files after that. Vireluno is the one for marks on a screenshot. MemoPalette is the one for editing a note. LazySwitch opens the app when you move the pointer into a corner.</p>
-</div></div></section>
-<section class="features-section" id="faq"><div class="container"><div class="section-kicker">FAQ</div><h2>Questions</h2><ul class="feature-list rich-features">
-<li><h3>Is LazySwitch enough by itself?</h3><p>Yes, if you only want Task View, show desktop, or show and hide desktop icons. To open the other apps as well, install DeskHarbor, MemoPalette, or Vireluno separately.</p></li>
-<li><h3>A corner fires when I do not mean it.</h3><p>Turn that corner off, or change how far in the pointer must go and how long it must stay. Requiring Ctrl also cuts down the accidents.</p></li>
-<li><h3>Is “show desktop” the same as DeskHarbor?</h3><p>No. Windows show-desktop and the DeskHarbor palette are different. The palette lets you use the icons without minimizing windows.</p></li>
-<li><h3>Are notes and capture built into LazySwitch?</h3><p>No. Install MemoPalette for notes and Vireluno for capture.</p></li>
-</ul></div></section>
-<section class="end-section"><div class="container end-panel"><div><h2>See what LazySwitch does</h2><p>Each corner has its own action, its own reach, and its own wait.</p></div><a class="button primary" href="/en/lazyswitch">Open LazySwitch <span aria-hidden="true">&nearrow;</span></a></div></section>
+   <div class="container">
+    <a class="back-link" href="/en/#apps">&larr; Back to apps</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>Open an app by moving the mouse to a screen corner</h1>
+     <div class="guide-copy">
+      <p>When you want a chosen action just by moving the pointer into a corner, <a href="/en/lazyswitch">LazySwitch</a> is the app for that. Each corner can do something different, and unused corners can be off.</p>
+      <p>You can set Task View, show desktop, show or hide desktop icons, the <a href="/en/deskharbor">DeskHarbor</a> palette, the <a href="/en/memopalette">MemoPalette</a> note, and <a href="/en/vireluno">Vireluno Capture</a>. DeskHarbor, MemoPalette, and Vireluno are not inside LazySwitch. Install each one you want to open.</p>
+      <p>How far into the corner the pointer must go, and how long it must stay, can differ per corner. You can also require Ctrl.</p>
+      <p>One layout: Task View top-left, DeskHarbor top-right, MemoPalette bottom-left, Vireluno Capture bottom-right. You do not have to use every corner.</p>
+      <p>When you want to <a href="/en/guides/desktop#hide">hide desktop icons</a>, <a href="/en/iconblind">IconBlind</a> is the app for that. When you want to <a href="/en/guides/desktop#open">click a desktop icon right now</a>, DeskHarbor is the app for that. DeskHarbor is also the app for working with the files after that. Vireluno is the app for marks on a screenshot. MemoPalette is the app for editing a note. LazySwitch opens the app when you move the pointer into a corner.</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">Frequently asked questions</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>Is LazySwitch enough by itself?</h3>
+       <p>Yes, if you only want Task View, show desktop, or show and hide desktop icons. To open the other apps as well, install DeskHarbor, MemoPalette, or Vireluno separately.</p>
+      </li>
+      <li>
+       <h3>A corner fires when I do not mean it.</h3>
+       <p>Turn that corner off, or change how far in the pointer must go and how long it must stay. Requiring Ctrl also cuts down the accidents.</p>
+      </li>
+      <li>
+       <h3>Is “show desktop” the same as DeskHarbor?</h3>
+       <p>No. Windows show-desktop and the DeskHarbor palette are different. The palette lets you use the icons without minimizing windows.</p>
+      </li>
+      <li>
+       <h3>Are notes and capture built into LazySwitch?</h3>
+       <p>No. Install MemoPalette for notes and Vireluno for capture.</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>See what LazySwitch does</h2>
+      <p>Each corner has its own action, its own reach, and its own wait.</p>
+     </div>
+     <a class="button primary" href="/en/lazyswitch">Open LazySwitch &nearrow;</a>
+    </div>
+   </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
@@ -122,5 +249,6 @@
    </div>
    <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>

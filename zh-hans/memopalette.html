@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。" name="description"/>
+  <title>MemoPalette | Windows 快速便笺，随想随记 | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/zh-hans/memopalette"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/memopalette"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/memopalette"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/memopalette"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/memopalette"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/memopalette"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/memopalette"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/memopalette"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/memopalette"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/memopalette"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/memopalette"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/memopalette"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/memopalette"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="MemoPalette | Windows 快速便笺，随想随记 | Studio Obara"/>
+  <meta property="og:description" content="把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/zh-hans/memopalette"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/icons/memopalette.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MemoPalette",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "inLanguage": "zh-Hans",
+      "description": "把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。",
+      "url": "https://studioobara.pages.dev/zh-hans/memopalette",
+      "image": "https://studioobara.pages.dev/assets/icons/memopalette.png",
+      "author": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "installUrl": "https://apps.microsoft.com/detail/9N5J7JK56NBV",
+      "featureList": [
+        "一个文件装下多条便笺，本地保存",
+        "需要时，马上就能写",
+        "按标题跳转，折叠整理",
+        "用手机发送便笺和照片",
+        "支持 Windows 共享和语音输入",
+        "适合日常使用的编辑与显示设置"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MemoPalette",
+          "item": "https://studioobara.pages.dev/zh-hans/memopalette"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "便笺保存在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "保存在电脑里的一个文本文件中，用标题分隔，像多条便笺一样使用。不使用专用云服务。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要账号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。安装后即可使用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "用手机可以做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通过 OneDrive 联动，可以查看便笺、发送新的便笺，以及发送照片和截图。便笺中会显示本地（电脑内）的保存路径，在电脑上可以马上找到。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "便笺软件有很多，MemoPalette 适合怎么用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它的特点是能快速记录、完全离线，并且只用一个文本文件。采用单文件结构的便笺软件并不多见。可以先用 MemoPalette 快速记下来，之后再按需整理到 Obsidian、OneNote、Notion 等应用中，这样用也很方便。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能用手机直接修改现有的正文吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能直接修改。可以发送的是新的便笺和照片。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara 首页" class="brand" href="/zh-hans/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="主导航">
+     <a href="/zh-hans/#apps">应用</a>
+     <a href="/zh-hans/guides/">指南</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="语言: 简体中文"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="zh-Hans">简体中文</span></summary>
+       <ul class="lang-menu" aria-label="语言">
+       <li><a href="/memopalette" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/memopalette" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/memopalette" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/memopalette" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li>
+       <li><a href="/zh-hant/memopalette" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/memopalette" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/memopalette" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/memopalette" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/memopalette" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/memopalette" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/memopalette" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/zh-hans/#apps">&larr; 返回应用列表</a>
+   </div>
+   <section class="detail-hero">
+    <div class="container detail-grid">
+     <div class="detail-left">
+      <div class="detail-name">
+       <span class="detail-icon">
+        <img alt="MemoPalette 图标" height="88" loading="lazy" src="/assets/icons/memopalette.png" width="88"/>
+       </span>
+       <span class="detail-category">快速便笺 <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
+      </div>
+      <h1>MemoPalette</h1>
+      <h2>想到就记，随时随地。</h2>
+      <p class="detail-lead">把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。</p>
+      <div class="detail-buttons">
+       <a class="button primary" href="https://apps.microsoft.com/detail/9N5J7JK56NBV" rel="noopener noreferrer" target="_blank">Microsoft Store &nearrow;</a>
+       <a class="quiet-link" href="#features">主要功能 &darr;</a>
+      </div>
+      <p class="detail-note">可从手机发送便笺和照片。照片会保存为单独的文件，并在便笺中追加保存路径。</p>
+     </div>
+     <div class="detail-art">
+      <figure class="detail-preview">
+       <img alt="MemoPalette 的编辑界面" loading="eager" src="/assets/screenshots/memopalette-editor.webp"/>
+       <figcaption>MemoPalette 的编辑界面</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section class="memo-concept" aria-labelledby="concept-title">
+    <div class="container">
+     <div class="section-kicker">OUR CONCEPT</div>
+     <h2 id="concept-title">MemoPalette 的魅力</h2>
+     <div class="memo-concept-grid">
+      <article class="memo-concept-card">
+       <h3>在当前工作之上，立刻弹出便笺。</h3>
+       <p>按下快捷键（默认为 Ctrl+F1），或把鼠标移到屏幕角落，便笺窗口就会显示在最前面。不用再去找应用、启动应用。</p>
+       <p>输入内容会自动保存。按 Esc 关闭，或点击其他窗口，就能马上回到刚才的工作。</p>
+      </article>
+      <article class="memo-concept-card">
+       <h3>最适合随手记下突然想到的事。</h3>
+       <p>一行短记，还是长篇便笺，都能在同一个界面里立刻写下。</p>
+       <p>内容就是纯文本，可以复制后粘贴到你平时使用的应用中。</p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="features">
+    <div class="container">
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>MemoPalette 的主要功能</h2>
+     <p class="features-intro">无需注册账号。便笺保存在本地文本文件中，能像多条便笺一样整理，还特别注重快速记录的操作手感。</p>
+     <ul class="feature-list rich-features">
+      <li class="feature-highlight">
+       <span class="feature-index">01</span>
+       <h3>一个文件装下多条便笺，本地保存</h3>
+       <p>便笺保存在电脑里的一个纯文本文件中，用标题分隔，就像多条便笺一样管理。不依赖专用云服务，用其他文本编辑器也能打开。</p>
+      </li>
+      <li>
+       <span class="feature-index">02</span>
+       <h3>需要时，马上就能写</h3>
+       <p>无需注册账号或登录，安装后即可使用。除了用 Esc 键关闭面板，还可以设置为失去焦点时自动关闭。</p>
+      </li>
+      <li>
+       <span class="feature-index">03</span>
+       <h3>按标题跳转，折叠整理</h3>
+       <p>通过侧边栏跳转到想去的位置。可调整标题顺序、折叠正文，内容再长的便笺也能看得清楚、用得顺手。</p>
+      </li>
+      <li>
+       <span class="feature-index">04</span>
+       <h3>用手机发送便笺和照片</h3>
+       <p>通过 OneDrive 联动，可以在手机上查看电脑里的便笺，并发送新的便笺、照片和截图。照片会保存到 OneDrive 的文件夹中，MemoPalette 的便笺里则会追加文件路径。在电脑端可通过“打开图片文件夹”查看。不支持在手机上直接编辑已有的便笺正文。</p>
+      </li>
+      <li>
+       <span class="feature-index">05</span>
+       <h3>支持 Windows 共享和语音输入</h3>
+       <p>可以通过 Windows 的共享功能发送便笺。用语音输入来写便笺也非常方便，想到什么，马上就能记下来。</p>
+      </li>
+      <li>
+       <span class="feature-index">06</span>
+       <h3>适合日常使用的编辑与显示设置</h3>
+       <p>查找和替换、矩形选择、行操作、透明度、浅色/深色模式、字体与自动换行调整、备份等，都能按自己用惯的环境来设置。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="screenshot-section">
+    <div class="container">
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>应用截图</h2>
+     <div class="shot-grid two-up">
+      <figure class="shot-card shot-primary">
+       <img alt="MemoPalette 的深色模式编辑界面" loading="lazy" src="/assets/screenshots/memopalette-editor.webp"/>
+       <figcaption>借助标题侧边栏，可以在很长的便笺中快速跳转到目标位置。</figcaption>
+      </figure>
+      <figure class="shot-card">
+       <img alt="MemoPalette 的设置界面" loading="lazy" src="/assets/screenshots/memo-settings.webp"/>
+       <figcaption>主题、显示、编辑操作、备份等都能细致地设置。</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">常见问题</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>便笺保存在哪里？</h3>
+       <p>保存在电脑里的一个文本文件中，用标题分隔，像多条便笺一样使用。不使用专用云服务。</p>
+      </li>
+      <li>
+       <h3>需要账号吗？</h3>
+       <p>不需要。安装后即可使用。</p>
+      </li>
+      <li>
+       <h3>用手机可以做什么？</h3>
+       <p>通过 OneDrive 联动，可以查看便笺、发送新的便笺，以及发送照片和截图。便笺中会显示本地（电脑内）的保存路径，在电脑上可以马上找到。</p>
+      </li>
+      <li>
+       <h3>便笺软件有很多，MemoPalette 适合怎么用？</h3>
+       <p>它的特点是能快速记录、完全离线，并且只用一个文本文件。采用单文件结构的便笺软件并不多见。可以先用 MemoPalette 快速记下来，之后再按需整理到 Obsidian、OneNote、Notion 等应用中，这样用也很方便。</p>
+      </li>
+      <li>
+       <h3>能用手机直接修改现有的正文吗？</h3>
+       <p>不能直接修改。可以发送的是新的便笺和照片。</p>
+      </li>
+     </ul>
+    </div>
+    <div class="container related-block">
+     <div class="section-kicker">RELATED</div>
+     <h2>相关应用</h2>
+     <ul class="use-list">
+      <li>通过 <a href="/zh-hans/lazyswitch">LazySwitch</a> 的触发角，可以打开便笺窗口。</li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>试用 MemoPalette</h2>
+      <p>详细介绍和下载方式，请前往 Microsoft Store 页面查看。</p>
+     </div>
+     <a class="button primary" href="https://apps.microsoft.com/detail/9N5J7JK56NBV" rel="noopener noreferrer" target="_blank">Microsoft Store &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/zh-hans/">首页</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/memopalette/" hreflang="en">隐私政策</a>
+     <a href="mailto:studiomobara@gmail.com">联系我们</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

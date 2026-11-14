@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
  <head>
   <meta charset="utf-8"/>
@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/nightveil"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/nightveil"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/nightveil"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/nightveil"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/nightveil"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/nightveil"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/nightveil"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/nightveil"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/nightveil"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/nightveil"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/nightveil"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="NightVeil | 画面とスリープを、思いどおりに。 | Studio Obara"/>
   <meta property="og:description" content="スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替え。用途に応じてPCの状態を管理できます。"/>
@@ -62,11 +81,11 @@
       },
       "installUrl": "https://makobara.booth.pm/items/8446382",
       "featureList": [
-        "必要なときだけスリープ防止と画面オフ防止",
-        "入力が無いときのアクティブ補助",
-        "アプリを終了せず画面を黒くする。全モニターまたはカーソルのあるモニター",
+        "PCのスリープ・画面オフを防止",
+        "入力がないときのアクティブ補助",
+        "アプリを動かしたまま画面をブラックアウト",
         "離席モード",
-        "トレイから切り替え。Windows起動時の自動実行"
+        "トレイ操作・起動時実行"
       ]
     },
     {
@@ -126,253 +145,141 @@
   ]
 }
   </script>
-  <link href="styles.css" rel="stylesheet"/>
-
-
-<style>
-  .memo-concept {
-    padding: 66px 0 72px;
-    background: #f7f9fb;
-    border-bottom: 1px solid #e8ebef;
-  }
-  .memo-concept-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px;
-    margin-top: 24px;
-  }
-  .memo-concept-card {
-    padding: 30px 32px;
-    border: 1px solid #e6ebf0;
-    border-radius: 17px;
-    background: #fff;
-  }
-  .memo-concept-card h3 {
-    margin: 0 0 15px;
-    font-size: 21px;
-    line-height: 1.55;
-    letter-spacing: -.025em;
-  }
-  .memo-concept-card p {
-    margin: 0 0 13px;
-    color: #657181;
-    font-size: 13px;
-    line-height: 2;
-  }
-  .memo-concept-card p:last-child {
-    margin-bottom: 0;
-  }
-  @media (max-width: 700px) {
-    .memo-concept { padding: 52px 0 56px; }
-    .memo-concept-grid { grid-template-columns: 1fr; gap: 14px; }
-    .memo-concept-card { padding: 24px 22px; }
-    .memo-concept-card h3 { font-size: 19px; }
-  }
-</style>
-
-
-
+  <link href="/styles.css" rel="stylesheet"/>
  </head>
  <body>
   <header class="top">
    <div class="container top-inner">
     <a aria-label="Studio Obara トップ" class="brand" href="/">
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <small>
-      INDEPENDENT SOFTWARE STUDIO
-     </small>
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
     </a>
     <nav aria-label="メインナビゲーション">
-     <a href="/#apps">
-      アプリ
-     </a>
-     <a href="/guides/">
-      ガイド
-     </a>
-     <a href="/en/nightveil" hreflang="en">English</a>
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/nightveil" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/nightveil" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/nightveil" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/nightveil" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/nightveil" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/nightveil" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/nightveil" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/nightveil" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/nightveil" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/nightveil" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/nightveil" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
    <div class="container">
-    <a class="back-link" href="/#apps">
-     &larr; アプリ一覧に戻る
-    </a>
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
    </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
        <span class="detail-icon">
-        <img alt="NightVeilのアイコン" height="88" loading="lazy" src="assets/icons/nightveil.png" width="88"/>
+        <img alt="NightVeilのアイコン" height="88" loading="lazy" src="/assets/icons/nightveil.png" width="88"/>
        </span>
-       <span class="detail-category">
-        スリープ・画面管理
-       <span class="os-badge os-badge-detail">Windows 10 / 11</span>
-</span>
+       <span class="detail-category">スリープ・画面管理 <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
-      <h1>
-       NightVeil
-      </h1>
-      <h2>
-       画面とスリープを、思いどおりに。
-      </h2>
-      <p class="detail-lead">
-       スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替え。用途に応じてPCの状態を管理できます。
-      </p>
+      <h1>NightVeil</h1>
+      <h2>画面とスリープを、思いどおりに。</h2>
+      <p class="detail-lead">スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替え。用途に応じてPCの状態を管理できます。</p>
       <div class="detail-buttons">
-       <a class="button primary" href="https://makobara.booth.pm/items/8446382" rel="noopener noreferrer" target="_blank">
-        BOOTHで見る &nearrow;
-       </a>
-       <a class="quiet-link" href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-        Vectorも見る &nearrow;
-       </a>
+       <a class="button primary" href="https://makobara.booth.pm/items/8446382" rel="noopener noreferrer" target="_blank">BOOTHで見る &nearrow;</a>
+       <a class="quiet-link" href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vectorも見る &nearrow;</a>
       </div>
-      <p class="detail-note">
-       機能の詳細は配布先でご確認ください。
-      </p>
+      <p class="detail-note">機能の詳細は配布先でご確認ください。</p>
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
-       <img alt="タスクトレイから機能を切り替え" loading="eager" src="assets/screenshots/nightveil-tray.webp"/>
-       <figcaption>
-        タスクトレイから機能を切り替え
-       </figcaption>
+       <img alt="タスクトレイから機能を切り替え" loading="eager" src="/assets/screenshots/nightveil-tray.webp"/>
+       <figcaption>タスクトレイから機能を切り替え</figcaption>
       </figure>
      </div>
     </div>
    </section>
-
-
-
-<!-- NightVeilの活用シーン -->
-<section class="memo-concept" aria-labelledby="nightveil-usecase-title">
-  <div class="container">
-    <div class="section-kicker">USE CASE</div>
-    <h2 id="nightveil-usecase-title">NightVeilの活用シーン</h2>
-    <div class="memo-concept-grid">
+   <section class="memo-concept" aria-labelledby="concept-title">
+    <div class="container">
+     <div class="section-kicker">USE CASE</div>
+     <h2 id="concept-title">NightVeilの活用シーン</h2>
+     <div class="memo-concept-grid">
       <article class="memo-concept-card">
-        <h3>繰り返すロック解除の手間を減らす。</h3>
-        <p>複数の仮想マシンやリモートデスクトップを利用していると、接続先ごとにロック解除が必要になり、作業の妨げになることがあります。</p>
-        <p>NightVeilをそれぞれの環境で動作させることで、スリープや無操作によるロックを抑制し、環境を切り替える際の手間を軽減できます。</p>
+       <h3>繰り返すロック解除の手間を減らす。</h3>
+       <p>複数の仮想マシンやリモートデスクトップを利用していると、接続先ごとにロック解除が必要になり、作業の妨げになることがあります。</p>
+       <p>NightVeilをそれぞれの環境で動作させることで、スリープや無操作によるロックを抑制し、環境を切り替える際の手間を軽減できます。</p>
       </article>
-
-<article class="memo-concept-card">
-  <h3>作業の中断を、できるだけ少なく。</h3>
-  <p>資料を確認したり、別の作業に取りかかったりしている間に、PCがスリープしてしまうことがあります。</p>
-  <p>NightVeilを使えば、必要な間だけスリープや無操作によるロックを抑制し、作業を再開する際の手間を減らせます。</p>
-</article>
-      
+      <article class="memo-concept-card">
+       <h3>作業の中断を、できるだけ少なく。</h3>
+       <p>資料を確認したり、別の作業に取りかかったりしている間に、PCがスリープしてしまうことがあります。</p>
+       <p>NightVeilを使えば、必要な間だけスリープや無操作によるロックを抑制し、作業を再開する際の手間を減らせます。</p>
+      </article>
+     </div>
     </div>
-  </div>
-</section>
-
-
-
+   </section>
    <section class="features-section" id="features">
     <div class="container">
-     <div class="section-kicker">
-      WHAT IT DOES
-     </div>
-     <h2>
-      NightVeilの主な機能
-     </h2>
-     <p class="features-intro">
-      スリープ防止や画面表示の切り替えを、必要なときにタスクトレイから操作できます。
-     </p>
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>NightVeilの主な機能</h2>
+     <p class="features-intro">スリープ防止や画面表示の切り替えを、必要なときにタスクトレイから操作できます。</p>
      <ul class="feature-list rich-features">
       <li class="feature-highlight">
-       <span class="feature-index">
-        01
-       </span>
-       <h3>
-        PCのスリープ・画面オフを防止
-       </h3>
-       <p>
-        必要なときだけスリープ防止をオンにできます。長時間の処理や画面表示を続けたい場面で役立ちます。
-       </p>
+       <span class="feature-index">01</span>
+       <h3>PCのスリープ・画面オフを防止</h3>
+       <p>必要なときだけスリープ防止をオンにできます。長時間の処理や画面表示を続けたい場面で役立ちます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        02
-       </span>
-       <h3>
-        入力がないときのアクティブ補助
-       </h3>
-       <p>
-        設定に応じて微小入力を行い、操作のない時間にも使用中の状態を保つための補助機能を備えています。
-       </p>
+       <span class="feature-index">02</span>
+       <h3>入力がないときのアクティブ補助</h3>
+       <p>設定に応じて微小入力を行い、操作のない時間にも使用中の状態を保つための補助機能を備えています。</p>
       </li>
       <li>
-       <span class="feature-index">
-        03
-       </span>
-       <h3>
-        アプリを動かしたまま画面をブラックアウト
-       </h3>
-       <p>
-        作業中のアプリを終了せずに、画面だけを真っ黒にできます。すべてのモニター、またはカーソルのあるモニターだけを対象にできます。
-       </p>
+       <span class="feature-index">03</span>
+       <h3>アプリを動かしたまま画面をブラックアウト</h3>
+       <p>作業中のアプリを終了せずに、画面だけを真っ黒にできます。すべてのモニター、またはカーソルのあるモニターだけを対象にできます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        04
-       </span>
-       <h3>
-        離席モード
-       </h3>
-       <p>
-        一時的に席を離れるときに便利な表示モードを搭載。用途に応じて画面の状態を切り替えられます。
-       </p>
+       <span class="feature-index">04</span>
+       <h3>離席モード</h3>
+       <p>一時的に席を離れるときに便利な表示モードを搭載。用途に応じて画面の状態を切り替えられます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        05
-       </span>
-       <h3>
-        トレイ操作・起動時実行
-       </h3>
-       <p>
-        タスクトレイから機能を切り替えられ、Windows起動時の自動実行も設定できます。
-       </p>
+       <span class="feature-index">05</span>
+       <h3>トレイ操作・起動時実行</h3>
+       <p>タスクトレイから機能を切り替えられ、Windows起動時の自動実行も設定できます。</p>
       </li>
      </ul>
     </div>
    </section>
    <section class="screenshot-section">
     <div class="container">
-     <div class="section-kicker">
-      PRODUCT PREVIEW
-     </div>
-     <h2>
-      アプリの画面
-     </h2>
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>アプリの画面</h2>
      <div class="shot-grid two-up">
       <figure class="shot-card shot-primary">
-       <img alt="NightVeil のタスクトレイメニュー" height="443" loading="lazy" src="assets/screenshots/nightveil-tray.webp" width="608"/>
-       <figcaption>
-        スリープ防止、黒画面、離席モード、時計表示などをタスクトレイから、表示のオンとオフを切り替えられます。
-       </figcaption>
+       <img alt="NightVeil のタスクトレイメニュー" height="443" width="608" loading="lazy" src="/assets/screenshots/nightveil-tray.webp"/>
+       <figcaption>スリープ防止、黒画面、離席モード、時計表示などをタスクトレイから、表示のオンとオフを切り替えられます。</figcaption>
       </figure>
       <figure class="shot-card">
-       <img alt="NightVeil の紹介イメージ" height="649" loading="lazy" src="assets/screenshots/nightveil-title.webp" width="1240"/>
-       <figcaption>
-        夜間作業や離席時の利用をイメージしやすいビジュアルです。
-       </figcaption>
+       <img alt="NightVeil の紹介イメージ" height="649" width="1240" loading="lazy" src="/assets/screenshots/nightveil-title.webp"/>
+       <figcaption>夜間作業や離席時の利用をイメージしやすいビジュアルです。</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="faq" aria-labelledby="faq-title">
     <div class="container">
-     <div class="section-kicker">
-      FAQ
-     </div>
-     <h2 id="faq-title">
-      よくある質問
-     </h2>
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
      <ul class="feature-list rich-features">
       <li>
        <h3>トレイから、何を切り替えられますか？</h3>
@@ -396,52 +303,30 @@
    <section class="end-section">
     <div class="container end-panel">
      <div>
-      <h2>
-       NightVeilを使ってみる
-      </h2>
-      <p>
-       詳しい説明や配布情報は、公開先のページでご確認ください。
-      </p>
+      <h2>NightVeilを使ってみる</h2>
+      <p>詳しい説明や配布情報は、公開先のページでご確認ください。</p>
      </div>
-     <a class="button primary" href="https://makobara.booth.pm/items/8446382" rel="noopener noreferrer" target="_blank">
-      BOOTHで見る &nearrow;
-     </a>
+     <a class="button primary" href="https://makobara.booth.pm/items/8446382" rel="noopener noreferrer" target="_blank">BOOTHで見る &nearrow;</a>
     </div>
    </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
     <div>
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <p>
-      Independent software by M.Obara
-     </p>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
     </div>
     <div class="footer-links">
-      <a href="/" aria-label="HOME（トップページ）">HOME</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
-      Microsoft Store
-     </a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-      Vector
-     </a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
-      BOOTH
-     </a>
-     <a href="/privacy/nightveil/">
-      Privacy
-     </a>
-     <a href="mailto:studiomobara@gmail.com">
-      Contact
-     </a>
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/nightveil/" hreflang="en">Privacy</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
-   <div class="container copyright">
-    &copy; 2026 Studio Obara &middot; M.Obara
-   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>
-

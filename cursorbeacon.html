@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
  <head>
   <meta charset="utf-8"/>
@@ -9,9 +9,28 @@
   <link rel="canonical" href="https://studioobara.pages.dev/cursorbeacon"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/cursorbeacon"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/cursorbeacon"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/cursorbeacon"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/cursorbeacon"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/cursorbeacon"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/cursorbeacon"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/cursorbeacon"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/cursorbeacon"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/cursorbeacon"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/cursorbeacon"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/cursorbeacon"/>
   <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/cursorbeacon"/>
   <meta property="og:site_name" content="Studio Obara"/>
   <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="CursorBeacon | マウスを振れば、見つかる。 | Studio Obara"/>
   <meta property="og:description" content="マウスをすばやく振ると、カーソルの位置を視覚効果でお知らせ。広い画面や複数モニターでの作業に役立ちます。"/>
@@ -62,11 +81,11 @@
       },
       "installUrl": "https://apps.microsoft.com/detail/9N5T2R5CVWB5",
       "featureList": [
-        "マウスを振るとカーソル位置にエフェクトを表示",
-        "パルス、光の飛散、シンプルサークル、ビーコン・フレア",
-        "色、強さ、シェイク感度の調整",
-        "ショートカットキーでモニター中央にマウスカーソルを呼び出す",
-        "設定画面でエフェクトや色、感度を確認"
+        "振るだけでマウスカーソルが見つかる",
+        "見つけやすい多彩なエフェクト",
+        "色・強さ・感度を細かく調整",
+        "キー操作でも呼び戻し",
+        "設定はプレビューで確認可能"
       ]
     },
     {
@@ -134,181 +153,123 @@
   ]
 }
   </script>
-  <link href="styles.css" rel="stylesheet"/>
+  <link href="/styles.css" rel="stylesheet"/>
  </head>
  <body>
   <header class="top">
    <div class="container top-inner">
     <a aria-label="Studio Obara トップ" class="brand" href="/">
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <small>
-      INDEPENDENT SOFTWARE STUDIO
-     </small>
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
     </a>
     <nav aria-label="メインナビゲーション">
-     <a href="/#apps">
-      アプリ
-     </a>
-     <a href="/guides/">
-      ガイド
-     </a>
-     <a href="/en/cursorbeacon" hreflang="en">English</a>
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/cursorbeacon" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/cursorbeacon" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/cursorbeacon" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/cursorbeacon" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/cursorbeacon" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/cursorbeacon" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/cursorbeacon" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/cursorbeacon" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/cursorbeacon" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/cursorbeacon" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/cursorbeacon" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
     </nav>
    </div>
   </header>
   <main>
    <div class="container">
-    <a class="back-link" href="/#apps">
-     &larr; アプリ一覧に戻る
-    </a>
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
    </div>
    <section class="detail-hero">
     <div class="container detail-grid">
      <div class="detail-left">
       <div class="detail-name">
        <span class="detail-icon">
-        <img alt="CursorBeaconのアイコン" height="88" loading="lazy" src="assets/icons/cursorbeacon.png" width="88"/>
+        <img alt="CursorBeaconのアイコン" height="88" loading="lazy" src="/assets/icons/cursorbeacon.png" width="88"/>
        </span>
-       <span class="detail-category">
-        カーソル強調
-       <span class="os-badge os-badge-detail">Windows 10 / 11</span>
-</span>
+       <span class="detail-category">カーソル強調 <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
       </div>
-      <h1>
-       CursorBeacon
-      </h1>
-      <h2>
-       マウスを振れば、見つかる。
-      </h2>
-      <p class="detail-lead">
-       マウスをすばやく振ると、カーソルの位置を視覚効果でお知らせ。広い画面や複数モニターでの作業に役立ちます。
-      </p>
+      <h1>CursorBeacon</h1>
+      <h2>マウスを振れば、見つかる。</h2>
+      <p class="detail-lead">マウスをすばやく振ると、カーソルの位置を視覚効果でお知らせ。広い画面や複数モニターでの作業に役立ちます。</p>
       <div class="detail-buttons">
-       <a class="button primary" href="https://apps.microsoft.com/detail/9N5T2R5CVWB5" rel="noopener noreferrer" target="_blank">
-        Microsoft Storeで見る &nearrow;
-       </a>
-       <a class="quiet-link" href="#features">
-        主な機能 &darr;
-       </a>
+       <a class="button primary" href="https://apps.microsoft.com/detail/9N5T2R5CVWB5" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
+       <a class="quiet-link" href="#features">主な機能 &darr;</a>
       </div>
-      <p class="detail-note">
-       Microsoft Store 版は、初回起動から15日間、全機能を試せます。
-      </p>
+      <p class="detail-note">Microsoft Store 版は、初回起動から15日間、全機能を試せます。</p>
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
-       <img alt="Pulse、Hole、Beacon flareのエフェクト紹介（イメージ画像）" loading="eager" src="assets/screenshots/cursorbeacon-effects.webp"/>
-       <figcaption>
-        ホール（残彩）の例
-       </figcaption>
+       <img alt="Pulse、Hole、Beacon flareのエフェクト紹介（イメージ画像）" loading="eager" src="/assets/screenshots/cursorbeacon-effects.webp"/>
+       <figcaption>ホール（残彩）の例</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="features">
     <div class="container">
-     <div class="section-kicker">
-      WHAT IT DOES
-     </div>
-     <h2>
-      CursorBeaconの主な機能
-     </h2>
-     <p class="features-intro">
-      カーソルを探す時間を減らすための機能を、効果の種類から呼び出し方法まで細かく設定できます。
-     </p>
+     <div class="section-kicker">WHAT IT DOES</div>
+     <h2>CursorBeaconの主な機能</h2>
+     <p class="features-intro">カーソルを探す時間を減らすための機能を、効果の種類から呼び出し方法まで細かく設定できます。</p>
      <ul class="feature-list rich-features">
       <li class="feature-highlight">
-       <span class="feature-index">
-        01
-       </span>
-       <h3>
-        振るだけでマウスカーソルが見つかる
-       </h3>
-       <p>
-        マウスを左右や上下に素早く振ると、カーソル位置にエフェクトが表示されます。広い画面や複数モニターで見失ったときに便利です。
-       </p>
+       <span class="feature-index">01</span>
+       <h3>振るだけでマウスカーソルが見つかる</h3>
+       <p>マウスを左右や上下に素早く振ると、カーソル位置にエフェクトが表示されます。広い画面や複数モニターで見失ったときに便利です。</p>
       </li>
       <li>
-       <span class="feature-index">
-        02
-       </span>
-       <h3>
-        見つけやすい多彩なエフェクト
-       </h3>
-       <p>
-        パルス、光の飛散、シンプルサークル、ビーコン・フレアなど、エフェクトの種類を選べます。
-       </p>
+       <span class="feature-index">02</span>
+       <h3>見つけやすい多彩なエフェクト</h3>
+       <p>パルス、光の飛散、シンプルサークル、ビーコン・フレアなど、エフェクトの種類を選べます。</p>
       </li>
       <li>
-       <span class="feature-index">
-        03
-       </span>
-       <h3>
-        色・強さ・感度を細かく調整
-       </h3>
-       <p>
-        色やエフェクトの強さ、シェイクの検出感度を変更可能。目立たせたいときも、控えめに使いたいときも調整可能です。
-       </p>
+       <span class="feature-index">03</span>
+       <h3>色・強さ・感度を細かく調整</h3>
+       <p>色やエフェクトの強さ、シェイクの検出感度を変更可能。目立たせたいときも、控えめに使いたいときも調整可能です。</p>
       </li>
       <li>
-       <span class="feature-index">
-        04
-       </span>
-       <h3>
-        キー操作でも呼び戻し
-       </h3>
-       <p>
-        マウスを振らずに、設定したショートカットキーでカーソルを見つける機能も備えています。モニターの中央にエフェクトとともにマウスカーソルを呼び出します。
-       </p>
+       <span class="feature-index">04</span>
+       <h3>キー操作でも呼び戻し</h3>
+       <p>マウスを振らずに、設定したショートカットキーでカーソルを見つける機能も備えています。モニターの中央にエフェクトとともにマウスカーソルを呼び出します。</p>
       </li>
       <li>
-       <span class="feature-index">
-        05
-       </span>
-       <h3>
-        設定はプレビューで確認可能
-       </h3>
-       <p>
-        設定画面でエフェクトや色、感度等をその場で確認できますす。
-       </p>
+       <span class="feature-index">05</span>
+       <h3>設定はプレビューで確認可能</h3>
+       <p>設定画面でエフェクトや色、感度等をその場で確認できます。</p>
       </li>
      </ul>
     </div>
    </section>
    <section class="screenshot-section">
     <div class="container">
-     <div class="section-kicker">
-      PRODUCT PREVIEW
-     </div>
-     <h2>
-      アプリの画面
-     </h2>
+     <div class="section-kicker">PRODUCT PREVIEW</div>
+     <h2>アプリの画面</h2>
      <div class="shot-grid two-up">
       <figure class="shot-card shot-primary">
-       <img alt="CursorBeaconのエフェクト表現" loading="lazy" src="assets/screenshots/cursorbeacon-actual-screen.webp"/>
-       <figcaption>
-        ビーコンフレア、光の飛散、灯台、パルスなど、豊富なエフェクトと細かなカスタマイズが可能です。
-       </figcaption>
+       <img alt="CursorBeaconのエフェクト表現" loading="lazy" src="/assets/screenshots/cursorbeacon-actual-screen.webp"/>
+       <figcaption>ビーコンフレア、光の飛散、灯台、パルスなど、豊富なエフェクトと細かなカスタマイズが可能です。</figcaption>
       </figure>
       <figure class="shot-card">
-       <img alt="CursorBeaconの設定画面" loading="lazy" src="assets/screenshots/cursor-settings.webp"/>
-       <figcaption>
-        エフェクトの種類や色、強さ、シェイク感度などを設定できます。
-       </figcaption>
+       <img alt="CursorBeaconの設定画面" loading="lazy" src="/assets/screenshots/cursor-settings.webp"/>
+       <figcaption>エフェクトの種類や色、強さ、シェイク感度などを設定できます。</figcaption>
       </figure>
      </div>
     </div>
    </section>
    <section class="features-section" id="faq" aria-labelledby="faq-title">
     <div class="container">
-     <div class="section-kicker">
-      FAQ
-     </div>
-     <h2 id="faq-title">
-      よくある質問
-     </h2>
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
      <ul class="feature-list rich-features">
       <li>
        <h3>マウスを振っても何も起きません</h3>
@@ -333,12 +294,8 @@
      </ul>
     </div>
     <div class="container related-block">
-     <div class="section-kicker">
-      RELATED
-     </div>
-     <h2>
-      関連するアプリ
-     </h2>
+     <div class="section-kicker">RELATED</div>
+     <h2>関連するアプリ</h2>
      <ul class="use-list">
       <li>どのウィンドウがアクティブかわからないときは、<a href="/focusaura">FocusAura</a>が便利です。マウスカーソルを見失ったときは、<a href="/cursorbeacon">CursorBeacon</a>が便利です。</li>
       <li><a href="/guides/find-cursor">マウスカーソルを見失った</a> もご参照ください。</li>
@@ -348,52 +305,30 @@
    <section class="end-section">
     <div class="container end-panel">
      <div>
-      <h2>
-       CursorBeaconを使ってみる
-      </h2>
-      <p>
-       詳しい説明や配布情報は、公開先のページでご確認ください。
-      </p>
+      <h2>CursorBeaconを使ってみる</h2>
+      <p>詳しい説明や配布情報は、公開先のページでご確認ください。</p>
      </div>
-     <a class="button primary" href="https://apps.microsoft.com/detail/9N5T2R5CVWB5" rel="noopener noreferrer" target="_blank">
-      Microsoft Storeで見る &nearrow;
-     </a>
+     <a class="button primary" href="https://apps.microsoft.com/detail/9N5T2R5CVWB5" rel="noopener noreferrer" target="_blank">Microsoft Storeで見る &nearrow;</a>
     </div>
    </section>
   </main>
   <footer class="footer">
    <div class="container footer-row">
     <div>
-     <strong>
-      STUDIO OBARA
-     </strong>
-     <p>
-      Independent software by M.Obara
-     </p>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
     </div>
     <div class="footer-links">
-      <a href="/" aria-label="HOME（トップページ）">HOME</a>
-     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">
-      Microsoft Store
-     </a>
-     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">
-      Vector
-     </a>
-     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">
-      BOOTH
-     </a>
-     <a href="/privacy/cursorbeacon/">
-      Privacy
-     </a>
-     <a href="mailto:studiomobara@gmail.com">
-      Contact
-     </a>
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="/privacy/cursorbeacon/" hreflang="en">Privacy</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
     </div>
    </div>
-   <div class="container copyright">
-    &copy; 2026 Studio Obara &middot; M.Obara
-   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/lang-switch.js" defer></script>
  </body>
 </html>
-

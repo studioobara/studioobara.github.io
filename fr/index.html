@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="Petites applications Windows : retrouver le curseur de la souris, repérer la fenêtre active, masquer les icônes du Bureau, annoter vos captures d’écran." name="description"/>
+  <title>Studio Obara | Petits utilitaires Windows pour le quotidien</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/fr/"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Studio Obara | Petits utilitaires Windows pour le quotidien"/>
+  <meta property="og:description" content="Petites applications Windows : retrouver le curseur de la souris, repérer la fenêtre active, masquer les icônes du Bureau, annoter vos captures d’écran."/>
+  <meta property="og:url" content="https://studioobara.pages.dev/fr/"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Applications Windows | Studio Obara",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MemoPalette",
+          "url": "https://studioobara.pages.dev/fr/memopalette",
+          "item": "https://studioobara.pages.dev/fr/memopalette"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CursorBeacon",
+          "url": "https://studioobara.pages.dev/fr/cursorbeacon",
+          "item": "https://studioobara.pages.dev/fr/cursorbeacon"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vireluno",
+          "url": "https://studioobara.pages.dev/fr/vireluno",
+          "item": "https://studioobara.pages.dev/fr/vireluno"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "DeskHarbor",
+          "url": "https://studioobara.pages.dev/fr/deskharbor",
+          "item": "https://studioobara.pages.dev/fr/deskharbor"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "LazySwitch",
+          "url": "https://studioobara.pages.dev/fr/lazyswitch",
+          "item": "https://studioobara.pages.dev/fr/lazyswitch"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "FocusAura",
+          "url": "https://studioobara.pages.dev/fr/focusaura",
+          "item": "https://studioobara.pages.dev/fr/focusaura"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "NightVeil",
+          "url": "https://studioobara.pages.dev/fr/nightveil",
+          "item": "https://studioobara.pages.dev/fr/nightveil"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "IconBlind",
+          "url": "https://studioobara.pages.dev/fr/iconblind",
+          "item": "https://studioobara.pages.dev/fr/iconblind"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body id="top">
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara – accueil" class="brand" href="/fr/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="Navigation principale">
+     <a href="/fr/#apps">Applications</a>
+     <a href="/fr/guides/">Guides</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Langue: Français"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="fr">Français</span></summary>
+       <ul class="lang-menu" aria-label="Langue">
+       <li><a href="/" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+       <li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="container hero-grid">
+     <div class="hero-copy">
+      <div class="hero-eyebrow">INDEPENDENT SOFTWARE STUDIO</div>
+      <h1>Le quotidien, un peu<br/>plus simple et confortable.</h1>
+      <p>Chez Studio Obara, chaque logiciel naît d’un désagrément du quotidien ou d’une idée du type « ce serait pratique si… ».</p>
+      <p>Nous tenons à une approche originale, qui ne se contente pas des habitudes établies, et à un travail soigné jusque dans les détails, pour des applications à la fois simples à utiliser et vraiment utiles.</p>
+      <div class="hero-actions">
+       <a class="button primary" href="#apps">Découvrir les applications <span aria-hidden="true">&nearrow;</span></a>
+      </div>
+     </div>
+     <div class="hero-visual">
+      <div class="compass-lockup">
+       <img alt="Trois compas de dessin technique" class="compass-graphic" height="628" src="/assets/brand/compass-complete.png" width="1015"/>
+       <div class="compass-wordmark"><strong>STUDIO OBARA</strong><span>ARCHITECTURE</span></div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="app-section" id="apps">
+    <div class="container">
+     <div class="section-heading">
+      <div>
+       <h2>Applications Windows</h2>
+       <p>De petites idées pour rendre vos tâches habituelles plus confortables.</p>
+      </div>
+      <span class="app-count">8 APPS</span>
+     </div>
+     <div class="app-grid">
+      <a class="app-card" href="/fr/memopalette">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de MemoPalette" height="88" loading="lazy" src="/assets/icons/memopalette.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Notes rapides</div>
+       <h3>MemoPalette</h3>
+       <p>Un seul fichier texte, géré comme plusieurs notes. Raccourci personnalisable, accès direct aux titres, repli des sections, consultation et ajout de notes depuis votre smartphone.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card" href="/fr/cursorbeacon">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de CursorBeacon" height="88" loading="lazy" src="/assets/icons/cursorbeacon.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Curseur repérable</div>
+       <h3>CursorBeacon</h3>
+       <p>Secouez la souris et un effet visuel signale l’emplacement du curseur : pulsation, dispersion lumineuse… Couleur et sensibilité réglables, avec un raccourci clavier pour rappeler le curseur.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card featured" href="/fr/vireluno">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de Vireluno" height="88" loading="lazy" src="/assets/icons/vireluno.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Capture et annotation</div>
+       <h3>Vireluno</h3>
+       <p>Capture d’écran, annotations (flèches, numéros…), retouche d’image, OCR et import de PDF. Avec Vireluno PNG, vos annotations restent modifiables après l’enregistrement.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card featured" href="/fr/deskharbor">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de DeskHarbor" height="88" loading="lazy" src="/assets/icons/deskharbor.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Accès au Bureau</div>
+       <h3>DeskHarbor</h3>
+       <p>Utilisez les vraies icônes du Bureau sans réduire vos fenêtres : ouvrir, copier, renommer. Compatible avec les bureaux virtuels et plusieurs écrans.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card" href="/fr/lazyswitch">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de LazySwitch" height="88" loading="lazy" src="/assets/icons/lazyswitch.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Coins actifs</div>
+       <h3>LazySwitch</h3>
+       <p>Affichez la Vue des tâches, le Bureau ou ses icônes d’un simple mouvement de souris. Lance aussi les applications Studio Obara compatibles.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card" href="/fr/focusaura">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de FocusAura" height="88" loading="lazy" src="/assets/icons/focusaura.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Fenêtre active</div>
+       <h3>FocusAura</h3>
+       <p>Une aura ou un anneau néon autour de la fenêtre que vous utilisez, et un mode concentration qui assombrit le reste : plus facile de s’y retrouver avec plusieurs fenêtres.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card" href="/fr/nightveil">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de NightVeil" height="88" loading="lazy" src="/assets/icons/nightveil.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Veille et écran</div>
+       <h3>NightVeil</h3>
+       <p>Empêchez la mise en veille, maintenez la session active, passez en écran noir ou en mode absence depuis la zone de notification. Choix des écrans concernés.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="app-card" href="/fr/iconblind">
+       <div class="app-head">
+        <span class="app-icon"><img alt="Icône de IconBlind" height="88" loading="lazy" src="/assets/icons/iconblind.png" width="88"/></span>
+        <span aria-hidden="true" class="card-arrow">&nearrow;</span>
+       </div>
+       <div class="card-meta">Icônes du Bureau</div>
+       <h3>IconBlind</h3>
+       <p>Affichez ou masquez les icônes du Bureau d’un geste : clic dans la zone de notification, double-clic ou raccourci clavier, à la demande.</p>
+       <span class="card-cta">En savoir plus <span aria-hidden="true">&rarr;</span></span>
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="use-section" id="guides" aria-labelledby="guides-title">
+    <div class="container">
+     <div class="section-heading">
+      <div>
+       <h2 id="guides-title">Guides</h2>
+      </div>
+     </div>
+     <p class="use-lead">Vous voulez un Bureau Windows à votre goût, beau, sans qu’il devienne moins pratique ? Voici par où commencer…</p>
+     <ul class="use-list">
+      <li><a href="/fr/guides/find-cursor">Je ne retrouve plus le curseur de la souris</a></li>
+      <li><a href="/fr/guides/active-window">Je ne sais pas quelle fenêtre est active</a></li>
+      <li><a href="/fr/guides/desktop#hide">Je veux masquer les icônes du Bureau</a></li>
+      <li><a href="/fr/guides/desktop#open">Je veux cliquer sur une icône du Bureau tout de suite</a></li>
+      <li><a href="/fr/guides/desktop#hide">Je veux profiter de mon fond d’écran sans icônes</a></li>
+      <li><a href="/fr/guides/screenshot">Je veux ajouter des flèches et du texte à une capture d’écran</a></li>
+      <li><a href="/fr/guides/hot-corner">Je veux ouvrir une application en amenant la souris dans un coin de l’écran</a></li>
+      <li><a href="/fr/memopalette">Je veux noter une idée tout de suite</a></li>
+      <li><a href="/fr/guides/desktop#hide">Je fais du streaming et je veux un Bureau propre</a></li>
+      <li><a href="/fr/vireluno#features">Je veux envoyer une capture d’écran, mais la sécurité m’inquiète</a></li>
+      <li><a href="/fr/nightveil">Je veux empêcher la mise en veille ou noircir l’écran pendant que je travaille</a></li>
+     </ul>
+    </div>
+   </section>
+   <section aria-labelledby="languages-title" class="languages-section">
+    <div class="container">
+     <div class="languages-box">
+      <h2 id="languages-title">Disponible en 11 langues</h2>
+      <p>Toutes les applications Studio Obara existent en 11 langues, et ce site aussi.</p>
+      <div class="language-list"><span>日本語</span><span>English</span><span>한국어</span><span>简体中文</span><span>繁體中文</span><span>Français</span><span>Deutsch</span><span>Italiano</span><span>Español</span><span>Português (Brasil)</span><span>Polski</span></div>
+     </div>
+    </div>
+   </section>
+   <section class="about-section" id="about">
+    <div class="container about-grid">
+     <div>
+      <div class="section-kicker">À PROPOS DE STUDIO OBARA</div>
+      <h2>Du point de vue de l’utilisateur,<br/>une idée après l’autre.</h2>
+     </div>
+     <div class="about-copy">
+      <p>Studio Obara est la marque de logiciels de M. Obara, développeur indépendant installé à Nagaoka, dans la préfecture de Niigata, au Japon.</p>
+      <p>De la conception au développement, puis aux améliorations après la publication, tout est réalisé par une seule personne. L’objectif : créer ce que l’on aurait soi-même envie d’utiliser, et peaufiner peu à peu les fonctions et la prise en main.</p>
+      <p>Outre les applications Windows, M. Obara développe des macros pour Hidemaru Editor, des macros Excel et des jeux de navigateur, publiés notamment sur le Microsoft Store, Vector et BOOTH.</p>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="#top">TOP &uarr;</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara
+    <p style="margin: 6px 0 0; font-size: 10px; line-height: 1.8; color: #9da6af;">Microsoft, Windows, Excel, Hidemaru Editor et les autres noms de produits et de services mentionnés sont des marques ou des marques déposées de leurs propriétaires respectifs.</p>
+   </div>
+  </footer>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

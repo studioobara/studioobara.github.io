@@ -1,0 +1,41 @@
+export default {
+  "title": "Añadir flechas y texto a una captura de pantalla | Studio Obara",
+  "desc": "Si quieres dibujar flechas y líneas limpias y poder corregir después las flechas o los números, Vireluno es una buena opción. Con la sencillez de Skitch como objetivo.",
+  "h1": "Añadir flechas y texto a una captura de pantalla",
+  "body": [
+    "Si te basta con capturar la pantalla, resaltar algo con el lápiz y usar la imagen tal cual, la Herramienta de recortes de Windows lo permite, y también puedes editarla con un programa de dibujo. Pero si quieres dibujar flechas y líneas limpias y poder corregir después las flechas o los números, te recomendamos <a href=\"@vireluno\">Vireluno</a>.",
+    "Desarrollamos <a href=\"@vireluno\">Vireluno</a> con la sencillez de Skitch como objetivo.",
+    "Los métodos de captura son: selección de región, ventana, pantalla completa, mano alzada y desplazamiento automático. También puedes capturar con un poco de retraso o incluyendo el puntero del mouse. Las anotaciones incluyen flechas, texto, formas, bocadillos, numeración, resaltados, trazos a mano alzada y ampliación de zonas. Además, puedes recortar, cambiar el tamaño, girar, hacer transparente, pixelar o tapar con negro, entre otras opciones.",
+    "Vireluno PNG es un archivo PNG, un formato estándar que muchas aplicaciones pueden mostrar, así que puedes verlo y compartirlo también en otras aplicaciones. Si lo abres de nuevo en Vireluno, podrás volver a editar las anotaciones añadidas. La lectura de OCR, de códigos QR y de los principales códigos de barras se hace en tu PC y no se envía a internet. Tampoco hace falta una cuenta. Puedes guardar en PNG, JPEG, WebP, AVIF, PDF y otros formatos. Los PDF se importan eligiendo las páginas en miniatura, y también se abren los protegidos con contraseña. Durante 15 días desde el primer inicio puedes usar todas las funciones. Si no compras la aplicación al terminar ese periodo, funcionará como versión gratuita: algunas funciones quedan limitadas, pero puedes seguir usándola. La versión de pago se adquiere con una compra desde la aplicación en Microsoft Store.",
+    "Vireluno Capture, el módulo de captura, también se puede abrir desde <a href=\"@lazyswitch\">LazySwitch</a> (<a href=\"@guides/hot-corner\">Quiero abrir una aplicación con solo mover el mouse a una esquina de la pantalla</a>).",
+    "La Herramienta de recortes de Windows ya permite hacer muchas cosas, pero Vireluno ofrece ventajas en las anotaciones (sobre todo poder corregirlas después y colocarlas con más precisión), en la captura con desplazamiento, en el retoque de imágenes y en la importación de PDF, todo sin registro y sin comunicación con el exterior."
+  ],
+  "faq": [
+    {
+      "q": "¿Sirve como alternativa a Skitch?",
+      "a": "Capturas la pantalla, colocas flechas y texto al instante y puedes corregir las anotaciones más tarde. Aspira a ser la opción para quienes quieren anotar con la sencillez de Skitch."
+    },
+    {
+      "q": "Si las anotaciones ya se han integrado en la imagen, ¿no se pueden corregir?",
+      "a": "Si guardas como Vireluno PNG, puedes volver a abrirlo y corregir las anotaciones. Otras aplicaciones también pueden mostrarlo como un archivo PNG normal."
+    },
+    {
+      "q": "¿El OCR funciona en línea?",
+      "a": "No se envía nada a internet. Se procesa solo en tu PC."
+    },
+    {
+      "q": "¿Puedo usar solo la captura?",
+      "a": "Sí, también puedes usar solo la captura. Usa Vireluno Capture."
+    },
+    {
+      "q": "¿Necesito una cuenta?",
+      "a": "No."
+    }
+  ],
+  "end": {
+    "h2": "Descubre las funciones de Vireluno",
+    "p": "Con Vireluno puedes añadir flechas y texto a las imágenes, leer texto e importar PDF, todo en local.",
+    "btn": "Ver Vireluno",
+    "to": "vireluno"
+  }
+};

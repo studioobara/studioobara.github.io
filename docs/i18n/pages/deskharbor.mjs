@@ -1,0 +1,178 @@
+// deskharbor: source copy extracted from the existing ja/en pages. Other languages are added below.
+export default {
+  "key": "deskharbor",
+  "langs": {
+    "ja": {
+      "title": "DeskHarbor | いまの画面をそのままに、デスクトップへ。 | Studio Obara",
+      "desc": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。",
+      "category": "デスクトップアクセス",
+      "tagline": "いまの画面をそのままに、デスクトップへ。",
+      "lead": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。",
+      "note": "Microsoft Store 版は、初回起動から15日間、全機能を試せます。",
+      "heroAlt": "デスクトップを最小化せずに操作",
+      "heroCap": "デスクトップを最小化せずに操作",
+      "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。",
+      "features": [
+        {
+          "h": "デスクトップのアイコンをそのまま表示",
+          "p": "専用フォルダの作成やアイコンの登録は不要。実際のデスクトップにあるファイルやショートカットを表示し、追加・削除にも追随します。",
+          "hl": true
+        },
+        {
+          "h": "最小化せずに、ファイルを操作",
+          "p": "別の作業を続けながらパレットを開き、ファイルの起動、コピー、名前変更、ドラッグ＆ドロップなどを行えます。"
+        },
+        {
+          "h": "仮想デスクトップでも使える",
+          "p": "Windowsの仮想デスクトップを切り替えても、デスクトップに置いたファイルやショートカットへアクセスできます。"
+        },
+        {
+          "h": "マルチモニターを活かした操作",
+          "p": "メインモニターで作業しながら、サブモニターに表示した DeskHarbor でデスクトップのファイルを操作できます。パレットの位置やサイズもモニターごとに記憶します。"
+        },
+        {
+          "h": "好みの呼び出し方・閉じ方",
+          "p": "ホットキーやマウス操作でパレットを呼び出し、ファイルやアプリを開く。操作後はパレットが自動で閉じる設定も可能です。Escキーや中クリックでも閉じられます。"
+        },
+        {
+          "h": "デスクトップの整理にも役立つ",
+          "p": "付属のDeskSnapでデスクトップアイコンの配置を保存・復元。PinnedAppsからはタスクバーにピン留めしたアプリを起動できます。どちらもパネルの右クリックメニューから行えます。"
+        }
+      ],
+      "shots": [
+        {
+          "alt": "DeskHarborのライト表示と操作メニュー",
+          "cap": "Excelなどのアプリを最大化したまま、デスクトップのアイコンを操作できます。作業中のウィンドウを最小化する必要はありません。"
+        },
+        {
+          "alt": "DeskHarborのダーク表示とデスクトップ右クリックメニュー",
+          "cap": "ライト・ダークの表示切り替えに対応。右クリックメニューからファイル操作や表示設定など、さまざまな機能を利用できます。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "アイコンを登録する必要はありますか？",
+          "a": "必要ありません。実際のデスクトップにあるファイルやショートカットを表示しますので登録作業が不要です。"
+        },
+        {
+          "q": "便利なのですか？",
+          "a": "ぜひ一度お試しください。複数アプリを起動していたり、エクセル等を最大化で使用しているときに、便利だと実感していただけると思います。"
+        },
+        {
+          "q": "開いているウィンドウは最小化されますか？",
+          "a": "最小化しません。開いたまま、起動、コピー、名前の変更、ドラッグ＆ドロップができます。"
+        },
+        {
+          "q": "仮想デスクトップや複数モニターでも使えますか？",
+          "a": "仮想デスクトップを切り替えても、デスクトップのアイコンが表示されます。パレットの位置と大きさは、モニターごとに保存復元します。"
+        },
+        {
+          "q": "アイコンの配置は保存できますか？",
+          "a": "パネルの右クリックメニューから行えます。付属の DeskSnap で、デスクトップアイコンの配置を保存して、戻せます。"
+        },
+        {
+          "q": "無料で試せますか？",
+          "a": "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。"
+        }
+      ],
+      "related": [
+        "アイコンの表示を切り替えるのは、<a href=\"@iconblind\">IconBlind</a>です。",
+        "画面の隅からパレットを開くのは、<a href=\"@lazyswitch\">LazySwitch</a>です。",
+        "<a href=\"@guides/desktop#open\">今すぐにデスクトップのアイコンをクリックしたい</a>"
+      ]
+    },
+    "en": {
+      "title": "DeskHarbor | Desktop icons without minimizing | Studio Obara",
+      "desc": "Click the real desktop icons without minimizing the window you are using. Useful when several apps are open, or when Excel is maximized. DeskSnap and pinned apps are in the right-click menu.",
+      "category": "Desktop access",
+      "tagline": "Reach the desktop without leaving the screen you are on.",
+      "lead": "Open desktop files and shortcuts without minimizing. The icons you already use, in a small palette.",
+      "note": "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.",
+      "heroAlt": "DeskHarbor palette over an open window",
+      "heroCap": "The desktop, without minimizing",
+      "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop.",
+      "features": [
+        {
+          "h": "The desktop icons, as they are",
+          "p": "No folder to create and no icons to register. It shows the files and shortcuts on the desktop now, and follows additions and deletions.",
+          "hl": true
+        },
+        {
+          "h": "Work with files without minimizing",
+          "p": "Open the palette while other windows stay up. Launch, copy, rename, and drag and drop."
+        },
+        {
+          "h": "Virtual desktops",
+          "p": "After you switch virtual desktops, desktop files and shortcuts are still reachable."
+        },
+        {
+          "h": "More than one monitor",
+          "p": "Keep working on the main monitor and use DeskHarbor on another. Position and size are remembered per monitor."
+        },
+        {
+          "h": "How you open and close it",
+          "p": "A hotkey or the mouse opens the palette. It can close after you open a file. Esc and middle-click close it too."
+        },
+        {
+          "h": "Layout and pinned apps",
+          "p": "DeskSnap saves and restores the desktop icon layout. PinnedApps opens apps pinned to the taskbar. Both are in the palette’s right-click menu."
+        }
+      ],
+      "shots": [
+        {
+          "alt": "DeskHarbor while Excel stays maximized",
+          "cap": "Excel can stay maximized while you use desktop icons. You do not have to minimize the window you are in."
+        },
+        {
+          "alt": "DeskHarbor dark theme and the desktop right-click menu",
+          "cap": "Light and dark. The right-click menu covers file actions and view settings."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I register the icons?",
+          "a": "No. It shows the files and shortcuts that are already on the desktop, so there is nothing to register."
+        },
+        {
+          "q": "Is it actually useful?",
+          "a": "Try it once. It shows its worth when several apps are open, or when Excel and similar apps are maximized."
+        },
+        {
+          "q": "Does it minimize open windows?",
+          "a": "No. Windows stay open. You can launch, copy, rename, and drag and drop."
+        },
+        {
+          "q": "Virtual desktops and several monitors?",
+          "a": "The desktop icons still appear after you switch virtual desktops. Palette position and size are saved and restored per monitor."
+        },
+        {
+          "q": "Can I save icon positions?",
+          "a": "Yes, from the palette’s right-click menu. DeskSnap, included with DeskHarbor, saves the layout and puts it back."
+        },
+        {
+          "q": "Can I try it for free?",
+          "a": "@note"
+        }
+      ],
+      "related": [
+        "Showing and hiding icons is <a href=\"@iconblind\">IconBlind</a>.",
+        "Opening the palette from a screen corner is <a href=\"@lazyswitch\">LazySwitch</a>.",
+        "<a href=\"@guides/desktop#open\">Click a desktop icon right now</a>"
+      ]
+    }
+  },
+  "name": "DeskHarbor",
+  "storeId": "9N962RJW7KPM",
+  "icon": "deskharbor.png",
+  "hero": {
+    "src": "deskharbor-light.webp"
+  },
+  "shots": [
+    {
+      "src": "deskharbor-excel-Maximize.webp"
+    },
+    {
+      "src": "deskharbor-dark-menu.webp"
+    }
+  ]
+};

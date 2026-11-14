@@ -1,6 +1,19 @@
-/* Language switcher: closes the <details> menu on outside click or Escape.
-   The menu itself works without JavaScript (plain <details> + links). */
+/* Language switcher: saves locale to localStorage, closes menu on outside click / Escape. */
 (function () {
+  var KEY = "studioobara.lang";
+
+  function saveLang(code) {
+    if (!code) return;
+    try {
+      localStorage.setItem(KEY, code);
+    } catch (e) {}
+  }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".lang-switch a[lang]");
+    if (a) saveLang(a.getAttribute("lang"));
+  });
+
   var menus = document.querySelectorAll(".lang-switch details");
   if (!menus.length) return;
 

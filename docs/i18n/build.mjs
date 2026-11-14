@@ -118,6 +118,7 @@ function head(page, code, { title, desc, ld, image, extraHead = "" }) {
     .join("\n");
   return `<head>
   <meta charset="utf-8"/>
+  <script src="/locale-pref.js"></script>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
   <meta content="${esc(desc)}" name="description"/>

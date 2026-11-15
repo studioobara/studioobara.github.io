@@ -277,7 +277,6 @@
 
   var map = {
     "brand-aria": t.brandAria,
-    "nav-label": t.nav,
     "nav-apps": t.navApps,
     "nav-guides": t.navGuides,
     "nav-top": t.navTop,
@@ -293,6 +292,9 @@
     var el = document.getElementById(id);
     if (el) el.textContent = map[id];
   });
+
+  var navEl = document.getElementById("main-nav");
+  if (navEl) navEl.setAttribute("aria-label", t.nav);
 
   var brand = document.getElementById("brand-link");
   if (brand) {

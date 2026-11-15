@@ -54,7 +54,7 @@
       .error-page .error-title {
         font-size: 1.75rem;
         line-height: 1.3;
-        text-wrap: nowrap;
+        text-wrap: balance;
       }
     }
     .error-page .error-lead {
@@ -106,14 +106,14 @@
 <body class="error-page" id="top">
   <header class="top">
     <div class="container top-inner">
-      <a aria-label="Studio Obara トップ" class="brand" href="/">
+      <a id="brand-link" aria-label="Studio Obara トップ" class="brand" href="/">
         <strong>STUDIO OBARA</strong>
         <small>INDEPENDENT SOFTWARE STUDIO</small>
       </a>
-      <nav aria-label="メインナビゲーション">
-        <a href="/#apps">アプリ</a>
-        <a href="/guides/">ガイド</a>
-        <a class="nav-home" href="/">トップ</a>
+      <nav id="nav-label" aria-label="メインナビゲーション">
+        <a id="nav-apps" href="/#apps">アプリ</a>
+        <a id="nav-guides" href="/guides/">ガイド</a>
+        <a id="nav-top" class="nav-home" href="/">トップ</a>
       </nav>
     </div>
   </header>
@@ -127,14 +127,14 @@
             <span class="eyebrow-line" aria-hidden="true"></span>
           </div>
           <p class="error-code" aria-hidden="true">404</p>
-          <p class="error-title">お探しのページが見つかりませんでした</p>
+          <p id="title-main" class="error-title">お探しのページが見つかりませんでした</p>
           <p class="error-lead">
-            <span>アドレスが変更されたか、削除された可能性があります。</span>
-            <span>トップまたはアプリ一覧からお進みください。</span>
+            <span id="lead-1">アドレスが変更されたか、削除された可能性があります。</span>
+            <span id="lead-2">トップまたはアプリ一覧からお進みください。</span>
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="/">トップへ <span aria-hidden="true">&nearrow;</span></a>
-            <a class="quiet-link" href="/#apps">アプリ一覧</a>
+            <a id="btn-home-link" class="button primary" href="/"><span id="btn-home">トップへ</span> <span aria-hidden="true">&nearrow;</span></a>
+            <a id="link-apps" class="quiet-link" href="/#apps">アプリ一覧</a>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
@@ -150,12 +150,13 @@
         <p>Independent software by M.Obara</p>
       </div>
       <div class="footer-links">
-        <a href="/">TOP &uarr;</a>
+        <a id="footer-top" href="/">TOP &uarr;</a>
         <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
         <a href="mailto:studiomobara@gmail.com">Contact</a>
       </div>
     </div>
     <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
   </footer>
+  <script src="/404-i18n.js"></script>
 </body>
 </html>

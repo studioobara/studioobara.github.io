@@ -10,50 +10,95 @@
   <link rel="canonical" href="https://studioobara.pages.dev/"/>
   <link href="/styles.css" rel="stylesheet"/>
   <style>
-    .error-page .hero-grid {
-      min-height: min(72vh, 560px);
-      grid-template-columns: 1fr;
-      text-align: center;
-      justify-items: center;
-      padding-block: 72px;
+    .error-page .hero .hero-grid {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px 56px;
+      min-height: min(70vh, 520px);
+      max-width: 980px;
+      margin-inline: auto;
+      padding-block: 56px 64px;
+      box-sizing: border-box;
     }
-    .error-page .hero-copy {
-      max-width: 34rem;
+    .error-page .hero .hero-copy {
+      flex: 1 1 420px;
+      max-width: 540px;
+      padding: 0;
+      text-align: center;
+    }
+    .error-page .hero .hero-visual {
+      flex: 0 0 auto;
+      margin: 0;
+      max-width: 200px;
+    }
+    .error-page .hero .hero-visual img {
+      margin-inline: auto;
     }
     .error-page .error-code {
-      margin: 0 0 8px;
-      font-size: clamp(4.5rem, 14vw, 7.5rem);
-      font-weight: 800;
-      line-height: 1;
+      margin: 0 0 6px;
+      font: 800 clamp(3.5rem, 10vw, 6rem)/1 "DM Sans", sans-serif;
       letter-spacing: -0.04em;
       color: #d9e1ea;
     }
-    .error-page h1 {
-      margin: 0 0 16px;
-      font-size: clamp(1.35rem, 4vw, 1.85rem);
-      line-height: 1.45;
-      font-weight: 800;
+    .error-page .error-title {
+      margin: 0 0 14px;
+      font: 800 clamp(1.35rem, 2.4vw, 1.75rem)/1.35 "Noto Sans JP", "DM Sans", sans-serif;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      text-wrap: balance;
     }
-    .error-page .hero-copy > p {
+    @media (min-width: 768px) {
+      .error-page .error-title {
+        font-size: 1.75rem;
+        line-height: 1.3;
+        text-wrap: nowrap;
+      }
+    }
+    .error-page .error-lead {
       margin: 0;
+      font-size: 15px;
+      line-height: 1.9;
       color: var(--sub);
-      font-size: 14px;
+      text-align: center;
     }
-    .error-page .hero-actions {
+    @media (min-width: 768px) {
+      .error-page .error-lead {
+        display: block;
+      }
+      .error-page .error-lead span {
+        display: block;
+      }
+    }
+    .error-page .hero .hero-actions {
       justify-content: center;
-      margin-top: 28px;
+      flex-wrap: nowrap;
+      gap: 20px 26px;
+      margin-top: 26px;
     }
-    .error-page .hero-visual {
-      margin-top: 8px;
-      max-width: 220px;
-      opacity: 0.92;
+    .error-page .hero .hero-actions .button {
+      flex-shrink: 0;
+    }
+    .error-page .hero .hero-actions .quiet-link {
+      white-space: nowrap;
+    }
+    @media (max-width: 767px) {
+      .error-page .hero .hero-grid {
+        flex-direction: column;
+        padding-block: 48px 52px;
+      }
+      .error-page .hero .hero-copy {
+        flex-basis: auto;
+      }
+      .error-page .error-title {
+        text-wrap: balance;
+      }
     }
     @media (max-width: 640px) {
-      .error-page .top nav a:not(.brand) {
+      .error-page .top nav a:not(.nav-home) {
         display: none;
-      }
-      .error-page .top nav .nav-home {
-        display: inline;
       }
     }
   </style>
@@ -82,8 +127,11 @@
             <span class="eyebrow-line" aria-hidden="true"></span>
           </div>
           <p class="error-code" aria-hidden="true">404</p>
-          <h1>お探しのページが見つかりませんでした</h1>
-          <p>アドレスが変更されたか、削除された可能性があります。トップまたはアプリ一覧からお進みください。</p>
+          <p class="error-title">お探しのページが見つかりませんでした</p>
+          <p class="error-lead">
+            <span>アドレスが変更されたか、削除された可能性があります。</span>
+            <span>トップまたはアプリ一覧からお進みください。</span>
+          </p>
           <div class="hero-actions">
             <a class="button primary" href="/">トップへ <span aria-hidden="true">&nearrow;</span></a>
             <a class="quiet-link" href="/#apps">アプリ一覧</a>

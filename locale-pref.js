@@ -1,5 +1,6 @@
-/* Pick locale from saved preference or browser language (client-side only; no cookies).
-   Japanese canonical URLs (no prefix) are treated as “pick a language”; /en/, /de/, … are explicit. */
+/* Saved locale or first-visit browser language (client-side; no cookies).
+   Japanese URLs (no prefix) redirect to the matching /en/, /de/, … version when appropriate.
+   Search/preview crawlers are not redirected. */
 (function () {
   var KEY = "studioobara.lang";
   var PREFIXES = [
@@ -126,7 +127,6 @@
   var target = stored;
   if (!target) {
     if (current.code !== "ja") return;
-    /* Google renders with en-US; auto-redirect from /slug to /en/slug hides JA URLs from indexing. */
     if (isCrawler()) return;
     target = detectBrowser();
   }

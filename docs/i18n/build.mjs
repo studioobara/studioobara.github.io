@@ -118,7 +118,6 @@ function head(page, code, { title, desc, ld, image, extraHead = "" }) {
     .join("\n");
   return `<head>
   <meta charset="utf-8"/>
-  <script src="/locale-pref.js"></script>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
   <meta content="${esc(desc)}" name="description"/>
@@ -212,6 +211,7 @@ function page(pageObj, code, body, headInfo, { bodyId, htmlExtra } = {}) {
 ${body}
   </main>
   ${footer(code, htmlExtra)}
+  <script src="/locale-pref.js" defer></script>
   <script src="/lang-switch.js" defer></script>
  </body>
 </html>
@@ -602,29 +602,36 @@ for (const p of pageList) {
 
 // ---------- sitemap ----------
 const today = new Date().toISOString().slice(0, 10);
-const generatedLocs = new Set();
-for (const p of pageList) for (const l of LANGS) if (p.langs[l.code]) generatedLocs.add(ORIGIN + urlPath(l.code, p.key));
-
-let xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
-if (!xml.includes("xmlns:xhtml")) {
-  xml = xml.replace(
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
-  );
-}
-xml = xml.replace(/[ \t]*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>\r?\n/g, (m, loc) => (generatedLocs.has(loc) ? "" : m));
+const PRIVACY_SLUGS = [
+  "deskharbor",
+  "lazyswitch",
+  "memopalette",
+  "vireluno",
+  "cursorbeacon",
+  "focusaura",
+  "iconblind",
+  "nightveil",
+];
 const entries = [];
+const allLocs = [];
+for (const slug of PRIVACY_SLUGS) {
+  const loc = `${ORIGIN}/privacy/${slug}/`;
+  allLocs.push(loc);
+  entries.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
+}
 for (const p of pageList) {
-  const have = LANGS.filter((l) => p.langs[l.code]);
-  const alts = have.map(
-    (l) => `      <xhtml:link rel="alternate" hreflang="${l.code}" href="${ORIGIN + urlPath(l.code, p.key)}"/>`
-  ).join("\n");
-  const xd = `      <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN + urlPath("ja", p.key)}"/>`;
-  for (const l of have) {
-    entries.push(`  <url>\n    <loc>${ORIGIN + urlPath(l.code, p.key)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n${xd}\n  </url>`);
+  for (const l of LANGS) {
+    if (!p.langs[l.code]) continue;
+    const loc = ORIGIN + urlPath(l.code, p.key);
+    allLocs.push(loc);
+    entries.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
   }
 }
-xml = xml.replace("</urlset>", entries.join("\n") + "\n</urlset>");
+const xml =
+  `<?xml version="1.0" encoding="UTF-8"?>\n` +
+  `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  entries.join("\n") +
+  "\n</urlset>\n";
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 
 console.log(`Generated ${written.length} pages (${pageList.length} pages x ${LANGS.length} languages).`);

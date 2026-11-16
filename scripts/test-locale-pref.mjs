@@ -58,13 +58,14 @@ function detectBrowser(list) {
 }
 
 /** @returns {string|null} redirect destination pathname or null */
-function decide(pathname, stored, browserLangs) {
+function decide(pathname, stored, browserLangs, { crawler = false } = {}) {
   const current = parsePath(pathname);
   const normalized = stored && CODES.includes(stored) ? stored : null;
-  if (!normalized && current.code !== "ja") return null; // implicit save, no redirect
+  if (!normalized && current.code !== "ja") return null;
   let target = normalized;
   if (!target) {
     if (current.code !== "ja") return null;
+    if (crawler) return null;
     target = detectBrowser(browserLangs);
   }
   if (target === current.code) return null;
@@ -95,5 +96,6 @@ assert.equal(parsePath("/en").code, "en");
 assert.equal(parsePath("/pt-br/guides/").rest, "/guides/");
 assert.equal(parsePath("/pt-br/guides/index.html").rest, "/guides/");
 assert.equal(decide("/guides/index.html", null, ["ko-KR"]), "/ko/guides/");
+assert.equal(decide("/focusaura", null, ["en"], { crawler: true }), null);
 
 console.log(`OK ${cases.length} scenarios`);

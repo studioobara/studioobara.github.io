@@ -1,6 +1,6 @@
 // guides-desktop — pt-BR
 export default {
-  title: "Ícones da área de trabalho | Studio Obara",
+  title: "Ícones da área de trabalho no Windows: ocultar e usar sem minimizar | Studio Obara",
   desc: "Para ocultar os ícones da área de trabalho, use o IconBlind; para usá-los sem minimizar o aplicativo em uso, o DeskHarbor; e para aproveitar os cantos da tela, o LazySwitch.",
   h1: "Ícones da área de trabalho",
   body: [

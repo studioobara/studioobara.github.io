@@ -14,7 +14,7 @@ export default {
   ],
   "langs": {
     "ja": {
-      "title": "ガイド | Studio Obara",
+      "title": "Windows活用ガイド｜デスクトップ・カーソル・スクリーンショット | Studio Obara",
       "desc": "Windows をもっと快適に、もっと便利に。",
       "h1": "ガイド",
       "body": [
@@ -40,7 +40,7 @@ export default {
       }
     },
     "en": {
-      "title": "Guides | Studio Obara",
+      "title": "Windows How-to Guides for Desktop, Cursor & Screenshots | Studio Obara",
       "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner.",
       "h1": "Guides",
       "body": [

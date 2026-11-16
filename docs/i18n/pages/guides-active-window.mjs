@@ -41,7 +41,7 @@ export default {
       }
     },
     "en": {
-      "title": "Which window is active? | Studio Obara",
+      "title": "Which Window Is Active on Windows? FocusAura How-to | Studio Obara",
       "desc": "With several windows open, especially Excel or other Office apps, it is hard to see which one has focus. FocusAura marks the active window with an aura or a neon ring, and can dim everything else.",
       "h1": "Which window is active?",
       "body": [

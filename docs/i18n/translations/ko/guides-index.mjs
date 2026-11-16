@@ -1,6 +1,6 @@
 // ko: guides index copy.
 export default {
-  title: `가이드 | Studio Obara`,
+  title: `Windows 활용 가이드：바탕 화면·커서·스크린샷·활성 창 | Studio Obara`,
   desc: `Windows를 더 쾌적하고 편리하게. 바탕 화면 아이콘 숨기기, 마우스 커서 찾기, 활성 창 강조, 스크린샷 주석 넣기 등 상황별 가이드입니다.`,
   h1: `가이드`,
   body: [

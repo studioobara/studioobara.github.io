@@ -1,6 +1,6 @@
 // guides-active-window — pt-BR
 export default {
-  title: "Não sei qual janela está ativa | Studio Obara",
+  title: "Qual janela está ativa no Windows? Guia do FocusAura | Studio Obara",
   desc: "Com várias janelas abertas, principalmente do Excel e de outros programas do Office, fica difícil saber qual está ativa. O FocusAura destaca a janela ativa com um brilho ou um anel de neon e pode escurecer o restante.",
   h1: "Não sei qual janela está ativa",
   body: [

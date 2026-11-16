@@ -1,5 +1,5 @@
 export default {
-  "title": "桌面圖示 | Studio Obara",
+  "title": "Windows 桌面圖示：隱藏與不最小化視窗即可使用 | Studio Obara",
   "desc": "想隱藏桌面圖示，用 IconBlind；想在不最小化工作中應用程式的情況下使用桌面圖示，用 DeskHarbor；想善用螢幕四角，用 LazySwitch。",
   "h1": "桌面圖示",
   "body": [

@@ -1,5 +1,5 @@
 export default {
-  "title": "Guías | Studio Obara",
+  "title": "Guías de Windows: escritorio, capturas, cursor y ventana activa | Studio Obara",
   "desc": "Haz que Windows sea más cómodo y práctico: ocultar los iconos del escritorio, encontrar el puntero del mouse, ver la ventana activa y más.",
   "h1": "Guías",
   "body": [

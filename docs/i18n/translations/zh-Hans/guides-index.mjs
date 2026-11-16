@@ -1,5 +1,5 @@
 export default {
-  "title": "使用指南 | Studio Obara",
+  "title": "Windows 使用指南：桌面图标、光标、截图与活动窗口 | Studio Obara",
   "desc": "让 Windows 更舒适、更好用。",
   "h1": "使用指南",
   "body": [

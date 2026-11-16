@@ -1,6 +1,6 @@
 // ko: guide "desktop icons".
 export default {
-  title: `바탕 화면 아이콘 | Studio Obara`,
+  title: `Windows 바탕 화면 아이콘 숨기기·최소화 없이 사용하기 | Studio Obara`,
   desc: `아이콘을 숨기려면 IconBlind, 작업 중인 앱을 최소화하지 않고 바탕 화면 아이콘을 쓰려면 DeskHarbor, 화면 모서리를 활용하려면 LazySwitch가 편리합니다.`,
   h1: `바탕 화면 아이콘`,
   body: [

@@ -9,7 +9,7 @@ export default {
   ],
   "langs": {
     "ja": {
-      "title": "デスクトップのアイコン | Studio Obara",
+      "title": "デスクトップのアイコンを隠す・最小化せず使う（Windows） | Studio Obara",
       "desc": "アイコンを隠すなら IconBlind、作業中のアプリを最小化せずにデスクトップアイコンを使うなら DeskHarbor、モニターの四隅を便利に使うなら LazySwitch が便利です。",
       "h1": "デスクトップのアイコン",
       "body": [
@@ -50,7 +50,7 @@ export default {
       }
     },
     "en": {
-      "title": "Desktop icons | Studio Obara",
+      "title": "Windows Desktop Icons: Hide, Show, and Open Without Minimizing | Studio Obara",
       "desc": "Hide Windows desktop icons with IconBlind, or click the real icons without minimizing the app you are using with DeskHarbor. LazySwitch can put either one in a screen corner.",
       "h1": "Desktop icons",
       "body": [

@@ -1,5 +1,5 @@
 export default {
-  title: "Poradniki | Studio Obara",
+  title: "Poradniki Windows: pulpit, kursor, zrzuty ekranu i aktywne okno | Studio Obara",
   desc: "Czytelniejszy pulpit Windows bez utraty wygody: ukrywanie ikon, szukanie wskaźnika, oznaczanie aktywnego okna, adnotacje na zrzucie albo otwieranie aplikacji z rogu ekranu.",
   h1: "Poradniki",
   body: [

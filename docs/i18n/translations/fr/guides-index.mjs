@@ -1,5 +1,5 @@
 export default {
-  title: `Guides | Studio Obara`,
+  title: `Guides Windows : Bureau, curseur, captures et fenêtre active | Studio Obara`,
   desc: `Rendez Windows plus confortable et plus pratique.`,
   h1: `Guides`,
   body: [

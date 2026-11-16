@@ -1,6 +1,6 @@
 // guides-index — pt-BR
 export default {
-  title: "Guias | Studio Obara",
+  title: "Guias do Windows: área de trabalho, cursor, capturas e janela ativa | Studio Obara",
   desc: "Deixe o Windows mais prático e confortável: ocultar ícones da área de trabalho, encontrar o ponteiro do mouse, destacar a janela ativa, anotar capturas de tela e abrir aplicativos pelos cantos da tela.",
   h1: "Guias",
   body: [

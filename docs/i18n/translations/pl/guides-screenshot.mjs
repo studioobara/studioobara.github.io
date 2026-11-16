@@ -1,5 +1,5 @@
 export default {
-  title: "Strzałki i tekst na zrzucie ekranu | Studio Obara",
+  title: "Adnotacje na zrzucie ekranu w Windows: strzałki i tekst | Studio Obara",
   desc: "Chcesz narysować równe strzałki i linie na zrzucie Windows i poprawić je później? Vireluno powstał z myślą o tej samej prostocie co Skitch.",
   h1: "Chcę dodać strzałki i tekst do zrzutu ekranu",
   body: [

@@ -1,5 +1,5 @@
 export default {
-  "title": "No sé qué ventana está activa | Studio Obara",
+  "title": "¿Qué ventana está activa en Windows? Guía de FocusAura | Studio Obara",
   "desc": "Con muchas ventanas abiertas, a veces cuesta saber cuál es la ventana activa o cuál tiene el foco. Para esos casos, FocusAura resalta la ventana activa.",
   "h1": "No sé qué ventana está activa",
   "body": [

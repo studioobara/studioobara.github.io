@@ -19,7 +19,7 @@ node docs/i18n/build.mjs
 `ja`（`/slug`）, `en`（`/en/slug`）, `ko`, `zh-Hans`（`/zh-hans/`）, `zh-Hant`（`/zh-hant/`）, `fr`, `de`, `it`, `es`, `pt-BR`（`/pt-br/`）, `pl`。
 `x-default` は日本語URL。サーバー側の自動リダイレクトはしない。
 
-初回訪問時は `/locale-pref.js` がブラウザ言語に合わせて同一ページの言語版へクライアント側で誘導する（日本語ルートURLのみ。`/en/` など言語付きURLはそのまま尊重し、選択として `localStorage` に保存）。**検索・AI・プレビュー用クローラでは自動誘導しない**（各言語URLをそのまま読ませる。Google は言語別URLへの自動リダイレクトを推奨しない）。手動の言語切替は `lang-switch.js` 経由で `localStorage`（キー `studioobara.lang`）に保存し、以降はブラウザ判定より優先する。Cookie は使わない。
+初回訪問時は `/locale-pref.js` がブラウザ言語に合わせて同一ページの言語版へクライアント側で誘導する（日本語ルートURLのみ。`/en/` など言語付きURLはそのまま尊重し、選択として `localStorage` に保存）。**検索・AI・プレビュー用クローラでは自動誘導しない**。手動の言語切替は `localStorage`（キー `studioobara.lang`）に保存し、以降はそちらを優先する。Cookie は使わない。
 
 ## ページを追加する手順
 

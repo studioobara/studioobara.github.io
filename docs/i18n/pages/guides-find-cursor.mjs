@@ -42,7 +42,7 @@ export default {
       }
     },
     "en": {
-      "title": "You lost the mouse cursor | Studio Obara",
+      "title": "Lost Your Mouse Cursor on Windows? CursorBeacon Guide | Studio Obara",
       "desc": "Lost the mouse pointer on a large Windows desktop or across several monitors? Shake the mouse and CursorBeacon shows where it is. A shortcut can also call it to the center of the current monitor.",
       "h1": "You lost the mouse cursor",
       "body": [

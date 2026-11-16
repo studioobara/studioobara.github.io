@@ -65,6 +65,6 @@ export default {
   ],
   "related": [
     "Wenn Sie nicht erkennen, welches Fenster aktiv ist, hilft <a href=\"@focusaura\">FocusAura</a>. Wenn Sie den Mauszeiger verloren haben, hilft <a href=\"@cursorbeacon\">CursorBeacon</a>.",
-    "Siehe auch: <a href=\"@guides/find-cursor\">Mauszeiger verloren – so finden Sie ihn wieder</a>"
+    "Siehe auch: <a href=\"@guides/find-cursor\">Großer Monitor, Mauszeiger verloren</a>"
   ]
 };

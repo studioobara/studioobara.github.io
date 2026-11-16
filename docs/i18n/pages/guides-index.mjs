@@ -24,12 +24,13 @@ export default {
             "<a href=\"@memopalette\">思いついたことをすぐメモしたい</a>",
             "<a href=\"@guides/desktop#open\">今すぐにデスクトップのアイコンをクリックしたい</a>",
             "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>",
+            "<a href=\"@guides/find-cursor#center\">マウスカーソルを画面の中央に戻したい</a>",
             "<a href=\"@nightveil\">作業中だけスリープを防ぎたい、画面を黒くしたい</a>",
             "<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>",
             "<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠したい</a>",
             "<a href=\"@vireluno#features\">キャプチャした画像を送付したいがセキュリティが心配</a>",
             "<a href=\"@guides/hot-corner\">画面の四隅にマウスを移動するだけでアプリを開きたい</a>",
-            "<a href=\"@guides/find-cursor\">マウスカーソルを見失った</a>",
+            "<a href=\"@guides/find-cursor\">大きいモニターなのでマウスカーソルを見失う</a>",
             "<a href=\"@guides/desktop#hide\">配信者なのでデスクトップを綺麗に見せたい</a>"
           ]
         }
@@ -50,12 +51,13 @@ export default {
             "<a href=\"@memopalette\">You want to write something down as soon as you think of it</a>",
             "<a href=\"@guides/desktop#open\">You want to click a desktop icon right now</a>",
             "<a href=\"@guides/screenshot\">You want arrows or text on a screenshot</a>",
+            "<a href=\"@guides/find-cursor#center\">Move the mouse cursor to the center of the screen</a>",
             "<a href=\"@nightveil\">You want to stop sleep while you work, or black out the screen</a>",
             "<a href=\"@guides/active-window\">You cannot tell which window is active</a>",
             "<a href=\"@guides/desktop#hide\">You want the desktop icons hidden</a>",
             "<a href=\"@vireluno#features\">You want to send a screenshot, and you worry about security</a>",
             "<a href=\"@guides/hot-corner\">You want an app by moving the mouse to a screen corner</a>",
-            "<a href=\"@guides/find-cursor\">You lost the mouse cursor</a>",
+            "<a href=\"@guides/find-cursor\">Lost the mouse cursor on a large monitor</a>",
             "<a href=\"@guides/desktop#hide\">You stream, and you want a clean desktop</a>"
           ]
         }

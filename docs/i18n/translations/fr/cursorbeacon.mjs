@@ -65,6 +65,6 @@ export default {
   ],
   related: [
     `Quand vous ne savez plus quelle fenêtre est active, utilisez <a href="@focusaura">FocusAura</a>. Pour retrouver le pointeur de la souris, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,
-    `Voir aussi : <a href="@guides/find-cursor">Je ne retrouve plus le curseur de la souris</a>.`,
+    `Voir aussi : <a href="@guides/find-cursor">Je perds le curseur de la souris sur un grand écran</a>.`,
   ],
 };

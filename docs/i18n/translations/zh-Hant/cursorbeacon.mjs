@@ -65,6 +65,6 @@ export default {
   ],
   "related": [
     "不確定哪個視窗是使用中時，建議使用 <a href=\"@focusaura\">FocusAura</a>。找不到滑鼠游標時，建議使用 <a href=\"@cursorbeacon\">CursorBeacon</a>。",
-    "也請參考<a href=\"@guides/find-cursor\">找不到滑鼠游標了</a>。"
+    "也請參考<a href=\"@guides/find-cursor\">螢幕太大，找不到滑鼠游標</a>。"
   ]
 };

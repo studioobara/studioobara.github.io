@@ -9,12 +9,13 @@ export default {
         "<a href=\"@memopalette\">想有灵感时马上记下来</a>",
         "<a href=\"@guides/desktop#open\">想马上点一下桌面上的图标</a>",
         "<a href=\"@guides/screenshot\">想在截图上画箭头、加文字</a>",
+        "<a href=\"@guides/find-cursor#center\">想把鼠标指针移回屏幕中央</a>",
         "<a href=\"@nightveil\">想只在工作时防止电脑睡眠，或让屏幕变黑</a>",
         "<a href=\"@guides/active-window\">分不清哪个窗口是当前活动窗口</a>",
         "<a href=\"@guides/desktop#hide\">想隐藏桌面图标</a>",
         "<a href=\"@vireluno#features\">想发送截图，又担心安全问题</a>",
         "<a href=\"@guides/hot-corner\">想把鼠标移到屏幕四角就打开应用</a>",
-        "<a href=\"@guides/find-cursor\">找不到鼠标指针了</a>",
+        "<a href=\"@guides/find-cursor\">屏幕太大，找不到鼠标指针</a>",
         "<a href=\"@guides/desktop#hide\">我是主播，想让桌面看起来干净整洁</a>"
       ]
     }

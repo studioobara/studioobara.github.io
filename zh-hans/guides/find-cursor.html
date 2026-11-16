@@ -4,8 +4,8 @@
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="#f5f6f8" name="theme-color"/>
-  <meta content="在大屏幕或多显示器上找不到鼠标指针、不知道指针在哪里时，可以用 CursorBeacon：晃动鼠标，指针位置立刻一目了然。" name="description"/>
-  <title>找不到鼠标指针了怎么办 | Studio Obara</title>
+  <meta content="大屏幕或多显示器上找不到鼠标指针时，晃动鼠标，CursorBeacon 会标出位置。想把鼠标指针移回屏幕中央时，也可以用快捷键。" name="description"/>
+  <title>屏幕太大，找不到鼠标指针 | Studio Obara</title>
   <link rel="canonical" href="https://studioobara.pages.dev/zh-hans/guides/find-cursor"/>
   <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/find-cursor"/>
   <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/find-cursor"/>
@@ -32,8 +32,8 @@
   <meta property="og:locale:alternate" content="pt_BR"/>
   <meta property="og:locale:alternate" content="pl_PL"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="找不到鼠标指针了怎么办 | Studio Obara"/>
-  <meta property="og:description" content="在大屏幕或多显示器上找不到鼠标指针、不知道指针在哪里时，可以用 CursorBeacon：晃动鼠标，指针位置立刻一目了然。"/>
+  <meta property="og:title" content="屏幕太大，找不到鼠标指针 | Studio Obara"/>
+  <meta property="og:description" content="大屏幕或多显示器上找不到鼠标指针时，晃动鼠标，CursorBeacon 会标出位置。想把鼠标指针移回屏幕中央时，也可以用快捷键。"/>
   <meta property="og:url" content="https://studioobara.pages.dev/zh-hans/guides/find-cursor"/>
   <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
   <meta name="twitter:card" content="summary"/>
@@ -66,9 +66,9 @@
     },
     {
       "@type": "WebPage",
-      "name": "找不到鼠标指针了",
+      "name": "屏幕太大，找不到鼠标指针",
       "url": "https://studioobara.pages.dev/zh-hans/guides/find-cursor",
-      "description": "在大屏幕或多显示器上找不到鼠标指针、不知道指针在哪里时，可以用 CursorBeacon：晃动鼠标，指针位置立刻一目了然。",
+      "description": "大屏幕或多显示器上找不到鼠标指针时，晃动鼠标，CursorBeacon 会标出位置。想把鼠标指针移回屏幕中央时，也可以用快捷键。",
       "inLanguage": "zh-Hans",
       "isPartOf": {
         "@type": "WebSite",
@@ -104,7 +104,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "找不到鼠标指针了",
+          "name": "屏幕太大，找不到鼠标指针",
           "item": "https://studioobara.pages.dev/zh-hans/guides/find-cursor"
         }
       ]
@@ -122,6 +122,14 @@
         },
         {
           "@type": "Question",
+          "name": "想把鼠标指针移回屏幕中央，怎么做？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按快捷键，就会把鼠标指针移到当前显示器的中央，并显示特效。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "只用键盘也能呼出吗？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -133,7 +141,7 @@
           "name": "它也会高亮窗口吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不确定哪个窗口是活动窗口时，推荐使用 FocusAura。找不到鼠标指针时，推荐使用 CursorBeacon。"
+            "text": "不确定哪个窗口是活动窗口时，推荐使用 FocusAura。大屏幕上找不到鼠标指针时，推荐使用 CursorBeacon。"
           }
         },
         {
@@ -189,12 +197,14 @@
    <section class="guide-hero">
     <div class="container">
      <div class="section-kicker">GUIDE</div>
-     <h1>找不到鼠标指针了</h1>
+     <h1>屏幕太大，找不到鼠标指针</h1>
      <div class="guide-copy">
-      <p>在大屏幕或多显示器上，有时会找不到鼠标指针。不知道鼠标指针在哪里时，推荐使用 <a href="/zh-hans/cursorbeacon">CursorBeacon</a>。</p>
-      <p>Windows 自带一个设置：按下 Ctrl 键即可显示鼠标指针的位置。而 CursorBeacon 则是在你快速晃动鼠标时，让指针的位置一目了然。也可以用快捷键，在当前显示器的中央显示鼠标指针。</p>
+      <p>屏幕太大、超宽屏，或者接了多台显示器时，经常会找不到鼠标指针。不知道它在哪里时，推荐使用 <a href="/zh-hans/cursorbeacon">CursorBeacon</a>。</p>
+      <p>Windows 自带一个设置：按下 Ctrl 键即可显示鼠标指针的位置。CursorBeacon 则是在你快速晃动鼠标时，让指针的位置一目了然。</p>
       <p>可以选择脉冲、光点飞散、简单圆圈等多种特效，还能设置颜色、强度、晃动速度的灵敏度以及全程跟随。首次启动后的 15 天内，可试用全部功能。</p>
       <p>如果鼠标指针看得见，却<a href="/zh-hans/guides/active-window">分不清哪个窗口是当前活动窗口</a>，推荐使用 <a href="/zh-hans/focusaura">FocusAura</a>。</p>
+      <h2 id="center">想把鼠标指针移回屏幕中央</h2>
+      <p>用快捷键可以把鼠标指针移回当前显示器的中央。移过去的位置也会出现特效，所以一眼就能看出已经回到中央。</p>
      </div>
     </div>
    </section>
@@ -208,12 +218,16 @@
        <p>会在指针位置显示所选的特效。在特效显示期间移动鼠标，特效也会跟随鼠标指针移动。</p>
       </li>
       <li>
+       <h3>想把鼠标指针移回屏幕中央，怎么做？</h3>
+       <p>按快捷键，就会把鼠标指针移到当前显示器的中央，并显示特效。</p>
+      </li>
+      <li>
        <h3>只用键盘也能呼出吗？</h3>
        <p>可以。按快捷键，就会把鼠标指针召回到显示器中央，并显示特效。</p>
       </li>
       <li>
        <h3>它也会高亮窗口吗？</h3>
-       <p>不确定哪个窗口是活动窗口时，推荐使用 FocusAura。找不到鼠标指针时，推荐使用 CursorBeacon。</p>
+       <p>不确定哪个窗口是活动窗口时，推荐使用 FocusAura。大屏幕上找不到鼠标指针时，推荐使用 CursorBeacon。</p>
       </li>
       <li>
        <h3>可以免费试用吗？</h3>

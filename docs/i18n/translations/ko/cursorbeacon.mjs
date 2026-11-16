@@ -66,6 +66,6 @@ export default {
   ],
   related: [
     `어느 창이 활성 창인지 모르겠을 때는 <a href="@focusaura">FocusAura</a>가 편리합니다. 마우스 커서를 놓쳤을 때는 <a href="@cursorbeacon">CursorBeacon</a>이 편리합니다.`,
-    `<a href="@guides/find-cursor">마우스 커서를 놓쳤어요</a>도 참고해 보세요.`,
+    `<a href="@guides/find-cursor">큰 모니터라서 마우스 커서를 놓쳐요</a>도 참고해 보세요.`,
   ],
 };

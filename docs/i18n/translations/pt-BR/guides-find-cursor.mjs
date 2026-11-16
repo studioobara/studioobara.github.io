@@ -1,13 +1,18 @@
 // guides-find-cursor — pt-BR
 export default {
-  title: "Perdi o ponteiro do mouse | Studio Obara",
-  desc: "Não consegue encontrar o ponteiro do mouse em uma tela grande ou com vários monitores no Windows? O CursorBeacon mostra onde ele está quando você balança o mouse.",
-  h1: "Perdi o ponteiro do mouse",
+  title: "Monitor grande e perco o ponteiro do mouse | Studio Obara",
+  desc: "Perde o ponteiro do mouse em um monitor grande ou em várias telas? Balance o mouse e o CursorBeacon mostra onde ele está. Um atalho coloca o ponteiro no centro da tela.",
+  h1: "Monitor grande e perco o ponteiro do mouse",
   body: [
-    "Em telas grandes ou com vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",
-    "O Windows tem uma configuração que mostra a localização do ponteiro quando você pressiona a tecla Ctrl. O CursorBeacon faz isso quando você balança o mouse rapidamente. Com um atalho de teclado, também é possível exibir o ponteiro no centro do monitor atual.",
+    "Em um monitor grande, uma tela ultrawide ou vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",
+    "O Windows tem uma configuração que mostra a localização do ponteiro quando você pressiona a tecla Ctrl. O CursorBeacon faz isso quando você balança o mouse rapidamente.",
     "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. Você pode testar todos os recursos por 15 dias a partir da primeira execução.",
     "Se o ponteiro está visível, mas <a href=\"@guides/active-window\">você não sabe qual janela está ativa</a>, use o <a href=\"@focusaura\">FocusAura</a>.",
+    {
+      h2: "Quero colocar o ponteiro do mouse no centro da tela",
+      id: "center",
+    },
+    "Com um atalho de teclado, o ponteiro volta ao centro do monitor em que você está. O efeito aparece nesse ponto, então dá para ver na hora que ele se moveu.",
   ],
   faq: [
     {
@@ -15,12 +20,16 @@ export default {
       a: "O efeito escolhido aparece na posição do ponteiro. Se você mover o mouse enquanto o efeito é exibido, ele acompanha o ponteiro.",
     },
     {
+      q: "Como coloco o ponteiro do mouse no centro da tela?",
+      a: "Um atalho move o ponteiro para o centro do monitor atual e exibe o efeito.",
+    },
+    {
       q: "Dá para chamar o ponteiro só pelo teclado?",
       a: "Sim. É possível trazer o ponteiro de volta ao centro do monitor e exibir o efeito.",
     },
     {
       q: "Ele também destaca janelas?",
-      a: "Quando você não sabe qual janela está ativa, use o FocusAura. Quando perder o ponteiro do mouse, use o CursorBeacon.",
+      a: "Quando você não sabe qual janela está ativa, use o FocusAura. Quando perder o ponteiro em um monitor grande, use o CursorBeacon.",
     },
     {
       q: "Posso testar de graça?",

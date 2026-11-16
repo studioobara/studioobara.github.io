@@ -65,6 +65,6 @@ export default {
   ],
   related: [
     "Gdy nie wiesz, które okno jest aktywne, pomoże <a href=\"@focusaura\">FocusAura</a>. Gdy zgubisz kursor myszy, pomoże <a href=\"@cursorbeacon\">CursorBeacon</a>.",
-    "Zobacz też: <a href=\"@guides/find-cursor\">Zgubiłem kursor myszy</a>.",
+    "Zobacz też: <a href=\"@guides/find-cursor\">Duży monitor i gubię kursor myszy</a>.",
   ],
 };

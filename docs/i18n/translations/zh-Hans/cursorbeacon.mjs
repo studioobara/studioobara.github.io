@@ -65,6 +65,6 @@ export default {
   ],
   "related": [
     "不确定哪个窗口处于活动状态时，推荐使用 <a href=\"@focusaura\">FocusAura</a>。找不到鼠标指针时，推荐使用 <a href=\"@cursorbeacon\">CursorBeacon</a>。",
-    "另请参阅：<a href=\"@guides/find-cursor\">找不到鼠标指针了</a>。"
+    "另请参阅：<a href=\"@guides/find-cursor\">屏幕太大，找不到鼠标指针</a>。"
   ]
 };

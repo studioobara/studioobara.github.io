@@ -65,6 +65,6 @@ export default {
   ],
   related: [
     `Quando non capisci quale finestra sia attiva, usa <a href="@focusaura">FocusAura</a>. Quando perdi il puntatore del mouse, usa <a href="@cursorbeacon">CursorBeacon</a>.`,
-    `Leggi anche la guida: <a href="@guides/find-cursor">Ho perso il puntatore del mouse</a>.`,
+    `Leggi anche la guida: <a href="@guides/find-cursor">Monitor grande, perdo il puntatore del mouse</a>.`,
   ],
 };

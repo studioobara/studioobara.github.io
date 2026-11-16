@@ -69,7 +69,7 @@ export default {
       ],
       "related": [
         "どのウィンドウがアクティブかわからないときは、<a href=\"@focusaura\">FocusAura</a>が便利です。マウスカーソルを見失ったときは、<a href=\"@cursorbeacon\">CursorBeacon</a>が便利です。",
-        "<a href=\"@guides/find-cursor\">マウスカーソルを見失った</a> もご参照ください。"
+        "<a href=\"@guides/find-cursor\">大きいモニターなのでマウスカーソルを見失う</a> もご参照ください。"
       ]
     },
     "en": {
@@ -139,7 +139,7 @@ export default {
       ],
       "related": [
         "When you cannot tell which window is active, <a href=\"@focusaura\">FocusAura</a> is the app for that. When you lose the pointer, CursorBeacon is the app for that.",
-        "See also <a href=\"@guides/find-cursor\">You lost the mouse cursor</a>."
+        "See also <a href=\"@guides/find-cursor\">Lost the mouse cursor on a large monitor</a>."
       ]
     }
   },

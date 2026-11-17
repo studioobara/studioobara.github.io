@@ -69,7 +69,8 @@ export default {
     "<a href=\"@memopalette\">Quiero anotar al instante lo que se me ocurre</a>",
     "<a href=\"@guides/desktop#hide\">Hago streaming y quiero un escritorio limpio</a>",
     "<a href=\"@vireluno#features\">Quiero enviar una captura de pantalla, pero me preocupa la seguridad</a>",
-    "<a href=\"@nightveil\">Quiero evitar la suspensión solo mientras trabajo, o poner la pantalla en negro</a>"
+    "<a href=\"@guides/nightveil#keep-awake\">Quiero evitar la suspensión y que se apague la pantalla solo mientras trabajo</a>",
+    "<a href=\"@guides/nightveil#blackout\">Quiero oscurecer la pantalla en lugar del salvapantallas, con las aplicaciones en ejecución</a>"
   ],
   "langH2": "Disponible en 11 idiomas",
   "langP": "Todas las aplicaciones de Studio Obara están disponibles en 11 idiomas, y este sitio web también se puede leer en todos ellos.",

@@ -14,7 +14,7 @@ export default {
       "id": "open"
     },
     "有时想在不中断当前工作的情况下，点一下桌面上的图标。这种时候，如果不必最小化正在使用的应用就能点击图标，就方便多了。推荐使用 <a href=\"@deskharbor\">DeskHarbor</a>。无需专用文件夹，也无需登记图标。桌面上现有的文件和快捷方式会显示在最前面，几乎可以像在桌面上一样操作。切换虚拟桌面后，也能打开桌面上的文件。面板的位置和大小，会按显示器分别记忆。 随附的 DeskSnap 可以保存和还原当前桌面图标的排列。同样随附的 PinnedApps，则可以打开固定在任务栏上的应用。这些功能都可以通过面板的右键菜单使用。",
-    "再配合 <a href=\"@lazyswitch\">LazySwitch</a>，只需把鼠标移到显示器的角落，就能显示 DeskHarbor。<a href=\"@guides/hot-corner\">可以为每个角落分别指定应用</a>。要切换桌面图标的显示/隐藏，推荐使用 <a href=\"@iconblind\">IconBlind</a>。"
+    "配合 <a href=\"@lazyswitch\">LazySwitch</a>，只需把鼠标移到显示器角落，即可调用 Windows 的「显示桌面」、DeskHarbor 面板或桌面图标的显示/隐藏。<a href=\"@guides/hot-corner\">可为每个角落指定不同动作</a>。「显示桌面」会暂时移开已打开的窗口以显示桌面；DeskHarbor 是不用最小化窗口就能点击桌面图标的面板。请按用途分配到角落。若只需切换图标显示，推荐使用 <a href=\"@iconblind\">IconBlind</a>。"
   ],
   "faq": [
     {

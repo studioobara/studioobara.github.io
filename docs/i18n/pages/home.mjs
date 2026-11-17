@@ -74,7 +74,8 @@ export default {
         "<a href=\"@memopalette\">思いついたことをすぐメモしたい</a>",
         "<a href=\"@guides/desktop#hide\">配信者なのでデスクトップを綺麗に見せたい</a>",
         "<a href=\"@vireluno#features\">キャプチャした画像を送付したいがセキュリティが心配</a>",
-        "<a href=\"@nightveil\">作業中だけスリープを防ぎたい、画面を黒くしたい</a>"
+        "<a href=\"@guides/nightveil#keep-awake\">作業中だけスリープ（画面が消えること）を防ぎたい</a>",
+        "<a href=\"@guides/nightveil#blackout\">アプリを動かしたままスクリーンセーバーの代わりに画面を暗くしたい</a>"
       ],
       "langH2": "11言語に対応",
       "langP": "Studio Obaraのすべてのアプリは、11言語に対応しています。",
@@ -160,7 +161,8 @@ export default {
         "<a href=\"@memopalette\">You want to write something down as soon as you think of it</a>",
         "<a href=\"@guides/desktop#hide\">You stream, and you want a clean desktop</a>",
         "<a href=\"@vireluno#features\">You want to send a screenshot, and you worry about security</a>",
-        "<a href=\"@nightveil\">You want to stop sleep while you work, or black out the screen</a>"
+        "<a href=\"@guides/nightveil#keep-awake\">You want to stop sleep and the display turning off while you work</a>",
+        "<a href=\"@guides/nightveil#blackout\">You want to black out the screen instead of a screensaver, with apps still running</a>"
       ],
       "langH2": "Available in 11 languages",
       "langP": "Every Studio Obara app can switch its own interface among these languages, and this website is available in all of them.",

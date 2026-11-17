@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="作業中だけスリープや画面オフを抑えたい場合は NightVeil が便利です。アプリを動かしたまま画面だけ黒くしたい場合も、NightVeil をご利用ください。" name="description"/>
+  <title>作業中のスリープ防止と画面の暗転（Windows） | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.pages.dev/guides/nightveil"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.pages.dev/guides/nightveil"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.pages.dev/en/guides/nightveil"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.pages.dev/ko/guides/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.pages.dev/zh-hans/guides/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.pages.dev/zh-hant/guides/nightveil"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.pages.dev/fr/guides/nightveil"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.pages.dev/de/guides/nightveil"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.pages.dev/it/guides/nightveil"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.pages.dev/es/guides/nightveil"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.pages.dev/pt-br/guides/nightveil"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.pages.dev/pl/guides/nightveil"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.pages.dev/guides/nightveil"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="作業中のスリープ防止と画面の暗転（Windows） | Studio Obara"/>
+  <meta property="og:description" content="作業中だけスリープや画面オフを抑えたい場合は NightVeil が便利です。アプリを動かしたまま画面だけ黒くしたい場合も、NightVeil をご利用ください。"/>
+  <meta property="og:url" content="https://studioobara.pages.dev/guides/nightveil"/>
+  <meta property="og:image" content="https://studioobara.pages.dev/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.pages.dev/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.pages.dev/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "作業中のスリープ防止と、画面の暗転",
+      "url": "https://studioobara.pages.dev/guides/nightveil",
+      "description": "作業中だけスリープや画面オフを抑えたい場合は NightVeil が便利です。アプリを動かしたまま画面だけ黒くしたい場合も、NightVeil をご利用ください。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.pages.dev/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.pages.dev/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "NightVeil",
+          "url": "https://studioobara.pages.dev/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.pages.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://studioobara.pages.dev/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "作業中のスリープ防止と、画面の暗転",
+          "item": "https://studioobara.pages.dev/guides/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "スリープ防止と黒画面は同時に使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "それぞれタスクトレイから個別に切り替えられます。目的に応じてオン／オフしてください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "黒画面にするとアプリは終了しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "終了しません。画面の表示だけを黒くします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Microsoft Store で配布されていますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NightVeil は BOOTH と Vector からの配布です。製品ページのリンク先をご確認ください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara トップ" class="brand" href="/">
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
+    </a>
+    <nav aria-label="メインナビゲーション">
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/guides/nightveil" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/guides/nightveil" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/nightveil" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/nightveil" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/nightveil" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/nightveil" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/nightveil" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/nightveil" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/nightveil" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/nightveil" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/nightveil" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>作業中のスリープ防止と、画面の暗転</h1>
+     <div class="guide-copy">
+      <h2 id="keep-awake">作業中だけスリープ（画面が消えること）を防ぎたい</h2>
+      <p>資料を読んでいるあいだ、別作業に移っているあいだ、長い処理を待っているあいだに、PCがスリープしたり画面が消えたりすると、作業の再開に手間がかかります。仮想マシンやリモートデスクトップを行き来していると、接続先ごとのロック解除も負担になります。</p>
+      <p>そのようなときは <a href="/nightveil">NightVeil</a> が便利です。タスクトレイから「スリープ防止」をオンにすると、必要なあいだだけ PCのスリープと画面オフを抑えられます。オフにすれば、いつもどおりの電源設定に戻ります。資料を見ているだけの時間や、キーボードに触れない作業のあいだに、画面が消えるのを防ぎたい場面に向いています。</p>
+      <p>入力がない時間が続いても「使用中」の状態を保ちたい場合は、入力がないときのアクティブ補助も用意しています。必要な機能だけを組み合わせて使えます。詳しい切り替え方法は NightVeil の製品ページをご覧ください。</p>
+      <h2 id="blackout">アプリを動かしたままスクリーンセーバーの代わりに画面を暗くしたい</h2>
+      <p>席を離れるときや、画面の内容を一時的に見せたくないとき、スクリーンセーバーなら画面が切り替わりますが、アプリを終了したり処理を止めたりする必要はありません。NightVeil の黒画面も同じ考え方です。起動中のアプリやバックグラウンドの処理はそのままに、表示だけを真っ黒にできます。</p>
+      <p>タスクトレイから黒画面をオンにすると、すべてのモニター、またはマウスカーソルがあるモニターだけを対象にできます。オフにすれば、すぐに通常の表示に戻ります。自動で時間経過後に暗くなるスクリーンセーバーとは異なり、必要なときに手動でオン／オフする使い方です。離席モードなど、用途に応じた表示の切り替えもタスクトレイから行えます。</p>
+      <p>スリープ防止と黒画面は別の機能です。資料を見ながら画面が消えるのを防ぎたい場合と、処理を続けたまま画面だけ見せない場合では、目的に合わせて使い分けてください。</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>スリープ防止と黒画面は同時に使えますか？</h3>
+       <p>それぞれタスクトレイから個別に切り替えられます。目的に応じてオン／オフしてください。</p>
+      </li>
+      <li>
+       <h3>黒画面にするとアプリは終了しますか？</h3>
+       <p>終了しません。画面の表示だけを黒くします。</p>
+      </li>
+      <li>
+       <h3>Microsoft Store で配布されていますか？</h3>
+       <p>NightVeil は BOOTH と Vector からの配布です。製品ページのリンク先をご確認ください。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>NightVeilの機能を見る</h2>
+      <p>作業中だけスリープや画面オフを抑えたい場合も、アプリを動かしたまま画面だけ黒くしたい場合も、NightVeil が便利です。詳しくは製品ページをご覧ください。</p>
+     </div>
+     <a class="button primary" href="/nightveil">NightVeilを見る &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

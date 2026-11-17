@@ -69,7 +69,8 @@ export default {
     "<a href=\"@memopalette\">想有灵感时马上记下来</a>",
     "<a href=\"@guides/desktop#hide\">我是主播，想让桌面看起来干净整洁</a>",
     "<a href=\"@vireluno#features\">想发送截图，又担心安全问题</a>",
-    "<a href=\"@nightveil\">想只在工作时防止电脑睡眠，或让屏幕变黑</a>"
+    "<a href=\"@guides/nightveil#keep-awake\">只想在工作时防止睡眠（屏幕熄灭）</a>",
+    "<a href=\"@guides/nightveil#blackout\">想在应用继续运行时将屏幕变暗，代替屏幕保护程序</a>"
   ],
   "langH2": "支持 11 种语言",
   "langP": "Studio Obara 的所有应用都支持 11 种语言，本网站也提供这 11 种语言的版本。",

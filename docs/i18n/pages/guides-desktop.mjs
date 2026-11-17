@@ -24,7 +24,7 @@ export default {
           "id": "open"
         },
         "今の作業を中断せずに、デスクトップのアイコンをクリックしたいことがあります。そんなときは今使っているアプリを最小化せずにアイコンをクリックできたほうが便利です。そんなときは <a href=\"@deskharbor\">DeskHarbor</a> が便利です。専用フォルダもアイコンの登録も必要ありません。いまデスクトップにあるファイルやショートカットが最前面に表示され、デスクトップとほぼ同様の処理ができます。仮想デスクトップを切り替えても、デスクトップのファイルを開けます。パレットの位置と大きさは、モニターごとに覚えています。 同梱している DeskSnap により今現在のデスクトップアイコンの配置の保存と復元もできます。また、同じく同梱している PinnedApps により、タスクバーにピン留めしたアプリを開くこともできます。これらはパネルの右クリックメニューから実行できます。",
-                "<a href=\"@lazyswitch\">LazySwitch</a> を導入すれば、マウスをモニターの隅に移動するだけで DeskHarbor を表示することもできます。<a href=\"@guides/hot-corner\">それぞれの角ごとにアプリを割り当てます</a>。デスクトップのアイコンの表示／非表示を切り替えるなら、<a href=\"@iconblind\">IconBlind</a> が便利です。"
+        "<a href=\"@lazyswitch\">LazySwitch</a> を導入すれば、マウスをモニターの隅に移動するだけで、Windows の「デスクトップの表示」や DeskHarbor のパレット、デスクトップアイコンの表示／非表示などを呼び出せます。<a href=\"@guides/hot-corner\">角ごとに動作を割り当てます</a>。「デスクトップの表示」は開いているウィンドウを一時的に手前からどけてデスクトップを見せる操作で、DeskHarbor はウィンドウを最小化せずにデスクトップのアイコンをクリックできるパレットです。用途に応じて角へ割り当ててください。アイコンの表示だけを切り替えたい場合は <a href=\"@iconblind\">IconBlind</a> が便利です。"
       ],
       "faq": [
         {
@@ -65,7 +65,7 @@ export default {
           "id": "open"
         },
         "Sometimes you want to click a desktop icon without interrupting what you are doing. It is easier if you can do that without minimizing the app you are using. <a href=\"@deskharbor\">DeskHarbor</a> is the app for that. You do not need a special folder, and you do not register the icons. The files and shortcuts on the desktop come to the front, and you can handle them almost the same way as on the desktop. They still open after you switch virtual desktops. The palette position and size are remembered per monitor. DeskSnap, included with DeskHarbor, saves and restores the current icon layout. PinnedApps, also included, opens apps pinned to the taskbar. Both are in the palette’s right-click menu.",
-                "With <a href=\"@lazyswitch\">LazySwitch</a>, moving the pointer into a corner of the monitor can open DeskHarbor. <a href=\"@guides/hot-corner\">Assign an app to each corner</a>. To show or hide the icons, <a href=\"@iconblind\">IconBlind</a> is the app for that."
+        "With <a href=\"@lazyswitch\">LazySwitch</a>, moving the pointer into a corner of the monitor can call up Show desktop in Windows, the DeskHarbor palette, or show and hide desktop icons. <a href=\"@guides/hot-corner\">Assign an action to each corner</a>. Show desktop temporarily moves open windows aside so you can see the wallpaper and icons; DeskHarbor is a palette that lets you click desktop icons without minimizing your windows. Assign the one you need to a corner. To toggle icon visibility only, <a href=\"@iconblind\">IconBlind</a> is the app for that."
       ],
       "faq": [
         {

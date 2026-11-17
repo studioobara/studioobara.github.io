@@ -69,7 +69,8 @@ export default {
     "<a href=\"@memopalette\">Einen Gedanken sofort notieren</a>",
     "<a href=\"@guides/desktop#hide\">Beim Streamen einen aufgeräumten Desktop zeigen</a>",
     "<a href=\"@vireluno#features\">Einen Screenshot senden, aber unsicher wegen der Sicherheit</a>",
-    "<a href=\"@nightveil\">Nur während der Arbeit den Energiesparmodus verhindern oder den Bildschirm schwarz schalten</a>"
+    "<a href=\"@guides/nightveil#keep-awake\">Energiesparmodus und Bildschirmabschaltung nur während der Arbeit verhindern</a>",
+    "<a href=\"@guides/nightveil#blackout\">Bildschirm wie ein Bildschirmschoner abdunkeln, während Apps laufen</a>"
   ],
   "langH2": "In 11 Sprachen",
   "langP": "Alle Apps von Studio Obara lassen sich in 11 Sprachen umschalten, und auch diese Website gibt es in allen 11.",

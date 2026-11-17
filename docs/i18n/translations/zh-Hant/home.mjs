@@ -69,7 +69,8 @@ export default {
     "<a href=\"@memopalette\">想到什麼就立刻記下來</a>",
     "<a href=\"@guides/desktop#hide\">我是直播主，想讓桌面看起來乾淨俐落</a>",
     "<a href=\"@vireluno#features\">想傳送截圖，但擔心資訊安全</a>",
-    "<a href=\"@nightveil\">只想在工作時防止睡眠、想讓螢幕變成黑畫面</a>"
+    "<a href=\"@guides/nightveil#keep-awake\">只想在工作時防止睡眠（螢幕熄滅）</a>",
+    "<a href=\"@guides/nightveil#blackout\">想在應用程式繼續執行時將螢幕變暗，代替螢幕保護程式</a>"
   ],
   "langH2": "支援 11 種語言",
   "langP": "Studio Obara 的所有應用程式皆支援 11 種語言，本網站也提供 11 種語言版本。",

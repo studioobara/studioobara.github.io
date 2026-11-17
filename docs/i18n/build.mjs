@@ -40,7 +40,7 @@ for (const f of fs.readdirSync(PAGES_DIR).filter((f) => f.endsWith(".mjs")).sort
 }
 const pageList = [
   ...["", "memopalette", "cursorbeacon", "vireluno", "deskharbor", "lazyswitch", "focusaura", "nightveil", "iconblind",
-    "guides/", "guides/find-cursor", "guides/active-window", "guides/desktop", "guides/screenshot", "guides/hot-corner"]
+    "guides/", "guides/find-cursor", "guides/active-window", "guides/desktop", "guides/screenshot", "guides/hot-corner", "guides/nightveil"]
     .filter((k) => pages[k]).map((k) => pages[k]),
 ];
 for (const k of Object.keys(pages)) if (!pageList.includes(pages[k])) pageList.push(pages[k]);

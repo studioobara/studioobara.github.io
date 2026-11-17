@@ -1,5 +1,5 @@
 export default {
-  title: `Studio Obara | Piccole app per Windows, per lavorare meglio`,
+  title: `Studio Obara | Piccole utility Windows per desktop quotidiano`,
   desc: `Piccole app per Windows che risolvono i fastidi di tutti i giorni: trovare il puntatore, riconoscere la finestra attiva, nascondere le icone del desktop e annotare gli screenshot.`,
   h1: [
     `Ogni giorno un po’`,
@@ -56,7 +56,7 @@ export default {
     },
   ],
   guidesH2: `Guide`,
-  guidesLead: `Per chi vuole un desktop Windows su misura e bello da vedere, senza rinunciare alla comodità…`,
+  guidesLead: `Vuoi un desktop Windows personalizzato e curato, senza rinunciare alla comodità? Ecco soluzioni pratiche.`,
   guideLinks: [
     `<a href="@guides/find-cursor">Monitor grande, perdo il puntatore del mouse</a>`,
     `<a href="@guides/active-window">Non capisco qual è la finestra attiva</a>`,

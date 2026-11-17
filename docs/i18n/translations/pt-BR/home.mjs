@@ -1,6 +1,6 @@
 // home — pt-BR
 export default {
-  title: "Studio Obara | Pequenos aplicativos para Windows",
+  title: "Studio Obara | Utilitários Windows para área de trabalho diária",
   desc: "Pequenos aplicativos para Windows que resolvem os incômodos do dia a dia: encontrar o ponteiro do mouse, ver a janela ativa, ocultar ícones da área de trabalho, anotar capturas de tela e mais.",
   h1: [
     "Pequenos aplicativos",
@@ -57,7 +57,7 @@ export default {
     },
   ],
   guidesH2: "Guias",
-  guidesLead: "Para quem quer deixar a área de trabalho do Windows bonita e do seu jeito, sem perder a praticidade…",
+  guidesLead: "Quer uma área de trabalho Windows do seu jeito, bonita e sem perder praticidade? Confira soluções práticas.",
   guideLinks: [
     "<a href=\"@guides/find-cursor\">Monitor grande e perco o ponteiro do mouse</a>",
     "<a href=\"@guides/active-window\">Não sei qual janela está ativa</a>",

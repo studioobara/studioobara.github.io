@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | 让日常更便利、更舒适的 Windows 小工具",
+  "title": "Studio Obara | Windows 桌面小工具合集：打造更美观顺手的日常体验",
   "desc": "把日常使用电脑时的不便，做成一个个小巧的 Windows 应用：找鼠标指针、看清活动窗口、隐藏桌面图标、截图标注等。",
   "h1": [
     "让日常多一点",
@@ -56,7 +56,7 @@ export default {
     }
   ],
   "guidesH2": "使用指南",
-  "guidesLead": "想把 Windows 桌面打造成自己喜欢的样子，让它更美观，却又不想因此变得难用。如果你有这样的想法……",
+  "guidesLead": "想把 Windows 桌面打造成自己喜欢的样子，让它更美观，却又不想因此变得难用。这里提供实用的解决办法。",
   "guideLinks": [
     "<a href=\"@guides/find-cursor\">屏幕太大，找不到鼠标指针</a>",
     "<a href=\"@guides/active-window\">分不清哪个窗口是当前活动窗口</a>",

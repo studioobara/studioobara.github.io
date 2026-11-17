@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | Pequeñas utilidades para Windows",
+  "title": "Studio Obara | Utilidades Windows para escritorio y día a día",
   "desc": "Pequeñas aplicaciones para Windows: encuentra el puntero del mouse, identifica la ventana activa, oculta los iconos del escritorio y anota tus capturas de pantalla.",
   "h1": [
     "Tu día a día,",
@@ -56,7 +56,7 @@ export default {
     }
   ],
   "guidesH2": "Guías",
-  "guidesLead": "Para quienes quieren personalizar y embellecer el escritorio de Windows, pero sin que eso lo haga menos cómodo…",
+  "guidesLead": "Quieres disfrutar de un escritorio Windows a tu gusto, bonito y sin volverlo incómodo. Aquí tienes soluciones prácticas.",
   "guideLinks": [
     "<a href=\"@guides/find-cursor\">Monitor grande y pierdo el puntero del mouse</a>",
     "<a href=\"@guides/active-window\">No sé qué ventana está activa</a>",

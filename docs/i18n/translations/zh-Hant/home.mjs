@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | 讓日常多一點便利與舒適 | Windows 小工具",
+  "title": "Studio Obara | Windows 桌面小工具合集：打造更美更順手的日常體驗",
   "desc": "把日常工作中的小小不便，做成小巧實用的 Windows 應用程式。找滑鼠游標、標示使用中視窗、隱藏桌面圖示、截圖加標註，一次解決。",
   "h1": [
     "讓日常多一點",
@@ -56,7 +56,7 @@ export default {
     }
   ],
   "guidesH2": "指南",
-  "guidesLead": "想把 Windows 桌面弄得美觀、符合自己的喜好，卻不想因此用起來不方便的人，看這裡…",
+  "guidesLead": "想把 Windows 桌面打造成自己喜歡的樣子，讓它更美觀，卻又不想因此變得難用。這裡提供實用的解決辦法。",
   "guideLinks": [
     "<a href=\"@guides/find-cursor\">螢幕太大，找不到滑鼠游標</a>",
     "<a href=\"@guides/active-window\">分不清哪個視窗是使用中的視窗</a>",

@@ -1,5 +1,5 @@
 export default {
-  title: `Studio Obara | Petits utilitaires Windows pour le quotidien`,
+  title: `Studio Obara | Petits utilitaires Windows pour bureau au quotidien`,
   desc: `Petites applications Windows : retrouver le curseur de la souris, repérer la fenêtre active, masquer les icônes du Bureau, annoter vos captures d’écran.`,
   h1: [
     `Le quotidien, un peu`,
@@ -56,7 +56,7 @@ export default {
     },
   ],
   guidesH2: `Guides`,
-  guidesLead: `Vous voulez un Bureau Windows à votre goût, beau, sans qu’il devienne moins pratique ? Voici par où commencer…`,
+  guidesLead: `Vous voulez un Bureau Windows à votre goût, beau à regarder, sans sacrifier la praticité ? Voici des solutions concrètes.`,
   guideLinks: [
     `<a href="@guides/find-cursor">Je perds le curseur de la souris sur un grand écran</a>`,
     `<a href="@guides/active-window">Je ne sais pas quelle fenêtre est active</a>`,

@@ -1,6 +1,6 @@
 // ko: home page copy.
 export default {
-  title: `Studio Obara | 작은 Windows 유틸리티 앱 모음`,
+  title: `Studio Obara | Windows용 바탕 화면·일상 작은 유틸리티 앱 모음`,
   desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 아이콘 숨기기, 스크린샷 주석까지. 일상 작업의 불편함을 해결하는 작은 Windows 앱을 만듭니다.`,
   h1: [
     `일상을 조금 더`,
@@ -57,7 +57,7 @@ export default {
     },
   ],
   guidesH2: `가이드`,
-  guidesLead: `Windows 바탕 화면을 취향대로 꾸미고 싶지만, 그 때문에 불편해지는 것은 싫은 분께…`,
+  guidesLead: `Windows 바탕 화면을 취향대로 즐기고 예쁘게 꾸미고 싶지만, 그 때문에 불편해지는 것은 싫다면 실용적인 해결책을 소개합니다.`,
   guideLinks: [
     `<a href="@guides/find-cursor">큰 모니터라서 마우스 커서를 놓쳐요</a>`,
     `<a href="@guides/active-window">어느 창이 활성 창인지 모르겠어요</a>`,

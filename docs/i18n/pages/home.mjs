@@ -4,7 +4,7 @@ export default {
   "type": "home",
   "langs": {
     "ja": {
-      "title": "Studio Obara | 日常を少し、便利で快適に。",
+      "title": "Studio Obara | Windows向けデスクトップ小さなユーティリティ | 日常を少し便利に",
       "desc": "日常の作業で不便に感じることを、小さなWindowsアプリにしています。",
       "h1": [
         "日常を少し、",
@@ -61,7 +61,7 @@ export default {
         }
       ],
       "guidesH2": "ガイド",
-      "guidesLead": "Windows のデスクトップ環境を自分好みに楽しみたい。美しくしたい。しかしそのために不便になることは避けたい人へ…",
+      "guidesLead": "Windows のデスクトップ環境を自分好みに楽しみたい。美しくしたい。しかしそのために不便になることは避けたい人へ、便利な解決案をご紹介します。",
       "guideLinks": [
         "<a href=\"@guides/find-cursor\">大きいモニターなのでマウスカーソルを見失う</a>",
         "<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>",
@@ -92,7 +92,7 @@ export default {
       "disclaimer": "Microsoft、Windows、Excel、秀丸エディタなど、記載されている各社の製品名・サービス名は、それぞれの所有者の商標または登録商標です。"
     },
     "en": {
-      "title": "Studio Obara | Small Windows utilities",
+      "title": "Studio Obara | Small Windows utilities for desktop and daily work",
       "desc": "Small Windows apps for a desktop you can shape without making work harder. Find the cursor, see the active window, hide icons, annotate screenshots, and open desktop files without minimizing.",
       "h1": [
         "Small Windows utilities",
@@ -148,7 +148,7 @@ export default {
         }
       ],
       "guidesH2": "Guides",
-      "guidesLead": "You want a Windows desktop that looks the way you like, and stays easy to use.",
+      "guidesLead": "You want a Windows desktop you can enjoy on your terms and keep looking good—without extra hassle. Here are practical fixes.",
       "guideLinks": [
         "<a href=\"@guides/find-cursor\">Lost the mouse cursor on a large monitor</a>",
         "<a href=\"@guides/active-window\">You cannot tell which window is active</a>",

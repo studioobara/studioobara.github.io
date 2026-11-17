@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | Kleine Windows-Apps für den Alltag",
+  "title": "Studio Obara | Kleine Windows-Desktop-Utilities für den Alltag",
   "desc": "Kleine Windows-Apps für einen Desktop, der so aussehen darf, wie Sie möchten, ohne die Arbeit zu erschweren. Mauszeiger finden, aktives Fenster erkennen, Symbole ausblenden, Screenshots beschriften.",
   "h1": [
     "Den Alltag etwas",
@@ -56,7 +56,7 @@ export default {
     }
   ],
   "guidesH2": "Anleitungen",
-  "guidesLead": "Für alle, die ihren Windows-Desktop nach eigenem Geschmack schön haben möchten, ohne dass er dadurch unpraktisch wird.",
+  "guidesLead": "Sie möchten Ihren Windows-Desktop nach eigenem Geschmack genießen und schön gestalten, ohne dass es unbequem wird? Hier finden Sie praktische Lösungen.",
   "guideLinks": [
     "<a href=\"@guides/find-cursor\">Großer Monitor, Mauszeiger verloren</a>",
     "<a href=\"@guides/active-window\">Unklar, welches Fenster aktiv ist</a>",

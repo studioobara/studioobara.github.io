@@ -1,5 +1,5 @@
 export default {
-  title: "Studio Obara | Małe aplikacje dla Windows",
+  title: "Studio Obara | Małe narzędzia Windows na pulpit i co dzień",
   desc: "Małe aplikacje dla Windows, które usuwają drobne uciążliwości w codziennej pracy: znajdź kursor myszy, zobacz aktywne okno, ukryj ikony pulpitu i dodaj adnotacje do zrzutów ekranu.",
   h1: [
     "Na co dzień",
@@ -56,7 +56,7 @@ export default {
     },
   ],
   guidesH2: "Poradniki",
-  guidesLead: "Dla tych, którzy chcą urządzić pulpit Windows po swojemu i uczynić go ładniejszym, ale bez utraty wygody…",
+  guidesLead: "Chcesz cieszyć się pulpitem Windows na swój sposób — ładnym, ale bez utraty wygody? Oto praktyczne rozwiązania.",
   guideLinks: [
     "<a href=\"@guides/find-cursor\">Duży monitor i gubię kursor myszy</a>",
     "<a href=\"@guides/active-window\">Nie wiem, które okno jest aktywne</a>",

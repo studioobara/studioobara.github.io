@@ -19,7 +19,7 @@ export default {
     },
     {
       h: `Annotazioni sempre modificabili, in formato PNG`,
-      p: `Vireluno PNG è un normale file PNG: lo visualizzi e lo condividi con qualsiasi altra app. Riaprilo con Vireluno e potrai modificare di nuovo le annotazioni salvate.`,
+      p: `Vireluno PNG è un normale file PNG: lo visualizzi e lo condividi con qualsiasi altra app. Riaprilo con Vireluno e potrai modificare di nuovo le annotazioni salvate. Anche unendo più immagini in una sola, le annotazioni dei Vireluno PNG originali restano modificabili come oggetti dopo l’unione.`,
       hl: true,
     },
     {
@@ -70,6 +70,10 @@ export default {
     {
       q: `Posso modificare le annotazioni dopo aver salvato?`,
       a: `Se salvi come Vireluno PNG, potrai modificarle anche in seguito. Vireluno PNG è un normale file PNG, quindi si può visualizzare e modificare anche con altre app. Se però lo salvi con un’altra app, le informazioni sulle annotazioni vanno perse e non potrai più modificarle.`,
+    },
+    {
+      q: `Se unisco più immagini, posso ancora modificare le annotazioni?`,
+      a: `Sì. Le annotazioni dei Vireluno PNG originali restano modificabili come oggetti anche dopo l’unione in un’unica immagine.`,
     },
     {
       q: `Se invio a chi usa Vireluno un’immagine con pixelatura o oscuramento nero, può annullarli?`,

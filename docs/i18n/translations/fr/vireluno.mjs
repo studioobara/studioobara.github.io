@@ -19,7 +19,7 @@ export default {
     },
     {
       h: `Un PNG aux annotations modifiables`,
-      p: `Un Vireluno PNG est un PNG ordinaire : d’autres applications peuvent l’afficher et vous pouvez le partager tel quel. Rouvrez-le dans Vireluno pour modifier de nouveau vos annotations.`,
+      p: `Un Vireluno PNG est un PNG ordinaire : d’autres applications peuvent l’afficher et vous pouvez le partager tel quel. Rouvrez-le dans Vireluno pour modifier de nouveau vos annotations. Même en fusionnant plusieurs images en une seule, les annotations des Vireluno PNG sources restent modifiables comme objets après la fusion.`,
       hl: true,
     },
     {
@@ -70,6 +70,10 @@ export default {
     {
       q: `Puis-je modifier plus tard les annotations enregistrées ?`,
       a: `Oui, si vous enregistrez au format Vireluno PNG : vous pourrez les modifier lors des ouvertures suivantes. Un Vireluno PNG s’affiche et se modifie aussi dans d’autres applications comme un PNG ordinaire. En revanche, si un autre logiciel réenregistre le fichier, les informations d’annotation sont perdues et les annotations ne sont plus modifiables.`,
+    },
+    {
+      q: `Si je fusionne plusieurs images, puis-je encore modifier les annotations ?`,
+      a: `Oui. Les annotations des Vireluno PNG sources restent modifiables comme objets même après la fusion en une seule image.`,
     },
     {
       q: `Si j’envoie une image pixélisée ou caviardée à une personne qui utilise Vireluno, peut-elle annuler l’effet ?`,

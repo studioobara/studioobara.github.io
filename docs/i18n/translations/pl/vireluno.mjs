@@ -19,7 +19,7 @@ export default {
     },
     {
       h: "Adnotacje do edycji nawet w pliku PNG",
-      p: "Vireluno PNG to zwykły obraz PNG, więc inne aplikacje bez problemu go wyświetlą, a ty możesz go udostępnić. Po ponownym otwarciu w Vireluno adnotacje znów można edytować.",
+      p: "Vireluno PNG to zwykły obraz PNG, więc inne aplikacje bez problemu go wyświetlą, a ty możesz go udostępnić. Po ponownym otwarciu w Vireluno adnotacje znów można edytować. Nawet po scaleniu kilku obrazów w jeden adnotacje ze źródłowych plików Vireluno PNG nadal można edytować jako obiekty.",
       hl: true,
     },
     {
@@ -70,6 +70,10 @@ export default {
     {
       q: "Czy zapisane adnotacje można później poprawić?",
       a: "Zapisz plik jako Vireluno PNG, a adnotacje będzie można edytować także później. Inne aplikacje otworzą go jak zwykły plik PNG. Jeśli zapiszesz plik w innej aplikacji, dane adnotacji zostaną utracone i nie da się ich już edytować.",
+    },
+    {
+      q: "Czy po scaleniu kilku obrazów można nadal edytować adnotacje?",
+      a: "Tak. Adnotacje ze źródłowych plików Vireluno PNG zachowują się jako edytowalne obiekty nawet po scaleniu ich w jeden obraz.",
     },
     {
       q: "Czy jeśli wyślę obraz z mozaiką lub zaczernieniem komuś, kto ma Vireluno, da się je cofnąć?",

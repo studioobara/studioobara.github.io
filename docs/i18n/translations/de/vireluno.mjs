@@ -19,7 +19,7 @@ export default {
     },
     {
       "h": "Anmerkungen im PNG später erneut bearbeiten",
-      "p": "Ein Vireluno PNG ist ein ganz normales PNG und lässt sich in anderen Apps anzeigen und weitergeben. Öffnen Sie es erneut in Vireluno, können Sie die gespeicherten Anmerkungen wieder bearbeiten.",
+      "p": "Ein Vireluno PNG ist ein ganz normales PNG und lässt sich in anderen Apps anzeigen und weitergeben. Öffnen Sie es erneut in Vireluno, können Sie die gespeicherten Anmerkungen wieder bearbeiten. Auch beim Zusammenführen mehrerer Bilder zu einem einzigen bleiben die Anmerkungen der ursprünglichen Vireluno PNGs als Objekte bearbeitbar.",
       "hl": true
     },
     {
@@ -70,6 +70,10 @@ export default {
     {
       "q": "Kann ich gespeicherte Anmerkungen später noch ändern?",
       "a": "Wenn Sie als Vireluno PNG speichern, lassen sich die Anmerkungen auch später noch ändern. Ein Vireluno PNG ist eine ganz normale PNG-Datei, die sich in anderen Apps anzeigen und bearbeiten lässt. Speichern Sie die Datei jedoch in einer anderen App, gehen die Anmerkungsdaten verloren, und die Anmerkungen sind nicht mehr bearbeitbar."
+    },
+    {
+      "q": "Lassen sich nach dem Zusammenführen mehrerer Bilder die Anmerkungen noch bearbeiten?",
+      "a": "Ja. Die Anmerkungen der ursprünglichen Vireluno PNGs bleiben auch nach dem Zusammenführen zu einem Bild als Objekte bearbeitbar."
     },
     {
       "q": "Lassen sich Verpixelung oder Schwärzung rückgängig machen, wenn ich das Bild an jemanden mit Vireluno sende?",

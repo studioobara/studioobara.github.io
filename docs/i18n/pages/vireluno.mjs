@@ -23,7 +23,7 @@ export default {
         },
         {
           "h": "PNGのまま、注釈を再編集",
-          "p": "Vireluno PNGは通常のPNG画像なので、他のアプリでそのまま表示・共有できます。Virelunoで開き直せば、保存した注釈を再度編集できます。",
+          "p": "Vireluno PNGは通常のPNG画像なので、他のアプリでそのまま表示・共有できます。Virelunoで開き直せば、保存した注釈を再度編集できます。複数の画像を1枚に結合しても、結合元のVireluno PNGの注釈は、結合後もオブジェクトとして編集できます。",
           "hl": true
         },
         {
@@ -76,6 +76,10 @@ export default {
           "a": "Vireluno PNG として保存を行うと次回以降も修正できます。Vireluno PNG は一般的な PNG ファイルとして他のアプリでの表示や編集もできます。他のアプリで保存した場合は注釈情報がなくなるため注釈の編集はできなくなります。"
         },
         {
+          "q": "複数の画像を結合すると、注釈の編集はできなくなりますか？",
+          "a": "できなくなりません。結合元のVireluno PNGの注釈は、1枚に結合したあともオブジェクトとして編集できます。"
+        },
+        {
           "q": "モザイクや黒塗りした画像を Vireluno を利用している人へ送付した場合、解除されませんか？",
           "a": "ご安心ください。モザイクと黒塗りは復元できないように、オブジェクトではなく画像そのものに反映していますので復元されることはありません。"
         },
@@ -126,7 +130,7 @@ export default {
         },
         {
           "h": "Edit annotations again, still as PNG",
-          "p": "A Vireluno PNG is a normal PNG, so other apps can show it and you can share it. Open it in Vireluno and the annotations are editable again.",
+          "p": "A Vireluno PNG is a normal PNG, so other apps can show it and you can share it. Open it in Vireluno and the annotations are editable again. Merge several images into one and the annotations from the original Vireluno PNGs are still there as editable objects.",
           "hl": true
         },
         {
@@ -177,6 +181,10 @@ export default {
         {
           "q": "Can I edit annotations later?",
           "a": "Save as a Vireluno PNG and you can edit the marks again next time. Other apps can still open it as a normal PNG. If another app saves the file, the annotation data is gone and the marks can no longer be edited."
+        },
+        {
+          "q": "If I merge multiple images, do the annotations stop being editable?",
+          "a": "No. The annotations from the original Vireluno PNGs remain editable as objects after merging into a single image."
         },
         {
           "q": "If I send a mosaic or blacked-out image to someone who has Vireluno, can they undo it?",

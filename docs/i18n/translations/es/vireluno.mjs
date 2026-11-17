@@ -19,7 +19,7 @@ export default {
     },
     {
       "h": "Vuelve a editar las anotaciones sin dejar de ser PNG",
-      "p": "Un Vireluno PNG es una imagen PNG normal, así que otras aplicaciones pueden mostrarla y compartirla sin problema. Si la abres de nuevo en Vireluno, podrás volver a editar las anotaciones guardadas.",
+      "p": "Un Vireluno PNG es una imagen PNG normal, así que otras aplicaciones pueden mostrarla y compartirla sin problema. Si la abres de nuevo en Vireluno, podrás volver a editar las anotaciones guardadas. Al combinar varias imágenes en una sola, las anotaciones de los Vireluno PNG de origen se mantienen editables como objetos tras la combinación.",
       "hl": true
     },
     {
@@ -70,6 +70,10 @@ export default {
     {
       "q": "¿Se pueden corregir más tarde las anotaciones guardadas?",
       "a": "Si guardas como Vireluno PNG, podrás modificarlas la próxima vez. Un Vireluno PNG también se puede ver y editar en otras aplicaciones como un archivo PNG normal. Si guardas el archivo desde otra aplicación, se pierde la información de las anotaciones y ya no podrás editarlas."
+    },
+    {
+      "q": "Si combino varias imágenes, ¿puedo seguir editando las anotaciones?",
+      "a": "Sí. Las anotaciones de los Vireluno PNG de origen se mantienen editables como objetos incluso después de combinarlas en una sola imagen."
     },
     {
       "q": "Si envío una imagen con pixelado o tapada con negro a alguien que usa Vireluno, ¿puede deshacerlo?",

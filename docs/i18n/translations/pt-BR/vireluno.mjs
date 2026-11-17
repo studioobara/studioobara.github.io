@@ -20,7 +20,7 @@ export default {
     },
     {
       h: "Continue editando as anotações, ainda em PNG",
-      p: "O Vireluno PNG é uma imagem PNG comum, que outros aplicativos abrem e compartilham normalmente. Abra no Vireluno de novo e edite as anotações salvas.",
+      p: "O Vireluno PNG é uma imagem PNG comum, que outros aplicativos abrem e compartilham normalmente. Abra no Vireluno de novo e edite as anotações salvas. Ao mesclar várias imagens em uma só, as anotações dos Vireluno PNGs de origem continuam editáveis como objetos após a mesclagem.",
       hl: true,
     },
     {
@@ -71,6 +71,10 @@ export default {
     {
       q: "Posso corrigir as anotações depois de salvar?",
       a: "Se você salvar como Vireluno PNG, poderá editá-las nas próximas vezes. O Vireluno PNG também funciona como um PNG comum para exibir e editar em outros aplicativos. Se o arquivo for salvo por outro aplicativo, os dados das anotações são perdidos e elas deixam de poder ser editadas.",
+    },
+    {
+      q: "Se eu mesclar várias imagens, posso continuar editando as anotações?",
+      a: "Sim. As anotações dos Vireluno PNGs de origem continuam editáveis como objetos mesmo depois de mesclar em uma única imagem.",
     },
     {
       q: "Se eu enviar uma imagem com mosaico ou tarja preta para alguém que usa o Vireluno, dá para desfazer?",

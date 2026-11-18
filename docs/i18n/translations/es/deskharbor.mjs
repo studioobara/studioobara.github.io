@@ -7,7 +7,7 @@ export default {
   "note": "La versión de Microsoft Store incluye todas las funciones durante 15 días desde el primer inicio.",
   "heroAlt": "Usa el escritorio sin minimizar las ventanas",
   "heroCap": "Usa el escritorio sin minimizar las ventanas",
-  "featuresIntro": "Usa tu escritorio de siempre sin minimizar las ventanas. Su mayor virtud es que maneja directamente los iconos que ya tienes en el escritorio.",
+  "featuresIntro": "Usa tu escritorio de siempre sin minimizar las ventanas. Su mayor virtud es que maneja directamente los iconos que ya tienes en el escritorio. Si no quieres romper el ritmo de tu trabajo solo para acceder al escritorio, sobre todo si trabajas con el teclado, DeskHarbor merece probarlo una vez.",
   "features": [
     {
       "h": "Los iconos del escritorio, tal cual están",

@@ -11,7 +11,7 @@ export default {
       "note": "Microsoft Store 版は、初回起動から15日間、全機能を試せます。",
       "heroAlt": "デスクトップを最小化せずに操作",
       "heroCap": "デスクトップを最小化せずに操作",
-      "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。",
+      "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。デスクトップにアクセスするために作業のリズムを崩したくない方、特にキーボード派の方にはぜひ一度お試しいただきたいアプリです。",
       "features": [
         {
           "h": "デスクトップのアイコンをそのまま表示",
@@ -90,7 +90,7 @@ export default {
       "note": "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.",
       "heroAlt": "DeskHarbor palette over an open window",
       "heroCap": "The desktop, without minimizing",
-      "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop.",
+      "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop. If you do not want to break your work rhythm just to reach the desktop, especially if you work from the keyboard, DeskHarbor is worth trying once.",
       "features": [
         {
           "h": "The desktop icons, as they are",

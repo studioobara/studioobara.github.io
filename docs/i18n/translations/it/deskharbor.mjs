@@ -7,7 +7,7 @@ export default {
   note: `La versione del Microsoft Store include tutte le funzioni per 15 giorni dal primo avvio.`,
   heroAlt: `Usare il desktop senza ridurre a icona le finestre`,
   heroCap: `Il desktop, senza ridurre a icona nulla`,
-  featuresIntro: `Usi il desktop di sempre senza ridurre a icona le finestre. Il punto di forza: le icone sono esattamente quelle del tuo desktop.`,
+  featuresIntro: `Usi il desktop di sempre senza ridurre a icona le finestre. Il punto di forza: le icone sono esattamente quelle del tuo desktop. Se non vuoi interrompere il ritmo di lavoro solo per raggiungere il desktop, soprattutto se preferisci la tastiera, vale la pena provare DeskHarbor almeno una volta.`,
   features: [
     {
       h: `Le icone del desktop, così come sono`,

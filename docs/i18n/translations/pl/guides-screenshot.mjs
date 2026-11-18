@@ -7,6 +7,7 @@ export default {
     `<a href="@vireluno">Vireluno</a> powstał z myślą o tej samej prostocie co Skitch.`,
     `Sposoby przechwytywania: obszar, okno, cały ekran, odręczny kształt i automatyczne przewijanie. Możesz chwilę odczekać przed zdjęciem i dołączyć wskaźnik myszy. Adnotacje to strzałki, tekst, kształty, dymki, numeracja, zakreślacz, rysunek odręczny i powiększenie fragmentu, a także przycinanie, zmiana rozmiaru, obrót, przezroczystość, mozaika i zaczernienie.`,
     `Vireluno PNG to zwykły plik PNG, więc inne aplikacje go pokażą i możesz go udostępnić. Po ponownym otwarciu w Vireluno adnotacje nadal da się edytować. OCR, kody QR i popularne kody kreskowe są odczytywane na komputerze i nie wychodzą do internetu. Konto nie jest potrzebne. Zapis to PNG i JPEG, a także WebP, AVIF, PDF i inne formaty. Strony PDF wybierasz z miniaturek, także z plików chronionych hasłem. Przez 15 dni od pierwszego uruchomienia działają wszystkie funkcje. Jeśli potem nie kupisz aplikacji, zostaje wersja bezpłatna. Część funkcji jest ograniczona, ale możesz dalej z niej korzystać. Wersję płatną kupisz w aplikacji przez Microsoft Store.`,
+    `Przy zrzucie całego pulpitu lub tapety ikony pulpitu często przeszkadzają na obrazie. Ukryj je chwilowo w <a href="@iconblind">IconBlind</a>, zrób czysty zrzut w Vireluno i włącz je ponownie po skończeniu. Zobacz też <a href="@guides/desktop#hide">ukrywanie ikon pulpitu</a>.`,
     `Vireluno Capture, część do przechwytywania, uruchomisz też z <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">otwieranie aplikacji przez przesunięcie myszy w róg ekranu</a>).`,
     `Narzędzie do wycinania już wiele potrafi. Vireluno ma sens, gdy chcesz adnotacje, które da się później poprawić i równo ułożyć, a do tego przechwytywanie ze przewijaniem, obróbkę obrazu i import PDF, bez konta i bez wysyłania danych na zewnątrz.`,
   ],
@@ -14,6 +15,14 @@ export default {
     {
       q: "Czy to zamiennik Skitch?",
       a: "Robisz zrzut, od razu układasz strzałki albo tekst i później poprawiasz te oznaczenia. Cel jest taki sam jak w Skitch: szybkie adnotacje bez ceregieli.",
+    },
+    {
+      q: "Czy mogę używać Vireluno jako polecane narzędzie do zrzutów zamiast Narzędzia do wycinania (Snipping Tool)?",
+      a: "Tak. Vireluno Capture obsługuje obszar, okno, cały ekran i przechwytywanie ze przewijaniem. Potem dodajesz strzałki i tekst; przy Vireluno PNG adnotacje można poprawić później. Do szybkiego podkreślenia piórem często wystarczy wbudowane narzędzie. Vireluno pasuje, gdy chcesz schludne adnotacje, zrzut ze przewijaniem, obróbkę obrazu lub lokalny import PDF, bez konta.",
+    },
+    {
+      q: "Ikony pulpitu przeszkadzają, gdy robię zrzut pulpitu.",
+      a: "Ukryj je w <a href=\"@iconblind\">IconBlind</a> przed zrzutem, aby Vireluno uchwycił czystszy obraz. Potem włącz je ponownie z zasobnika, podwójnym kliknięciem pulpitu lub skrótu.",
     },
     {
       q: "Gdy oznaczenia są już w obrazie, da się je jeszcze zmienić?",

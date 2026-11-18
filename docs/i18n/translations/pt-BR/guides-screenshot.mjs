@@ -8,6 +8,7 @@ export default {
     "O <a href=\"@vireluno\">Vireluno</a> foi criado com o objetivo de ter a praticidade do Skitch.",
     "Os modos de captura são: seleção de região, janela, tela inteira, forma livre e rolagem automática. Também dá para esperar um instante antes de capturar e incluir o ponteiro do mouse. As anotações incluem setas, texto, formas, balões, numeração, realce, desenho livre e ampliação de trechos, além de recorte, redimensionamento, rotação, transparência, mosaico, tarja preta e mais.",
     "O Vireluno PNG é um arquivo PNG, formato comum que muitos aplicativos conseguem abrir, então dá para exibir e compartilhar em outros aplicativos. Ao abri-lo de novo no Vireluno, você edita as anotações que inseriu. A leitura de OCR, de códigos QR e dos principais códigos de barras é feita no próprio PC, sem enviar nada para a internet. Também não é preciso ter conta. Você salva em PNG, JPEG, WebP, AVIF, PDF e outros formatos. Em PDFs, veja as miniaturas, escolha as páginas e importe; PDFs protegidos por senha também abrem. Todos os recursos ficam disponíveis por 15 dias a partir da primeira execução. Se você não comprar ao fim desse período, o aplicativo continua como versão gratuita: alguns recursos ficam limitados, mas você pode continuar usando. A versão paga é adquirida dentro do aplicativo, pela Microsoft Store.",
+    "Ao capturar a área de trabalho inteira ou o papel de parede, os ícones costumam atrapalhar. Oculte-os por um instante com o <a href=\"@iconblind\">IconBlind</a>, capture uma tela limpa no Vireluno e mostre-os de novo ao terminar. Veja também <a href=\"@guides/desktop#hide\">ocultar ícones da área de trabalho</a>.",
     "O Vireluno Capture, usado para capturar a tela, também pode ser aberto pelo <a href=\"@lazyswitch\">LazySwitch</a> (<a href=\"@guides/hot-corner\">abrir um aplicativo só movendo o mouse para um canto da tela</a>).",
     "A Ferramenta de Recorte do Windows já faz muita coisa, mas o Vireluno compensa quando você quer anotações que dá para corrigir depois, posicionamento mais caprichado, captura com rolagem, edição de imagem e importação de PDF, sem cadastro e sem enviar nada para fora do PC.",
   ],
@@ -15,6 +16,14 @@ export default {
     {
       q: "Ele pode substituir o Skitch?",
       a: "Você captura a tela, coloca setas e texto na hora e corrige as anotações depois. A ideia é atender quem quer anotar com a mesma praticidade do Skitch.",
+    },
+    {
+      q: "Posso usar o Vireluno como ferramenta de captura recomendada no lugar da Ferramenta de Recorte (Snipping Tool)?",
+      a: "Sim. O Vireluno Capture faz região, janela, tela inteira e captura com rolagem. Depois você adiciona setas e texto; com Vireluno PNG dá para corrigir as anotações mais tarde. Para um destaque rápido com a caneta, a ferramenta integrada costuma bastar. O Vireluno vale a pena quando você quer anotações caprichadas, captura com rolagem, edição de imagem ou importação local de PDF, sem conta.",
+    },
+    {
+      q: "Os ícones da área de trabalho atrapalham quando tiro um print da área de trabalho.",
+      a: "Oculte-os com o <a href=\"@iconblind\">IconBlind</a> antes de capturar para um visual mais limpo no Vireluno. Depois, mostre-os de novo pela bandeja, com duplo clique na área de trabalho ou atalho.",
     },
     {
       q: "Depois que a anotação é gravada na imagem, não dá mais para corrigir?",

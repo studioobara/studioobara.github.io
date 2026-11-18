@@ -100,12 +100,17 @@ export default {
           "a": "はい、連番機能もあります。Shiftキーを押すとスマートガイドが表示されますので、より綺麗に配置できます。"
         },
         {
+          "q": "デスクトップのスクリーンショットを撮るときにアイコンが邪魔になってしまいます。",
+          "a": "Vireluno 自体はアイコンの表示を切り替えません。撮影前に <a href=\"@iconblind\">IconBlind</a> でアイコンを隠すと、写り込みを防げます。キャプチャと注釈が終わったら IconBlind で表示に戻せます。<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠す</a>ガイドも参照してください。"
+        },
+        {
           "q": "無料で試せますか？",
           "a": "@note"
         }
       ],
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a>のホットコーナーから、撮影用の Vireluno Capture を開けます。",
+        "<a href=\"@iconblind\">IconBlind</a>でアイコンを隠してから、すっきりしたデスクトップをキャプチャできます。",
         "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>"
       ]
     },
@@ -207,12 +212,17 @@ export default {
           "a": "Yes. Hold Shift and smart guides appear, so the numbers line up more cleanly."
         },
         {
+          "q": "Desktop icons get in the way when I take a screenshot of the desktop.",
+          "a": "Vireluno does not toggle icon visibility. Hide icons with <a href=\"@iconblind\">IconBlind</a> before you capture, then turn them back on when you are done. See <a href=\"@guides/desktop#hide\">hide desktop icons</a>."
+        },
+        {
           "q": "Can I try it for free?",
           "a": "@note"
         }
       ],
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a> can open Vireluno Capture from a hot corner.",
+        "<a href=\"@iconblind\">IconBlind</a> can hide icons before you capture a clean desktop.",
         "<a href=\"@guides/screenshot\">Add arrows and text to a screenshot</a>"
       ]
     }

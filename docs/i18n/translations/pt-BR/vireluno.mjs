@@ -97,12 +97,17 @@ export default {
       a: "Sim. Ao pressionar a tecla Shift, as guias inteligentes aparecem e ajudam a alinhar melhor os números.",
     },
     {
+      q: "Os ícones da área de trabalho atrapalham quando tiro um print da área de trabalho.",
+      a: "O Vireluno não alterna os ícones. Oculte-os com o <a href=\"@iconblind\">IconBlind</a> antes de capturar. Veja <a href=\"@guides/desktop#hide\">ocultar ícones da área de trabalho</a>.",
+    },
+    {
       q: "Posso testar de graça?",
       a: "@note",
     },
   ],
   related: [
     "Pelos cantos ativos do <a href=\"@lazyswitch\">LazySwitch</a>, você abre o Vireluno Capture para fazer capturas.",
+    "O <a href=\"@iconblind\">IconBlind</a> pode ocultar ícones antes de capturar uma área de trabalho limpa.",
     "<a href=\"@guides/screenshot\">Como escrever setas e texto em uma captura de tela</a>",
   ],
 };

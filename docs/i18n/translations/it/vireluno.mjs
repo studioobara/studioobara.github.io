@@ -96,12 +96,17 @@ export default {
       a: `Sì. Tenendo premuto Maiusc compaiono le guide intelligenti, che ti aiutano a disporre i numeri in modo più ordinato.`,
     },
     {
+      q: `Le icone del desktop danno fastidio quando faccio uno screenshot del desktop.`,
+      a: `Vireluno non cambia la visibilità delle icone. Nascondile con <a href="@iconblind">IconBlind</a> prima di catturare. Vedi <a href="@guides/desktop#hide">nascondere le icone del desktop</a>.`,
+    },
+    {
       q: `Posso provarlo gratis?`,
       a: `@note`,
     },
   ],
   related: [
     `Dagli angoli attivi di <a href="@lazyswitch">LazySwitch</a> puoi aprire Vireluno Capture per catturare lo schermo.`,
+    `<a href="@iconblind">IconBlind</a> può nascondere le icone prima di catturare un desktop pulito.`,
     `<a href="@guides/screenshot">Voglio aggiungere frecce e testo a uno screenshot</a>`,
   ],
 };

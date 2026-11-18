@@ -8,7 +8,7 @@ export default {
   note: "A versão da Microsoft Store permite testar todos os recursos por 15 dias a partir da primeira execução.",
   heroAlt: "Paleta do DeskHarbor sobre uma janela aberta",
   heroCap: "A área de trabalho, sem minimizar nada",
-  featuresIntro: "Use a área de trabalho de sempre sem minimizar as janelas. O grande diferencial é que os ícones são exatamente os que já estão nela.",
+  featuresIntro: "Use a área de trabalho de sempre sem minimizar as janelas. O grande diferencial é que os ícones são exatamente os que já estão nela. Se você não quer quebrar o ritmo do trabalho só para acessar a área de trabalho, principalmente se prefere o teclado, vale experimentar o DeskHarbor uma vez.",
   features: [
     {
       h: "Os ícones da área de trabalho, do jeito que estão",

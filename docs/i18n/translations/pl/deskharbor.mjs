@@ -7,7 +7,7 @@ export default {
   note: "Wersja z Microsoft Store udostępnia wszystkie funkcje przez 15 dni od pierwszego uruchomienia.",
   heroAlt: "Obsługa pulpitu bez minimalizowania okna",
   heroCap: "Obsługa pulpitu bez minimalizowania okna",
-  featuresIntro: "Korzystaj ze zwykłego pulpitu bez minimalizowania okien. Największa zaleta: to dokładnie te ikony, które już masz na pulpicie.",
+  featuresIntro: "Korzystaj ze zwykłego pulpitu bez minimalizowania okien. Największa zaleta: to dokładnie te ikony, które już masz na pulpicie. Jeśli nie chcesz przerywać rytmu pracy tylko po to, by wejść na pulpit, zwłaszcza gdy wolisz klawiaturę, DeskHarbor warto wypróbować choć raz.",
   features: [
     {
       h: "Ikony pulpitu dokładnie takie, jak są",

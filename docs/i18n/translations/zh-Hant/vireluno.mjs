@@ -96,12 +96,17 @@ export default {
       "a": "有的，具備編號功能。按住 Shift 鍵會顯示智慧參考線，能排得更整齊。"
     },
     {
+      "q": "擷取桌面截圖時，桌面圖示很礙眼。",
+      "a": "Vireluno 不會切換圖示顯示。拍攝前用 <a href=\"@iconblind\">IconBlind</a> 隱藏圖示即可減少入鏡。結束後可用 IconBlind 恢復。<a href=\"@guides/desktop#hide\">隱藏桌面圖示</a>指南亦可參考。"
+    },
+    {
       "q": "可以免費試用嗎？",
       "a": "@note"
     }
   ],
   "related": [
     "從 <a href=\"@lazyswitch\">LazySwitch</a> 的熱角，就能開啟用來擷取畫面的 Vireluno Capture。",
+    "可先用 <a href=\"@iconblind\">IconBlind</a> 隱藏圖示，再擷取乾淨的桌面。",
     "<a href=\"@guides/screenshot\">想在截圖上加箭頭和文字</a>"
   ]
 };

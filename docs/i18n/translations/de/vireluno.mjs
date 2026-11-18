@@ -96,12 +96,17 @@ export default {
       "a": "Ja. Wenn Sie die Umschalttaste gedrückt halten, erscheinen intelligente Hilfslinien, mit denen sich die Nummern sauberer anordnen lassen."
     },
     {
+      "q": "Beim Desktop-Screenshot stören die Desktopsymbole.",
+      "a": "Vireluno schaltet Symbole nicht um. Blenden Sie sie vor der Aufnahme mit <a href=\"@iconblind\">IconBlind</a> aus. Siehe <a href=\"@guides/desktop#hide\">Desktopsymbole ausblenden</a>."
+    },
+    {
       "q": "Kann ich die App kostenlos testen?",
       "a": "@note"
     }
   ],
   "related": [
     "Über die Aktiven Ecken von <a href=\"@lazyswitch\">LazySwitch</a> lässt sich Vireluno Capture für Aufnahmen öffnen.",
+    "<a href=\"@iconblind\">IconBlind</a> blendet Symbole aus, bevor Sie einen sauberen Desktop in Vireluno erfassen.",
     "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>"
   ]
 };

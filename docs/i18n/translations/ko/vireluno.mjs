@@ -97,12 +97,17 @@ export default {
       a: `네, 번호 기능도 있습니다. Shift 키를 누르면 스마트 가이드가 표시되어 더 깔끔하게 배치할 수 있습니다.`,
     },
     {
+      q: `바탕 화면 스크린샷을 찍을 때 아이콘이 거슬립니다.`,
+      a: `Vireluno는 아이콘 표시를 바꾸지 않습니다. 촬영 전 <a href="@iconblind">IconBlind</a>으로 숨기면 찍힘을 줄일 수 있습니다. 끝나면 IconBlind로 다시 켤 수 있습니다. <a href="@guides/desktop#hide">바탕 화면 아이콘 숨기기</a> 가이드를 참고하세요.`,
+    },
+    {
       q: `무료로 체험할 수 있나요?`,
       a: `@note`,
     },
   ],
   related: [
     `<a href="@lazyswitch">LazySwitch</a>의 핫 코너에서 캡처용 Vireluno Capture를 열 수 있습니다.`,
+    `<a href="@iconblind">IconBlind</a>으로 아이콘을 숨긴 뒤 깔끔한 바탕 화면을 캡처할 수 있습니다.`,
     `<a href="@guides/screenshot">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>`,
   ],
 };

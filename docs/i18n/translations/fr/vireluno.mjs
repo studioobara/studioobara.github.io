@@ -96,12 +96,17 @@ export default {
       a: `Oui. Maintenez la touche Maj enfoncée : des repères dynamiques s’affichent pour un placement plus net.`,
     },
     {
+      q: `Les icônes du Bureau gênent quand je fais une capture d’écran du Bureau.`,
+      a: `Vireluno ne bascule pas l’affichage des icônes. Masquez-les avec <a href="@iconblind">IconBlind</a> avant la capture. Guide : <a href="@guides/desktop#hide">masquer les icônes du Bureau</a>.`,
+    },
+    {
       q: `Puis-je l’essayer gratuitement ?`,
       a: `@note`,
     },
   ],
   related: [
     `Avec les coins actifs de <a href="@lazyswitch">LazySwitch</a>, vous pouvez ouvrir Vireluno Capture d’un geste de souris.`,
+    `<a href="@iconblind">IconBlind</a> peut masquer les icônes avant une capture propre du Bureau.`,
     `<a href="@guides/screenshot">Ajouter des flèches et du texte à une capture d’écran</a>`,
   ],
 };

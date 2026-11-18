@@ -96,12 +96,17 @@ export default {
       "a": "有。按住 Shift 键会显示智能参考线，可以排列得更整齐。"
     },
     {
+      "q": "截取桌面截图时，桌面图标很碍事。",
+      "a": "Vireluno 不会切换图标显示。拍摄前用 <a href=\"@iconblind\">IconBlind</a> 隐藏图标即可减少入镜。完成后可用 IconBlind 恢复。参见<a href=\"@guides/desktop#hide\">隐藏桌面图标</a>指南。"
+    },
+    {
       "q": "可以免费试用吗？",
       "a": "@note"
     }
   ],
   "related": [
     "通过 <a href=\"@lazyswitch\">LazySwitch</a> 的触发角，可以打开用于截图的 Vireluno Capture。",
+    "可先用 <a href=\"@iconblind\">IconBlind</a> 隐藏图标，再截取干净的桌面。",
     "<a href=\"@guides/screenshot\">想在截图上画箭头、加文字</a>"
   ]
 };

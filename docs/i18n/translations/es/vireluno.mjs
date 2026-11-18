@@ -96,12 +96,17 @@ export default {
       "a": "Sí. Si mantienes pulsada la tecla Mayús aparecen las guías inteligentes, para colocar los números con más precisión."
     },
     {
+      "q": "Los iconos del escritorio estorban cuando hago una captura del escritorio.",
+      "a": "Vireluno no alterna los iconos. Ocúltalos con <a href=\"@iconblind\">IconBlind</a> antes de capturar. Consulta <a href=\"@guides/desktop#hide\">ocultar iconos del escritorio</a>."
+    },
+    {
       "q": "¿Puedo probarla gratis?",
       "a": "@note"
     }
   ],
   "related": [
     "Desde las esquinas activas de <a href=\"@lazyswitch\">LazySwitch</a> puedes abrir Vireluno Capture para hacer capturas.",
+    "<a href=\"@iconblind\">IconBlind</a> puede ocultar iconos antes de capturar un escritorio limpio.",
     "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>"
   ]
 };

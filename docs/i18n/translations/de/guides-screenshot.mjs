@@ -7,6 +7,7 @@ export default {
     "<a href=\"@vireluno\">Vireluno</a> wurde mit dem Ziel entwickelt, so unkompliziert zu sein wie Skitch.",
     "Zur Bildschirmaufnahme stehen Bereich, Fenster, Vollbild, Freihand und automatisches Scrollen zur Verfügung. Auch eine kurze Verzögerung vor der Aufnahme oder die Aufnahme mit Mauszeiger sind möglich. Als Anmerkungen gibt es Pfeile, Text, Formen, Sprechblasen, Nummerierungen, Markierungen, Freihandzeichnungen und Vergrößerungen. Dazu kommen Zuschneiden, Größe ändern, Drehen, Transparenz, Verpixeln, Schwärzen und mehr.",
     "Ein Vireluno PNG ist eine normale PNG-Datei, die in vielen Anwendungen angezeigt werden kann, und lässt sich daher auch in anderen Apps anzeigen und weitergeben. Öffnen Sie es erneut in Vireluno, können Sie die eingefügten Anmerkungen wieder bearbeiten. OCR sowie das Lesen von QR-Codes und gängigen Barcodes finden auf Ihrem PC statt und werden nicht ins Internet gesendet. Ein Konto ist nicht nötig. Gespeichert wird als PNG oder JPEG, aber auch als WebP, AVIF, PDF und mehr. PDFs importieren Sie, indem Sie die Seiten anhand von Miniaturansichten auswählen; auch passwortgeschützte PDFs lassen sich öffnen. Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben.",
+    "Beim Screenshot des gesamten Desktops oder Hintergrundbilds stören oft die Desktopsymbole. Blenden Sie sie kurz mit <a href=\"@iconblind\">IconBlind</a> aus, capturen Sie in Vireluno ein sauberes Bild und schalten Sie die Symbole danach wieder ein. Siehe auch <a href=\"@guides/desktop#hide\">Desktopsymbole ausblenden</a>.",
     "Vireluno Capture für die Aufnahme lässt sich auch über <a href=\"@lazyswitch\">LazySwitch</a> starten (<a href=\"@guides/hot-corner\">Apps per Mausbewegung in die Bildschirmecke öffnen</a>).",
     "Mit dem Snipping Tool von Windows ist schon vieles möglich. Die Vorteile von Vireluno: Anmerkungen lassen sich später noch ändern und sauberer anordnen, dazu kommen Scroll-Aufnahme, Bildbearbeitung und PDF-Import – ohne Registrierung und ohne externe Verbindung."
   ],
@@ -14,6 +15,14 @@ export default {
     {
       "q": "Ist Vireluno ein Ersatz für Skitch?",
       "a": "Sie nehmen den Bildschirm auf, fügen sofort Pfeile und Text ein und können die Anmerkungen später noch ändern. Vireluno soll alle ansprechen, die so unkompliziert beschriften möchten wie mit Skitch."
+    },
+    {
+      "q": "Kann ich Vireluno als empfohlenes Screenshot-Tool statt des Windows Snipping Tool nutzen?",
+      "a": "Ja. Vireluno Capture unterstützt Bereich, Fenster, Vollbild und Scroll-Aufnahmen. Danach fügen Sie Pfeile und Text hinzu; mit Vireluno PNG können Sie Anmerkungen später ändern. Für eine kurze Stiftmarkierung reicht das Snipping Tool oft. Vireluno passt, wenn Sie ordentliche Anmerkungen, Scroll-Capture, Bildbearbeitung oder lokalen PDF-Import möchten – ohne Konto."
+    },
+    {
+      "q": "Beim Desktop-Screenshot stören die Desktopsymbole.",
+      "a": "Blenden Sie die Symbole vor der Aufnahme mit <a href=\"@iconblind\">IconBlind</a> aus, damit Vireluno ein sauberes Bild vom Hintergrund erfasst. Danach schalten Sie sie über Infobereich, Doppelklick oder Tastenkürzel wieder ein."
     },
     {
       "q": "Kann ich Anmerkungen nicht mehr ändern, sobald sie ins Bild eingebrannt sind?",

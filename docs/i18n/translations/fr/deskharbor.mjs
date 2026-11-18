@@ -7,7 +7,7 @@ export default {
   note: `La version du Microsoft Store donne accès à toutes les fonctions pendant 15 jours à partir du premier lancement.`,
   heroAlt: `Utiliser le Bureau sans réduire les fenêtres`,
   heroCap: `Utiliser le Bureau sans réduire les fenêtres`,
-  featuresIntro: `Utilisez votre Bureau habituel sans réduire vos fenêtres. Son grand atout : il manipule directement les icônes déjà présentes sur le Bureau.`,
+  featuresIntro: `Utilisez votre Bureau habituel sans réduire vos fenêtres. Son grand atout : il manipule directement les icônes déjà présentes sur le Bureau. Si vous ne voulez pas casser votre rythme de travail pour accéder au Bureau, surtout si vous êtes plutôt clavier, DeskHarbor vaut le coup d’être essayé une fois.`,
   features: [
     {
       h: `Les icônes du Bureau, telles quelles`,

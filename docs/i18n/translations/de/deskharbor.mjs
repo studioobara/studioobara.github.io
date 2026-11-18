@@ -7,7 +7,7 @@ export default {
   "note": "Die Version aus dem Microsoft Store bietet ab dem ersten Start 15 Tage lang alle Funktionen zum Testen.",
   "heroAlt": "Den Desktop bedienen, ohne Fenster zu minimieren",
   "heroCap": "Den Desktop bedienen, ohne Fenster zu minimieren",
-  "featuresIntro": "Bedienen Sie Ihren gewohnten Desktop, ohne Fenster zu minimieren. Das Beste daran: Die Desktopsymbole werden genau so übernommen, wie sie sind.",
+  "featuresIntro": "Bedienen Sie Ihren gewohnten Desktop, ohne Fenster zu minimieren. Das Beste daran: Die Desktopsymbole werden genau so übernommen, wie sie sind. Wenn Sie Ihren Arbeitsrhythmus nicht nur für den Desktop unterbrechen möchten, vor allem wenn Sie lieber mit der Tastatur arbeiten, probieren Sie DeskHarbor einmal aus.",
   "features": [
     {
       "h": "Ihre Desktopsymbole, genau wie sie sind",

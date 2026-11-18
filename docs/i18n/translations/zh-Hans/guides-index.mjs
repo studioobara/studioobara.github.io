@@ -1,6 +1,6 @@
 export default {
   "title": "Windows 使用指南：桌面图标、光标、截图与活动窗口 | Studio Obara",
-  "desc": "让 Windows 更舒适、更好用。",
+  "desc": "更舒适的 Windows 桌面：隐藏图标、查找光标、看清活动窗口、截图加标注、热角打开应用——按场景整理的使用指南，并搭配 Studio Obara 应用说明。面向 Windows 10/11 桌面用户的官方指南索引。",
   "h1": "使用指南",
   "body": [
     {

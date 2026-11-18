@@ -1,6 +1,6 @@
 export default {
-  "title": "分不清哪个窗口是当前活动窗口 | Studio Obara",
-  "desc": "打开的窗口一多，就容易分不清哪个是当前活动窗口、焦点在哪个窗口里。这时可以用 FocusAura 高亮活动窗口。",
+  "title": "分不清活动窗口？Windows 多窗口高亮指南 | Studio Obara",
+  "desc": "Office 或 Excel 窗口开多了，很难看出哪个是当前活动窗口。FocusAura 用光晕或霓虹边框强调活动窗口，还可把其余区域调暗。Windows 10/11 多窗口办公指南。",
   "h1": "分不清哪个窗口是当前活动窗口",
   "body": [
     "打开的窗口一多，有时就会分不清哪个是当前活动窗口，也不知道焦点在哪个窗口里。这时推荐使用 <a href=\"@focusaura\">FocusAura</a>。",

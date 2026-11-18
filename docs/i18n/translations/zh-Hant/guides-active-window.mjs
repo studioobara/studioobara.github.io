@@ -1,6 +1,6 @@
 export default {
-  "title": "分不清哪個視窗是使用中的視窗 | Studio Obara",
-  "desc": "開了很多視窗時，常會搞不清楚哪個是使用中的視窗、哪個視窗取得了焦點。這種時候，建議使用 FocusAura。",
+  "title": "分不清使用中視窗？Windows 多視窗醒目指南 | Studio Obara",
+  "desc": "Office 或 Excel 視窗開多了，很難看出哪個是使用中視窗。FocusAura 以光暈或霓虹外框強調使用中視窗，並可將其餘區域調暗。Windows 10/11 多視窗工作指南。",
   "h1": "分不清哪個視窗是使用中的視窗",
   "body": [
     "開了很多視窗時，常會搞不清楚哪個是使用中的視窗、哪個視窗取得了焦點。這種時候，建議使用 <a href=\"@focusaura\">FocusAura</a>。",

@@ -1,7 +1,7 @@
 // ko: CursorBeacon page copy.
 export default {
   title: `CursorBeacon | 마우스 커서 찾기 프로그램 (Windows) | Studio Obara`,
-  desc: `마우스를 빠르게 흔들면 커서 위치를 시각 효과로 알려 줍니다. 넓은 화면이나 멀티 모니터에서 마우스 포인터를 놓쳤을 때 도움이 됩니다.`,
+  desc: `마우스를 빠르게 흔들면 펄스·빛 흩어짐 등 시각 효과로 포인터 위치를 알려 줍니다. 넓은 화면·멀티 모니터에서 유용하며, 단축키로 현재 모니터 중앙에 커서를 불러올 수 있습니다. Windows 10/11용 CursorBeacon.`,
   category: `커서 강조`,
   tagline: `마우스를 흔들면, 바로 찾습니다.`,
   lead: `마우스를 빠르게 흔들면 커서 위치를 시각 효과로 알려 줍니다. 넓은 화면이나 멀티 모니터 환경에서 작업할 때 도움이 됩니다.`,

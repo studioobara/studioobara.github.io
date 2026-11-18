@@ -16,7 +16,7 @@ export default {
   langs: {
     ja: {
       title: `LazySwitch | 画面の隅がショートカットになるホットコーナー | Studio Obara`,
-      desc: `マウスを画面の四隅へ移動するだけで、タスクビューの表示やデスクトップの表示、デスクトップアイコンの表示/非表示、Studio Obaraの対応アプリを呼び出せるホットコーナーツールです。`,
+      desc: `マウスを画面の四隅へ移動するだけで、タスクビュー、デスクトップ表示、デスクトップアイコンの表示/非表示、Studio Obara アプリの起動などを呼び出せる Windows 向けホットコーナーツール LazySwitch。各コーナーの反応範囲・遅延・Ctrl 条件も設定できます。`,
       category: `ホットコーナー`,
       tagline: `画面の隅が、ショートカットになる。`,
       lead: `マウスを画面の四隅へ移動するだけで、タスクビューの表示やデスクトップの表示、デスクトップアイコンの表示/非表示、Studio Obaraの対応アプリを呼び出せるホットコーナーツールです。`,
@@ -112,7 +112,7 @@ export default {
 
     "zh-Hans": {
       title: `LazySwitch | Windows 屏幕热角（触发角）工具 | Studio Obara`,
-      desc: `只需把鼠标移到屏幕角落，就能打开任务视图、显示桌面、显示/隐藏桌面图标，或启动 Studio Obara 的应用。每个角落都可单独设置触发范围、等待时间，以及是否需要按住 Ctrl 键。适用于 Windows 10/11。`,
+      desc: `只需把鼠标移到屏幕角落，就能打开任务视图、显示桌面、显示/隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 为 Windows 10/11 添加热角，每个角落可设触发范围、等待时间与 Ctrl 条件，类似 macOS 热角的操作习惯。`,
       category: `触发角`,
       tagline: `屏幕的角落，就是快捷方式。`,
       lead: `把鼠标指针移到屏幕角落，即可打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 的应用。`,
@@ -144,7 +144,7 @@ export default {
 
     "zh-Hant": {
       title: `LazySwitch | Windows 螢幕熱角（觸發角）工具 | Studio Obara`,
-      desc: `只要把滑鼠移到螢幕角落，就能開啟工作檢視、顯示桌面、顯示／隱藏桌面圖示，或啟動 Studio Obara 的應用程式。每個角落都能個別設定觸發範圍、等待時間，以及是否需要按住 Ctrl 鍵。適用於 Windows 10/11。`,
+      desc: `只要把滑鼠移到螢幕角落，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 為 Windows 10/11 加入觸發角，每個角落可設定範圍、延遲與 Ctrl 條件，操作感接近 macOS 熱角。`,
       category: `熱角`,
       tagline: `螢幕的角落，就是捷徑。`,
       lead: `把滑鼠游標移到螢幕角落，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 的應用程式。`,

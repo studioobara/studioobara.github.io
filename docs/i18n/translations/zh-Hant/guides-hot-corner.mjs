@@ -1,6 +1,6 @@
 export default {
-  "title": "想把滑鼠移到螢幕四角就開啟應用程式 | Studio Obara",
-  "desc": "想只要把滑鼠移到螢幕四角，就執行特定操作，建議使用 LazySwitch（Windows 熱角）。連動的應用程式需另行安裝。",
+  "title": "Windows 觸發角：滑鼠移到螢幕四角開啟應用 | Studio Obara",
+  "desc": "想把滑鼠移到螢幕四角就執行工作檢視、顯示桌面等操作時，LazySwitch 可為 Windows 10/11 加入觸發角。各角可設範圍與延遲，連動的 Studio Obara 應用需另行安裝。",
   "h1": "想把滑鼠移到螢幕四角就開啟應用程式",
   "body": [
     "想只要把滑鼠移到螢幕四角，就執行特定操作的時候，建議使用 <a href=\"@lazyswitch\">LazySwitch</a>。四個角落可分別設定不同的動作，不使用的角落也能關閉。",

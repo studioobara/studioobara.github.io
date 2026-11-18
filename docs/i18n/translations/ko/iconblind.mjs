@@ -1,7 +1,7 @@
 // ko: IconBlind page copy.
 export default {
   title: `IconBlind | 바탕 화면 아이콘 숨기기·표시 전환 | Studio Obara`,
-  desc: `바탕 화면 아이콘 표시와 숨기기를 한 번에 전환합니다. 평소에는 배경 화면을 깔끔하게 보고, 필요할 때만 아이콘을 불러낼 수 있습니다.`,
+  desc: `Windows 바탕 화면 아이콘 표시·숨기기를 트레이, 더블클릭, 단축키로 전환합니다. 기본 설정을 사용해 평소엔 배경만 보이고 필요할 때 아이콘을 켤 수 있는 IconBlind입니다. BOOTH·Microsoft Store 배포.`,
   category: `아이콘 표시`,
   tagline: `아이콘은, 필요할 때만.`,
   lead: `바탕 화면 아이콘 표시와 숨기기를 한 번에 전환합니다. 평소에는 배경 화면을 깔끔하게 보고, 필요할 때만 아이콘을 불러낼 수 있습니다.`,

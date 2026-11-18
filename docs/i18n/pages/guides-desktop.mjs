@@ -10,7 +10,7 @@ export default {
   "langs": {
     "ja": {
       "title": "デスクトップのアイコンを隠す・最小化せず使う（Windows） | Studio Obara",
-      "desc": "アイコンを隠すなら IconBlind、作業中のアプリを最小化せずにデスクトップアイコンを使うなら DeskHarbor、モニターの四隅を便利に使うなら LazySwitch が便利です。",
+      "desc": "デスクトップのアイコンを隠したい、作業中のアプリを最小化せずにアイコンをクリックしたい、画面の四隅で操作したい——そんなときは IconBlind、DeskHarbor、LazySwitch が便利です。Windows のデスクトップを見やすく保ちながら、いつもの作業を妨げない使い方を紹介します。",
       "h1": "デスクトップのアイコン",
       "body": [
         {

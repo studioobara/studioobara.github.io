@@ -4,7 +4,7 @@ export default {
   "langs": {
     "ja": {
       "title": "Vireluno | 画面を撮る。伝わる画像に仕上げる。 | Studio Obara",
-      "desc": "画面キャプチャから注釈・画像編集・OCRまで。通常のPNGとして使いながら注釈を再編集できる「Vireluno PNG」にも対応しています。",
+      "desc": "画面キャプチャから矢印や文字の注釈、画像編集、OCRまでを一つの Windows アプリで。注釈をあとから直せる「Vireluno PNG」は普通の PNG としても使えます。モザイクや黒塗り、PDF のサムネイル選択にも対応する Vireluno。",
       "category": "キャプチャ・画像注釈",
       "tagline": "画面を撮る。伝わる画像に仕上げる。",
       "lead": "画面キャプチャから注釈・画像編集・OCRまで。通常のPNGとして使いながら注釈を再編集できる「Vireluno PNG」にも対応しています。",

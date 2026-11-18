@@ -1,7 +1,7 @@
 // ko: Vireluno page copy.
 export default {
   title: `Vireluno | 화면 캡처부터 주석·OCR까지 (Windows) | Studio Obara`,
-  desc: `화면 캡처부터 주석, 이미지 편집, OCR까지. 일반 PNG로 쓰면서 주석을 다시 편집할 수 있는 ‘Vireluno PNG’도 지원합니다.`,
+  desc: `화면 캡처와 화살표·텍스트 주석, 이미지 편집, OCR을 한 앱에서 처리합니다. 일반 PNG로 저장하면서 주석을 다시 편집하는 Vireluno PNG, 모자이크·검은 가림, PDF 썸네일 선택까지 지원하는 Vireluno.`,
   category: `화면 캡처·이미지 주석`,
   tagline: `화면을 캡처하고, 전달되는 이미지로 완성하세요.`,
   lead: `화면 캡처부터 주석, 이미지 편집, OCR까지. 일반 PNG로 쓰면서 주석을 다시 편집할 수 있는 ‘Vireluno PNG’도 지원합니다.`,

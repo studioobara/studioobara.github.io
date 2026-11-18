@@ -1,7 +1,7 @@
 // ko: guide "annotate a screenshot".
 export default {
   title: `캡처한 이미지에 화살표와 글자를 넣고 싶어요 | Studio Obara`,
-  desc: `화살표와 선을 깔끔하게 그리고, 화살표나 번호를 나중에 고치고 싶다면 Vireluno가 편리합니다. Skitch(스키치)처럼 간편한 주석을 목표로 만들었습니다.`,
+  desc: `화살표와 선을 깔끔하게 그리고 번호를 나중에 고치려면 Vireluno가 편리합니다. Skitch처럼 빠르게 스크린샷에 주석을 달 수 있는 Windows 10/11 가이드로 기본 사용법과 Vireluno 소개입니다.`,
   h1: `캡처한 이미지에 화살표와 글자를 넣고 싶어요`,
   body: [
     `화면을 캡처해서 일부분만 펜으로 살짝 강조하고 그대로 쓰면 될 때는 Windows의 캡처 도구로도 할 수 있습니다. 그림판 같은 프로그램으로 편집할 수도 있습니다. 하지만 화살표와 선을 깔끔하게 그리고, 화살표나 번호를 나중에 고치고 싶다면 <a href="@vireluno">Vireluno</a>가 편리합니다.`,

@@ -1,7 +1,7 @@
 // ko: guide "NightVeil sleep and blackout".
 export default {
   title: `작업 중 절전 방지와 화면 어둡게 하기(Windows) | Studio Obara`,
-  desc: `작업하는 동안만 절전이나 화면 꺼짐을 막고 싶다면 NightVeil이 편리합니다. 앱은 계속 실행한 채 화면만 검게 하고 싶을 때도 NightVeil을 이용해 보세요.`,
+  desc: `작업 중에만 절전·화면 꺼짐을 막거나, 다운로드 중 PC를 깨워 두려면 NightVeil이 편리합니다. 앱을 종료하지 않고 화면만 검게 하는 방법도 트레이에서 전환할 수 있는 가이드입니다.`,
   h1: `작업 중 절전 방지와 화면 어둡게 하기`,
   body: [
     { h2: `작업하는 동안만 절전(화면이 꺼지는 것)을 막고 싶어요`, id: `keep-awake` },

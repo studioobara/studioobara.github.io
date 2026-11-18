@@ -1,6 +1,6 @@
 export default {
-  "title": "螢幕太大，找不到滑鼠游標 | Studio Obara",
-  "desc": "大螢幕或多螢幕上找不到滑鼠游標時，快速晃動滑鼠，CursorBeacon 會標出位置。想把滑鼠游標移回畫面中央時，也可以用快速鍵。",
+  "title": "大螢幕找不到滑鼠游標 | Windows 指南 | Studio Obara",
+  "desc": "大螢幕或多螢幕上找不到滑鼠游標時，晃動滑鼠 CursorBeacon 會以特效標出位置，快速鍵還可把游標移到目前螢幕中央。適合 Windows 10/11 寬螢幕工作的指南。",
   "h1": "螢幕太大，找不到滑鼠游標",
   "body": [
     "螢幕太大、超寬螢幕，或接了多台螢幕時，常常會找不到滑鼠游標。不知道它在哪裡的時候，建議使用 <a href=\"@cursorbeacon\">CursorBeacon</a>。",

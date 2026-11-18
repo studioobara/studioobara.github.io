@@ -1,6 +1,6 @@
 export default {
   "title": "MemoPalette | Windows 快速便笺，随想随记 | Studio Obara",
-  "desc": "把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。",
+  "desc": "把一个文本文件当作多条便笺来用，按标题整理、折叠与跳转，需要时一键呼出。无需账号、完全离线工作的 Windows 快速便笺 MemoPalette，也可从智能手机查看与追记。",
   "category": "快速便笺",
   "tagline": "想到就记，随时随地。",
   "lead": "把一个文本文件当作多条便笺来用，按标题整理，需要时一键呼出。无需账号、完全离线的 Windows 便笺工具。",

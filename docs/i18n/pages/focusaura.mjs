@@ -16,7 +16,7 @@ export default {
   guide: "guides/active-window",
   langs: {
     ja: {
-      title: `FocusAura | アクティブウィンドウを強調表示 | Studio Obara`,
+      title: `FocusAura | 操作中のウィンドウに、存在感を。 | Studio Obara`,
       desc: `Windows 10/11 でアクティブなウィンドウの周囲をやわらかな光やネオンリングで強調。いくつも開いたウィンドウのうち、いま入力している画面を見つけやすくします。作業中以外を暗くする集中モードも使えます。FocusAura の機能と使い方。`,
       category: `ウィンドウ強調`,
       tagline: `操作中のウィンドウに、存在感を。`,
@@ -50,7 +50,7 @@ export default {
     },
 
     en: {
-      title: `FocusAura | Highlight the Active Window on Windows 10 / 11 | Studio Obara`,
+      title: `FocusAura | Make the window you are using obvious. | Studio Obara`,
       desc: `FocusAura highlights the active window on Windows 10 and 11 with a soft aura or a neon ring, and can dim everything else on one monitor or all of them. Always see which window you are typing in, even with many windows open.`,
       category: `Window highlight`,
       tagline: `Make the window you are using obvious.`,
@@ -84,7 +84,7 @@ export default {
     },
 
     ko: {
-      title: `FocusAura | 활성 창 강조 표시 프로그램 (Windows 10/11) | Studio Obara`,
+      title: `FocusAura | 지금 작업 중인 창이 한눈에 보입니다. | Studio Obara`,
       desc: `Windows 10/11에서 활성 창 주위를 오라나 네온 링으로 강조하고, 한 모니터 또는 전체 화면의 나머지 영역을 어둡게 할 수 있습니다. 비슷한 창을 여러 개 열어도 지금 입력 중인 창을 한눈에 찾습니다. FocusAura 집중 모드와 기능·사용법 안내입니다.`,
       category: `창 강조`,
       tagline: `지금 작업 중인 창이 한눈에 보입니다.`,
@@ -118,7 +118,7 @@ export default {
     },
 
     "zh-Hans": {
-      title: `FocusAura | Windows 活动窗口高亮工具 | Studio Obara`,
+      title: `FocusAura | 让正在操作的窗口一目了然。 | Studio Obara`,
       desc: `在 Windows 10/11 上，用柔和光晕或霓虹边框高亮当前活动窗口，并可在一台或全部显示器上将其余画面调暗。即使并排打开许多相似窗口，也能一眼找到正在输入的窗口，减少点错。FocusAura 集中模式适合 Excel 等 Office 多开场景，功能与用法介绍。详情请参阅 Studio Obara 官网说明。`,
       category: `窗口高亮`,
       tagline: `让正在操作的窗口一目了然。`,
@@ -152,7 +152,7 @@ export default {
     },
 
     "zh-Hant": {
-      title: `FocusAura | Windows 使用中視窗醒目提示工具 | Studio Obara`,
+      title: `FocusAura | 讓正在操作的視窗一目了然。 | Studio Obara`,
       desc: `在 Windows 10/11 上，以柔和光暈或霓虹外框醒目標示使用中視窗，並可在一台或全部螢幕上將其餘畫面調暗。即使並排開啟許多相似視窗，也能一眼找到正在輸入的視窗，減少點錯。FocusAura 集中模式適合 Excel 等 Office 多開情境，功能與用法介紹。詳情請參閱 Studio Obara 官網說明。`,
       category: `視窗醒目提示`,
       tagline: `讓正在操作的視窗一目了然。`,
@@ -186,7 +186,7 @@ export default {
     },
 
     fr: {
-      title: `FocusAura | Mettre en évidence la fenêtre active sous Windows 10/11 | Studio Obara`,
+      title: `FocusAura | Repérez d’un coup d’œil la fenêtre que vous utilisez. | Studio Obara`,
       desc: `FocusAura entoure la fenêtre active de Windows 10 et 11 d’une aura lumineuse ou d’un anneau néon, et peut assombrir le reste de l’écran sur un ou plusieurs écrans. Retrouvez d’un coup d’œil la fenêtre dans laquelle vous travaillez.`,
       category: `Mise en évidence de fenêtre`,
       tagline: `Repérez d’un coup d’œil la fenêtre que vous utilisez.`,
@@ -220,7 +220,7 @@ export default {
     },
 
     de: {
-      title: `FocusAura | Aktives Fenster hervorheben unter Windows 10/11 | Studio Obara`,
+      title: `FocusAura | Das Fenster, in dem Sie arbeiten, sofort erkennbar. | Studio Obara`,
       desc: `FocusAura hebt das aktive Fenster unter Windows 10 und 11 mit einem sanften Leuchten oder einem Neonring hervor und kann den Rest des Bildschirms abdunkeln – auf einem oder allen Monitoren. So behalten Sie den Überblick, auch wenn viele Fenster offen sind.`,
       category: `Fensterhervorhebung`,
       tagline: `Das Fenster, in dem Sie arbeiten, sofort erkennbar.`,
@@ -254,7 +254,7 @@ export default {
     },
 
     it: {
-      title: `FocusAura | Evidenzia la finestra attiva su Windows 10/11 | Studio Obara`,
+      title: `FocusAura | La finestra che stai usando, subito riconoscibile. | Studio Obara`,
       desc: `FocusAura evidenzia la finestra attiva di Windows 10 e 11 con un alone luminoso o un anello neon e può oscurare il resto dello schermo su uno o su tutti i monitor. Trovi subito la finestra in cui stai lavorando, anche con molte finestre aperte.`,
       category: `Evidenziazione finestra`,
       tagline: `La finestra che stai usando, subito riconoscibile.`,
@@ -288,7 +288,7 @@ export default {
     },
 
     es: {
-      title: `FocusAura | Resalta la ventana activa en Windows 10/11 | Studio Obara`,
+      title: `FocusAura | Que la ventana que estás usando se note. | Studio Obara`,
       desc: `FocusAura resalta la ventana activa de Windows 10 y 11 con un halo suave o un anillo de neón, y puede atenuar el resto de la pantalla en un monitor o en todos. Encuentra al instante la ventana en la que trabajas, aunque tengas muchas abiertas.`,
       category: `Resaltado de ventana`,
       tagline: `Que la ventana que estás usando se note.`,
@@ -322,7 +322,7 @@ export default {
     },
 
     "pt-BR": {
-      title: `FocusAura | Destaque a janela ativa no Windows 10/11 | Studio Obara`,
+      title: `FocusAura | Deixe a janela que você está usando bem visível. | Studio Obara`,
       desc: `O FocusAura destaca a janela ativa do Windows 10 e 11 com um brilho suave ou um anel de neon e pode escurecer o restante da tela em um ou em todos os monitores. Encontre na hora a janela em que você está trabalhando, mesmo com muitas abertas.`,
       category: `Destaque de janela`,
       tagline: `Deixe a janela que você está usando bem visível.`,
@@ -356,7 +356,7 @@ export default {
     },
 
     pl: {
-      title: `FocusAura | Wyróżnianie aktywnego okna w Windows 10/11 | Studio Obara`,
+      title: `FocusAura | Okno, z którego korzystasz, od razu rzuca się w oczy. | Studio Obara`,
       desc: `FocusAura wyróżnia aktywne okno w Windows 10 i 11 miękką poświatą lub neonową obwódką, a resztę ekranu może przyciemnić na jednym lub wszystkich monitorach. Od razu zobaczysz, w którym oknie pracujesz, nawet gdy otwartych jest ich wiele.`,
       category: `Wyróżnianie okna`,
       tagline: `Okno, z którego korzystasz, od razu rzuca się w oczy.`,

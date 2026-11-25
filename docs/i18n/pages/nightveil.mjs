@@ -105,7 +105,7 @@ export default {
       ]
     },
     "en": {
-      "title": "NightVeil | Sleep and a black screen | Studio Obara",
+      "title": "NightVeil | Sleep and the screen, when you want them. | Studio Obara",
       "desc": "Keep Windows awake for a while, cover the screen in black, or turn on away mode from the tray. Distributed on BOOTH and Vector, not Microsoft Store.",
       "category": "Sleep and the screen",
       "tagline": "Sleep and the screen, when you want them.",

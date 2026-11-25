@@ -1,5 +1,5 @@
 export default {
-  "title": "Vireluno | Anota capturas de pantalla en Windows | Studio Obara",
+  "title": "Vireluno | Captura la pantalla. Crea imágenes que se entienden. | Studio Obara",
   "desc": "Captura de pantalla, anotaciones, edición de imágenes y OCR. Compatible con Vireluno PNG, un PNG normal cuyas anotaciones puedes volver a editar.",
   "category": "Capturas y anotaciones",
   "tagline": "Captura la pantalla. Crea imágenes que se entienden.",

@@ -1,5 +1,5 @@
 export default {
-  title: `NightVeil | Sospensione e schermo nero per Windows | Studio Obara`,
+  title: `NightVeil | Sospensione e schermo, come vuoi tu. | Studio Obara`,
   desc: `Impedisci la sospensione del PC, oscura lo schermo o attiva la modalità assenza dall’area di notifica. Disponibile su BOOTH e Vector, non sul Microsoft Store.`,
   category: `Sospensione e schermo`,
   tagline: `Sospensione e schermo, come vuoi tu.`,

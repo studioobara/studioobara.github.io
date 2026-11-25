@@ -1,5 +1,5 @@
 export default {
-  "title": "DeskHarbor | 不用最小化窗口，直接操作桌面图标 | Studio Obara",
+  "title": "DeskHarbor | 保持当前画面，直接用桌面。 | Studio Obara",
   "desc": "即使不最小化当前窗口，也能从小面板直接启动、复制并重命名真实桌面上的图标、文件与快捷方式。多个应用并排或 Excel 最大化时也很方便，并支持虚拟桌面与多显示器。Windows 10/11 桌面访问工具 DeskHarbor。详情请参阅 Studio Obara 官网说明。 详情请参阅 Studio Obara 官网说明。",
   "category": "桌面快速访问",
   "tagline": "保持当前画面，直接用桌面。",

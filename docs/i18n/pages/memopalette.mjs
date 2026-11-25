@@ -95,7 +95,7 @@ export default {
       ]
     },
     "en": {
-      "title": "MemoPalette | Quick text notes on Windows | Studio Obara",
+      "title": "MemoPalette | Write it down as soon as you think of it. | Studio Obara",
       "desc": "A fast offline note for Windows, kept in one text file. No account. Write it over the work you are doing, then move it to Obsidian, OneNote, or Notion later if you need to.",
       "category": "Quick notes",
       "tagline": "Write it down as soon as you think of it.",

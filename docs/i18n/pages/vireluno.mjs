@@ -115,7 +115,7 @@ export default {
       ]
     },
     "en": {
-      "title": "Vireluno | Screenshot annotation for Windows | Studio Obara",
+      "title": "Vireluno | Capture the screen. Make the picture explain itself. | Studio Obara",
       "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked into the image. Text recognition stays on the PC, and PDF pages can be picked from thumbnails.",
       "category": "Capture and markup",
       "tagline": "Capture the screen. Make the picture explain itself.",

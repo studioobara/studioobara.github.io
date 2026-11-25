@@ -1,5 +1,5 @@
 export default {
-  title: "IconBlind | Ukryj ikony pulpitu jednym kliknięciem | Studio Obara",
+  title: "IconBlind | Ikony tylko wtedy, gdy ich potrzebujesz. | Studio Obara",
   desc: "Ukrywaj i pokazuj ikony na pulpicie jednym ruchem: z obszaru powiadomień, dwukliknięciem lub skrótem. Na co dzień czysta tapeta, ikony tylko wtedy, gdy trzeba.",
   category: "Ikony pulpitu",
   tagline: "Ikony tylko wtedy, gdy ich potrzebujesz.",

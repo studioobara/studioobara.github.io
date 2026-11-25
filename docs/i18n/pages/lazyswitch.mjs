@@ -47,7 +47,7 @@ export default {
     },
 
     en: {
-      title: `LazySwitch | Hot Corners for Windows 10 / 11 | Studio Obara`,
+      title: `LazySwitch | A screen corner becomes a shortcut. | Studio Obara`,
       desc: `Add hot corners to Windows: move the mouse into a screen corner to open Task View, show the desktop, show or hide desktop icons, or launch a Studio Obara app. Set the hit area, delay, and optional Ctrl key for each corner.`,
       category: `Hot corners`,
       tagline: `A screen corner becomes a shortcut.`,
@@ -79,7 +79,7 @@ export default {
     },
 
     ko: {
-      title: `LazySwitch | Windows 10/11 핫 코너 | Studio Obara`,
+      title: `LazySwitch | 화면 모서리, 바로 실행. | Studio Obara`,
       desc: `마우스를 화면 모서리로 옮기기만 하면 작업 보기, 바탕 화면 보기, 바탕 화면 아이콘 표시/숨기기, Studio Obara 앱 실행이 가능합니다. Windows 10/11용 핫 코너 LazySwitch로 모서리마다 감지 범위·대기 시간·Ctrl 조건을 설정할 수 있습니다.`,
       category: `핫 코너`,
       tagline: `화면 모서리, 바로 실행.`,
@@ -111,7 +111,7 @@ export default {
     },
 
     "zh-Hans": {
-      title: `LazySwitch | Windows 触发角 | Studio Obara`,
+      title: `LazySwitch | 屏幕角落，随手触发。 | Studio Obara`,
       desc: `只需把鼠标移到屏幕四隅，就能打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 是 Windows 10/11 的触发角工具，每个角落可单独设置触发范围、等待时间与 Ctrl 条件，未使用的角落也可关闭以免误触。详情请参阅 Studio Obara 官网说明。`,
       category: `触发角`,
       tagline: `屏幕角落，随手触发。`,
@@ -143,7 +143,7 @@ export default {
     },
 
     "zh-Hant": {
-      title: `LazySwitch | Windows 熱角 | Studio Obara`,
+      title: `LazySwitch | 螢幕角落，隨手觸發。 | Studio Obara`,
       desc: `只要把滑鼠移到螢幕四隅，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 是 Windows 10/11 的熱角工具，每個角落可個別設定觸發範圍、延遲與 Ctrl 條件，未使用的角落也可關閉以免誤觸。詳情請參閱 Studio Obara 官網說明。`,
       category: `熱角`,
       tagline: `螢幕角落，隨手觸發。`,
@@ -175,7 +175,7 @@ export default {
     },
 
     fr: {
-      title: `LazySwitch | Coins actifs pour Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Un coin d’écran devient un raccourci. | Studio Obara`,
       desc: `Ajoutez des coins actifs à Windows : déplacez la souris dans un coin de l’écran pour ouvrir la Vue des tâches, afficher le Bureau, afficher ou masquer les icônes du Bureau, ou lancer une application Studio Obara. Zone, délai et touche Ctrl réglables pour chaque coin.`,
       category: `Coins actifs`,
       tagline: `Un coin d’écran devient un raccourci.`,
@@ -207,7 +207,7 @@ export default {
     },
 
     de: {
-      title: `LazySwitch | Aktive Ecken für Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Aus einer Bildschirmecke wird ein Shortcut. | Studio Obara`,
       desc: `Hot Corners für Windows: Mauszeiger in eine Bildschirmecke bewegen und die Aufgabenansicht öffnen, den Desktop anzeigen, Desktopsymbole ein- oder ausblenden oder eine Studio-Obara-App starten. Bereich, Verzögerung und Strg-Taste lassen sich pro Ecke einstellen.`,
       category: `Aktive Ecken`,
       tagline: `Aus einer Bildschirmecke wird ein Shortcut.`,
@@ -239,7 +239,7 @@ export default {
     },
 
     it: {
-      title: `LazySwitch | Angoli attivi per Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Un angolo dello schermo diventa una scorciatoia. | Studio Obara`,
       desc: `Aggiungi gli angoli attivi a Windows: sposta il mouse in un angolo dello schermo per aprire Visualizzazione attività, mostrare il desktop, mostrare o nascondere le icone del desktop o avviare un’app Studio Obara. Area, ritardo e tasto Ctrl configurabili per ogni angolo.`,
       category: `Angoli attivi`,
       tagline: `Un angolo dello schermo diventa una scorciatoia.`,
@@ -271,7 +271,7 @@ export default {
     },
 
     es: {
-      title: `LazySwitch | Esquinas activas para Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Una esquina de la pantalla se convierte en un atajo. | Studio Obara`,
       desc: `Añade esquinas activas a Windows: mueve el ratón a una esquina de la pantalla para abrir la Vista de tareas, mostrar el escritorio, mostrar u ocultar los iconos del escritorio o iniciar una aplicación de Studio Obara. Área, retraso y tecla Ctrl configurables en cada esquina.`,
       category: `Esquinas activas`,
       tagline: `Una esquina de la pantalla se convierte en un atajo.`,
@@ -303,7 +303,7 @@ export default {
     },
 
     "pt-BR": {
-      title: `LazySwitch | Cantos ativos para Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Um canto da tela vira um atalho. | Studio Obara`,
       desc: `Adicione cantos ativos ao Windows: mova o mouse para um canto da tela para abrir a Visão de Tarefas, mostrar a área de trabalho, mostrar ou ocultar os ícones da área de trabalho ou iniciar um aplicativo da Studio Obara. Área, atraso e tecla Ctrl configuráveis em cada canto.`,
       category: `Cantos ativos`,
       tagline: `Um canto da tela vira um atalho.`,
@@ -335,7 +335,7 @@ export default {
     },
 
     pl: {
-      title: `LazySwitch | Aktywne rogi dla Windows 10/11 | Studio Obara`,
+      title: `LazySwitch | Róg ekranu staje się skrótem. | Studio Obara`,
       desc: `Dodaj aktywne rogi do Windows: przesuń mysz do rogu ekranu, aby otworzyć Widok zadań, pokazać pulpit, pokazać lub ukryć ikony pulpitu albo uruchomić aplikację Studio Obara. Obszar, opóźnienie i klawisz Ctrl ustawisz osobno dla każdego rogu.`,
       category: `Aktywne rogi`,
       tagline: `Róg ekranu staje się skrótem.`,

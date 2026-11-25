@@ -1,5 +1,5 @@
 export default {
-  "title": "IconBlind | 一键隐藏/显示桌面图标 | Studio Obara",
+  "title": "IconBlind | 图标，只在需要时出现。 | Studio Obara",
   "desc": "一键切换 Windows 桌面图标的显示与隐藏，支持托盘点击、桌面空白处双击与快捷键。采用 Windows 标准的「显示桌面图标」设置，让壁纸平时保持清爽，只在需要时再调出图标。IconBlind 产品功能说明。详情请参阅 Studio Obara 官网说明。 详情请参阅 Studio Obara 官网说明。",
   "category": "桌面图标开关",
   "tagline": "图标，只在需要时出现。",

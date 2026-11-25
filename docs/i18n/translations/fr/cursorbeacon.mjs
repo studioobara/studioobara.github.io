@@ -1,5 +1,5 @@
 export default {
-  title: `CursorBeacon | Retrouver le curseur de la souris | Studio Obara`,
+  title: `CursorBeacon | Secouez la souris, retrouvez le curseur. | Studio Obara`,
   desc: `Secouez la souris et un effet visuel indique où se trouve le curseur. Utile sur un grand écran ou avec plusieurs écrans, sous Windows 10 et 11.`,
   category: `Curseur repérable`,
   tagline: `Secouez la souris, retrouvez le curseur.`,

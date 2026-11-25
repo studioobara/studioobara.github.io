@@ -1,6 +1,6 @@
 // deskharbor — pt-BR
 export default {
-  title: "DeskHarbor | Acesse a área de trabalho sem minimizar janelas | Studio Obara",
+  title: "DeskHarbor | Acesse a área de trabalho sem sair da tela em que você está. | Studio Obara",
   desc: "Acesse os arquivos e atalhos da área de trabalho sem minimizar a janela em uso. Útil com vários aplicativos abertos ou com o Excel maximizado. Os ícones de sempre, em uma pequena paleta.",
   category: "Área de trabalho",
   tagline: "Acesse a área de trabalho sem sair da tela em que você está.",

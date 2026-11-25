@@ -1,5 +1,5 @@
 export default {
-  title: `MemoPalette | Notes rapides sous Windows | Studio Obara`,
+  title: `MemoPalette | Une idée ? Notez-la tout de suite. | Studio Obara`,
   desc: `Un seul fichier texte pour plusieurs notes : classez-les par titres et rouvrez-les à tout moment, sans compte et sans quitter votre travail.`,
   category: `Notes rapides`,
   tagline: `Une idée ? Notez-la tout de suite.`,

@@ -1,6 +1,6 @@
 // ko: DeskHarbor page copy.
 export default {
-  title: `DeskHarbor | 창 최소화 없이 바탕 화면 아이콘 사용 | Studio Obara`,
+  title: `DeskHarbor | 지금 보던 화면 그대로, 바탕 화면으로. | Studio Obara`,
   desc: `창을 최소화하지 않고 바탕 화면 파일·바로 가기를 작은 팔레트에서 실행할 수 있습니다. 여러 창·Excel 전체 화면에서도 유용하며 가상 데스크톱·다중 모니터를 지원하는 Windows 10/11용 DeskHarbor입니다. Microsoft Store에서 이용할 수 있습니다.`,
   category: `바탕 화면 접근`,
   tagline: `지금 보던 화면 그대로, 바탕 화면으로.`,

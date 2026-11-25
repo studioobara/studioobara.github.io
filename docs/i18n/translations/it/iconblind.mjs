@@ -1,5 +1,5 @@
 export default {
-  title: `IconBlind | Nascondere le icone del desktop | Studio Obara`,
+  title: `IconBlind | Le icone, solo quando servono. | Studio Obara`,
   desc: `Mostra o nascondi le icone del desktop di Windows con un clic: dall’area di notifica, con un doppio clic o con una scorciatoia. Sfondo pulito, icone solo quando ti servono.`,
   category: `Icone del desktop`,
   tagline: `Le icone, solo quando servono.`,

@@ -1,5 +1,5 @@
 export default {
-  "title": "DeskHarbor | Iconos del escritorio sin minimizar ventanas | Studio Obara",
+  "title": "DeskHarbor | Accede al escritorio sin salir de tu pantalla. | Studio Obara",
   "desc": "Accede a los archivos y accesos directos del escritorio sin minimizar las ventanas. Usa tus iconos de siempre en una pequeña paleta, también con Excel maximizado.",
   "category": "Acceso al escritorio",
   "tagline": "Accede al escritorio sin salir de tu pantalla.",

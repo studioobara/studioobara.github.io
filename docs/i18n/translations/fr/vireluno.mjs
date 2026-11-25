@@ -1,5 +1,5 @@
 export default {
-  title: `Vireluno | Capture d’écran annotée sous Windows | Studio Obara`,
+  title: `Vireluno | Capturez l’écran. Obtenez une image qui se comprend d’un coup d’œil. | Studio Obara`,
   desc: `De la capture d’écran aux annotations, à la retouche d’image et à l’OCR. Avec Vireluno PNG, vos annotations restent modifiables dans un PNG ordinaire.`,
   category: `Capture et annotation`,
   tagline: `Capturez l’écran. Obtenez une image qui se comprend d’un coup d’œil.`,

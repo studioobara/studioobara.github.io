@@ -1,5 +1,5 @@
 export default {
-  title: "MemoPalette | Szybkie notatki tekstowe w Windows | Studio Obara",
+  title: "MemoPalette | Zapisz, zanim myśl ucieknie. | Studio Obara",
   desc: "Szybkie notatki offline w Windows, zapisywane w jednym pliku tekstowym. Bez konta, zawsze pod ręką. Później możesz przenieść je do Obsidian, OneNote lub Notion.",
   category: "Szybkie notatki",
   tagline: "Zapisz, zanim myśl ucieknie.",

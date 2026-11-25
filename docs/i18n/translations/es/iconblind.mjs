@@ -1,5 +1,5 @@
 export default {
-  "title": "IconBlind | Ocultar iconos del escritorio en Windows | Studio Obara",
+  "title": "IconBlind | Iconos solo cuando los necesitas. | Studio Obara",
   "desc": "Muestra u oculta los iconos del escritorio con un solo toque. Disfruta del fondo de pantalla despejado y llama a los iconos solo cuando los necesites.",
   "category": "Iconos del escritorio",
   "tagline": "Iconos solo cuando los necesitas.",

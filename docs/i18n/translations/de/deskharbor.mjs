@@ -1,5 +1,5 @@
 export default {
-  "title": "DeskHarbor | Desktopsymbole nutzen, ohne Fenster zu minimieren | Studio Obara",
+  "title": "DeskHarbor | Zum Desktop, ohne den aktuellen Bildschirm zu verlassen. | Studio Obara",
   "desc": "Zugriff auf Dateien und Verknüpfungen vom Desktop, ohne Ihre Fenster zu minimieren. Die gewohnten Desktopsymbole in einer kleinen Palette – praktisch bei vielen offenen Apps oder maximiertem Excel.",
   "category": "Desktop-Zugriff",
   "tagline": "Zum Desktop, ohne den aktuellen Bildschirm zu verlassen.",

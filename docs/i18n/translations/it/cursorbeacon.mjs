@@ -1,5 +1,5 @@
 export default {
-  title: `CursorBeacon | Trova il puntatore del mouse su Windows | Studio Obara`,
+  title: `CursorBeacon | Scuoti il mouse e lo ritrovi. | Studio Obara`,
   desc: `Scuoti il mouse per trovare il puntatore su un desktop grande o con più monitor. Scegli tra impulso, scintille di luce, cerchio semplice o beacon flare; con una scorciatoia richiami il puntatore.`,
   category: `Evidenzia puntatore`,
   tagline: `Scuoti il mouse e lo ritrovi.`,

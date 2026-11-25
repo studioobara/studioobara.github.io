@@ -73,7 +73,7 @@ export default {
       ]
     },
     "en": {
-      "title": "CursorBeacon | Find the mouse cursor | Studio Obara",
+      "title": "CursorBeacon | Shake the mouse, and you find it. | Studio Obara",
       "desc": "Shake the mouse to find the pointer on a wide Windows desktop. Choose pulse, light scatter, a simple circle, or beacon flare. A shortcut can also call the pointer to the center of the current monitor.",
       "category": "Cursor highlight",
       "tagline": "Shake the mouse, and you find it.",

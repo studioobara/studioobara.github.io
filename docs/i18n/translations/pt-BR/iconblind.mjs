@@ -1,6 +1,6 @@
 // iconblind — pt-BR
 export default {
-  title: "IconBlind | Mostrar ou ocultar ícones da área de trabalho | Studio Obara",
+  title: "IconBlind | Ícones só quando você precisar. | Studio Obara",
   desc: "Mostre ou oculte os ícones da área de trabalho do Windows com um toque: pela bandeja, com clique duplo ou com um atalho. Veja só o papel de parede e traga os ícones de volta quando precisar.",
   category: "Ícones da área de trabalho",
   tagline: "Ícones só quando você precisar.",

@@ -1,5 +1,5 @@
 export default {
-  "title": "DeskHarbor | 不最小化視窗，也能使用桌面圖示 | Studio Obara",
+  "title": "DeskHarbor | 不離開目前的畫面，直接使用桌面。 | Studio Obara",
   "desc": "即使不最小化目前視窗，也能透過小巧面板直接啟動、複製並重新命名真實桌面上的圖示、檔案與捷徑。多個應用程式並排或 Excel 最大化時也很方便，並支援虛擬桌面與多螢幕。Windows 10/11 桌面存取工具 DeskHarbor。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
   "category": "桌面存取",
   "tagline": "不離開目前的畫面，直接使用桌面。",

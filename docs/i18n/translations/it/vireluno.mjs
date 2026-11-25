@@ -1,5 +1,5 @@
 export default {
-  title: `Vireluno | Screenshot con annotazioni per Windows | Studio Obara`,
+  title: `Vireluno | Cattura lo schermo. Rendi l’immagine chiara. | Studio Obara`,
   desc: `Cattura lo schermo e aggiungi frecce, testo, pixelatura e OCR. Con Vireluno PNG le annotazioni restano modificabili, anche se il file è un normale PNG.`,
   category: `Cattura e annotazioni`,
   tagline: `Cattura lo schermo. Rendi l’immagine chiara.`,

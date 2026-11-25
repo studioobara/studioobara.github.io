@@ -1,5 +1,5 @@
 export default {
-  title: `NightVeil | Mise en veille et écran noir sous Windows | Studio Obara`,
+  title: `NightVeil | La veille et l’écran, comme vous le voulez. | Studio Obara`,
   desc: `Empêchez la mise en veille, affichez un écran noir ou activez le mode absence depuis la zone de notification, selon l’usage du PC.`,
   category: `Veille et écran`,
   tagline: `La veille et l’écran, comme vous le voulez.`,

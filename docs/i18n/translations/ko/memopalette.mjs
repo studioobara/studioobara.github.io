@@ -1,6 +1,6 @@
 // ko: MemoPalette page copy.
 export default {
-  title: `MemoPalette | 떠오르면 바로 적는 Windows 메모장 | Studio Obara`,
+  title: `MemoPalette | 생각났을 때, 바로 적으세요. | Studio Obara`,
   desc: `텍스트 파일 하나를 여러 메모처럼 쓰는 Windows 메모 도구입니다. 제목으로 정리하고 접기·점프로 필요한 부분으로 바로 이동하며, 필요할 때 한 번에 불러옵니다. 오프라인·계정 없이 동작하며 스마트폰에서 참조·추가도 가능한 MemoPalette 기능 안내입니다.`,
   category: `빠른 메모`,
   tagline: `생각났을 때, 바로 적으세요.`,

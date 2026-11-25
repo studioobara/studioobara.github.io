@@ -1,5 +1,5 @@
 export default {
-  "title": "Vireluno | Screenshots mit Anmerkungen für Windows | Studio Obara",
+  "title": "Vireluno | Bildschirm aufnehmen, Bild verständlich machen. | Studio Obara",
   "desc": "Bildschirmaufnahme, Anmerkungen, Bildbearbeitung und OCR in einer App. Mit „Vireluno PNG“ bleibt Ihr Screenshot ein normales PNG, dessen Anmerkungen Sie später erneut bearbeiten können.",
   "category": "Aufnahme und Anmerkung",
   "tagline": "Bildschirm aufnehmen, Bild verständlich machen.",

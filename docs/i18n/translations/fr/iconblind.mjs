@@ -1,5 +1,5 @@
 export default {
-  title: `IconBlind | Afficher ou masquer les icônes du Bureau | Studio Obara`,
+  title: `IconBlind | Des icônes seulement quand il le faut. | Studio Obara`,
   desc: `Affichez ou masquez les icônes du Bureau d’un geste. Gardez un fond d’écran dégagé au quotidien, et rappelez les icônes seulement quand il le faut.`,
   category: `Icônes du Bureau`,
   tagline: `Des icônes seulement quand il le faut.`,

@@ -1,5 +1,5 @@
 export default {
-  "title": "MemoPalette | Schnelle Notizen für Windows 10/11 | Studio Obara",
+  "title": "MemoPalette | Gedacht, notiert – in Sekunden. | Studio Obara",
   "desc": "Notiz-App für Windows: eine einzige Textdatei, die wie mehrere Notizen funktioniert. Ohne Konto, offline, per Tastenkürzel sofort da und mit Überschriften übersichtlich geordnet.",
   "category": "Schnellnotizen",
   "tagline": "Gedacht, notiert – in Sekunden.",

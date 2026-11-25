@@ -1,5 +1,5 @@
 export default {
-  title: "CursorBeacon | Jak znaleźć kursor myszy w Windows | Studio Obara",
+  title: "CursorBeacon | Potrząśnij myszą, a kursor się znajdzie. | Studio Obara",
   desc: "Zgubiłeś kursor myszy? Wystarczy potrząsnąć myszą, a efekt wizualny wskaże jego położenie. Przydatne na dużym ekranie i przy wielu monitorach w Windows 10/11.",
   category: "Wyróżnianie kursora",
   tagline: "Potrząśnij myszą, a kursor się znajdzie.",

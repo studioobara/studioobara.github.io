@@ -1,5 +1,5 @@
 export default {
-  "title": "NightVeil | 防止電腦睡眠與黑畫面工具 | Studio Obara",
+  "title": "NightVeil | 睡眠與螢幕，由你決定。 | Studio Obara",
   "desc": "從系統匣切換睡眠防止、黑畫面、暫離模式等，依用途管理 Windows 電腦狀態。工作時只阻止睡眠、下載時不關螢幕，應用程式繼續執行時可將畫面變暗代替螢幕保護程式，還能選擇要管理的螢幕。NightVeil 產品功能介紹。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
   "category": "睡眠與螢幕管理",
   "tagline": "睡眠與螢幕，由你決定。",

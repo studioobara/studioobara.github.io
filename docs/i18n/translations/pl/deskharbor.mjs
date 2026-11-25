@@ -1,5 +1,5 @@
 export default {
-  title: "DeskHarbor | Ikony pulpitu bez minimalizowania okien | Studio Obara",
+  title: "DeskHarbor | Pulpit pod ręką, bez opuszczania bieżącego okna. | Studio Obara",
   desc: "Klikaj prawdziwe ikony pulpitu bez minimalizowania okien. Przydatne przy wielu otwartych aplikacjach i zmaksymalizowanym Excelu. Pliki i skróty w małej palecie.",
   category: "Dostęp do pulpitu",
   tagline: "Pulpit pod ręką, bez opuszczania bieżącego okna.",

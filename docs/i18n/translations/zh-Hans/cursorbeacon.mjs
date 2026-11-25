@@ -1,5 +1,5 @@
 export default {
-  "title": "CursorBeacon | 找不到鼠标指针？晃动鼠标就能找到 | Studio Obara",
+  "title": "CursorBeacon | 晃动鼠标，就能找到。 | Studio Obara",
   "desc": "在大屏或多显示器上容易找不到鼠标指针时，快速晃动鼠标，CursorBeacon 会以脉冲、光点飞散等视觉特效标出位置。宽屏或多屏工作时很实用，还可把指针用快捷键唤到当前显示器中央。面向 Windows 10/11 桌面工作的 CursorBeacon 产品介绍。详情请参阅 Studio Obara 官网说明。",
   "category": "鼠标指针高亮",
   "tagline": "晃动鼠标，就能找到。",

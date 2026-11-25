@@ -1,5 +1,5 @@
 export default {
-  title: "NightVeil | Blokowanie uśpienia i czarny ekran w Windows | Studio Obara",
+  title: "NightVeil | Ekran i uśpienie pod twoją kontrolą. | Studio Obara",
   desc: "Blokuj uśpienie, zaczerniaj ekran i włączaj tryb nieobecności z obszaru powiadomień. Dostępne w BOOTH i Vector — nie w Microsoft Store.",
   category: "Uśpienie i ekran",
   tagline: "Ekran i uśpienie pod twoją kontrolą.",

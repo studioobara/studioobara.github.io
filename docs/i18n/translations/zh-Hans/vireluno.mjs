@@ -1,5 +1,5 @@
 export default {
-  "title": "Vireluno | Windows 截图标注工具，截图加箭头与文字 | Studio Obara",
+  "title": "Vireluno | 截下屏幕，做成一看就懂的图片。 | Studio Obara",
   "desc": "从屏幕截图到箭头与文字标注、图片编辑、OCR，一站完成的 Windows 应用。保存后注释仍可再编辑的 Vireluno PNG 可当普通 PNG 使用，还支持马赛克、黑块遮挡与 PDF 缩略图选页。画面捕获与注解工具 Vireluno 产品介绍。详情请参阅 Studio Obara 官网说明。",
   "category": "截图与图片标注",
   "tagline": "截下屏幕，做成一看就懂的图片。",

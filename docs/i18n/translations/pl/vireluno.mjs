@@ -1,5 +1,5 @@
 export default {
-  title: "Vireluno | Zrzuty ekranu z adnotacjami w Windows | Studio Obara",
+  title: "Vireluno | Zrób zrzut ekranu. Niech obraz sam wszystko wyjaśni. | Studio Obara",
   desc: "Zrzuty ekranu, adnotacje, edycja obrazów i OCR w jednym narzędziu. Format Vireluno PNG to zwykły plik PNG, w którym adnotacje można później dalej edytować.",
   category: "Zrzuty i adnotacje",
   tagline: "Zrób zrzut ekranu. Niech obraz sam wszystko wyjaśni.",

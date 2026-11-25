@@ -66,7 +66,7 @@ export default {
       ]
     },
     "en": {
-      "title": "IconBlind | Show or hide desktop icons | Studio Obara",
+      "title": "IconBlind | Icons only when you want them. | Studio Obara",
       "desc": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back.",
       "category": "Desktop icons",
       "tagline": "Icons only when you want them.",

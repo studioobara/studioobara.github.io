@@ -1,5 +1,5 @@
 export default {
-  title: `DeskHarbor | Icônes du Bureau sans réduire de fenêtre | Studio Obara`,
+  title: `DeskHarbor | Le Bureau, sans quitter l’écran en cours. | Studio Obara`,
   desc: `Accédez aux fichiers et raccourcis du Bureau sans réduire vos fenêtres. Vos icônes habituelles, dans une petite palette.`,
   category: `Accès au Bureau`,
   tagline: `Le Bureau, sans quitter l’écran en cours.`,

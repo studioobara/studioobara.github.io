@@ -1,5 +1,5 @@
 export default {
-  "title": "NightVeil | Evita la suspensión y pon la pantalla en negro | Studio Obara",
+  "title": "NightVeil | La pantalla y la suspensión, como tú quieras. | Studio Obara",
   "desc": "Evita la suspensión, pon la pantalla en negro o activa el modo ausente desde el área de notificaciones. Gestiona el estado del PC según lo que necesites.",
   "category": "Suspensión y pantalla",
   "tagline": "La pantalla y la suspensión, como tú quieras.",

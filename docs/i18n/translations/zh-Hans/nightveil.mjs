@@ -1,5 +1,5 @@
 export default {
-  "title": "NightVeil | Windows 防睡眠与黑屏工具 | Studio Obara",
+  "title": "NightVeil | 屏幕与睡眠，全由你掌控。 | Studio Obara",
   "desc": "从任务栏托盘切换睡眠防止、黑屏显示、离开模式等，按用途管理 Windows 电脑状态。作业时只阻止睡眠、下载时不关屏，应用继续运行时可把屏幕变暗代替屏保，还可选择要管理的显示器。NightVeil 产品功能介绍。详情请参阅 Studio Obara 官网说明。 详情请参阅 Studio Obara 官网说明。",
   "category": "防睡眠与黑屏",
   "tagline": "屏幕与睡眠，全由你掌控。",

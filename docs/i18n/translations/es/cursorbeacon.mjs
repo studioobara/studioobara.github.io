@@ -1,5 +1,5 @@
 export default {
-  "title": "CursorBeacon | Encuentra el puntero del mouse | Studio Obara",
+  "title": "CursorBeacon | Agita el mouse y lo encuentras. | Studio Obara",
   "desc": "Agita el mouse para encontrar el puntero en un escritorio de Windows grande. Elige entre pulso, destellos de luz, círculo simple o beacon flare, o llama al puntero con un atajo.",
   "category": "Resaltado del puntero",
   "tagline": "Agita el mouse y lo encuentras.",

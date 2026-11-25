@@ -1,5 +1,5 @@
 export default {
-  "title": "CursorBeacon | 滑鼠游標找不到？晃動滑鼠就看見 | Studio Obara",
+  "title": "CursorBeacon | 晃動滑鼠，就能找到游標。 | Studio Obara",
   "desc": "在大螢幕或多螢幕上容易找不到滑鼠游標時，快速晃動滑鼠，CursorBeacon 會以脈衝、光點飛散等視覺特效顯示位置。寬螢幕或多螢幕工作很實用，還可用快速鍵把游標叫到目前螢幕中央。適用 Windows 10/11 桌面工作的 CursorBeacon 產品介紹。詳情請參閱 Studio Obara 官網說明。",
   "category": "游標醒目提示",
   "tagline": "晃動滑鼠，就能找到游標。",

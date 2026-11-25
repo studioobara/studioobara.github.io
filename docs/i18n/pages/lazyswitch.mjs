@@ -15,7 +15,7 @@ export default {
   guide: "guides/hot-corner",
   langs: {
     ja: {
-      title: `LazySwitch | Windows のホットコーナー | Studio Obara`,
+      title: `LazySwitch | 画面の隅が、ショートカットになる。 | Studio Obara`,
       desc: `マウスを画面の四隅へ移動するだけで、タスクビュー、デスクトップ表示、デスクトップアイコンの表示/非表示、Studio Obara アプリの起動などを呼び出せる Windows 向けホットコーナーツール LazySwitch。各コーナーの反応範囲・遅延・Ctrl 条件も設定でき、Windows 10/11 に対応します。`,
       category: `ホットコーナー`,
       tagline: `画面の隅が、ショートカットになる。`,

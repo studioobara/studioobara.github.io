@@ -425,7 +425,7 @@ LazySwitch の機能03の製品名3つも、同じ相対URLへのリンクにす
 | CursorBeacon | CursorBeacon \| マウスカーソルを見失わない \| Studio Obara | マウスを振るとカーソルの位置をエフェクトで示すWindowsアプリ。広い画面や複数モニターでポインタを探す時間を減らします。ショートカットでも呼び出せます。 |
 | Vireluno | Vireluno \| 画面キャプチャと注釈 \| Studio Obara | 画面キャプチャ、矢印や連番の注釈、画像編集、OCRをPC内で処理します。アカウントは不要です。Vireluno PNGなら、通常のPNGのまま注釈を再編集できます。 |
 | DeskHarbor | DeskHarbor \| 最小化せずデスクトップを開く \| Studio Obara | 作業中のウィンドウを最小化せず、実際のデスクトップアイコンをパレットで操作するWindowsアプリ。仮想デスクトップと複数モニターに対応します。 |
-| LazySwitch | LazySwitch \| Windowsのホットコーナー \| Studio Obara | マウスを画面の四隅へ移すと、タスクビュー、デスクトップの表示、アイコンの表示切替、DeskHarbor、MemoPalette、Vireluno Capture を呼び出せます。 |
+| LazySwitch | LazySwitch \| 画面の隅が、ショートカットになる。 \| Studio Obara | マウスを画面の四隅へ移すと、タスクビュー、デスクトップの表示、アイコンの表示切替、DeskHarbor、MemoPalette、Vireluno Capture を呼び出せます。 |
 | FocusAura | FocusAura \| アクティブウィンドウを強調 \| Studio Obara | 操作中のウィンドウをオーラや枠線で強調し、ほかの領域を暗くできるWindowsアプリ。いくつも開いたウィンドウから、いまの画面を見つけやすくします。 |
 | NightVeil | NightVeil \| スリープ防止と黒画面 \| Studio Obara | スリープ防止、アクティブ補助、黒画面、離席モードをタスクトレイから切り替えるWindowsアプリ。対象のモニターを選べます。 |
 | IconBlind | IconBlind \| デスクトップアイコンの表示切替 \| Studio Obara | デスクトップアイコンの表示と非表示を、トレイ、ダブルクリック、ショートカットで切り替える常駐アプリ。Windows標準の表示設定を使うため、終了後も状態が残ります。 |

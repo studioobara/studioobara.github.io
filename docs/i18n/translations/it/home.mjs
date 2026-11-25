@@ -1,5 +1,5 @@
 export default {
-  title: `Studio Obara | Piccole utility Windows per desktop quotidiano`,
+  title: `Studio Obara | Ogni giorno un po’ più comodo e piacevole.`,
   desc: `Piccole app per Windows che risolvono i fastidi di tutti i giorni: trovare il puntatore, riconoscere la finestra attiva, nascondere le icone del desktop e annotare gli screenshot.`,
   h1: [
     `Ogni giorno un po’`,

@@ -1,7 +1,7 @@
 // zh-Hant: guide NightVeil sleep and blackout.
 export default {
-  title: "工作時防止睡眠與螢幕變暗（Windows）| Studio Obara",
-  desc: "工作時只想阻止睡眠與螢幕關閉，或在下載與處理期間保持 PC 喚醒時，NightVeil 很實用。想在應用程式繼續執行、不結束應用的情況下把畫面變暗代替螢幕保護程式時，也可從系統匣切換。Windows 電源與螢幕管理指南。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
+  title: "工作時的睡眠防止與螢幕變暗 | Studio Obara",
+  desc: "工作時只想阻止睡眠與螢幕關閉，或在下載與處理期間保持 PC 喚醒時，NightVeil 很實用。想在應用程式繼續執行、不結束應用的情況下把畫面變暗代替螢幕保護程式時，也可從系統匣切換。Windows 電源與螢幕管理指南。",
   h1: "工作時的睡眠防止與螢幕變暗",
   body: [
     { h2: "只想在工作時防止睡眠（螢幕熄滅）", id: "keep-awake" },

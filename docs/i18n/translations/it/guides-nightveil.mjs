@@ -1,6 +1,6 @@
 // it: guide NightVeil sleep and blackout.
 export default {
-  title: "Evitare sospensione e oscurare lo schermo (Windows) | Studio Obara",
+  title: "Evitare la sospensione e oscurare lo schermo | Studio Obara",
   desc: "Se vuoi evitare sospensione e spegnimento dello schermo solo mentre lavori, NightVeil è pratico. Per schermare lo schermo senza chiudere le app, usa NightVeil.",
   h1: "Evitare la sospensione e oscurare lo schermo",
   body: [

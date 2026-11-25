@@ -1,6 +1,6 @@
 // ko: guide "which window is active".
 export default {
-  title: `활성 창 구분이 어려울 때 | Windows 가이드 | Studio Obara`,
+  title: `어느 창이 활성 창인지 모르겠어요 | Studio Obara`,
   desc: `Excel 등 Office 창을 여러 개 열어두면 어떤 창이 활성 상태인지, 어디에 입력 중인지 구분하기 어렵습니다. FocusAura가 오라·네온 링으로 활성 창을 강조하고 나머지를 어둡게 해, Windows 10/11에서 지금 입력 중인 화면을 놓치지 않게 해 주는 가이드입니다.`,
   h1: `어느 창이 활성 창인지 모르겠어요`,
   body: [

@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | Utilidades Windows para escritorio y día a día",
+  "title": "Studio Obara | Tu día a día, un poco más cómodo.",
   "desc": "Pequeñas aplicaciones para Windows: encuentra el puntero del mouse, identifica la ventana activa, oculta los iconos del escritorio y anota tus capturas de pantalla.",
   "h1": [
     "Tu día a día,",

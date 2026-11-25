@@ -1,6 +1,6 @@
 export default {
-  "title": "大螢幕找不到滑鼠游標 | Windows 指南 | Studio Obara",
-  "desc": "在大螢幕或多螢幕上容易找不到滑鼠游標時，晃動滑鼠即可讓 CursorBeacon 以脈衝等視覺特效標出位置。還可用快速鍵把游標叫到目前螢幕中央。適合在 Windows 10/11 寬螢幕、多螢幕桌面上工作的實用指南與對策。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
+  "title": "螢幕太大，找不到滑鼠游標 | Studio Obara",
+  "desc": "在大螢幕或多螢幕上容易找不到滑鼠游標時，晃動滑鼠即可讓 CursorBeacon 以脈衝等視覺特效標出位置。還可用快速鍵把游標叫到目前螢幕中央。適合在 Windows 10/11 寬螢幕、多螢幕桌面上工作的實用指南與對策。",
   "h1": "螢幕太大，找不到滑鼠游標",
   "body": [
     "螢幕太大、超寬螢幕，或接了多台螢幕時，常常會找不到滑鼠游標。不知道它在哪裡的時候，建議使用 <a href=\"@cursorbeacon\">CursorBeacon</a>。",

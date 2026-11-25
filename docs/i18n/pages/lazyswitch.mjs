@@ -112,7 +112,7 @@ export default {
 
     "zh-Hans": {
       title: `LazySwitch | 屏幕角落，随手触发。 | Studio Obara`,
-      desc: `只需把鼠标移到屏幕四隅，就能打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 是 Windows 10/11 的触发角工具，每个角落可单独设置触发范围、等待时间与 Ctrl 条件，未使用的角落也可关闭以免误触。详情请参阅 Studio Obara 官网说明。`,
+      desc: `只需把鼠标移到屏幕四隅，就能打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 是 Windows 10/11 的触发角工具，每个角落可单独设置触发范围、等待时间与 Ctrl 条件，未使用的角落也可关闭以免误触。`,
       category: `触发角`,
       tagline: `屏幕角落，随手触发。`,
       lead: `把鼠标指针移到屏幕角落，即可打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 的应用。`,
@@ -144,7 +144,7 @@ export default {
 
     "zh-Hant": {
       title: `LazySwitch | 螢幕角落，隨手觸發。 | Studio Obara`,
-      desc: `只要把滑鼠移到螢幕四隅，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 是 Windows 10/11 的熱角工具，每個角落可個別設定觸發範圍、延遲與 Ctrl 條件，未使用的角落也可關閉以免誤觸。詳情請參閱 Studio Obara 官網說明。`,
+      desc: `只要把滑鼠移到螢幕四隅，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 是 Windows 10/11 的熱角工具，每個角落可個別設定觸發範圍、延遲與 Ctrl 條件，未使用的角落也可關閉以免誤觸。`,
       category: `熱角`,
       tagline: `螢幕角落，隨手觸發。`,
       lead: `把滑鼠游標移到螢幕角落，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 的應用程式。`,

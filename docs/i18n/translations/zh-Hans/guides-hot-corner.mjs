@@ -1,6 +1,6 @@
 export default {
-  "title": "Windows 触发角：鼠标移到屏幕四角就打开应用 | Studio Obara",
-  "desc": "想把鼠标移到屏幕四角就执行任务视图、显示桌面、切换桌面图标显示或启动应用时，LazySwitch 可为 Windows 10/11 添加热角功能。每角可设范围与延迟，未使用的角落可关闭以免误触，需要联动的 Studio Obara 应用请另外安装。详情请参阅 Studio Obara 官网说明。",
+  "title": "想把鼠标移到屏幕四角就打开应用 | Studio Obara",
+  "desc": "想把鼠标移到屏幕四角就执行任务视图、显示桌面、切换桌面图标显示或启动应用时，LazySwitch 可为 Windows 10/11 添加热角功能。每角可设范围与延迟，未使用的角落可关闭以免误触，需要联动的 Studio Obara 应用请另外安装。",
   "h1": "想把鼠标移到屏幕四角就打开应用",
   "body": [
     "想把鼠标移到屏幕四角就执行特定操作，推荐使用 <a href=\"@lazyswitch\">LazySwitch</a>。四个角落可以分别设置不同的操作，不用的角落可以关闭。",

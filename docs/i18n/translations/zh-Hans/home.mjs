@@ -1,5 +1,5 @@
 export default {
-  "title": "Studio Obara | Windows 桌面小工具合集：打造更美观顺手的日常体验",
+  "title": "Studio Obara | 让日常多一点，便利与舒适。",
   "desc": "把日常使用电脑时感到不便的小事，做成小巧实用的 Windows 应用：找鼠标指针、分清活动窗口、隐藏桌面图标、截图加标注等。CursorBeacon、FocusAura、IconBlind、Vireluno 等让 Windows 桌面稍微更舒适，日常办公与整理桌面皆可使用。Studio Obara 官方网站。",
   "h1": [
     "让日常多一点",

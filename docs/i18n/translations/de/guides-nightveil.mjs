@@ -1,6 +1,6 @@
 // de: guide NightVeil sleep and blackout.
 export default {
-  title: "Ruhemodus stoppen und Bildschirm abdunkeln (Windows) | Studio Obara",
+  title: "Ruhemodus verhindern und Bildschirm abdunkeln | Studio Obara",
   desc: "Wenn Sie während der Arbeit Ruhezustand und Bildschirmabschaltung unterdrücken möchten, ist NightVeil praktisch. Wenn Sie den Bildschirm schwarz schalten möchten, ohne Ihre Apps zu beenden, nutzen Sie NightVeil.",
   h1: "Ruhemodus verhindern und Bildschirm abdunkeln",
   body: [

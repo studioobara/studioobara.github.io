@@ -1,5 +1,5 @@
 export default {
-  title: `Guide Windows: desktop, cursore, screenshot e finestra attiva | Studio Obara`,
+  title: `Guide | Studio Obara`,
   desc: `Un desktop Windows più chiaro, senza rinunciare alla comodità: nascondere le icone, trovare il puntatore del mouse, riconoscere la finestra attiva, annotare uno screenshot o aprire un’app da un angolo dello schermo.`,
   h1: `Guide`,
   body: [

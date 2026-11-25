@@ -1,5 +1,5 @@
 export default {
-  "title": "Aktives Fenster erkennen und hervorheben | Studio Obara",
+  "title": "Aktives Fenster erkennen: Welches Fenster ist aktiv? | Studio Obara",
   "desc": "Bei vielen offenen Fenstern ist oft unklar, welches Fenster aktiv ist und den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab.",
   "h1": "Aktives Fenster erkennen: Welches Fenster ist aktiv?",
   "body": [

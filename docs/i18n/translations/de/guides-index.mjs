@@ -1,5 +1,5 @@
 export default {
-  "title": "Windows-Anleitungen: Desktop, Mauszeiger, Screenshots & mehr | Studio Obara",
+  "title": "Anleitungen | Studio Obara",
   "desc": "Windows komfortabler und praktischer nutzen: Desktopsymbole ausblenden, Mauszeiger finden, aktives Fenster erkennen, Screenshots beschriften und mehr.",
   "h1": "Anleitungen",
   "body": [

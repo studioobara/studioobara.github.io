@@ -1,5 +1,5 @@
 export default {
-  title: `Coins actifs sous Windows : ouvrir une application | Studio Obara`,
+  title: `Ouvrir une application en déplaçant la souris dans un coin de l’écran | Studio Obara`,
   desc: `Pour déclencher une action en amenant la souris dans un coin de l’écran (coins actifs), utilisez LazySwitch. Les applications associées s’installent séparément.`,
   h1: `Ouvrir une application en déplaçant la souris dans un coin de l’écran`,
   body: [

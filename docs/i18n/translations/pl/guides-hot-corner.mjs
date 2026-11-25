@@ -1,5 +1,5 @@
 export default {
-  title: "Otwórz aplikację, przesuwając mysz w róg ekranu | Studio Obara",
+  title: "Chcę otworzyć aplikację, przesuwając mysz w róg ekranu | Studio Obara",
   desc: "Aktywne rogi w Windows: przesuń mysz w róg ekranu, aby otworzyć Widok zadań, pokazać pulpit albo uruchomić inną aplikację. Powiązane aplikacje instalujesz osobno.",
   h1: "Chcę otworzyć aplikację, przesuwając mysz w róg ekranu",
   body: [

@@ -29,7 +29,7 @@ export default {
 
 1. **直訳禁止。** 現地の Windows 公式表記・IT 用語・検索される自然な言い回しを使う（`GLOSSARY.md`）。
 2. **SEO。** `title`（概ね 60 文字以内、末尾は ja と同じく ` | Studio Obara`）、`desc`（概ね 150〜160 文字以内、検索意図に合う言葉を自然に）、
-   見出し（`tagline` / `h` / `q` / `h1` など）、画像 `alt` を、その言語の検索語を意識して最適化する。キーワードの詰め込みはしない。
+   見出し（`tagline` / `h` / `q` / `h1` など）、画像 `alt` を、その言語の検索語を意識して最適化する。**各言語で文として自然であることを最優先**し、語の継ぎ足し・同義語の二重掛け・`Windows` ラベルのだけの title はしない。製品ページの `title` は `tagline` と同一にする。ガイドの `title` は `h1` と同一にする。
    ja に無い情報を足さない（機能や制限を勝手に増減しない）。
 3. **固有名詞は訳さない**: Studio Obara, MemoPalette, CursorBeacon, Vireluno（Vireluno PNG, Vireluno Capture）, DeskHarbor（DeskSnap, PinnedApps）,
    LazySwitch, FocusAura, NightVeil, IconBlind, Microsoft Store, Vector, BOOTH, OneDrive, Obsidian, OneNote, Notion, Skitch, Excel, Hidemaru Editor 等。

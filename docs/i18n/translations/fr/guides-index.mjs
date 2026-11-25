@@ -1,5 +1,5 @@
 export default {
-  title: `Guides Windows : Bureau, curseur, captures et fenêtre active | Studio Obara`,
+  title: `Guides | Studio Obara`,
   desc: `Guides pour un Bureau Windows plus clair sans perdre en confort : masquer les icônes, retrouver le curseur, repérer la fenêtre active, annoter une capture ou lancer une action depuis un coin d’écran. Apps Studio Obara.`,
   h1: `Guides`,
   body: [

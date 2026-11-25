@@ -1,5 +1,5 @@
 export default {
-  title: `Studio Obara | Petits utilitaires Windows pour bureau au quotidien`,
+  title: `Studio Obara | Le quotidien, un peu plus simple et confortable.`,
   desc: `Petites applications Windows : retrouver le curseur de la souris, repérer la fenêtre active, masquer les icônes du Bureau, annoter vos captures d’écran.`,
   h1: [
     `Le quotidien, un peu`,

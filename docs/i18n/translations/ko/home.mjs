@@ -1,6 +1,6 @@
 // ko: home page copy.
 export default {
-  title: `Studio Obara | Windows용 바탕 화면·일상 작은 유틸리티 앱 모음`,
+  title: `Studio Obara | 일상을 조금 더, 편리하고 쾌적하게.`,
   desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 아이콘 숨기기, 스크린샷 주석 등 일상의 작은 불편을 해결하는 Studio Obara Windows 유틸리티입니다. CursorBeacon·FocusAura·IconBlind·Vireluno 등으로 데스크톱을 조금 더 편하고 쾌적하게 씁니다.`,
   h1: [
     `일상을 조금 더`,

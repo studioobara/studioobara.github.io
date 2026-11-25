@@ -1,6 +1,6 @@
 export default {
-  "title": "Windows 指南：桌面圖示、游標、截圖與使用中視窗 | Studio Obara",
-  "desc": "Windows 桌面指南索引：在不增加麻煩的前提下讓桌面更好看、更好用。隱藏圖示、尋找游標、分辨使用中視窗、為截圖加箭頭與文字、從螢幕四角操作——整理常見困擾的解決辦法，並搭配 Studio Obara 應用介紹。面向 Windows 10/11。詳情請參閱 Studio Obara 官網說明。",
+  "title": "指南 | Studio Obara",
+  "desc": "Windows 桌面指南索引：在不增加麻煩的前提下讓桌面更好看、更好用。隱藏圖示、尋找游標、分辨使用中視窗、為截圖加箭頭與文字、從螢幕四角操作——整理常見困擾的解決辦法，並搭配 Studio Obara 應用介紹。面向 Windows 10/11。",
   "h1": "指南",
   "body": [
     {

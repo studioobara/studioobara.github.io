@@ -1,6 +1,6 @@
 // pt-BR: guide NightVeil sleep and blackout.
 export default {
-  title: "Evitar suspensão e escurecer a tela (Windows) | Studio Obara",
+  title: "Evitar suspensão e escurecer a tela | Studio Obara",
   desc: "Se você quer evitar suspensão e desligamento da tela só enquanto trabalha, o NightVeil é prático. Para deixar a tela preta sem fechar os aplicativos, use o NightVeil.",
   h1: "Evitar suspensão e escurecer a tela",
   body: [

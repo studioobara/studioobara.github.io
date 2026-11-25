@@ -1,5 +1,5 @@
 export default {
-  title: "Ikony pulpitu w Windows: ukrywanie i szybki dostęp bez minimalizacji | Studio Obara",
+  title: "Ikony pulpitu | Studio Obara",
   desc: "IconBlind ukrywa ikony pulpitu Windows. DeskHarbor pozwala klikać prawdziwe ikony bez minimalizowania bieżącej aplikacji. LazySwitch wkłada akcję w róg ekranu.",
   h1: "Ikony pulpitu",
   body: [

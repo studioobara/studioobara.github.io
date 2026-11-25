@@ -1,5 +1,5 @@
 export default {
-  "title": "Aktive Ecken: App per Mausbewegung in die Ecke öffnen | Studio Obara",
+  "title": "Aktive Ecken: Apps per Mausbewegung in die Bildschirmecke öffnen | Studio Obara",
   "desc": "Aktive Ecken für Windows: Mauszeiger in eine Bildschirmecke bewegen und eine Aktion auslösen – mit LazySwitch. Die verknüpften Apps müssen separat installiert werden.",
   "h1": "Aktive Ecken: Apps per Mausbewegung in die Bildschirmecke öffnen",
   "body": [

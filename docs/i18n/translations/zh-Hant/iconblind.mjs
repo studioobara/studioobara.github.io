@@ -1,6 +1,6 @@
 export default {
   "title": "IconBlind | 圖示，需要時才出現。 | Studio Obara",
-  "desc": "一鍵切換 Windows 桌面圖示的顯示與隱藏，支援系統匣點擊、桌面空白連按兩下與快速鍵。採用 Windows 標準的「顯示桌面圖示」設定，讓桌布平常保持清爽，只在需要時再叫出圖示。IconBlind 產品功能說明。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
+  "desc": "一鍵切換 Windows 桌面圖示的顯示與隱藏，支援系統匣點擊、桌面空白連按兩下與快速鍵。採用 Windows 標準的「顯示桌面圖示」設定，讓桌布平常保持清爽，只在需要時再叫出圖示。IconBlind 產品功能說明。",
   "category": "桌面圖示",
   "tagline": "圖示，需要時才出現。",
   "lead": "一鍵切換桌面圖示的顯示與隱藏。平常讓桌布乾淨清爽，需要時再叫出圖示。",

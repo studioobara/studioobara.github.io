@@ -1,5 +1,5 @@
 export default {
-  "title": "Abrir una aplicación moviendo el mouse a una esquina de la pantalla | Studio Obara",
+  "title": "Quiero abrir una aplicación con solo mover el mouse a una esquina de la pantalla | Studio Obara",
   "desc": "Esquinas activas para Windows: con LazySwitch, mueve el mouse a una esquina de la pantalla para ejecutar una acción. Las aplicaciones vinculadas se instalan por separado.",
   "h1": "Quiero abrir una aplicación con solo mover el mouse a una esquina de la pantalla",
   "body": [

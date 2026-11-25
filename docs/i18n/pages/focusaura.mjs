@@ -85,7 +85,7 @@ export default {
 
     ko: {
       title: `FocusAura | 활성 창 강조 표시 프로그램 (Windows 10/11) | Studio Obara`,
-      desc: `Windows 10/11에서 활성 창 주위를 오라나 네온 링으로 강조하고 나머지 화면은 어둡게 할 수 있습니다. Excel 등 Office 창을 여러 개 열어도 지금 입력 중인 창을 한눈에 찾을 수 있는 FocusAura 기능과 사용법 안내입니다.`,
+      desc: `Windows 10/11에서 활성 창 주위를 오라나 네온 링으로 강조하고, 한 모니터 또는 전체 화면의 나머지 영역을 어둡게 할 수 있습니다. 비슷한 창을 여러 개 열어도 지금 입력 중인 창을 한눈에 찾습니다. FocusAura 집중 모드와 기능·사용법 안내입니다.`,
       category: `창 강조`,
       tagline: `지금 작업 중인 창이 한눈에 보입니다.`,
       lead: `활성 창 주위에 오라나 네온 링을 표시해, 창이 여러 개 열려 있어도 지금 쓰는 창을 바로 찾을 수 있습니다.`,
@@ -119,7 +119,7 @@ export default {
 
     "zh-Hans": {
       title: `FocusAura | Windows 活动窗口高亮工具 | Studio Obara`,
-      desc: `在 Windows 10/11 上，用柔和光晕或霓虹边框高亮当前活动窗口，并可将其余屏幕调暗。多窗口办公时也能一眼找到正在输入的窗口。FocusAura 支持集中模式，适合 Excel 等 Office 多开场景。`,
+      desc: `在 Windows 10/11 上，用柔和光晕或霓虹边框高亮当前活动窗口，并可在一台或全部显示器上将其余画面调暗。即使并排打开许多相似窗口，也能一眼找到正在输入的窗口，减少点错。FocusAura 集中模式适合 Excel 等 Office 多开场景，功能与用法介绍。详情请参阅 Studio Obara 官网说明。`,
       category: `窗口高亮`,
       tagline: `让正在操作的窗口一目了然。`,
       lead: `在活动窗口周围显示光晕或霓虹边框，同时打开多个窗口时，也能立刻找到当前正在使用的窗口。`,
@@ -153,7 +153,7 @@ export default {
 
     "zh-Hant": {
       title: `FocusAura | Windows 使用中視窗醒目提示工具 | Studio Obara`,
-      desc: `在 Windows 10/11 上，以柔和光暈或霓虹外框醒目標示使用中視窗，並可將其餘畫面調暗。多視窗工作時也能一眼找到正在輸入的視窗。FocusAura 支援集中模式，適合 Excel 等 Office 多開情境。`,
+      desc: `在 Windows 10/11 上，以柔和光暈或霓虹外框醒目標示使用中視窗，並可在一台或全部螢幕上將其餘畫面調暗。即使並排開啟許多相似視窗，也能一眼找到正在輸入的視窗，減少點錯。FocusAura 集中模式適合 Excel 等 Office 多開情境，功能與用法介紹。詳情請參閱 Studio Obara 官網說明。`,
       category: `視窗醒目提示`,
       tagline: `讓正在操作的視窗一目了然。`,
       lead: `在使用中的視窗周圍顯示光暈或霓虹外框，同時開啟許多視窗時，也能立刻找到目前正在使用的視窗。`,

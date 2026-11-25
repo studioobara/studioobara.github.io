@@ -1,7 +1,7 @@
 // ko: guides index copy.
 export default {
   title: `Windows 활용 가이드：바탕 화면·커서·스크린샷·활성 창 | Studio Obara`,
-  desc: `Windows를 더 쾌적하고 편리하게. 바탕 화면 아이콘 숨기기, 마우스 커서 찾기, 활성 창 강조, 스크린샷 주석, 핫 코너 등 상황별 가이드와 Studio Obara 앱을 함께 소개합니다. Windows 10/11 데스크톱 사용자용 공식 가이드 목록입니다.`,
+  desc: `Windows를 더 쾌적하고 편리하게. 바탕 화면 아이콘 숨기기, 마우스 커서 찾기, 활성 창 강조, 스크린샷 주석, 핫 코너 등 상황별 가이드와 Studio Obara 앱을 함께 소개합니다. Windows 10/11 데스크톱을 불편하지 않게 정리하는 공식 가이드 목록입니다.`,
   h1: `가이드`,
   body: [
     {

@@ -1,6 +1,6 @@
 export default {
   "title": "截圖加箭頭與文字 | Windows 標註指南 | Studio Obara",
-  "desc": "想在截圖上畫整齊箭頭與線條，且事後能改箭頭與編號，建議 Vireluno。以 Skitch 般輕鬆標註為目標開發的 Windows 截圖標註指南，介紹安裝、基本操作與送圖時的注意事項。",
+  "desc": "想在截圖上畫整齊箭頭與線條，且事後想修改箭頭、編號與文字時，Vireluno 很實用。以 Skitch 般輕鬆標註為目標開發的 Windows 標註工具，介紹加上箭頭、連號與文字後用於送交或整理成資料的基本步驟。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
   "h1": "想在截圖上加箭頭和文字",
   "body": [
     "如果只是擷取畫面、用畫筆稍微標出重點就直接使用，Windows 的剪取工具也辦得到，用小畫家等繪圖軟體編輯也行。不過，若想畫出漂亮的箭頭和線條，並能事後修改箭頭與編號，建議使用 <a href=\"@vireluno\">Vireluno</a>。",

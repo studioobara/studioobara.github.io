@@ -1,6 +1,6 @@
 export default {
   "title": "MemoPalette | Windows 快速筆記軟體，想到就能寫 | Studio Obara",
-  "desc": "把單一文字檔當成多則筆記使用，以標題整理、摺疊與跳轉，需要時立刻叫出。免帳號、完全離線的 Windows 快速筆記 MemoPalette，亦可從智慧型手機查看與追記。",
+  "desc": "可把單一文字檔當成多則筆記使用的 Windows 筆記工具，內容都保存在同一個文字檔中。用標題整理，透過摺疊與跳轉快速移到需要的段落，需要時能一鍵叫出。完全離線、免帳號，並支援從智慧型手機查看與追記。MemoPalette 功能說明。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
   "category": "快速筆記",
   "tagline": "想到什麼，馬上就能寫。",
   "lead": "把單一文字檔當成多則筆記使用。以標題整理，需要時立刻叫出的筆記工具。",

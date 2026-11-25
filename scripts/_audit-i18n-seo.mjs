@@ -25,7 +25,7 @@ for (const [key, p] of Object.entries(pages)) {
     if (!t?.desc) continue;
     const dlen = [...t.desc].length;
     const tlen = t.title ? [...t.title].length : 0;
-    if (dlen < 120) shortDesc.push({ key, lang: l.code, dlen, desc: t.desc });
+    if (dlen < 148) shortDesc.push({ key, lang: l.code, dlen, desc: t.desc });
     if (t.title && tlen < 35) shortTitle.push({ key, lang: l.code, tlen, title: t.title });
   }
 }

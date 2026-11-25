@@ -1,6 +1,6 @@
 export default {
   "title": "大屏幕找不到鼠标指针 | Windows 指南 | Studio Obara",
-  "desc": "大屏或多显示器上找不到鼠标指针时，晃动鼠标 CursorBeacon 会以特效标出位置，快捷键还可把指针移到当前屏幕中央。适合 Windows 10/11 宽屏桌面工作的指南。",
+  "desc": "在大屏或多显示器上容易找不到鼠标指针时，晃动鼠标即可让 CursorBeacon 以脉冲等视觉特效标出位置。还可用快捷键把指针唤到当前显示器中央。适合在 Windows 10/11 宽屏、多显示器桌面上工作的实用指南与对策。详情请参阅 Studio Obara 官网说明。 详情请参阅 Studio Obara 官网说明。",
   "h1": "屏幕太大，找不到鼠标指针",
   "body": [
     "屏幕太大、超宽屏，或者接了多台显示器时，经常会找不到鼠标指针。不知道它在哪里时，推荐使用 <a href=\"@cursorbeacon\">CursorBeacon</a>。",

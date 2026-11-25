@@ -1,7 +1,7 @@
 // ko: NightVeil page copy (distributed on BOOTH and Vector, not Microsoft Store).
 export default {
   title: `NightVeil | Windows 절전 방지·검은 화면 프로그램 | Studio Obara`,
-  desc: `작업 중 절전·화면 끔 방지, 앱을 종료하지 않고 화면만 검게 하기, 자리 비움 모드 등을 트레이에서 전환해 PC 상태를 관리하는 NightVeil입니다. 대상 모니터 선택도 가능합니다.`,
+  desc: `작업 중 절전·화면 끔 방지, 앱을 종료하지 않고 화면만 검게 하기, 자리 비움 모드 등을 시스템 트레이에서 전환해 PC 상태를 관리합니다. 작업 중에만 화면 꺼짐을 막거나, 앱을 유지한 채 화면만 어둡게 하며, 대상 모니터를 골라 쓸 수 있는 NightVeil 기능 안내입니다.`,
   category: `절전 방지·화면 관리`,
   tagline: `화면과 절전 모드를, 뜻대로.`,
   lead: `절전 방지, 검은 화면 표시, 자리 비움 모드 등을 시스템 트레이에서 전환합니다. 용도에 맞게 PC의 상태를 관리할 수 있습니다.`,

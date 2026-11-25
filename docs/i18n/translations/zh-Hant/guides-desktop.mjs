@@ -1,6 +1,6 @@
 export default {
   "title": "Windows 桌面圖示：隱藏與不最小化視窗即可使用 | Studio Obara",
-  "desc": "想隱藏桌面圖示用 IconBlind；不最小化工作中應用程式就點真實桌面圖示用 DeskHarbor；想把操作放在螢幕四角用 LazySwitch。在 Windows 上讓桌面更整潔又不影響日常工作的做法。",
+  "desc": "想隱藏桌面圖示用 IconBlind；不最小化工作中應用程式就點真實桌面圖示用 DeskHarbor；想把常用操作放在螢幕四角用 LazySwitch。在 Windows 上讓桌面更整潔好看，又不妨礙日常工作的用法介紹與具體做法。詳情請參閱 Studio Obara 官網說明。 詳情請參閱 Studio Obara 官網說明。",
   "h1": "桌面圖示",
   "body": [
     {

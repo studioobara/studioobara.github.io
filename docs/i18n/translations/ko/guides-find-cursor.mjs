@@ -1,7 +1,7 @@
 // ko: guide "find the mouse cursor".
 export default {
   title: `큰 모니터에서 커서 찾기 | Windows 가이드 | Studio Obara`,
-  desc: `큰 모니터나 멀티 모니터에서 마우스 커서를 놓쳤을 때 마우스를 흔들면 CursorBeacon이 위치를 보여 줍니다. 단축키로 현재 화면 중앙으로 돌릴 수도 있는 Windows 10/11용 가이드입니다.`,
+  desc: `큰 모니터나 멀티 모니터에서 마우스 커서를 놓쳤을 때 마우스를 흔들면 CursorBeacon이 펄스 등 시각 효과로 위치를 보여 줍니다. 단축키로 현재 모니터 중앙으로 돌릴 수도 있는 Windows 10/11 넓은 데스크톱·멀티 모니터 작업용 실용 가이드 및 대응 방법입니다.`,
   h1: `큰 모니터라서 마우스 커서를 놓쳐요`,
   body: [
     `큰 모니터, 울트라와이드, 멀티 모니터에서는 마우스 커서를 놓칠 때가 있습니다. 어디 있는지 모르겠을 때는 <a href="@cursorbeacon">CursorBeacon</a>이 편리합니다.`,

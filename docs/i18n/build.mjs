@@ -602,6 +602,20 @@ for (const p of pageList) {
 
 // ---------- sitemap ----------
 const today = new Date().toISOString().slice(0, 10);
+const writtenSet = new Set(written);
+const prevLastmod = new Map();
+const sitemapPath = path.join(ROOT, "sitemap.xml");
+if (fs.existsSync(sitemapPath)) {
+  for (const m of fs.readFileSync(sitemapPath, "utf8").matchAll(
+    /<loc>([^<]+)<\/loc>\s*\n\s*<lastmod>([^<]+)<\/lastmod>/g
+  )) {
+    prevLastmod.set(m[1], m[2]);
+  }
+}
+const lastmodForLoc = (loc, relHtml) => {
+  if (relHtml && writtenSet.has(relHtml)) return today;
+  return prevLastmod.get(loc) ?? today;
+};
 const PRIVACY_SLUGS = [
   "deskharbor",
   "lazyswitch",
@@ -617,14 +631,19 @@ const allLocs = [];
 for (const slug of PRIVACY_SLUGS) {
   const loc = `${ORIGIN}/privacy/${slug}/`;
   allLocs.push(loc);
-  entries.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
+  entries.push(
+    `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmodForLoc(loc)}</lastmod>\n  </url>`
+  );
 }
 for (const p of pageList) {
   for (const l of LANGS) {
     if (!p.langs[l.code]) continue;
     const loc = ORIGIN + urlPath(l.code, p.key);
+    const relHtml = path.relative(ROOT, outFile(l.code, p.key)).replace(/\\/g, "/");
     allLocs.push(loc);
-    entries.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
+    entries.push(
+      `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmodForLoc(loc, relHtml)}</lastmod>\n  </url>`
+    );
   }
 }
 const xml =

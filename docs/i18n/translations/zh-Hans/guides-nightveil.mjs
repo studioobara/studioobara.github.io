@@ -1,7 +1,7 @@
 // zh-Hans: guide NightVeil sleep and blackout.
 export default {
   title: "工作时防止睡眠与屏幕变暗（Windows）| Studio Obara",
-  desc: "只在工作时阻止睡眠与屏幕关闭、或下载时保持唤醒，可用 NightVeil。应用继续运行时把屏幕变暗代替屏保也可在托盘一键切换。Windows 电源与屏幕管理指南。",
+  desc: "作业中只想阻止睡眠与屏幕关闭，或在下载与处理期间保持 PC 唤醒时，NightVeil 很实用。想在应用继续运行、不结束应用的情况下把屏幕变暗代替屏保时，也可从任务栏托盘切换。Windows 电源与屏幕管理指南。详情请参阅 Studio Obara 官网说明。 详情请参阅 Studio Obara 官网说明。",
   h1: "工作时的睡眠防止与屏幕变暗",
   body: [
     { h2: "只想在工作时防止睡眠（屏幕熄灭）", id: "keep-awake" },

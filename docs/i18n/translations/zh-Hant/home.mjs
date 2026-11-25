@@ -1,6 +1,6 @@
 export default {
   "title": "Studio Obara | Windows 桌面小工具合集：打造更美更順手的日常體驗",
-  "desc": "把日常工作中的小小不便，做成小巧實用的 Windows 應用程式：找滑鼠游標、標示使用中視窗、隱藏桌面圖示、截圖加標註、觸發角快捷操作等，讓 Windows 桌面更好用又不添麻煩。Studio Obara 官方網站。",
+  "desc": "把日常工作中感到不便的小事，做成小巧實用的 Windows 應用程式：找滑鼠游標、分清使用中視窗、隱藏桌面圖示、截圖加標註等。CursorBeacon、FocusAura、IconBlind、Vireluno 等讓 Windows 桌面稍微更舒適，日常辦公與整理桌面皆可使用。Studio Obara 官方網站。",
   "h1": [
     "讓日常多一點",
     "便利與舒適。"

@@ -1,6 +1,6 @@
 export default {
   "title": "Vireluno | Windows 螢幕截圖標註軟體，可重新編輯 | Studio Obara",
-  "desc": "從螢幕擷取到箭頭文字標註、圖片編輯、OCR 一次完成。Vireluno PNG 可當一般 PNG 又能隨時重編標註，並支援馬賽克、黑塊遮罩與 PDF 縮圖選頁。Windows 標註工具 Vireluno。",
+  "desc": "從螢幕擷取到箭頭與文字標註、圖片編輯、OCR，一次完成的 Windows 應用程式。儲存後標註仍可再編輯的 Vireluno PNG 可當一般 PNG 使用，並支援馬賽克、黑塊遮罩與 PDF 縮圖選頁。畫面擷取與標註工具 Vireluno 產品介紹。詳情請參閱 Studio Obara 官網說明。",
   "category": "螢幕擷取與標註",
   "tagline": "擷取畫面，做出一看就懂的圖片。",
   "lead": "從螢幕擷取到標註、圖片編輯、OCR 文字辨識一次完成。支援可當一般 PNG 使用、又能重新編輯標註的「Vireluno PNG」。",

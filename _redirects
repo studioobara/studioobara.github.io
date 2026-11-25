@@ -4,28 +4,32 @@
 /privacy/memopal /privacy/memopalette/ 301
 /privacy/memopal/ /privacy/memopalette/ 301
 
-/privacy/deskharbor /privacy/deskharbor/ 301
-/privacy/lazyswitch /privacy/lazyswitch/ 301
-/privacy/memopalette /privacy/memopalette/ 301
-/privacy/vireluno /privacy/vireluno/ 301
-/privacy/cursorbeacon /privacy/cursorbeacon/ 301
-/privacy/focusaura /privacy/focusaura/ 301
-/privacy/iconblind /privacy/iconblind/ 301
-/privacy/nightveil /privacy/nightveil/ 301
+# Serve privacy policies at slashless URLs (200). Canonical in HTML stays …/{slug}/.
+/privacy/deskharbor /privacy/deskharbor/index.html 200
+/privacy/lazyswitch /privacy/lazyswitch/index.html 200
+/privacy/memopalette /privacy/memopalette/index.html 200
+/privacy/vireluno /privacy/vireluno/index.html 200
+/privacy/cursorbeacon /privacy/cursorbeacon/index.html 200
+/privacy/focusaura /privacy/focusaura/index.html 200
+/privacy/iconblind /privacy/iconblind/index.html 200
+/privacy/nightveil /privacy/nightveil/index.html 200
 
-/privacy/DeskHarbor /privacy/deskharbor/ 301
-/privacy/DeskHarbor/ /privacy/deskharbor/ 301
-/privacy/LazySwitch /privacy/lazyswitch/ 301
-/privacy/LazySwitch/ /privacy/lazyswitch/ 301
-/privacy/MemoPalette /privacy/memopalette/ 301
-/privacy/MemoPalette/ /privacy/memopalette/ 301
-/privacy/Vireluno /privacy/vireluno/ 301
-/privacy/Vireluno/ /privacy/vireluno/ 301
-/privacy/CursorBeacon /privacy/cursorbeacon/ 301
-/privacy/CursorBeacon/ /privacy/cursorbeacon/ 301
-/privacy/FocusAura /privacy/focusaura/ 301
-/privacy/FocusAura/ /privacy/focusaura/ 301
-/privacy/IconBlind /privacy/iconblind/ 301
-/privacy/IconBlind/ /privacy/iconblind/ 301
-/privacy/NightVeil /privacy/nightveil/ 301
-/privacy/NightVeil/ /privacy/nightveil/ 301
+/privacy/DeskHarbor https://studioobara.pages.dev/privacy/deskharbor/ 301
+/privacy/DeskHarbor/ https://studioobara.pages.dev/privacy/deskharbor/ 301
+/privacy/LazySwitch https://studioobara.pages.dev/privacy/lazyswitch/ 301
+/privacy/LazySwitch/ https://studioobara.pages.dev/privacy/lazyswitch/ 301
+/privacy/MemoPalette https://studioobara.pages.dev/privacy/memopalette/ 301
+/privacy/MemoPalette/ https://studioobara.pages.dev/privacy/memopalette/ 301
+/privacy/Vireluno https://studioobara.pages.dev/privacy/vireluno/ 301
+/privacy/Vireluno/ https://studioobara.pages.dev/privacy/vireluno/ 301
+/privacy/CursorBeacon https://studioobara.pages.dev/privacy/cursorbeacon/ 301
+/privacy/CursorBeacon/ https://studioobara.pages.dev/privacy/cursorbeacon/ 301
+/privacy/FocusAura https://studioobara.pages.dev/privacy/focusaura/ 301
+/privacy/FocusAura/ https://studioobara.pages.dev/privacy/focusaura/ 301
+/privacy/IconBlind https://studioobara.pages.dev/privacy/iconblind/ 301
+/privacy/IconBlind/ https://studioobara.pages.dev/privacy/iconblind/ 301
+/privacy/NightVeil https://studioobara.pages.dev/privacy/nightveil/ 301
+/privacy/NightVeil/ https://studioobara.pages.dev/privacy/nightveil/ 301
+
+# Keep /index.html from 308→/ ; canonical on the page still points to /.
+/index.html /index.html 200

@@ -179,7 +179,7 @@ function footer(code, { privacyKey, isHome, disclaimer } = {}) {
   const first = isHome
     ? `<a href="#top">TOP &uarr;</a>`
     : `<a href="${href(code, "")}">${esc(c.home)}</a>`;
-  const privacy = privacyKey ? `\n     <a href="/privacy/${privacyKey}/" hreflang="en">${esc(c.privacy)}</a>` : "";
+  const privacy = privacyKey ? `\n     <a href="/privacy/${privacyKey}" hreflang="en">${esc(c.privacy)}</a>` : "";
   const dis = disclaimer
     ? `\n    <p style="margin: 6px 0 0; font-size: 10px; line-height: 1.8; color: #9da6af;">${esc(disclaimer)}</p>\n   `
     : "";
@@ -629,7 +629,7 @@ const PRIVACY_SLUGS = [
 const entries = [];
 const allLocs = [];
 for (const slug of PRIVACY_SLUGS) {
-  const loc = `${ORIGIN}/privacy/${slug}/`;
+  const loc = `${ORIGIN}/privacy/${slug}`;
   allLocs.push(loc);
   entries.push(
     `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmodForLoc(loc)}</lastmod>\n  </url>`

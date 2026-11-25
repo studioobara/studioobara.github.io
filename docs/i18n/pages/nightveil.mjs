@@ -181,7 +181,7 @@ export default {
         },
         {
           "q": "Where do I get it?",
-          "a": "BOOTH and Vector. It is not on Microsoft Store. <a href=\"/privacy/nightveil/\">Privacy policy</a>"
+          "a": "BOOTH and Vector. It is not on Microsoft Store. <a href=\"/privacy/nightveil\">Privacy policy</a>"
         }
       ]
     }

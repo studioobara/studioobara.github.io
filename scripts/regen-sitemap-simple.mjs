@@ -63,7 +63,7 @@ const PRIVACY = [
 
 const entries = [];
 for (const slug of PRIVACY) {
-  entries.push(`  <url>\n    <loc>${ORIGIN}/privacy/${slug}/</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
+  entries.push(`  <url>\n    <loc>${ORIGIN}/privacy/${slug}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
 }
 for (const p of pageList) {
   for (const l of LANGS) {

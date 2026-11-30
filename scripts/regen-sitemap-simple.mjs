@@ -50,21 +50,8 @@ const urlPath = (code, key) => {
 };
 
 const today = new Date().toISOString().slice(0, 10);
-const PRIVACY = [
-  "deskharbor",
-  "lazyswitch",
-  "memopalette",
-  "vireluno",
-  "cursorbeacon",
-  "focusaura",
-  "iconblind",
-  "nightveil",
-];
 
 const entries = [];
-for (const slug of PRIVACY) {
-  entries.push(`  <url>\n    <loc>${ORIGIN}/privacy/${slug}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`);
-}
 for (const p of pageList) {
   for (const l of LANGS) {
     if (!p.langs?.[l.code]) continue;

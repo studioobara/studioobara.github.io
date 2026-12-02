@@ -27,20 +27,12 @@ export default {
           hl: true,
         },
         {
-          h: "スイッチと、設定と同じ選択肢",
-          p: "多くの行はオン・オフのスイッチです。タッチパッドのスワイプやタップ、タスクバーの検索、スタートの左／中央は、Windows の設定と同じ選択肢を右のボタンから選べます。",
-        },
-        {
           h: "再起動・サインアウトが必要な行は明示",
           p: "反映に PC の再起動やサインアウトが必要な行にはバッジが付きます。終了時に案内が出ることもあります。",
         },
         {
           h: "入力を横取りしない",
           p: "このアプリは、キーボードやマウスの入力を独自に監視したり横取りしたりしません。組み込みの Windows 設定を変更する方式です。",
-        },
-        {
-          h: "11言語の表示",
-          p: "アプリの設定から表示言語を選べます（未設定時は Windows の表示言語に従います）。",
         },
       ],
       shots: [
@@ -66,14 +58,6 @@ export default {
           q: "固定キーやフィルター キーそのものをオフにしますか？",
           a: "しません。確認メッセージが出るショートカットを止める行だけです。すでに固定キーを使っている場合はそのまま使えます。",
         },
-        {
-          q: "終了したあとも動き続けますか？",
-          a: "メインウィンドウを閉じるとアプリは終了し、通知領域にも残りません。変更した設定は Windows 側に残ります。",
-        },
-        {
-          q: "どこで入手できますか？",
-          a: "Microsoft Store で配布しています。",
-        },
       ],
       related: [
         "デスクトップアイコンをすっきり見せたいときは、<a href=\"@iconblind\">IconBlind</a> が便利です。",
@@ -98,20 +82,12 @@ export default {
           hl: true,
         },
         {
-          h: "Switches and Settings-matched choices",
-          p: "Most rows use on/off switches. Touchpad swipes and taps, taskbar Search, and Start left vs. center use the same choices as Windows Settings on the button to the right.",
-        },
-        {
           h: "Restart and sign-out badges",
           p: "Rows that need a PC restart or sign-out show a badge. You may see a prompt when you exit.",
         },
         {
           h: "No input hooking",
           p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings.",
-        },
-        {
-          h: "Eleven UI languages",
-          p: "Pick display language in app settings, or follow Windows when unset.",
         },
       ],
       shots: [
@@ -136,14 +112,6 @@ export default {
         {
           q: "Does it turn Sticky Keys or Filter Keys off?",
           a: "No. Those rows only stop the shortcut that shows the confirmation prompt. If you already use Sticky Keys, it keeps working.",
-        },
-        {
-          q: "Does it keep running after I close it?",
-          a: "Closing the main window exits the app. Your Windows settings stay as you left them.",
-        },
-        {
-          q: "Where can I get it?",
-          a: "Microsoft Store.",
         },
       ],
       related: [

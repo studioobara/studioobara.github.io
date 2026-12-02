@@ -1,13 +1,13 @@
 // it: Setora page copy.
 export default {
-  title: "Setora | Impostazioni Windows in parole semplici | Studio Obara",
+  title: "Setora | Modifica facile delle impostazioni Windows | Studio Obara",
   desc: "Setora elenca le impostazioni integrate di Windows—touch, Snap, messaggi dei tasti, barra delle applicazioni, Start, estensioni file—in 23 righe. Windows 10/11, Microsoft Store.",
   category: "Impostazioni Windows",
-  tagline: "Impostazioni Windows in parole semplici.",
+  tagline: "Modifica facile delle impostazioni Windows.",
   lead: "Quando una funzione di Windows è utile ma di disturbo, scegli il problema dall’elenco e cambia l’impostazione.",
   note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
-  heroCap: "Problems worded for everyday use (top of the list)",
+  heroCap: "Esempio di impostazione",
   featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
   features: [
     {

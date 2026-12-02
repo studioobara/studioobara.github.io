@@ -1,13 +1,13 @@
 // de: Setora page copy.
 export default {
-  title: "Setora | Windows-Einstellungen in Alltagswörtern | Studio Obara",
+  title: "Setora | Windows-Einstellungen einfach ändern | Studio Obara",
   desc: "Setora listet integrierte Windows-Einstellungen—Touchpad, Snap, Tastenhinweise, Taskleiste, Start, Dateiendungen und mehr—in 23 Zeilen. Windows 10/11, Microsoft Store.",
   category: "Windows-Einstellungen",
-  tagline: "Windows-Einstellungen in Alltagswörtern.",
+  tagline: "Windows-Einstellungen einfach ändern.",
   lead: "Wenn eine Windows-Funktion nützlich, aber störend ist, wählen Sie das Problem in einer Liste und schalten Sie die Einstellung um.",
   note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
-  heroCap: "Problems worded for everyday use (top of the list)",
+  heroCap: "Ein Beispiel für einen Einstellungseintrag",
   featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
   features: [
     {

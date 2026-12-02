@@ -1,13 +1,13 @@
 // pl: Setora page copy.
 export default {
-  title: "Setora | Ustawienia Windows prostym językiem | Studio Obara",
+  title: "Setora | Łatwa zmiana ustawień Windows | Studio Obara",
   desc: "Setora zbiera wbudowane ustawienia Windows—dotyk, Snap, monity klawiszy, pasek zadań, Menu Start, rozszerzenia—w 23 pozycje. Windows 10/11, Microsoft Store.",
   category: "Ustawienia Windows",
-  tagline: "Ustawienia Windows prostym językiem.",
+  tagline: "Łatwa zmiana ustawień Windows.",
   lead: "Gdy funkcja Windows jest przydatna, ale przeszkadza, wybierz problem z listy i przełącz ustawienie.",
   note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
-  heroCap: "Problems worded for everyday use (top of the list)",
+  heroCap: "Przykładowy wpis ustawienia",
   featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
   features: [
     {

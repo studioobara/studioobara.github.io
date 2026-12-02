@@ -1,13 +1,13 @@
 // ko: Setora page copy.
 export default {
-  title: "Setora | Windows 설정을 일상의 말로. | Studio Obara",
+  title: "Setora | Windows 설정을 쉽게 변경. | Studio Obara",
   desc: "터치·스냅, 키 확인, 작업 표시줄·시작, 확장자 표시 등 Windows 기본 설정을 한 목록에서 전환하는 Setora. 설정 앱을 뒤지지 않고 23개 항목을 일상 언어로 정리합니다. Windows 10/11, Microsoft Store.",
   category: "Windows 설정",
-  tagline: "Windows 설정을 일상의 말로.",
+  tagline: "Windows 설정을 쉽게 변경.",
   lead: "편리한데 조금 거슬리는 Windows 동작을 불편한 점의 말로 나열하고, 목록에서 전환합니다.",
   note: "이 앱은 키보드·마우스 입력을 감시하거나 가로채지 않습니다. 스위치를 켜도 증상이 반드시 멈추지는 않습니다. 기본 창을 닫으면 종료됩니다(트레이에 남지 않음).",
   heroAlt: "Setora 기본 창. 「화면이 저절로 바뀌거나 열림」 범주와 터치패드·위젯 등의 행",
-  heroCap: "불편한 점을 일상 언어로 나열한 목록(상단)",
+  heroCap: "설정 항목의 한 예",
   featuresIntro: "설정 앱의 깊은 메뉴 없이, 불편한 점별 행에서 Windows 기본 설정을 바꿉니다.",
   features: [
     {

@@ -1,13 +1,13 @@
 // zh-Hans: Setora page copy.
 export default {
-  title: "Setora | 用日常语言切换 Windows 设置 | Studio Obara",
+  title: "Setora | Windows 设置，简单更改 | Studio Obara",
   desc: "Setora 以日常用语列出 Windows 内置设置——意外触控与贴靠、按键提示、任务栏与“开始”杂乱、隐藏扩展名等，无需在“设置”里层层查找。23 项，Windows 10/11，Microsoft Store。",
   category: "Windows 设置",
-  tagline: "用日常语言切换 Windows 设置。",
+  tagline: "Windows 设置，简单更改。",
   lead: "把“有用但有点碍事”的 Windows 行为，按困扰点列出来，从一份清单里切换。",
   note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
-  heroCap: "Problems worded for everyday use (top of the list)",
+  heroCap: "设置项示例",
   featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
   features: [
     {

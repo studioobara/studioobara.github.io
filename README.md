@@ -2,7 +2,7 @@
 
 HTML/CSSだけで動く静的サイトです。`index.html`を開いて確認できます。
 
-- トップページおよび7製品の詳細ページ
+- トップページおよび9製品の詳細ページ（Setora を含む）
 - 元の実アイコンを使用（Virelunoは製品全体のVEアイコン）
 - バナーの黄色みを取り除いた `assets/brand/compass-neutral.webp` を使用
 - 日本語見出しは Noto Serif JP、本文は Noto Sans JP（読み込めない場合はOSの日本語フォント）
@@ -18,3 +18,4 @@ GitHub Pages / Cloudflare Pages へディレクトリ内容を配置できます
 - MemoPalette: 編集画面、設定画面
 - Vireluno: 注釈画面、キャプチャバー表示例
 - LazySwitch / FocusAura / NightVeil: 前回選定画像を維持
+- Setora: メイン一覧の上段・下段（2枚）

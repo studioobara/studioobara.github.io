@@ -55,6 +55,11 @@ export default {
       meta: "Ícones da área de trabalho",
       p: "Mostre ou oculte os ícones da área de trabalho com um toque: clique ou clique duplo no ícone da bandeja, ou uma tecla de atalho, só quando precisar.",
     },
+    {
+      key: "setora",
+      meta: "Configurações do Windows",
+      p: "Toque, Snap, avisos de teclas, barra de tarefas e recomendações do Menu Iniciar: alterne as configurações internas do Windows a partir de uma lista em linguagem do dia a dia.",
+    },
   ],
   guidesH2: "Guias",
   guidesLead: "Quer uma área de trabalho Windows do seu jeito, bonita e sem perder praticidade? Confira soluções práticas.",

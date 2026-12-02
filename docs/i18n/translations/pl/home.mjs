@@ -54,6 +54,11 @@ export default {
       meta: "Ikony pulpitu",
       p: "Pokazuj i ukrywaj ikony pulpitu jednym ruchem: kliknięciem lub dwukliknięciem ikony w obszarze powiadomień albo skrótem klawiszowym — dokładnie wtedy, gdy trzeba.",
     },
+    {
+      key: "setora",
+      meta: "Ustawienia Windows",
+      p: "Dotyk, Snap, monity klawiszy, pasek zadań i rekomendacje Menu Start: przełączaj wbudowane ustawienia Windows z jednej listy sformułowanej jak codzienne problemy.",
+    },
   ],
   guidesH2: "Poradniki",
   guidesLead: "Chcesz cieszyć się pulpitem Windows na swój sposób — ładnym, ale bez utraty wygody? Oto praktyczne rozwiązania.",

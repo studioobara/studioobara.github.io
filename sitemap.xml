@@ -1,8 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://studioobara.pages.dev/privacy/deskharbor</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/lazyswitch</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/memopalette</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/vireluno</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/cursorbeacon</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/focusaura</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/iconblind</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/nightveil</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/privacy/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://studioobara.pages.dev/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/</loc>
@@ -46,7 +82,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/memopalette</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/memopalette</loc>
@@ -90,7 +126,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/cursorbeacon</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/cursorbeacon</loc>
@@ -134,7 +170,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/vireluno</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/vireluno</loc>
@@ -178,7 +214,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/deskharbor</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/deskharbor</loc>
@@ -222,7 +258,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/lazyswitch</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/lazyswitch</loc>
@@ -266,7 +302,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/focusaura</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/focusaura</loc>
@@ -310,7 +346,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/nightveil</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/nightveil</loc>
@@ -354,7 +390,7 @@
   </url>
   <url>
     <loc>https://studioobara.pages.dev/iconblind</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/en/iconblind</loc>
@@ -395,6 +431,50 @@
   <url>
     <loc>https://studioobara.pages.dev/pl/iconblind</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/en/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/ko/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hans/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/zh-hant/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/fr/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/de/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/it/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/es/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pt-br/setora</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://studioobara.pages.dev/pl/setora</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://studioobara.pages.dev/guides/</loc>

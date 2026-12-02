@@ -53,7 +53,12 @@ export default {
       key: `iconblind`,
       meta: `Icone del desktop`,
       p: `Mostra o nascondi le icone del desktop con un solo gesto: clic sull’icona nell’area di notifica, doppio clic o scorciatoia da tastiera, al momento giusto.`,
-    },
+    },,
+    {
+      key: `setora`,
+      meta: `Impostazioni Windows`,
+      p: `Touchpad, Snap, messaggi dei tasti, barra delle applicazioni e consigli Start: impostazioni integrate di Windows in un elenco di problemi quotidiani.`,
+    }
   ],
   guidesH2: `Guide`,
   guidesLead: `Vuoi un desktop Windows personalizzato e curato, senza rinunciare alla comodità? Ecco soluzioni pratiche.`,

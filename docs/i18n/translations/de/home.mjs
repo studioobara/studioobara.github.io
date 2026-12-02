@@ -53,6 +53,11 @@ export default {
       "key": "iconblind",
       "meta": "Desktopsymbole",
       "p": "Desktopsymbole mit einem Griff ein- oder ausblenden: Klick im Infobereich, Doppelklick oder Tastenkürzel, genau dann, wenn Sie sie brauchen."
+    },
+    {
+      "key": "setora",
+      "meta": "Windows-Einstellungen",
+      "p": "Touchpad, Snap, Tastenhinweise, Taskleiste und Startempfehlungen: integrierte Windows-Einstellungen als Alltagsprobleme in einer Liste umschalten."
     }
   ],
   "guidesH2": "Anleitungen",

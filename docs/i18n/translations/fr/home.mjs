@@ -53,7 +53,12 @@ export default {
       key: `iconblind`,
       meta: `Icônes du Bureau`,
       p: `Affichez ou masquez les icônes du Bureau d’un geste : clic dans la zone de notification, double-clic ou raccourci clavier, à la demande.`,
-    },
+    },,
+    {
+      key: `setora`,
+      meta: `Paramètres Windows`,
+      p: `Pavé tactile, Snap, invites clavier, barre des tâches et recommandations du menu Démarrer : basculez les réglages intégrés de Windows depuis une liste en mots simples.`,
+    }
   ],
   guidesH2: `Guides`,
   guidesLead: `Vous voulez un Bureau Windows à votre goût, beau à regarder, sans sacrifier la praticité ? Voici des solutions concrètes.`,

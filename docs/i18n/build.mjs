@@ -23,6 +23,7 @@ const byCode = Object.fromEntries(LANGS.map((l) => [l.code, l]));
 const APP_NAMES = {
   memopalette: "MemoPalette", cursorbeacon: "CursorBeacon", vireluno: "Vireluno", deskharbor: "DeskHarbor",
   lazyswitch: "LazySwitch", focusaura: "FocusAura", nightveil: "NightVeil", iconblind: "IconBlind",
+  setora: "Setora",
 };
 
 // ---------- load page data ----------
@@ -39,7 +40,7 @@ for (const f of fs.readdirSync(PAGES_DIR).filter((f) => f.endsWith(".mjs")).sort
   pages[p.key] = p;
 }
 const pageList = [
-  ...["", "memopalette", "cursorbeacon", "vireluno", "deskharbor", "lazyswitch", "focusaura", "nightveil", "iconblind",
+  ...["", "memopalette", "cursorbeacon", "vireluno", "deskharbor", "lazyswitch", "focusaura", "nightveil", "iconblind", "setora",
     "guides/", "guides/find-cursor", "guides/active-window", "guides/desktop", "guides/screenshot", "guides/hot-corner", "guides/nightveil"]
     .filter((k) => pages[k]).map((k) => pages[k]),
 ];
@@ -625,6 +626,7 @@ const PRIVACY_SLUGS = [
   "focusaura",
   "iconblind",
   "nightveil",
+  "setora",
 ];
 const entries = [];
 const allLocs = [];

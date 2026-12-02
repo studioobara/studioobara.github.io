@@ -58,6 +58,11 @@ export default {
           "key": "iconblind",
           "meta": "アイコン表示",
           "p": "デスクトップアイコンの表示と非表示をワンタッチで切り替え。トレイのクリック、ダブルクリック、ショートカットキー、必要なときに瞬時に実行できます。"
+        },
+        {
+          "key": "setora",
+          "meta": "Windows設定",
+          "p": "タッチやスナップ、キー確認、タスクバーやスタートのおすすめなど、Windows の組み込み設定を困りごとの言葉で一覧から切り替えます。"
         }
       ],
       "guidesH2": "ガイド",
@@ -104,7 +109,7 @@ export default {
       "heroBtn": "See the apps",
       "compassAlt": "Three drawing compasses",
       "appsH2": "Windows apps",
-      "appsSub": "Eight utilities. Each one does a narrow job.",
+      "appsSub": "Nine utilities. Each one does a narrow job.",
       "apps": [
         {
           "key": "memopalette",
@@ -145,6 +150,11 @@ export default {
           "key": "iconblind",
           "meta": "Hide desktop icons",
           "p": "Show or hide desktop icons in one step: tray click, double-click, or a shortcut, only when you need them."
+        },
+        {
+          "key": "setora",
+          "meta": "Windows settings",
+          "p": "Switch built-in Windows settings from one list—touch and Snap surprises, key prompts, taskbar and Start clutter, and more—worded as everyday problems."
         }
       ],
       "guidesH2": "Guides",

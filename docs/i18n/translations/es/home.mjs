@@ -53,6 +53,11 @@ export default {
       "key": "iconblind",
       "meta": "Iconos del escritorio",
       "p": "Muestra u oculta los iconos del escritorio con un solo toque: clic o doble clic en el área de notificaciones, atajo de teclado, al instante cuando lo necesites."
+    },
+    {
+      "key": "setora",
+      "meta": "Ajustes de Windows",
+      "p": "Táctil, Snap, avisos de teclas, barra de tareas y recomendaciones de Inicio: cambia los ajustes integrados de Windows desde una lista en palabras cotidianas."
     }
   ],
   "guidesH2": "Guías",

@@ -708,5 +708,14 @@ const xml =
   "\n</urlset>\n";
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 
+// GitHub Pages has no trailing-slash rewrite for flat .html files; /privacy/foo/ needs foo/index.html.
+for (const slug of PRIVACY_SLUGS) {
+  const src = path.join(ROOT, "privacy", `${slug}.html`);
+  if (!fs.existsSync(src)) continue;
+  const dir = path.join(ROOT, "privacy", slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.copyFileSync(src, path.join(dir, "index.html"));
+}
+
 console.log(`Generated ${written.length} pages (${pageList.length} pages x ${LANGS.length} languages).`);
 

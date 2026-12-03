@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, follow">
+  <meta name="description" content="Privacy policy for CursorBeacon, a Windows app by Studio Obara. The app does not collect personal information; settings are stored locally on your PC. Offline features, no analytics telemetry.">
+  <title>CursorBeacon Privacy Policy | Data Collection & Local Settings | Studio Obara</title><link rel="canonical" href="https://studioobara.github.io/privacy/cursorbeacon">
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.75; max-width: 800px; margin: 0 auto; padding: 40px 24px 80px; color: light-dark(#242a33,#e5e7eb); background: light-dark(#fff,#15181d); }
+    h1 { font-size: 2rem; line-height: 1.3; margin-bottom: 28px; }
+    h2 { font-size: 1.25rem; margin-top: 36px; }
+    p, li { overflow-wrap: anywhere; }
+    li { margin-bottom: 10px; }
+    a { color: light-dark(#175cd3,#93b4ff); }
+    header { padding-bottom: 25px; margin-bottom: 8px; border-bottom: 1px solid light-dark(#dde2e8,#353b45); }
+    .home { margin: 16px 0 0; }
+  </style>
+</head>
+<body>
+<main>
+<header><h1>Privacy Policy</h1>
+<p>CursorBeacon (the &quot;App&quot;) respects your privacy and strives to protect personal information.</p>
+<p class="home"><a href="https://studioobara.github.io/">HOME</a></p></header>
+<h2>1. Collection of personal information</h2>
+<p>The developer does not collect personal information that identifies you through the App.</p>
+<p>The App does not require account registration and does not ask you to enter personal details such as your name, address, phone number, or email address.</p>
+<h2>2. How data is handled</h2>
+<p>Settings (effect, color, sensitivity, hotkey, language, and similar options) are stored on your computer at:</p>
+<p>%AppData%\Roaming\mobara\CursorBeacon\config.ini</p>
+<p>If you enable &quot;Run at Windows startup,&quot; a shortcut is created in the Windows Startup folder.</p>
+<p>The App stores a first-launch date on your device, in the registry for your Windows user account, only to apply the trial period. That record stays on your device.</p>
+<p>Only if you enable it in the configuration file, a local performance log (ProfileTiming.log) may be written in the same folder. It is off by default.</p>
+<p>Aside from Microsoft Store purchase and license checks described below, the App does not send the data above from your device to the developer or to third-party servers.</p>
+<h2>3. Mouse and keyboard input</h2>
+<p>The App receives input from Windows to show visual feedback at the cursor and to detect quick mouse movement (&quot;shake&quot;).</p>
+<p>The App does not record typed characters, passwords, IME text, clipboard content, or the contents of your screen, and does not send input content to the developer or to third parties.</p>
+<p>On your device, the App may use the following mechanisms:</p>
+<ul>
+<li>Get the cursor position and, when you use &quot;recall mouse,&quot; move the pointer (GetCursorPos / SetCursorPos)</li>
+</ul>
+<ul>
+<li>Detect mouse movement while the App is in the background, for shake detection and effects (Raw Input)</li>
+</ul>
+<ul>
+<li>A shortcut you configure to recall the mouse (RegisterHotKey; default Ctrl + Alt + Space)</li>
+</ul>
+<ul>
+<li>Check whether modifier keys or mouse buttons are down (GetAsyncKeyState), to avoid false shake detection while dragging. While you assign a shortcut in Settings, the App also reads the keys you press for that assignment. It stores only the shortcut you choose, in the settings file above, and does not keep a log of other keys.</li>
+</ul>
+<ul>
+<li>Dismiss certain full-screen overlays when you press a key or use the mouse. Keyboard Raw Input is used for that overlay behavior and for input-state checks. Key values are not stored.</li>
+</ul>
+<p>The cursor-zoom effect may read the system arrow cursor on your device in order to draw a larger cursor. While that effect is showing, the App temporarily replaces the system arrow with a hidden cursor and restores it when the effect ends. The cursor image and that replacement are not saved as a file and are not sent off the device.</p>
+<p>The App does not use low-level hooks (WH_KEYBOARD_LL / WH_MOUSE_LL), keyloggers, or IME APIs to read typed characters.</p>
+<h2>4. External services</h2>
+<p>Core features work offline. The App does not use separate analytics or advertising services to collect your personal information.</p>
+<p>Only when you choose to:</p>
+<ul>
+<li>Purchase full features through the Microsoft Store. Payment and licensing are governed by Microsoft&#x27;s services and Microsoft&#x27;s privacy policy. The developer does not directly receive or store payment details such as credit card numbers.</li>
+</ul>
+<ul>
+<li>Open the Microsoft Store product page, or the publisher&#x27;s public page, in your system browser from About or a menu.</li>
+</ul>
+<h2>5. Sharing with third parties</h2>
+<p>The developer does not provide, sell, or share information obtained by the App with third parties.</p>
+<p>However, Microsoft may process certain information as part of Microsoft Store purchases and licensing. Please refer to Microsoft&#x27;s privacy policy for details.</p>
+<h2>6. Changes to this policy</h2>
+<p>This policy may be updated as needed. When changes are made, the updated policy will be made available through the App or the App&#x27;s public pages.</p>
+<h2>7. Contact</h2>
+<p>For questions about this policy, contact the publisher at <a href="mailto:studiomobara@gmail.com">studiomobara@gmail.com</a>.</p>
+<p>Official website: <a href="https://studioobara.github.io/">https://studioobara.github.io/</a></p>
+</main>
+</body>
+</html>

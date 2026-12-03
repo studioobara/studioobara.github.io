@@ -4,11 +4,11 @@ export default {
   desc: "Setora reúne ajustes integrados de Windows (táctil, Snap, avisos de teclas, barra de tareas, Inicio, extensiones) en 23 filas. Windows 10/11, Microsoft Store.",
   category: "Ajustes de Windows",
   tagline: "Cambia los ajustes de Windows con facilidad.",
-  lead: "Cuando una función de Windows es útil pero molesta, elige el problema en una lista y cambia el ajuste.",
-  note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
+  lead: "Cuando una función de Windows es útil pero molesta, cámbiala fácilmente desde una lista.",
+  note: "La aplicación no supervisa ni intercepta el teclado o el ratón. Activar un interruptor no garantiza que el síntoma desaparezca.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
   heroCap: "Ejemplo de un ajuste",
-  featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
+  featuresIntro: "Sin recorrer menús profundos de Configuración, cambia los ajustes de Windows fácilmente.",
   features: [
     {
       h: "23 rows in one list",
@@ -21,7 +21,7 @@ export default {
     },
     {
       h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings."
+      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
     }
   ],
   shots: [
@@ -36,7 +36,7 @@ export default {
   ],
   faq: [
     {
-      q: "If I turn a switch on, will the problem always stop?",
+      q: "Si activo un interruptor, ¿siempre se soluciona el problema?",
       a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
     },
     {

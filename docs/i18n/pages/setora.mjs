@@ -15,11 +15,11 @@ export default {
       desc: "タッチやスナップで勝手に出る動き、キー確認メッセージ、タスクバーやスタートのおすすめ、エクスプローラーの拡張子表示など、Windows の組み込み設定を一覧から切り替えるアプリ Setora。設定アプリを探し回らず、23項目を日常の言葉で整理。Windows 10/11、Microsoft Store。",
       category: "Windows設定",
       tagline: "Windowsの設定を、簡単変更。",
-      lead: "「便利なのに少し邪魔」と感じる Windows の動きを、困りごとの言葉で並べ、一覧から切り替えます。",
-      note: "キーボードやマウスをこのアプリが監視・横取りすることはありません。切り替えても症状が必ず止まるとは限りません。メインウィンドウを閉じると終了します（トレイには残りません）。",
+      lead: "「便利なのに少し邪魔」と感じる Windows の動きを、一覧から簡単に切り替えます。",
+      note: "キーボードやマウスをこのアプリが監視・横取りすることはありません。切り替えても症状が必ず止まるとは限りません。",
       heroAlt: "Setora のメイン画面。「勝手に画面が変わる・開く」のカテゴリと、タッチパッド・ウィジェットなどの行",
       heroCap: "設定項目の１例",
-      featuresIntro: "設定アプリの深い階層をたどらず、困りごとごとの行から Windows の組み込み設定を切り替えます。",
+      featuresIntro: "設定アプリの深い階層をたどらず、簡単にWindows の設定を切り替えます。",
       features: [
         {
           h: "23の困りごとを1つの一覧で",
@@ -32,7 +32,7 @@ export default {
         },
         {
           h: "入力を横取りしない",
-          p: "このアプリは、キーボードやマウスの入力を独自に監視したり横取りしたりしません。組み込みの Windows 設定を変更する方式です。",
+          p: "このアプリは、キーボードやマウスの入力を独自に監視したり横取りしたりしません。Windows 設定を変更する方式です。",
         },
       ],
       shots: [
@@ -47,7 +47,7 @@ export default {
       ],
       faq: [
         {
-          q: "スイッチをオンにすれば、必ず困った動きは止まりますか？",
+          q: "スイッチをオンにすれば、必ず現象は直りますか？",
           a: "必ずとは限りません。PC や Windows の版によって効かない行があること、マウス・キーボードなど別の原因で同じ症状が出ることもあります。",
         },
         {
@@ -70,11 +70,11 @@ export default {
       desc: "Setora lists built-in Windows settings—surprise touch and Snap behavior, key prompts, taskbar and Start clutter, hidden file extensions, and more—so you can change them from one list without digging through Settings. 23 rows on Windows 10 and 11. On Microsoft Store.",
       category: "Windows settings",
       tagline: "Change Windows settings easily.",
-      lead: "When a built-in Windows feature feels useful but in the way, pick the problem from a list and switch the setting.",
-      note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
+      lead: "When a built-in Windows feature feels useful but in the way, switch it easily from one list.",
+      note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop.",
       heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
       heroCap: "One example setting row",
-      featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
+      featuresIntro: "Without digging through deep Settings menus, switch Windows settings easily.",
       features: [
         {
           h: "23 rows in one list",
@@ -87,7 +87,7 @@ export default {
         },
         {
           h: "No input hooking",
-          p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings.",
+          p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings.",
         },
       ],
       shots: [
@@ -102,7 +102,7 @@ export default {
       ],
       faq: [
         {
-          q: "If I turn a switch on, will the problem always stop?",
+          q: "If I turn a switch on, will that always fix it?",
           a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard.",
         },
         {

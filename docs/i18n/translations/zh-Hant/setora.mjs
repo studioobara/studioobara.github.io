@@ -4,11 +4,11 @@ export default {
   desc: "Setora 以日常用語列出 Windows 內建設定——意外觸控與貼靠、按鍵提示、工作列與開始建議、隱藏副檔名等，無需在「設定」裡層層尋找。23 項，Windows 10/11，Microsoft Store。",
   category: "Windows 設定",
   tagline: "Windows 設定，簡單變更。",
-  lead: "把「有用但有點礙事」的 Windows 行為，依困擾點列出，從一份清單切換。",
-  note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
+  lead: "把「有用但有點礙事」的 Windows 行為，從一份清單輕鬆切換。",
+  note: "本應用不會自行監視或攔截鍵盤、滑鼠輸入。開啟開關也不能保證症狀一定會消失。",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
   heroCap: "設定項目範例",
-  featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
+  featuresIntro: "不必在「設定」裡層層查找，輕鬆切換 Windows 設定。",
   features: [
     {
       h: "23 rows in one list",
@@ -21,7 +21,7 @@ export default {
     },
     {
       h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings."
+      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
     }
   ],
   shots: [
@@ -36,7 +36,7 @@ export default {
   ],
   faq: [
     {
-      q: "If I turn a switch on, will the problem always stop?",
+      q: "開啟開關後，現象一定會改善嗎？",
       a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
     },
     {

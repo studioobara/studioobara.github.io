@@ -4,11 +4,11 @@ export default {
   desc: "Setora réunit les réglages intégrés de Windows (tactile, Snap, invites clavier, barre des tâches, menu Démarrer, extensions de fichiers, etc.) dans une liste de 23 lignes. Windows 10/11, Microsoft Store.",
   category: "Paramètres Windows",
   tagline: "Modifiez facilement les réglages Windows.",
-  lead: "Quand une fonction Windows est utile mais gênante, choisissez le problème dans une liste et basculez le réglage.",
-  note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
+  lead: "Quand une fonction Windows est utile mais gênante, basculez-la facilement depuis une liste.",
+  note: "L’application ne surveille ni n’intercepte le clavier ou la souris. Activer un interrupteur ne garantit pas que le symptôme disparaîtra.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
   heroCap: "Exemple de réglage",
-  featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
+  featuresIntro: "Sans parcourir les menus profonds des Paramètres, changez les réglages Windows facilement.",
   features: [
     {
       h: "23 rows in one list",
@@ -21,7 +21,7 @@ export default {
     },
     {
       h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings."
+      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
     }
   ],
   shots: [
@@ -36,7 +36,7 @@ export default {
   ],
   faq: [
     {
-      q: "If I turn a switch on, will the problem always stop?",
+      q: "Si j’active un interrupteur, le problème sera-t-il toujours corrigé ?",
       a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
     },
     {

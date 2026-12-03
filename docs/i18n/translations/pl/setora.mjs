@@ -4,11 +4,11 @@ export default {
   desc: "Setora zbiera wbudowane ustawienia Windows—dotyk, Snap, monity klawiszy, pasek zadań, Menu Start, rozszerzenia—w 23 pozycje. Windows 10/11, Microsoft Store.",
   category: "Ustawienia Windows",
   tagline: "Łatwa zmiana ustawień Windows.",
-  lead: "Gdy funkcja Windows jest przydatna, ale przeszkadza, wybierz problem z listy i przełącz ustawienie.",
-  note: "The app does not monitor or intercept keyboard or mouse input on its own. Turning a switch on does not guarantee the symptom will stop. Closing the main window quits the app; nothing stays in the notification area.",
+  lead: "Gdy funkcja Windows jest przydatna, ale przeszkadza, przełącz ją łatwo z jednej listy.",
+  note: "Aplikacja nie monitoruje ani nie przechwytuje klawiatury ani myszy. Włączenie przełącznika nie gwarantuje, że objaw ustąpi.",
   heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
   heroCap: "Przykładowy wpis ustawienia",
-  featuresIntro: "Skip deep paths in Settings. Each row names a real annoyance and maps to the same built-in Windows setting.",
+  featuresIntro: "Bez głębokich ścieżek w Ustawieniach łatwo przełączasz ustawienia Windows.",
   features: [
     {
       h: "23 rows in one list",
@@ -21,7 +21,7 @@ export default {
     },
     {
       h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes built-in Windows settings."
+      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
     }
   ],
   shots: [
@@ -36,7 +36,7 @@ export default {
   ],
   faq: [
     {
-      q: "If I turn a switch on, will the problem always stop?",
+      q: "Czy po włączeniu przełącznika problem zawsze ustąpi?",
       a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
     },
     {

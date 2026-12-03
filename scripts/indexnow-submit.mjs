@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const HOST = "studioobara.pages.dev";
+const HOST = "studioobara.github.io";
 const KEY = "a7e3c9f12b4d6085";
 const ORIGIN = `https://${HOST}`;
 const ROOT = path.resolve(import.meta.dirname, "..");

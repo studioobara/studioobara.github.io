@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const ORIGIN = "https://studioobara.pages.dev";
+const ORIGIN = "https://studioobara.github.io";
 const SLUGS = [
   "deskharbor",
   "lazyswitch",

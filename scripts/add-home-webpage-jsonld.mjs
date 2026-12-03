@@ -1,10 +1,9 @@
 // Add WebPage + WebSite JSON-LD on locale homepages (helps locale indexing).
 import fs from "node:fs";
 import path from "node:path";
-import { LANGS } from "../docs/i18n/languages.mjs";
+import { LANGS, ORIGIN } from "../docs/i18n/languages.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
-const ORIGIN = "https://studioobara.pages.dev";
 
 const homeFiles = ["index.html"];
 for (const l of LANGS) {

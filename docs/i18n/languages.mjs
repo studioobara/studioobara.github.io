@@ -3,7 +3,7 @@
 // prefix : URL path prefix ("" = default Japanese site at the domain root)
 // name   : native name shown in the language switcher
 // og     : Open Graph locale
-export const ORIGIN = "https://studioobara.pages.dev";
+export const ORIGIN = "https://studioobara.github.io";
 
 export const LANGS = [
   { code: "ja", prefix: "", name: "日本語", og: "ja_JP" },

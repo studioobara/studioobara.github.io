@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const ORIGIN = "https://studioobara.pages.dev";
+const ORIGIN = "https://studioobara.github.io";
 const ROOT = path.resolve(import.meta.dirname, "..");
 
 function expectedCanonical(rel) {

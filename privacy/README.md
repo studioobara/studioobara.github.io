@@ -5,23 +5,23 @@ Official privacy policies for Studio M.Obara Architecture applications published
 All privacy policies are available in English on the official website.
 
 **Canonical URL pattern (no trailing slash):**  
-`https://studioobara.pages.dev/privacy/{slug}`  
+`https://studioobara.github.io/privacy/{slug}`  
 Use lowercase slugs in Store and partner listings (`iconblind`, not `IconBlind`).
 
 ## Applications
 
-- **DeskHarbor** — https://studioobara.pages.dev/privacy/deskharbor
-- **LazySwitch** — https://studioobara.pages.dev/privacy/lazyswitch
-- **MemoPalette (MemoPal)** — https://studioobara.pages.dev/privacy/memopalette
-- **Vireluno** — https://studioobara.pages.dev/privacy/vireluno
-- **CursorBeacon** — https://studioobara.pages.dev/privacy/cursorbeacon
-- **FocusAura** — https://studioobara.pages.dev/privacy/focusaura
-- **IconBlind** — https://studioobara.pages.dev/privacy/iconblind
-- **NightVeil** — https://studioobara.pages.dev/privacy/nightveil
+- **DeskHarbor** — https://studioobara.github.io/privacy/deskharbor
+- **LazySwitch** — https://studioobara.github.io/privacy/lazyswitch
+- **MemoPalette (MemoPal)** — https://studioobara.github.io/privacy/memopalette
+- **Vireluno** — https://studioobara.github.io/privacy/vireluno
+- **CursorBeacon** — https://studioobara.github.io/privacy/cursorbeacon
+- **FocusAura** — https://studioobara.github.io/privacy/focusaura
+- **IconBlind** — https://studioobara.github.io/privacy/iconblind
+- **NightVeil** — https://studioobara.github.io/privacy/nightveil
 
 ## Official Website
 
-https://studioobara.pages.dev/
+https://studioobara.github.io/
 
 ## Contact
 

@@ -1,0 +1,14 @@
+---
+description: Studio Obara サイトのビルド・デプロイ（github.io 本番 + pages.dev 301）
+alwaysApply: true
+---
+
+# Studio Obara website
+
+Read `AGENTS.md` in the repo root for full detail.
+
+- **ORIGIN:** `docs/i18n/languages.mjs` → `https://studioobara.github.io`
+- **After i18n/copy changes:** `node docs/i18n/build.mjs` (regenerates HTML + `sitemap.xml`)
+- **Setora catalog rows:** `node docs/i18n/data/gen-setora-rows.mjs` then build
+- **Deploy:** push `main` to **both** remotes — `origin` (Cloudflare `_redirects`) and `github-pages` (live site). On Windows: `git -c http.sslBackend=openssl push …`
+- Do not hand-edit generated HTML at repo root; edit `docs/i18n/` sources instead.

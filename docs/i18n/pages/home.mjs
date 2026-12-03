@@ -5,7 +5,7 @@ export default {
   "langs": {
     "ja": {
       "title": "Studio Obara | 日常を少し、便利で快適に",
-      "desc": "日常の作業で不便に感じることを、小さなWindowsアプリにしています。マウスカーソルを見つける、どのウィンドウがアクティブか分かる、デスクトップアイコンを隠す、スクリーンショットに注釈を付ける——CursorBeacon、FocusAura、IconBlind、Vireluno などで、Windows のデスクトップを少し快適にします。Microsoft Store などで公開。Studio Obara 公式サイトです。",
+      "desc": "日常の不便を小さな Windows アプリで。カーソル探索、ウィンドウの強調、デスクトップ整理、スクリーンショット注釈など。CursorBeacon・FocusAura ほか。Studio Obara 公式（Microsoft Store）。",
       "h1": [
         "日常を少し、",
         "便利で快適に。"
@@ -98,7 +98,7 @@ export default {
     },
     "en": {
       "title": "Studio Obara | Small Windows utilities for everyday work.",
-      "desc": "Small Windows apps for a desktop you can shape without making work harder. Find the cursor, see the active window, hide icons, annotate screenshots, and open desktop files without minimizing.",
+      "desc": "Small Windows utilities for everyday friction: find the cursor, highlight the active window, tidy the desktop, annotate screenshots. Studio Obara official site.",
       "h1": [
         "Small Windows utilities",
         "for everyday work."

@@ -1,4 +1,6 @@
 // zh-Hans: Setora page copy.
+import { rowsFor } from "../../data/setora-rows.mjs";
+
 export default {
   title: "Setora | Windows 设置，简单更改 | Studio Obara",
   desc: "Setora 以日常用语列出 Windows 内置设置——意外触控与贴靠、按键提示、任务栏与“开始”杂乱、隐藏扩展名等，无需在“设置”里层层查找。23 项，Windows 10/11，Microsoft Store。",
@@ -52,5 +54,6 @@ export default {
     "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
     "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
     "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
-  ]
+  ],
+  rowsCatalog: rowsFor["zh-Hans"],
 };

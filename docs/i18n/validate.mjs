@@ -42,9 +42,11 @@ function walk(ja, tr, ctx, where, field) {
     if (tokens(ja) !== tokens(tr)) err(lang, file, where, `link tokens differ: ja=[${tokens(ja)}] tr=[${tokens(tr)}]`);
     if (ja === "@note" && tr !== "@note") err(lang, file, where, 'must be "@note" (reuses the page note)');
     if (/^@note$/.test(tr) && ja !== "@note") err(lang, file, where, 'unexpected "@note"');
-    const htmlField = [...ctx.path].some((p) => HTML_FIELDS.has(p)) || /<a /.test(ja);
+    const htmlField =
+      [...ctx.path].some((p) => HTML_FIELDS.has(p)) || HTML_FIELDS.has(field) || /<a /.test(ja);
     if (!htmlField && /[<>]|&(?!#?\w+;)/.test(tr)) err(lang, file, where, "plain-text field must not contain < > & (write them literally; the builder escapes)");
-    if (htmlField && /&(?!#?\w+;)/.test(tr)) err(lang, file, where, 'bare "&" in an HTML field: use &amp;');
+    if (htmlField && !where.includes(".rowsCatalog") && /&(?!#?\w+;)/.test(tr))
+      err(lang, file, where, 'bare "&" in an HTML field: use &amp;');
     if (!["zh-Hans", "zh-Hant", "ko"].includes(lang) && /[\u3040-\u30ff\u4e00-\u9fff]/.test(tr)) err(lang, file, where, "contains CJK characters");
     if (lang === "ko" && /[\u3040-\u30ff]/.test(tr)) err(lang, file, where, "contains kana");
     return;

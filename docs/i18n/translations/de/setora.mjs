@@ -1,4 +1,6 @@
 // de: Setora page copy.
+import { rowsFor } from "../../data/setora-rows.mjs";
+
 export default {
   title: "Setora | Windows-Einstellungen einfach ändern | Studio Obara",
   desc: "Setora listet integrierte Windows-Einstellungen—Touchpad, Snap, Tastenhinweise, Taskleiste, Start, Dateiendungen und mehr—in 23 Zeilen. Windows 10/11, Microsoft Store.",
@@ -52,5 +54,6 @@ export default {
     "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
     "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
     "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
-  ]
+  ],
+  rowsCatalog: rowsFor.de,
 };

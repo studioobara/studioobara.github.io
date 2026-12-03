@@ -1,4 +1,6 @@
 // Setora product page — ja + en in this file; other locales in translations/<lang>/setora.mjs
+import { rowsFor } from "../data/setora-rows.mjs";
+
 export default {
   key: "setora",
   name: "Setora",
@@ -64,6 +66,7 @@ export default {
         "画面の四隅から Windows の操作を呼び出すには、<a href=\"@lazyswitch\">LazySwitch</a> が便利です。",
         "<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>",
       ],
+      rowsCatalog: rowsFor.ja,
     },
     en: {
       title: "Setora | Change Windows settings easily. | Studio Obara",
@@ -119,6 +122,7 @@ export default {
         "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
         "<a href=\"@guides/active-window\">You cannot tell which window is active</a>",
       ],
+      rowsCatalog: rowsFor.en,
     },
   },
 };

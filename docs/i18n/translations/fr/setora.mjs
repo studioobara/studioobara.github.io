@@ -1,4 +1,6 @@
 // fr: Setora page copy.
+import { rowsFor } from "../../data/setora-rows.mjs";
+
 export default {
   title: "Setora | Modifiez facilement les réglages Windows | Studio Obara",
   desc: "Setora réunit les réglages intégrés de Windows (tactile, Snap, invites clavier, barre des tâches, menu Démarrer, extensions de fichiers, etc.) dans une liste de 23 lignes. Windows 10/11, Microsoft Store.",
@@ -52,5 +54,6 @@ export default {
     "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
     "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
     "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
-  ]
+  ],
+  rowsCatalog: rowsFor.fr,
 };

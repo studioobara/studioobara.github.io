@@ -1409,6 +1409,33 @@ body {
   line-height: 1.9;
 }
 
+.settings-catalog-section .settings-catalog-group {
+  margin-top: 36px;
+}
+
+.settings-catalog-section .settings-catalog-group > h3 {
+  margin: 0 0 14px;
+  color: #293544;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.45;
+}
+
+.feature-list.settings-rows li {
+  min-height: 0;
+  padding: 18px 22px;
+}
+
+.settings-rows h4 {
+  margin: 0 0 8px;
+  color: #293544;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.5;
+}
+
 .supplementary-gallery {
   margin-top: 45px;
 }

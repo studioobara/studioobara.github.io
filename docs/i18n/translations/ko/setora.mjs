@@ -1,4 +1,6 @@
 // ko: Setora page copy.
+import { rowsFor } from "../../data/setora-rows.mjs";
+
 export default {
   title: "Setora | Windows 설정을 쉽게 변경. | Studio Obara",
   desc: "터치·스냅, 키 확인, 작업 표시줄·시작, 확장자 표시 등 Windows 기본 설정을 한 목록에서 전환하는 Setora. 설정 앱을 뒤지지 않고 23개 항목을 일상 언어로 정리합니다. Windows 10/11, Microsoft Store.",
@@ -52,5 +54,6 @@ export default {
     "바탕 화면 아이콘을 빠르게 보이거나 숨기려면 <a href=\"@iconblind\">IconBlind</a>가 편합니다.",
     "화면 모서리에서 동작을 부르려면 <a href=\"@lazyswitch\">LazySwitch</a>를 참고하세요.",
     "<a href=\"@guides/active-window\">어느 창이 활성인지 모를 때</a>"
-  ]
+  ],
+  rowsCatalog: rowsFor.ko,
 };

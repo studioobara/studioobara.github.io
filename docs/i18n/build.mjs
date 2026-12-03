@@ -97,6 +97,42 @@ function orgNode(code) {
     ],
   };
 }
+const rowCatalogItems = (cat) => cat.groups.flatMap((g) => g.items);
+
+const rowsCatalogSection = (t) => {
+  const cat = t.rowsCatalog;
+  if (!cat) return "";
+  let n = 0;
+  const groups = cat.groups
+    .map(
+      (g) => `     <div class="settings-catalog-group">
+      <h3>${esc(g.h)}</h3>
+      <ul class="feature-list rich-features settings-rows">
+${g.items
+  .map((item) => {
+    n += 1;
+    return `      <li>
+       <span class="feature-index">${String(n).padStart(2, "0")}</span>
+       <h4>${esc(item.h)}</h4>
+       <p>${esc(item.body ?? item.p)}</p>
+      </li>`;
+  })
+  .join("\n")}
+      </ul>
+     </div>`
+    )
+    .join("\n");
+  return `
+   <section class="features-section settings-catalog-section" id="settings-list" aria-labelledby="settings-list-title">
+    <div class="container">
+     <div class="section-kicker">${esc(cat.kicker)}</div>
+     <h2 id="settings-list-title">${esc(cat.h)}</h2>
+     <p class="features-intro">${esc(cat.intro)}</p>
+${groups}
+    </div>
+   </section>`;
+};
+
 const faqNode = (faq, note) => ({
   "@type": "FAQPage",
   mainEntity: faq.map((f) => ({
@@ -269,7 +305,10 @@ function renderProduct(p, code) {
       author: { "@id": `${ORIGIN}/#org` },
       publisher: { "@id": `${ORIGIN}/#org` },
       installUrl: storeUrl,
-      featureList: t.features.map((f) => f.h),
+      featureList: [
+        ...t.features.map((f) => f.h),
+        ...(t.rowsCatalog ? rowCatalogItems(t.rowsCatalog).map((i) => i.h) : []),
+      ],
     },
     {
       "@type": "BreadcrumbList",
@@ -279,6 +318,20 @@ function renderProduct(p, code) {
       ],
     },
     faqNode(t.faq, t.note),
+    ...(t.rowsCatalog
+      ? [
+          {
+            "@type": "ItemList",
+            name: t.rowsCatalog.h,
+            numberOfItems: rowCatalogItems(t.rowsCatalog).length,
+            itemListElement: rowCatalogItems(t.rowsCatalog).map((item, i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name: item.h,
+            })),
+          },
+        ]
+      : []),
   ];
 
   const concept = t.concept
@@ -369,7 +422,7 @@ ${t.related.map((r) => `      <li>${linkify(r, code)}</li>`).join("\n")}
 ${features}
      </ul>
     </div>
-   </section>
+   </section>${rowsCatalogSection(t)}
    <section class="screenshot-section">
     <div class="container">
      <div class="section-kicker">PRODUCT PREVIEW</div>

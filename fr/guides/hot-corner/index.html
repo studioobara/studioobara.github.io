@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="Pour déclencher une action en amenant la souris dans un coin de l’écran (coins actifs), utilisez LazySwitch. Les applications associées s’installent séparément." name="description"/>
+  <title>Ouvrir une application en déplaçant la souris dans un coin de l’écran | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.github.io/fr/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.github.io/guides/hot-corner"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.github.io/en/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.github.io/ko/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.github.io/zh-hans/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.github.io/zh-hant/guides/hot-corner"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.github.io/fr/guides/hot-corner"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.github.io/de/guides/hot-corner"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.github.io/it/guides/hot-corner"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.github.io/es/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.github.io/pt-br/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.github.io/pl/guides/hot-corner"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.github.io/guides/hot-corner"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Ouvrir une application en déplaçant la souris dans un coin de l’écran | Studio Obara"/>
+  <meta property="og:description" content="Pour déclencher une action en amenant la souris dans un coin de l’écran (coins actifs), utilisez LazySwitch. Les applications associées s’installent séparément."/>
+  <meta property="og:url" content="https://studioobara.github.io/fr/guides/hot-corner"/>
+  <meta property="og:image" content="https://studioobara.github.io/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.github.io/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.github.io/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Ouvrir une application en déplaçant la souris dans un coin de l’écran",
+      "url": "https://studioobara.github.io/fr/guides/hot-corner",
+      "description": "Pour déclencher une action en amenant la souris dans un coin de l’écran (coins actifs), utilisez LazySwitch. Les applications associées s’installent séparément.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.github.io/fr/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.github.io/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.github.io/fr/lazyswitch"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.github.io/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://studioobara.github.io/fr/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ouvrir une application en déplaçant la souris dans un coin de l’écran",
+          "item": "https://studioobara.github.io/fr/guides/hot-corner"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LazySwitch suffit-il à lui seul ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, si la Vue des tâches, l’affichage du Bureau et l’affichage ou le masquage des icônes du Bureau vous suffisent. Pour appeler aussi les applications associées, il faut installer séparément DeskHarbor, MemoPalette et Vireluno."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Un coin se déclenche sans que je le veuille.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Désactivez ce coin, ou modifiez la zone de détection et le délai avant déclenchement. N’autoriser la réaction que lorsque la touche Ctrl est enfoncée réduit aussi les déclenchements involontaires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "« Afficher le Bureau » et DeskHarbor, est-ce la même chose ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. La commande Afficher le Bureau de Windows et la palette de DeskHarbor sont deux actions différentes. La palette permet de manipuler les icônes sans réduire les fenêtres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les fonctions de notes et de capture sont-elles incluses dans LazySwitch ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Installez MemoPalette pour les notes et Vireluno pour la capture."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara – accueil" class="brand" href="/fr/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="Navigation principale">
+     <a href="/fr/#apps">Applications</a>
+     <a href="/fr/guides/">Guides</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Langue: Français"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="fr">Français</span></summary>
+       <ul class="lang-menu" aria-label="Langue">
+       <li><a href="/guides/hot-corner" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/hot-corner" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/hot-corner" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/hot-corner" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/hot-corner" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/hot-corner" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+       <li><a href="/de/guides/hot-corner" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/hot-corner" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/hot-corner" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/hot-corner" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/hot-corner" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/fr/#apps">&larr; Retour aux applications</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>Ouvrir une application en déplaçant la souris dans un coin de l’écran</h1>
+     <div class="guide-copy">
+      <p>Pour déclencher une action en amenant simplement la souris dans un coin de l’écran, utilisez <a href="/fr/lazyswitch">LazySwitch</a>. Chaque coin peut avoir sa propre action, et les coins inutilisés peuvent être désactivés.</p>
+      <p>Vous pouvez attribuer la Vue des tâches, l’affichage du Bureau, l’affichage ou le masquage des icônes du Bureau, ainsi que la palette de <a href="/fr/deskharbor">DeskHarbor</a>, la fenêtre de notes de <a href="/fr/memopalette">MemoPalette</a> et <a href="/fr/vireluno">Vireluno Capture</a>. DeskHarbor, MemoPalette et Vireluno ne sont pas inclus dans LazySwitch : il faut les installer séparément.</p>
+      <p>La zone de détection et le délai avant déclenchement se règlent coin par coin. Vous pouvez aussi n’autoriser le déclenchement que lorsque la touche Ctrl est enfoncée.</p>
+      <p>Par exemple : Vue des tâches en haut à gauche, DeskHarbor en haut à droite, MemoPalette en bas à gauche et Vireluno Capture en bas à droite. Ce n’est qu’un exemple : inutile d’utiliser les quatre coins.</p>
+      <p>Pour <a href="/fr/guides/desktop#hide">masquer les icônes du Bureau</a>, utilisez <a href="/fr/iconblind">IconBlind</a>. Pour <a href="/fr/guides/desktop#open">cliquer sur une icône du Bureau tout de suite</a>, utilisez DeskHarbor. Pour manipuler les fichiers une fois la palette ouverte, DeskHarbor ; pour annoter une capture d’écran, Vireluno ; pour modifier une note, MemoPalette. LazySwitch, lui, ouvre l’application quand vous amenez la souris dans un coin.</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">Questions fréquentes</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>LazySwitch suffit-il à lui seul ?</h3>
+       <p>Oui, si la Vue des tâches, l’affichage du Bureau et l’affichage ou le masquage des icônes du Bureau vous suffisent. Pour appeler aussi les applications associées, il faut installer séparément DeskHarbor, MemoPalette et Vireluno.</p>
+      </li>
+      <li>
+       <h3>Un coin se déclenche sans que je le veuille.</h3>
+       <p>Désactivez ce coin, ou modifiez la zone de détection et le délai avant déclenchement. N’autoriser la réaction que lorsque la touche Ctrl est enfoncée réduit aussi les déclenchements involontaires.</p>
+      </li>
+      <li>
+       <h3>« Afficher le Bureau » et DeskHarbor, est-ce la même chose ?</h3>
+       <p>Non. La commande Afficher le Bureau de Windows et la palette de DeskHarbor sont deux actions différentes. La palette permet de manipuler les icônes sans réduire les fenêtres.</p>
+      </li>
+      <li>
+       <h3>Les fonctions de notes et de capture sont-elles incluses dans LazySwitch ?</h3>
+       <p>Non. Installez MemoPalette pour les notes et Vireluno pour la capture.</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>Découvrir LazySwitch</h2>
+      <p>Pour chaque coin, vous choisissez l’action, la zone de détection et le délai avant déclenchement.</p>
+     </div>
+     <a class="button primary" href="/fr/lazyswitch">Voir LazySwitch &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/fr/">Accueil</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

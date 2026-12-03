@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="Bei vielen offenen Fenstern ist oft unklar, welches Fenster aktiv ist und den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab." name="description"/>
+  <title>Aktives Fenster erkennen: Welches Fenster ist aktiv? | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.github.io/de/guides/active-window"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.github.io/guides/active-window"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.github.io/en/guides/active-window"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.github.io/ko/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.github.io/zh-hans/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.github.io/zh-hant/guides/active-window"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.github.io/fr/guides/active-window"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.github.io/de/guides/active-window"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.github.io/it/guides/active-window"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.github.io/es/guides/active-window"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.github.io/pt-br/guides/active-window"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.github.io/pl/guides/active-window"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.github.io/guides/active-window"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="de_DE"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Aktives Fenster erkennen: Welches Fenster ist aktiv? | Studio Obara"/>
+  <meta property="og:description" content="Bei vielen offenen Fenstern ist oft unklar, welches Fenster aktiv ist und den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab."/>
+  <meta property="og:url" content="https://studioobara.github.io/de/guides/active-window"/>
+  <meta property="og:image" content="https://studioobara.github.io/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.github.io/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.github.io/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Aktives Fenster erkennen: Welches Fenster ist aktiv?",
+      "url": "https://studioobara.github.io/de/guides/active-window",
+      "description": "Bei vielen offenen Fenstern ist oft unklar, welches Fenster aktiv ist und den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.github.io/de/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.github.io/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "FocusAura",
+          "url": "https://studioobara.github.io/de/focusaura"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.github.io/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Anleitungen",
+          "item": "https://studioobara.github.io/de/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Aktives Fenster erkennen: Welches Fenster ist aktiv?",
+          "item": "https://studioobara.github.io/de/guides/active-window"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Zeigt die App auch die Position des Mauszeigers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wenn Sie den Mauszeiger verloren haben, hilft CursorBeacon. Wenn Sie nicht erkennen, welches Fenster aktiv ist, hilft FocusAura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lässt sich alles außer der aktuellen App abdunkeln?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, alles außer dem Fenster, in dem Sie arbeiten, lässt sich abdunkeln – nur auf dem aktuellen Monitor oder auf allen Monitoren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gibt es verschiedene Arten der Hervorhebung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gibt ein Leuchten und einen Neonring, der den Fensterrand hervorhebt. Auch für das Leuchten stehen mehrere Varianten zur Verfügung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kann ich die Hervorhebung ausschalten, ohne die App zu beenden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja, über den Infobereich lässt sie sich vorübergehend ausschalten."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara – Startseite" class="brand" href="/de/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="Hauptnavigation">
+     <a href="/de/#apps">Apps</a>
+     <a href="/de/guides/">Anleitungen</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Sprache: Deutsch"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="de">Deutsch</span></summary>
+       <ul class="lang-menu" aria-label="Sprache">
+       <li><a href="/guides/active-window" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/active-window" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/active-window" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/active-window" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/active-window" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/active-window" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/active-window" lang="de" hreflang="de" aria-current="true">Deutsch</a></li>
+       <li><a href="/it/guides/active-window" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/active-window" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/active-window" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/active-window" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/de/#apps">&larr; Zurück zu den Apps</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>Aktives Fenster erkennen: Welches Fenster ist aktiv?</h1>
+     <div class="guide-copy">
+      <p>Wenn viele Fenster geöffnet sind, ist manchmal nicht klar, welches Fenster aktiv ist und den Fokus hat. In diesem Fall hilft <a href="/de/focusaura">FocusAura</a>.</p>
+      <p>Besonders bei mehreren geöffneten Excel- oder anderen Office-Fenstern lässt sich kaum erkennen, welches gerade aktiv ist. FocusAura zeigt rund um das aktive Fenster ein Leuchten oder einen Neonring an. Auch der übrige Bereich lässt sich abdunkeln. Die Anzeige schalten Sie bequem über den Infobereich ein und aus.</p>
+      <p>Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben.</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">Häufige Fragen</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>Zeigt die App auch die Position des Mauszeigers?</h3>
+       <p>Wenn Sie den Mauszeiger verloren haben, hilft CursorBeacon. Wenn Sie nicht erkennen, welches Fenster aktiv ist, hilft FocusAura.</p>
+      </li>
+      <li>
+       <h3>Lässt sich alles außer der aktuellen App abdunkeln?</h3>
+       <p>Ja, alles außer dem Fenster, in dem Sie arbeiten, lässt sich abdunkeln – nur auf dem aktuellen Monitor oder auf allen Monitoren.</p>
+      </li>
+      <li>
+       <h3>Gibt es verschiedene Arten der Hervorhebung?</h3>
+       <p>Es gibt ein Leuchten und einen Neonring, der den Fensterrand hervorhebt. Auch für das Leuchten stehen mehrere Varianten zur Verfügung.</p>
+      </li>
+      <li>
+       <h3>Kann ich die Hervorhebung ausschalten, ohne die App zu beenden?</h3>
+       <p>Ja, über den Infobereich lässt sie sich vorübergehend ausschalten.</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>Funktionen von FocusAura ansehen</h2>
+      <p>Einzelheiten finden Sie auf der Seite von FocusAura.</p>
+     </div>
+     <a class="button primary" href="/de/focusaura">FocusAura ansehen &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/de/">Startseite</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Kontakt</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

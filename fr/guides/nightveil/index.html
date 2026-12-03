@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="Pour éviter la mise en veille et l’extinction de l’écran seulement pendant que vous travaillez, NightVeil est pratique. Pour noircir l’écran sans fermer vos applications, utilisez NightVeil." name="description"/>
+  <title>Empêcher la veille et assombrir l’écran | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.github.io/fr/guides/nightveil"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.github.io/guides/nightveil"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.github.io/en/guides/nightveil"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.github.io/ko/guides/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.github.io/zh-hans/guides/nightveil"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.github.io/zh-hant/guides/nightveil"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.github.io/fr/guides/nightveil"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.github.io/de/guides/nightveil"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.github.io/it/guides/nightveil"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.github.io/es/guides/nightveil"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.github.io/pt-br/guides/nightveil"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.github.io/pl/guides/nightveil"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.github.io/guides/nightveil"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Empêcher la veille et assombrir l’écran | Studio Obara"/>
+  <meta property="og:description" content="Pour éviter la mise en veille et l’extinction de l’écran seulement pendant que vous travaillez, NightVeil est pratique. Pour noircir l’écran sans fermer vos applications, utilisez NightVeil."/>
+  <meta property="og:url" content="https://studioobara.github.io/fr/guides/nightveil"/>
+  <meta property="og:image" content="https://studioobara.github.io/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.github.io/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.github.io/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "Empêcher la veille et assombrir l’écran",
+      "url": "https://studioobara.github.io/fr/guides/nightveil",
+      "description": "Pour éviter la mise en veille et l’extinction de l’écran seulement pendant que vous travaillez, NightVeil est pratique. Pour noircir l’écran sans fermer vos applications, utilisez NightVeil.",
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.github.io/fr/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.github.io/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "NightVeil",
+          "url": "https://studioobara.github.io/fr/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.github.io/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://studioobara.github.io/fr/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Empêcher la veille et assombrir l’écran",
+          "item": "https://studioobara.github.io/fr/guides/nightveil"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Puis-je utiliser prévention de veille et écran noir en même temps ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chacune se bascule séparément depuis la zone de notification. Activez seulement ce dont vous avez besoin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L’écran noir ferme-t-il les applications ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. Seul l’affichage devient noir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NightVeil est-il sur le Microsoft Store ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NightVeil est distribué sur BOOTH et Vector. Voir la page produit pour les liens."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara – accueil" class="brand" href="/fr/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="Navigation principale">
+     <a href="/fr/#apps">Applications</a>
+     <a href="/fr/guides/">Guides</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="Langue: Français"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="fr">Français</span></summary>
+       <ul class="lang-menu" aria-label="Langue">
+       <li><a href="/guides/nightveil" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/nightveil" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/nightveil" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/nightveil" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/nightveil" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/nightveil" lang="fr" hreflang="fr" aria-current="true">Français</a></li>
+       <li><a href="/de/guides/nightveil" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/nightveil" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/nightveil" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/nightveil" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/nightveil" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/fr/#apps">&larr; Retour aux applications</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>Empêcher la veille et assombrir l’écran</h1>
+     <div class="guide-copy">
+      <h2 id="keep-awake">Empêcher la veille et l’extinction de l’écran pendant que vous travaillez</h2>
+      <p>Lorsque vous lisez des documents, passez à une autre tâche ou attendez un traitement long, la mise en veille ou l’extinction de l’écran vous ralentit au retour. Entre machines virtuelles et Bureau à distance, le déverrouillage à chaque connexion ajoute de la friction.</p>
+      <p>Dans ces cas, <a href="/fr/nightveil">NightVeil</a> est pratique. Depuis la zone de notification, activez la prévention de veille pour la durée nécessaire : veille et extinction d’écran sont inhibées. Désactivez-la pour retrouver vos réglages d’alimentation habituels. C’est adapté quand vous regardez un contiu sans toucher le clavier.</p>
+      <p>Si vous voulez garder l’ordinateur « en cours d’utilisation » sans saisie prolongée, une assistance active en l’absence d’entrée est disponible. Combinez seulement les fonctions utiles. Voir la page produit NightVeil pour les bascules.</p>
+      <h2 id="blackout">Assombrir l’écran à la place d’un écran de veille, sans fermer les applications</h2>
+      <p>Quand vous quittez votre poste ou ne voulez pas montrer l’écran un instant, un écran de veille change l’affichage sans quitter les applications ni arrêter les tâches en arrière-plan. L’écran noir de NightVeil suit la même logique : les apps et travaux continuent, seul l’affichage devient noir.</p>
+      <p>Activez l’écran noir depuis la zone de notification pour tous les moniteurs ou seulement celui où se trouve le curseur. Désactivez-le pour revenir à l’affichage normal. Contrairement à un écran de veille après inactivité, c’est un basculement manuel. Le mode absence et d’autres options sont aussi dans la zone de notification.</p>
+      <p>Prévention de veille et écran noir sont des fonctions distinctes. Choisissez selon que vous voulez garder l’écran allumé ou masquer ce qui s’affiche pendant que le travail continue.</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">Questions fréquentes</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>Puis-je utiliser prévention de veille et écran noir en même temps ?</h3>
+       <p>Chacune se bascule séparément depuis la zone de notification. Activez seulement ce dont vous avez besoin.</p>
+      </li>
+      <li>
+       <h3>L’écran noir ferme-t-il les applications ?</h3>
+       <p>Non. Seul l’affichage devient noir.</p>
+      </li>
+      <li>
+       <h3>NightVeil est-il sur le Microsoft Store ?</h3>
+       <p>NightVeil est distribué sur BOOTH et Vector. Voir la page produit pour les liens.</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>Découvrir NightVeil</h2>
+      <p>NightVeil est pratique pour inhiber veille et extinction d’écran le temps nécessaire, ou pour un écran noir avec les apps toujours actives. Détails sur la page produit.</p>
+     </div>
+     <a class="button primary" href="/fr/nightveil">Voir NightVeil &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/fr/">Accueil</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

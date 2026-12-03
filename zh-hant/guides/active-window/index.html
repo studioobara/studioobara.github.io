@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="Office 或 Excel 視窗開多了，很難看出哪個是使用中視窗、正在向哪裡輸入。FocusAura 以光暈或霓虹外框強調使用中視窗，並可將其餘區域調暗，助你在 Windows 10/11 多視窗工作時減少看錯視窗、輸錯位置的失誤。" name="description"/>
+  <title>分不清哪個視窗是使用中的視窗 | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.github.io/zh-hant/guides/active-window"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.github.io/guides/active-window"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.github.io/en/guides/active-window"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.github.io/ko/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.github.io/zh-hans/guides/active-window"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.github.io/zh-hant/guides/active-window"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.github.io/fr/guides/active-window"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.github.io/de/guides/active-window"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.github.io/it/guides/active-window"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.github.io/es/guides/active-window"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.github.io/pt-br/guides/active-window"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.github.io/pl/guides/active-window"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.github.io/guides/active-window"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="分不清哪個視窗是使用中的視窗 | Studio Obara"/>
+  <meta property="og:description" content="Office 或 Excel 視窗開多了，很難看出哪個是使用中視窗、正在向哪裡輸入。FocusAura 以光暈或霓虹外框強調使用中視窗，並可將其餘區域調暗，助你在 Windows 10/11 多視窗工作時減少看錯視窗、輸錯位置的失誤。"/>
+  <meta property="og:url" content="https://studioobara.github.io/zh-hant/guides/active-window"/>
+  <meta property="og:image" content="https://studioobara.github.io/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.github.io/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.github.io/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nagaoka",
+        "addressRegion": "Niigata",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "分不清哪個視窗是使用中的視窗",
+      "url": "https://studioobara.github.io/zh-hant/guides/active-window",
+      "description": "Office 或 Excel 視窗開多了，很難看出哪個是使用中視窗、正在向哪裡輸入。FocusAura 以光暈或霓虹外框強調使用中視窗，並可將其餘區域調暗，助你在 Windows 10/11 多視窗工作時減少看錯視窗、輸錯位置的失誤。",
+      "inLanguage": "zh-Hant",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.github.io/zh-hant/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.github.io/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "FocusAura",
+          "url": "https://studioobara.github.io/zh-hant/focusaura"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.github.io/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "指南",
+          "item": "https://studioobara.github.io/zh-hant/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "分不清哪個視窗是使用中的視窗",
+          "item": "https://studioobara.github.io/zh-hant/guides/active-window"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "也能知道游標的位置嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "找不到滑鼠游標時，建議使用 CursorBeacon。不確定哪個視窗是使用中時，建議使用 FocusAura。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能把其他應用程式等目前視窗以外的地方調暗嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以把工作中視窗以外的區域調暗。可只調暗目前的螢幕，也能調暗所有螢幕。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "標示視窗的光效有多種選擇嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有光暈，以及醒目標示視窗外框的霓虹外框。光暈也提供多種樣式。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不結束應用程式，能關閉視窗的醒目提示嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可從系統匣暫時關閉。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara 首頁" class="brand" href="/zh-hant/">
+     <strong>STUDIO OBARA</strong>
+     <small>SOFTWARE PRODUCTS</small>
+    </a>
+    <nav aria-label="主導覽">
+     <a href="/zh-hant/#apps">應用程式</a>
+     <a href="/zh-hant/guides/">指南</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="語言: 繁體中文"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="zh-Hant">繁體中文</span></summary>
+       <ul class="lang-menu" aria-label="語言">
+       <li><a href="/guides/active-window" lang="ja" hreflang="ja">日本語</a></li>
+       <li><a href="/en/guides/active-window" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/active-window" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/active-window" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/active-window" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a></li>
+       <li><a href="/fr/guides/active-window" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/active-window" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/active-window" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/active-window" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/active-window" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/active-window" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/zh-hant/#apps">&larr; 返回應用程式列表</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>分不清哪個視窗是使用中的視窗</h1>
+     <div class="guide-copy">
+      <p>開了很多視窗時，常會搞不清楚哪個是使用中的視窗、哪個視窗取得了焦點。這種時候，建議使用 <a href="/zh-hant/focusaura">FocusAura</a>。</p>
+      <p>尤其是同時開著多個 Excel 等 Office 軟體時，更難分辨哪個是使用中的視窗。FocusAura 會在使用中的視窗周圍顯示光暈或霓虹外框，也能把工作中以外的區域調暗。顯示的開啟與關閉，也能從系統匣輕鬆切換。</p>
+      <p>自首次啟動起 15 天內，可使用所有功能。期間結束後若未購買，將以免費版運作。免費版部分功能會受到限制，但仍可繼續使用。付費版可在 Microsoft Store 以應用程式內購買取得。</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">常見問題</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>也能知道游標的位置嗎？</h3>
+       <p>找不到滑鼠游標時，建議使用 CursorBeacon。不確定哪個視窗是使用中時，建議使用 FocusAura。</p>
+      </li>
+      <li>
+       <h3>能把其他應用程式等目前視窗以外的地方調暗嗎？</h3>
+       <p>可以把工作中視窗以外的區域調暗。可只調暗目前的螢幕，也能調暗所有螢幕。</p>
+      </li>
+      <li>
+       <h3>標示視窗的光效有多種選擇嗎？</h3>
+       <p>有光暈，以及醒目標示視窗外框的霓虹外框。光暈也提供多種樣式。</p>
+      </li>
+      <li>
+       <h3>不結束應用程式，能關閉視窗的醒目提示嗎？</h3>
+       <p>可從系統匣暫時關閉。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>看看 FocusAura 的功能</h2>
+      <p>詳細內容請見 FocusAura 的頁面。</p>
+     </div>
+     <a class="button primary" href="/zh-hant/focusaura">查看 FocusAura &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/zh-hant/">首頁</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">聯絡我們</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

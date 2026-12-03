@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#f5f6f8" name="theme-color"/>
+  <meta content="マウスを画面の四隅へ持っていくだけで、タスクビューやデスクトップ表示、アイコン表示の切り替え、別アプリの起動などを実行したいときは LazySwitch（ホットコーナー）が便利です。四隅ごとに動作・反応範囲・遅延を設定でき、連携する Studio Obara アプリは別途インストールが必要です。" name="description"/>
+  <title>画面の四隅にマウスを移動するだけでアプリを開きたい | Studio Obara</title>
+  <link rel="canonical" href="https://studioobara.github.io/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ja" href="https://studioobara.github.io/guides/hot-corner"/>
+  <link rel="alternate" hreflang="en" href="https://studioobara.github.io/en/guides/hot-corner"/>
+  <link rel="alternate" hreflang="ko" href="https://studioobara.github.io/ko/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hans" href="https://studioobara.github.io/zh-hans/guides/hot-corner"/>
+  <link rel="alternate" hreflang="zh-Hant" href="https://studioobara.github.io/zh-hant/guides/hot-corner"/>
+  <link rel="alternate" hreflang="fr" href="https://studioobara.github.io/fr/guides/hot-corner"/>
+  <link rel="alternate" hreflang="de" href="https://studioobara.github.io/de/guides/hot-corner"/>
+  <link rel="alternate" hreflang="it" href="https://studioobara.github.io/it/guides/hot-corner"/>
+  <link rel="alternate" hreflang="es" href="https://studioobara.github.io/es/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pt-BR" href="https://studioobara.github.io/pt-br/guides/hot-corner"/>
+  <link rel="alternate" hreflang="pl" href="https://studioobara.github.io/pl/guides/hot-corner"/>
+  <link rel="alternate" hreflang="x-default" href="https://studioobara.github.io/guides/hot-corner"/>
+  <meta property="og:site_name" content="Studio Obara"/>
+  <meta property="og:locale" content="ja_JP"/>
+  <meta property="og:locale:alternate" content="en_US"/>
+  <meta property="og:locale:alternate" content="ko_KR"/>
+  <meta property="og:locale:alternate" content="zh_CN"/>
+  <meta property="og:locale:alternate" content="zh_TW"/>
+  <meta property="og:locale:alternate" content="fr_FR"/>
+  <meta property="og:locale:alternate" content="de_DE"/>
+  <meta property="og:locale:alternate" content="it_IT"/>
+  <meta property="og:locale:alternate" content="es_ES"/>
+  <meta property="og:locale:alternate" content="pt_BR"/>
+  <meta property="og:locale:alternate" content="pl_PL"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="画面の四隅にマウスを移動するだけでアプリを開きたい | Studio Obara"/>
+  <meta property="og:description" content="マウスを画面の四隅へ持っていくだけで、タスクビューやデスクトップ表示、アイコン表示の切り替え、別アプリの起動などを実行したいときは LazySwitch（ホットコーナー）が便利です。四隅ごとに動作・反応範囲・遅延を設定でき、連携する Studio Obara アプリは別途インストールが必要です。"/>
+  <meta property="og:url" content="https://studioobara.github.io/guides/hot-corner"/>
+  <meta property="og:image" content="https://studioobara.github.io/assets/brand/compass-complete.png"/>
+  <meta name="twitter:card" content="summary"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://studioobara.github.io/#org",
+      "name": "Studio Obara",
+      "alternateName": [
+        "Studio M.Obara Architecture",
+        "M.Obara"
+      ],
+      "url": "https://studioobara.github.io/",
+      "email": "studiomobara@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "長岡市",
+        "addressRegion": "新潟県",
+        "addressCountry": "JP"
+      },
+      "sameAs": [
+        "https://note.com/makobara/",
+        "https://apps.microsoft.com/search/publisher?name=M.Obara",
+        "https://www.vector.co.jp/vpack/browse/person/an037452.html",
+        "https://makobara.booth.pm/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "画面の四隅にマウスを移動するだけでアプリを開きたい",
+      "url": "https://studioobara.github.io/guides/hot-corner",
+      "description": "マウスを画面の四隅へ持っていくだけで、タスクビューやデスクトップ表示、アイコン表示の切り替え、別アプリの起動などを実行したいときは LazySwitch（ホットコーナー）が便利です。四隅ごとに動作・反応範囲・遅延を設定でき、連携する Studio Obara アプリは別途インストールが必要です。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Studio Obara",
+        "url": "https://studioobara.github.io/"
+      },
+      "publisher": {
+        "@id": "https://studioobara.github.io/#org"
+      },
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "LazySwitch",
+          "url": "https://studioobara.github.io/lazyswitch"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Studio Obara",
+          "item": "https://studioobara.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド",
+          "item": "https://studioobara.github.io/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "画面の四隅にマウスを移動するだけでアプリを開きたい",
+          "item": "https://studioobara.github.io/guides/hot-corner"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LazySwitch だけ入れればよいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示だけでよい場合は LazySwitch だけでよいです。連携アプリも呼び出したい場合は、DeskHarbor、MemoPalette、Vireluno を別途導入が必要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "意図せず反応して困ります。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "その角を無効（オフ）にするか、検出までの範囲、検出までの時間を変えてお試しください。また Ctrl キーを押しているときだけ反応する設定にすると誤動作は減ります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "「デスクトップを表示」と DeskHarbor は同じですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "違います。Windows のデスクトップ表示と、DeskHarbor のパレットは別の動作です。パレットは、ウィンドウを最小化せずにアイコンを扱います。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "メモ機能やキャプチャ機能も、LazySwitch に入っていますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "入っていません。メモは MemoPalette、キャプチャは Vireluno を導入してください。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link href="/styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="container top-inner">
+    <a aria-label="Studio Obara トップ" class="brand" href="/">
+     <strong>STUDIO OBARA</strong>
+     <small>INDEPENDENT SOFTWARE STUDIO</small>
+    </a>
+    <nav aria-label="メインナビゲーション">
+     <a href="/#apps">アプリ</a>
+     <a href="/guides/">ガイド</a>
+     <div class="lang-switch">
+      <details>
+       <summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span lang="ja">日本語</span></summary>
+       <ul class="lang-menu" aria-label="言語">
+       <li><a href="/guides/hot-corner" lang="ja" hreflang="ja" aria-current="true">日本語</a></li>
+       <li><a href="/en/guides/hot-corner" lang="en" hreflang="en">English</a></li>
+       <li><a href="/ko/guides/hot-corner" lang="ko" hreflang="ko">한국어</a></li>
+       <li><a href="/zh-hans/guides/hot-corner" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+       <li><a href="/zh-hant/guides/hot-corner" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
+       <li><a href="/fr/guides/hot-corner" lang="fr" hreflang="fr">Français</a></li>
+       <li><a href="/de/guides/hot-corner" lang="de" hreflang="de">Deutsch</a></li>
+       <li><a href="/it/guides/hot-corner" lang="it" hreflang="it">Italiano</a></li>
+       <li><a href="/es/guides/hot-corner" lang="es" hreflang="es">Español</a></li>
+       <li><a href="/pt-br/guides/hot-corner" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
+       <li><a href="/pl/guides/hot-corner" lang="pl" hreflang="pl">Polski</a></li>
+       </ul>
+      </details>
+     </div>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="container">
+    <a class="back-link" href="/#apps">&larr; アプリ一覧に戻る</a>
+   </div>
+   <section class="guide-hero">
+    <div class="container">
+     <div class="section-kicker">GUIDE</div>
+     <h1>画面の四隅にマウスを移動するだけでアプリを開きたい</h1>
+     <div class="guide-copy">
+      <p>マウスを画面の四隅へ持っていくだけで、特定の操作をしたいときは、<a href="/lazyswitch">LazySwitch</a> が便利です。四隅には別々の動作を設定可能で使わない角はオフにできます。</p>
+      <p>設定できるのは、タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示、そして <a href="/deskharbor">DeskHarbor</a> のパレット、<a href="/memopalette">MemoPalette</a> のメモ画面、<a href="/vireluno">Vireluno Capture</a> です。DeskHarbor、MemoPalette、Vireluno は LazySwitch に入っていませんので、別途インストールが必要です。</p>
+      <p>反応する範囲と待ち時間は、角ごとに変えられます。Ctrl キーを押しているときだけ反応させることもできます。</p>
+      <p>たとえば、左上をタスクビュー、右上を DeskHarbor、左下を MemoPalette、右下を Vireluno Capture。一例なので、四隅を全部使う必要はありません。</p>
+      <p><a href="/guides/desktop#hide">デスクトップのアイコンを隠したい</a>ときは、<a href="/iconblind">IconBlind</a> が便利です。<a href="/guides/desktop#open">今すぐにデスクトップのアイコンをクリックしたい</a>ときは、DeskHarbor が便利です。開いたあとのファイル操作には DeskHarbor、撮った画面の注釈には Vireluno、メモの編集には MemoPalette が便利です。LazySwitch は、マウスを四隅へ置くと、そのアプリを開きます。</p>
+     </div>
+    </div>
+   </section>
+   <section class="features-section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+     <div class="section-kicker">FAQ</div>
+     <h2 id="faq-title">よくある質問</h2>
+     <ul class="feature-list rich-features">
+      <li>
+       <h3>LazySwitch だけ入れればよいですか？</h3>
+       <p>タスクビュー、デスクトップの表示、デスクトップアイコンの表示と非表示だけでよい場合は LazySwitch だけでよいです。連携アプリも呼び出したい場合は、DeskHarbor、MemoPalette、Vireluno を別途導入が必要です。</p>
+      </li>
+      <li>
+       <h3>意図せず反応して困ります。</h3>
+       <p>その角を無効（オフ）にするか、検出までの範囲、検出までの時間を変えてお試しください。また Ctrl キーを押しているときだけ反応する設定にすると誤動作は減ります。</p>
+      </li>
+      <li>
+       <h3>「デスクトップを表示」と DeskHarbor は同じですか？</h3>
+       <p>違います。Windows のデスクトップ表示と、DeskHarbor のパレットは別の動作です。パレットは、ウィンドウを最小化せずにアイコンを扱います。</p>
+      </li>
+      <li>
+       <h3>メモ機能やキャプチャ機能も、LazySwitch に入っていますか？</h3>
+       <p>入っていません。メモは MemoPalette、キャプチャは Vireluno を導入してください。</p>
+      </li>
+     </ul>
+    </div>
+   </section>
+   <section class="end-section">
+    <div class="container end-panel">
+     <div>
+      <h2>LazySwitchの機能を見る</h2>
+      <p>四隅ごとに、動作のほか、検出までの範囲、検出までの時間を指定できます。</p>
+     </div>
+     <a class="button primary" href="/lazyswitch">LazySwitchを見る &nearrow;</a>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="container footer-row">
+    <div>
+     <strong>STUDIO OBARA</strong>
+     <p>Independent software by M.Obara</p>
+    </div>
+    <div class="footer-links">
+     <a href="/">HOME</a>
+     <a href="https://apps.microsoft.com/search/publisher?name=M.Obara" rel="noopener noreferrer" target="_blank">Microsoft Store</a>
+     <a href="https://www.vector.co.jp/vpack/browse/person/an037452.html" rel="noopener noreferrer" target="_blank">Vector</a>
+     <a href="https://makobara.booth.pm/" rel="noopener noreferrer" target="_blank">BOOTH</a>
+     <a href="mailto:studiomobara@gmail.com">Contact</a>
+    </div>
+   </div>
+   <div class="container copyright">&copy; 2026 Studio Obara &middot; M.Obara</div>
+  </footer>
+  <script src="/locale-pref.js" defer></script>
+  <script src="/lang-switch.js" defer></script>
+ </body>
+</html>

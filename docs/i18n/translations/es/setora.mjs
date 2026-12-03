@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Cambia los ajustes de Windows con facilidad | Studio Obara",
-  desc: "Setora reúne ajustes integrados de Windows (táctil, Snap, avisos de teclas, barra de tareas, Inicio, extensiones) en 23 filas. Windows 10/11, Microsoft Store.",
+  desc: "Setora reúne ajustes integrados de Windows (táctil, Snap, avisos de teclas, barra de tareas, Inicio, extensiones) en 24 filas. Windows 10/11, Microsoft Store.",
   category: "Ajustes de Windows",
   tagline: "Cambia los ajustes de Windows con facilidad.",
   lead: "Cuando una función de Windows es útil pero molesta, cámbiala fácilmente desde una lista.",
@@ -13,7 +13,7 @@ export default {
   featuresIntro: "Sin recorrer menús profundos de Configuración, cambia los ajustes de Windows fácilmente.",
   features: [
     {
-      h: "23 rows in one list",
+      h: "24 rows in one list",
       p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
       hl: true
     },

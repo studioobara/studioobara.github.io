@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Łatwa zmiana ustawień Windows | Studio Obara",
-  desc: "Setora zbiera wbudowane ustawienia Windows—dotyk, Snap, monity klawiszy, pasek zadań, Menu Start, rozszerzenia—w 23 pozycje. Windows 10/11, Microsoft Store.",
+  desc: "Setora zbiera wbudowane ustawienia Windows—dotyk, Snap, monity klawiszy, pasek zadań, Menu Start, rozszerzenia—w 24 pozycje. Windows 10/11, Microsoft Store.",
   category: "Ustawienia Windows",
   tagline: "Łatwa zmiana ustawień Windows.",
   lead: "Gdy funkcja Windows jest przydatna, ale przeszkadza, przełącz ją łatwo z jednej listy.",
@@ -13,7 +13,7 @@ export default {
   featuresIntro: "Bez głębokich ścieżek w Ustawieniach łatwo przełączasz ustawienia Windows.",
   features: [
     {
-      h: "23 rows in one list",
+      h: "24 rows in one list",
       p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
       hl: true
     },

@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Windows 设置，简单更改 | Studio Obara",
-  desc: "Setora 以日常用语列出 Windows 内置设置——意外触控与贴靠、按键提示、任务栏与“开始”杂乱、隐藏扩展名等，无需在“设置”里层层查找。23 项，Windows 10/11，Microsoft Store。",
+  desc: "Setora 以日常用语列出 Windows 内置设置——意外触控与贴靠、按键提示、任务栏与“开始”杂乱、隐藏扩展名等，无需在“设置”里层层查找。24 项，Windows 10/11，Microsoft Store。",
   category: "Windows 设置",
   tagline: "Windows 设置，简单更改。",
   lead: "把“有用但有点碍事”的 Windows 行为，从一份清单里轻松切换。",
@@ -13,7 +13,7 @@ export default {
   featuresIntro: "不必在“设置”里层层查找，轻松切换 Windows 设置。",
   features: [
     {
-      h: "23 rows in one list",
+      h: "24 rows in one list",
       p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
       hl: true
     },

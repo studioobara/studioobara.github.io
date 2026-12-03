@@ -14,17 +14,17 @@ const APP_ROOT =
   path.resolve(STUDIO, "..", "WindowsRefine");
 
 const LANG_MAP = [
-  { site: "ja", suffix: "Ja", listHdr: "一覧で切り替えられる設定（全23件）" },
-  { site: "en", suffix: "En", listHdr: "All 23 rows you can switch from the list" },
-  { site: "ko", suffix: "Ko", listHdr: "목록에서 전환할 수 있는 항목(총 23개)" },
-  { site: "zh-Hans", suffix: "ZhHans", listHdr: "可在列表中切换的项目（共 23 项）" },
-  { site: "zh-Hant", suffix: "ZhHant", listHdr: "可在清單中切換的項目（共 23 項）" },
-  { site: "fr", suffix: "Fr", listHdr: "Les 23 lignes que vous pouvez basculer dans la liste" },
-  { site: "de", suffix: "De", listHdr: "Alle 23 Einträge, die Sie in der Liste umschalten können" },
-  { site: "it", suffix: "It", listHdr: "Tutte le 23 righe che puoi cambiare dall'elenco" },
-  { site: "es", suffix: "Es", listHdr: "Las 23 filas que puedes cambiar desde la lista" },
-  { site: "pt-BR", suffix: "PtBr", listHdr: "As 23 linhas que você pode alternar na lista" },
-  { site: "pl", suffix: "Pl", listHdr: "Wszystkie 23 pozycje, które można przełączyć na liście" },
+  { site: "ja", suffix: "Ja", listHdr: "一覧で切り替えられる項目（全24件）" },
+  { site: "en", suffix: "En", listHdr: "All 24 rows in the list" },
+  { site: "ko", suffix: "Ko", listHdr: "목록에서 전환할 수 있는 항목(총 24개)" },
+  { site: "zh-Hans", suffix: "ZhHans", listHdr: "可在列表中切换的项目（共 24 项）" },
+  { site: "zh-Hant", suffix: "ZhHant", listHdr: "可在清單中切換的項目（共 24 項）" },
+  { site: "fr", suffix: "Fr", listHdr: "Les 24 lignes que vous pouvez basculer dans la liste" },
+  { site: "de", suffix: "De", listHdr: "Alle 24 Einträge, die Sie in der Liste umschalten können" },
+  { site: "it", suffix: "It", listHdr: "Tutte le 24 righe che puoi cambiare dall'elenco" },
+  { site: "es", suffix: "Es", listHdr: "Las 24 filas que puedes cambiar desde la lista" },
+  { site: "pt-BR", suffix: "PtBr", listHdr: "As 24 linhas que você pode alternar na lista" },
+  { site: "pl", suffix: "Pl", listHdr: "Wszystkie 24 pozycje, które można przełączyć na liście" },
 ];
 
 const CATEGORY_KEYS = [
@@ -35,7 +35,7 @@ const CATEGORY_KEYS = [
   "OnSignIn",
 ];
 
-const CATEGORY_FOR_INDEX = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 4, 4];
+const CATEGORY_FOR_INDEX = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 4, 4, 4];
 
 const INTRO = {
   ja: "メイン画面の一覧と同じ項目名・説明文です。",
@@ -85,7 +85,7 @@ function featureEnumIndices() {
   const end = slice.indexOf("\n};");
   const block = slice.slice(0, end);
   const catalogNames = [...block.matchAll(/\{\s*RefineFeatureId::(\w+)/g)].map((x) => x[1]);
-  if (catalogNames.length !== 23) throw new Error(`catalog length ${catalogNames.length}, expected 23`);
+  if (catalogNames.length !== 24) throw new Error(`catalog length ${catalogNames.length}, expected 24`);
   return { nameToIdx, catalogNames };
 }
 
@@ -225,7 +225,7 @@ function main() {
     `export const rowsFor = ${JSON.stringify(rowsFor, null, 2)};\n`;
 
   fs.writeFileSync(outPath, body, "utf8");
-  console.log(`Wrote ${outPath} (${LANG_MAP.length} languages, 23 rows each).`);
+  console.log(`Wrote ${outPath} (${LANG_MAP.length} languages, 24 rows each).`);
 }
 
 main();

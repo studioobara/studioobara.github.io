@@ -14,7 +14,7 @@ export default {
   langs: {
     ja: {
       title: "Setora | Windowsの設定を、簡単変更。 | Studio Obara",
-      desc: "タッチやスナップで勝手に出る動き、キー確認メッセージ、タスクバーやスタートのおすすめ、エクスプローラーの拡張子表示など、Windows の組み込み設定を一覧から切り替えるアプリ Setora。設定アプリを探し回らず、23項目を日常の言葉で整理。Windows 10/11、Microsoft Store。",
+      desc: "タッチやスナップで勝手に出る動き、キー確認メッセージ、タスクバーやスタートのおすすめ、エクスプローラーの拡張子表示など、Windows の組み込み設定を一覧から切り替えるアプリ Setora。設定アプリを探し回らず、24項目を日常の言葉で整理。Windows 10/11、Microsoft Store。",
       category: "Windows設定",
       tagline: "Windowsの設定を、簡単変更。",
       lead: "「便利なのに少し邪魔」と感じる Windows の動きを、一覧から簡単に切り替えます。",
@@ -24,8 +24,8 @@ export default {
       featuresIntro: "設定アプリの深い階層をたどらず、簡単にWindows の設定を切り替えます。",
       features: [
         {
-          h: "23の困りごとを1つの一覧で",
-          p: "タッチパッドの3本指・4本指、ウィジェット、タスクバーの検索、スタートの位置、スナップ レイアウト、固定キーなどの確認メッセージ、Print Screen、Game Bar、拡張子表示、サインイン時の自動起動まで。",
+          h: "24の困りごとを1つの一覧で",
+          p: "タッチパッドの3本指・4本指、ウィジェット、タスクバーの検索、スタートの位置、スナップ レイアウト、固定キーなどの確認メッセージ、Print Screen、Game Bar、拡張子表示、サインイン時の自動起動、起動時のアプリ整理まで。",
           hl: true,
         },
         {
@@ -70,7 +70,7 @@ export default {
     },
     en: {
       title: "Setora | Change Windows settings easily. | Studio Obara",
-      desc: "Setora lists built-in Windows settings—surprise touch and Snap behavior, key prompts, taskbar and Start clutter, hidden file extensions, and more—so you can change them from one list without digging through Settings. 23 rows on Windows 10 and 11. On Microsoft Store.",
+      desc: "Setora lists built-in Windows settings—surprise touch and Snap behavior, key prompts, taskbar and Start clutter, hidden file extensions, and more—so you can change them from one list without digging through Settings. 24 rows on Windows 10 and 11. On Microsoft Store.",
       category: "Windows settings",
       tagline: "Change Windows settings easily.",
       lead: "When a built-in Windows feature feels useful but in the way, switch it easily from one list.",
@@ -80,8 +80,8 @@ export default {
       featuresIntro: "Without digging through deep Settings menus, switch Windows settings easily.",
       features: [
         {
-          h: "23 rows in one list",
-          p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
+          h: "24 rows in one list",
+          p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, startup apps at boot, and more.",
           hl: true,
         },
         {

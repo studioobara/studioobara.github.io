@@ -4,7 +4,7 @@
 export const rowsFor = {
   "ja": {
     "kicker": "SETTINGS LIST",
-    "h": "一覧で切り替えられる設定（全23件）",
+    "h": "一覧で切り替えられる項目（全24件）",
     "intro": "メイン画面の一覧と同じ項目名・説明文です。",
     "groups": [
       {
@@ -121,6 +121,10 @@ export const rowsFor = {
           {
             "h": "ログインすると、勝手にアプリが開く",
             "body": "設定の「アカウント」→「サインイン オプション」にある「再起動可能なアプリを自動的に保存し、サインインし直したときに再起動する」と同じです。シャットダウンや再起動の直前まで開いていた、最後に使用していたアプリが、次にサインインした直後に自分で開いていないのに立ち上がる動作をオフにします。"
+          },
+          {
+            "h": "PC の起動時に、不要なアプリが勝手に動く",
+            "body": "PC の起動やサインインのたびに自動で立ち上がるアプリを整理します。右のボタンから、設定の「アプリ」→「スタートアップ」と同じ画面を開きます。アプリごとにオン・オフを選ぶ操作です。この一覧から一括では切り替えできません。上の「ログインすると、勝手にアプリが開く」とは別です。あちらは、シャットダウンや再起動の直前まで開いていたアプリを、次のサインインで復元する動作です。"
           }
         ]
       }
@@ -128,7 +132,7 @@ export const rowsFor = {
   },
   "en": {
     "kicker": "SETTINGS LIST",
-    "h": "All 23 rows you can switch from the list",
+    "h": "All 24 rows in the list",
     "intro": "Same row titles and descriptions as on the app’s main list.",
     "groups": [
       {
@@ -245,6 +249,10 @@ export const rowsFor = {
           {
             "h": "Apps open by themselves when you sign in",
             "body": "Same as Settings > Accounts > Sign-in options, “Automatically save my restartable apps and restart them when I sign back in.” Stops the apps you were last using before a shutdown or restart from launching on their own right after you sign in, without you opening them."
+          },
+          {
+            "h": "Unwanted apps run by themselves when the PC starts",
+            "body": "Opens the same screen as Settings > Apps > Startup, where you choose which apps launch automatically every time the PC starts or you sign in. You turn each app on or off there; this app cannot do it for you. This is not the row above: that one stops Windows from reopening apps you had open before a restart or shutdown when you sign in again."
           }
         ]
       }
@@ -252,7 +260,7 @@ export const rowsFor = {
   },
   "ko": {
     "kicker": "SETTINGS LIST",
-    "h": "목록에서 전환할 수 있는 항목(총 23개)",
+    "h": "목록에서 전환할 수 있는 항목(총 24개)",
     "intro": "앱 기본 화면 목록과 같은 항목 이름·설명입니다.",
     "groups": [
       {
@@ -369,6 +377,10 @@ export const rowsFor = {
           {
             "h": "로그인하면 앱이 저절로 열림",
             "body": "설정의 「계정」→「로그인 옵션」에 있는 「다시 시작할 수 있는 앱을 자동으로 저장하고 다시 로그인할 때 다시 시작」과 같습니다. 종료나 다시 시작 직전까지 마지막으로 사용하던 앱이, 다음 로그인 직후 직접 열지 않았는데도 실행되는 동작을 끕니다."
+          },
+          {
+            "h": "PC를 켤 때마다 불필요한 앱이 저절로 실행됨",
+            "body": "PC를 켤 때나 로그인할 때마다 자동으로 실행되는 앱을 정리합니다. 오른쪽 버튼으로 설정의 「앱」→「시작 프로그램」과 같은 화면을 엽니다. 앱마다 켜거나 끄는 작업입니다. 이 목록에서 한 번에 바꿀 수는 없습니다. 위의 「로그인하면 앱이 저절로 열림」과는 다릅니다. 그 항목은 종료나 다시 시작 직전에 열었던 앱을 다음 로그인 때 복원하는 동작입니다."
           }
         ]
       }
@@ -376,7 +388,7 @@ export const rowsFor = {
   },
   "zh-Hans": {
     "kicker": "SETTINGS LIST",
-    "h": "可在列表中切换的项目（共 23 项）",
+    "h": "可在列表中切换的项目（共 24 项）",
     "intro": "与应用程序主列表中的行标题和说明相同。",
     "groups": [
       {
@@ -493,6 +505,10 @@ export const rowsFor = {
           {
             "h": "登录后，应用会自动打开",
             "body": "与“设置”→“帐户”→“登录选项”中的“自动保存可重启的应用，并在我重新登录时重启它们”相同。关闭关机或重启前最后使用的应用在下次登录后未经你打开就自动启动的操作。"
+          },
+          {
+            "h": "PC 启动时不必要的应用会自动运行",
+            "body": "整理每次启动电脑或登录时自动运行的应用。点右侧按钮打开与“设置”→“应用”→“启动”相同的页面；须在各应用上单独开关，本应用无法代你切换。这与上一行不同：上一行是阻止在关机或重启前打开过的应用在下次登录时被恢复。"
           }
         ]
       }
@@ -500,7 +516,7 @@ export const rowsFor = {
   },
   "zh-Hant": {
     "kicker": "SETTINGS LIST",
-    "h": "可在清單中切換的項目（共 23 項）",
+    "h": "可在清單中切換的項目（共 24 項）",
     "intro": "與應用程式主清單中的列標題與說明相同。",
     "groups": [
       {
@@ -617,6 +633,10 @@ export const rowsFor = {
           {
             "h": "登入後，應用程式會自動開啟",
             "body": "與「設定」→「帳戶」→「登入選項」中的「自動儲存可重新啟動的應用程式，並在我重新登入時重新啟動」相同。關閉關機或重新啟動前最後使用的應用程式在下次登入後未經你開啟就自動啟動的動作。"
+          },
+          {
+            "h": "PC 啟動時不必要的應用程式會自動執行",
+            "body": "整理每次啟動電腦或登入時自動執行的應用程式。按右側按鈕可開啟與「設定」→「應用程式」→「啟動」相同的畫面；須在各應用程式上個別開關，本應用程式無法代為切換。這與上一列不同：上一列是停止在關機或重新啟動前開啟過的應用程式在下次登入時被還原。"
           }
         ]
       }
@@ -624,7 +644,7 @@ export const rowsFor = {
   },
   "fr": {
     "kicker": "SETTINGS LIST",
-    "h": "Les 23 lignes que vous pouvez basculer dans la liste",
+    "h": "Les 24 lignes que vous pouvez basculer dans la liste",
     "intro": "Les mêmes intitulés et textes que dans la liste principale de l’application.",
     "groups": [
       {
@@ -741,6 +761,10 @@ export const rowsFor = {
           {
             "h": "Des applications s'ouvrent toutes seules à la connexion",
             "body": "Identique à Paramètres > Comptes > Options de connexion, « Enregistrer automatiquement mes applications redémarrables et les redémarrer lorsque je me reconnecte ». Empêche les dernières applications utilisées avant un arrêt ou un redémarrage de se lancer toutes seules juste après la connexion, sans que vous les ouvriez."
+          },
+          {
+            "h": "Des applications indésirables tournent toutes seules au démarrage du PC",
+            "body": "Ouvre la même page que Paramètres > Applications > Démarrage, où vous choisissez quelles applications se lancent automatiquement à chaque démarrage du PC ou à la connexion. Chaque application s'active ou se désactive là-bas ; cette application ne peut pas le faire à votre place. Ce n'est pas la ligne au-dessus : celle-ci empêche Windows de rouvrir les applications ouvertes avant un redémarrage ou un arrêt lors de la reconnexion."
           }
         ]
       }
@@ -748,7 +772,7 @@ export const rowsFor = {
   },
   "de": {
     "kicker": "SETTINGS LIST",
-    "h": "Alle 23 Einträge, die Sie in der Liste umschalten können",
+    "h": "Alle 24 Einträge, die Sie in der Liste umschalten können",
     "intro": "Dieselben Zeilentitel und Beschreibungstexte wie in der App-Liste.",
     "groups": [
       {
@@ -865,6 +889,10 @@ export const rowsFor = {
           {
             "h": "Beim Anmelden öffnen sich Apps von selbst",
             "body": "Entspricht Einstellungen > Konten > Anmeldeoptionen, „Meine neu startbaren Apps automatisch speichern und bei erneuter Anmeldung neu starten“. Verhindert, dass die vor dem Herunterfahren oder Neustart zuletzt verwendeten Apps direkt nach der Anmeldung von selbst starten, ohne dass Sie sie öffnen."
+          },
+          {
+            "h": "Beim PC-Start laufen unerwünschte Apps von selbst",
+            "body": "Öffnet dieselbe Seite wie Einstellungen > Apps > Autostart, auf der Sie festlegen, welche Apps bei jedem PC-Start oder bei jeder Anmeldung automatisch starten. Jede App schalten Sie dort einzeln um; diese App kann das nicht für Sie. Das ist nicht die Zeile darüber: dort wird verhindert, dass Windows vor einem Neustart oder Herunterfahren geöffnete Apps bei erneuter Anmeldung wieder öffnet."
           }
         ]
       }
@@ -872,7 +900,7 @@ export const rowsFor = {
   },
   "it": {
     "kicker": "SETTINGS LIST",
-    "h": "Tutte le 23 righe che puoi cambiare dall'elenco",
+    "h": "Tutte le 24 righe che puoi cambiare dall'elenco",
     "intro": "Stessi titoli e testi descrittivi dell’elenco principale dell’app.",
     "groups": [
       {
@@ -989,6 +1017,10 @@ export const rowsFor = {
           {
             "h": "All'accesso le app si aprono da sole",
             "body": "Come Impostazioni > Account > Opzioni di accesso, «Salva automaticamente le app riavviabili e riavviale quando eseguo di nuovo l'accesso». Impedisce che le ultime app usate prima di uno spegnimento o riavvio si avviino da sole subito dopo l'accesso, senza che tu le apra."
+          },
+          {
+            "h": "All'avvio del PC, app indesiderate si avviano da sole",
+            "body": "Apre la stessa schermata di Impostazioni > App > Avvio, dove scegli quali app si avviano automaticamente a ogni accensione del PC o accesso. Ogni app si attiva o disattiva lì; questa app non può farlo al posto tuo. Non è la riga sopra: quella impedisce a Windows di riaprire le app aperte prima di un riavvio o spegnimento quando accedi di nuovo."
           }
         ]
       }
@@ -996,7 +1028,7 @@ export const rowsFor = {
   },
   "es": {
     "kicker": "SETTINGS LIST",
-    "h": "Las 23 filas que puedes cambiar desde la lista",
+    "h": "Las 24 filas que puedes cambiar desde la lista",
     "intro": "Los mismos títulos y textos descriptivos que en la lista principal de la aplicación.",
     "groups": [
       {
@@ -1113,6 +1145,10 @@ export const rowsFor = {
           {
             "h": "Al iniciar sesión, las aplicaciones se abren solas",
             "body": "Igual que Configuración > Cuentas > Opciones de inicio de sesión, «Guardar automáticamente mis aplicaciones reiniciables y reiniciarlas cuando vuelva a iniciar sesión». Evita que las últimas aplicaciones usadas antes de apagar o reiniciar se abran solas justo después de iniciar sesión, sin que tú las abras."
+          },
+          {
+            "h": "Al arrancar el PC, aplicaciones no deseadas se ejecutan solas",
+            "body": "Abre la misma pantalla que Configuración > Aplicaciones > Inicio, donde eliges qué aplicaciones se inician solas cada vez que arranca el PC o inicias sesión. Cada aplicación se activa o desactiva allí; esta aplicación no puede hacerlo por ti. No es la fila de arriba: esa evita que Windows vuelva a abrir las aplicaciones que tenías abiertas antes de reiniciar o apagar cuando inicias sesión otra vez."
           }
         ]
       }
@@ -1120,7 +1156,7 @@ export const rowsFor = {
   },
   "pt-BR": {
     "kicker": "SETTINGS LIST",
-    "h": "As 23 linhas que você pode alternar na lista",
+    "h": "As 24 linhas que você pode alternar na lista",
     "intro": "Os mesmos títulos e textos descritivos da lista principal do aplicativo.",
     "groups": [
       {
@@ -1237,6 +1273,10 @@ export const rowsFor = {
           {
             "h": "Ao entrar, os apps abrem sozinhos",
             "body": "Igual a Configurações > Contas > Opções de entrada, “Salvar automaticamente meus aplicativos reinicializáveis e reiniciá-los quando eu entrar novamente”. Impede que os últimos apps usados antes de desligar ou reiniciar abram sozinhos logo depois de entrar, sem que você os abra."
+          },
+          {
+            "h": "Ao ligar o PC, apps indesejados rodam sozinhos",
+            "body": "Abre a mesma tela que Configurações > Aplicativos > Inicialização, onde você escolhe quais apps iniciam sozinhos sempre que o PC liga ou você entra. Cada app é ligada ou desligada lá; este app não pode fazer isso por você. Não é a linha acima: aquela impede o Windows de reabrir apps que estavam abertos antes de reiniciar ou desligar quando você entra de novo."
           }
         ]
       }
@@ -1244,7 +1284,7 @@ export const rowsFor = {
   },
   "pl": {
     "kicker": "SETTINGS LIST",
-    "h": "Wszystkie 23 pozycje, które można przełączyć na liście",
+    "h": "Wszystkie 24 pozycje, które można przełączyć na liście",
     "intro": "Te same tytuły i opisy co na głównej liście w aplikacji.",
     "groups": [
       {
@@ -1361,6 +1401,10 @@ export const rowsFor = {
           {
             "h": "Po zalogowaniu aplikacje otwierają się same",
             "body": "Tak samo jak Ustawienia > Konta > Opcje logowania, „Automatycznie zapisuj moje aplikacje z możliwością ponownego uruchomienia i uruchamiaj je ponownie po ponownym zalogowaniu”. Zapobiega samoczynnemu uruchamianiu ostatnio używanych aplikacji sprzed wyłączenia lub ponownego uruchomienia zaraz po zalogowaniu, choć ich nie otwierasz."
+          },
+          {
+            "h": "Przy uruchomieniu PC niechciane aplikacje uruchamiają się same",
+            "body": "Otwiera ten sam ekran co Ustawienia > Aplikacje > Aplikacje autostartu, gdzie wybierasz, które aplikacje uruchamiają się automatycznie przy każdym włączeniu PC lub logowaniu. Każdą aplikację włączasz lub wyłączasz tam; ta aplikacja nie może tego zrobić za Ciebie. To nie jest wiersz powyżej: tam zatrzymujesz przywracanie przez Windows aplikacji otwartych przed ponownym uruchomieniem lub wyłączeniem."
           }
         ]
       }

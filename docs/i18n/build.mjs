@@ -68,6 +68,18 @@ const outFile = (code, key) => {
   return path.join(ROOT, ...(p ? [p] : []), `${name}.html`);
 };
 
+/** GitHub Pages: /foo/ needs foo/index.html (flat foo.html is not enough). */
+function mirrorTrailingSlash(file) {
+  const rel = path.relative(ROOT, file).replace(/\\/g, "/");
+  if (file === path.join(ROOT, "404.html")) return;
+  if (!rel.endsWith(".html")) return;
+  if (path.basename(rel) === "index.html") return;
+  const withoutExt = rel.slice(0, -5);
+  const dir = path.join(ROOT, withoutExt);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.copyFileSync(file, path.join(dir, "index.html"));
+}
+
 /** <a href="@slug#hash"> → localized href (adds hreflang="en" when it falls back to English). */
 const linkify = (html, code) =>
   html.replace(/<a href="@([^"#]*)(#[^"]*)?">/g, (_, key, hash = "") => {
@@ -650,6 +662,7 @@ for (const p of pageList) {
     const file = outFile(l.code, p.key);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, RENDER[typeOf(p)](p, l.code), "utf8");
+    mirrorTrailingSlash(file);
     written.push(path.relative(ROOT, file));
   }
 }
@@ -708,13 +721,30 @@ const xml =
   "\n</urlset>\n";
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 
-// GitHub Pages has no trailing-slash rewrite for flat .html files; /privacy/foo/ needs foo/index.html.
 for (const slug of PRIVACY_SLUGS) {
   const src = path.join(ROOT, "privacy", `${slug}.html`);
-  if (!fs.existsSync(src)) continue;
-  const dir = path.join(ROOT, "privacy", slug);
-  fs.mkdirSync(dir, { recursive: true });
-  fs.copyFileSync(src, path.join(dir, "index.html"));
+  if (fs.existsSync(src)) mirrorTrailingSlash(src);
+}
+
+/** memopal only (case differs); PascalCase Store URLs → scripts/publish-privacy-case-aliases.mjs on GitHub. */
+const PRIVACY_ALIASES = [["memopal", "memopalette"]];
+function privacyRedirectHtml(slug) {
+  const url = `${ORIGIN}/privacy/${slug}`;
+  return `<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<link rel="canonical" href="${url}">
+<meta http-equiv="refresh" content="0;url=${url}">
+<script>location.replace(${JSON.stringify(url)})<\/script>
+<title>Privacy Policy | Studio Obara</title>
+</head><body><p><a href="${url}">Privacy policy</a></p></body></html>`;
+}
+for (const [alias, slug] of PRIVACY_ALIASES) {
+  const canon = path.join(ROOT, "privacy", `${slug}.html`);
+  if (!fs.existsSync(canon)) continue;
+  const aliasFile = path.join(ROOT, "privacy", `${alias}.html`);
+  fs.writeFileSync(aliasFile, privacyRedirectHtml(slug), "utf8");
+  mirrorTrailingSlash(aliasFile);
 }
 
 console.log(`Generated ${written.length} pages (${pageList.length} pages x ${LANGS.length} languages).`);

@@ -24,10 +24,24 @@ function walk(dir, acc = []) {
   return acc;
 }
 
+function isTrailingSlashMirror(rel) {
+  rel = rel.replace(/\\/g, "/");
+  if (!rel.endsWith("/index.html")) return false;
+  const dir = rel.slice(0, -"/index.html".length);
+  return fs.existsSync(path.join(ROOT, `${dir}.html`));
+}
+
+function isPrivacyRedirectStub(file) {
+  const html = fs.readFileSync(file, "utf8");
+  return html.includes('location.replace(') && html.includes("/privacy/");
+}
+
 const problems = [];
 for (const file of walk(ROOT)) {
   const rel = path.relative(ROOT, file);
   if (rel.startsWith(`docs${path.sep}`)) continue;
+  if (isTrailingSlashMirror(rel.replace(/\\/g, "/"))) continue;
+  if (isPrivacyRedirectStub(file)) continue;
   const html = fs.readFileSync(file, "utf8");
   const can = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
   if (!can) continue;

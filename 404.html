@@ -2,6 +2,18 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8"/>
+  <script>
+  (function () {
+    var p = location.pathname.replace(/\/+$/, "") || "/";
+    var m = p.match(/^\/privacy\/([^/]+)$/);
+    if (!m) return;
+    var a = m[1];
+    var slug = a === "memopal" ? "memopalette" : /^[A-Za-z]+$/.test(a) && a !== a.toLowerCase() ? a.toLowerCase() : "";
+    if (!slug) return;
+    var q = location.search + location.hash;
+    location.replace("/privacy/" + slug + q);
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="robots" content="noindex, follow"/>
   <meta name="theme-color" content="#f5f6f8"/>

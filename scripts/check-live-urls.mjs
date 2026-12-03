@@ -4,7 +4,16 @@ import path from "node:path";
 
 const ORIGIN = "https://studioobara.github.io";
 const ROOT = path.resolve(import.meta.dirname, "..");
-const EXTRA = ["/robots.txt", "/sitemap.xml", "/BingSiteAuth.xml", "/a7e3c9f12b4d6085.txt"];
+const EXTRA = [
+  "/robots.txt",
+  "/sitemap.xml",
+  "/BingSiteAuth.xml",
+  "/a7e3c9f12b4d6085.txt",
+  "/privacy/IconBlind",
+  "/privacy/IconBlind/",
+  "/privacy/MemoPalette",
+  "/privacy/memopal",
+];
 
 const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
 const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);

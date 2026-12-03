@@ -14,9 +14,9 @@
 
 1. 文言・構造: `docs/i18n/pages/*.mjs`、必要なら `docs/i18n/translations/<lang>/*.mjs`
 2. Setora 設定一覧行: `node docs/i18n/data/gen-setora-rows.mjs`（`B:\WindowsRefine` のカタログを読む）
-3. **必須:** `node docs/i18n/build.mjs`（ルートの `*.html` と `sitemap.xml` を再生成）
+3. **必須:** `node docs/i18n/build.mjs`（ルートの `*.html`・各 `*/index.html`（末尾 `/` 用ミラー）・`sitemap.xml` を再生成）
 4. プライバシー HTML は `privacy/*.html`（ビルド対象外）。必要なら `scripts/patch-privacy-seo.mjs`
-5. 任意: `node docs/i18n/validate.mjs`、`node scripts/check-canonical-path.mjs`
+5. 任意: `node docs/i18n/validate.mjs`、`node scripts/check-canonical-path.mjs`、デプロイ後 `node scripts/check-live-urls.mjs`（sitemap 全 URL + 末尾 `/`）
 6. **push（両方）:**
    ```bash
    git -c http.sslBackend=openssl push origin main

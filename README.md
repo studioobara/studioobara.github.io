@@ -2,11 +2,10 @@
 
 HTML/CSSだけで動く静的サイトです。`index.html`を開いて確認できます。
 
-- トップページおよび9製品の詳細ページ（Setora を含む）
+- トップページおよび9製品の詳細ページ
 - 元の実アイコンを使用（Virelunoは製品全体のVEアイコン）
 - バナーの黄色みを取り除いた `assets/brand/compass-neutral.webp` を使用
 - 日本語見出しは Noto Serif JP、本文は Noto Sans JP（読み込めない場合はOSの日本語フォント）
-- 製品スクリーンショットは未提供のため未収録
 
 GitHub Pages / Cloudflare Pages へディレクトリ内容を配置できます。
 

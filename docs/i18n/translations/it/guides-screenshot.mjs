@@ -13,8 +13,8 @@ export default {
   ],
   faq: [
     {
-      q: `Può sostituire Skitch?`,
-      a: `Catturi lo schermo, aggiungi subito frecce e testo e puoi correggere le annotazioni in seguito. L’obiettivo è piacere a chi vuole annotare con la stessa semplicità di Skitch.`,
+      q: `Può sostituire Skitch e Snipping Tool?`,
+      a: `Catturi lo schermo, aggiungi subito frecce e testo e puoi correggere le annotazioni in seguito. L’obiettivo è piacere a chi vuole annotare con la stessa semplicità di Skitch. Supporta anche OCR del testo e lettura dei codici QR, come in Snipping Tool.`,
     },
     {
       q: `Posso usare Vireluno come strumento di screenshot consigliato al posto dello Strumento di cattura (Snipping Tool) di Windows?`,

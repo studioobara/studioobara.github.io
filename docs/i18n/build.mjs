@@ -542,7 +542,7 @@ function renderHome(p, code) {
     {
       "@type": "ItemList",
       name: `${t.appsH2} | Studio Obara`,
-      itemListElement: t.apps.map((a, i) => ({
+      itemListElement: t.apps.filter((a) => a?.key).map((a, i) => ({
         "@type": "ListItem",
         position: i + 1,
         name: APP_NAMES[a.key],
@@ -552,7 +552,9 @@ function renderHome(p, code) {
     },
   ];
 
-  const cards = t.apps
+  const apps = t.apps.filter((a) => a?.key);
+
+  const cards = apps
     .map((a) => `      <a class="app-card${a.key === "vireluno" || a.key === "deskharbor" ? " featured" : ""}" href="${href(code, a.key)}">
        <div class="app-head">
         <span class="app-icon"><img alt="${esc(c.iconAlt(APP_NAMES[a.key]))}" height="88" loading="lazy" src="/assets/icons/${a.key}.png" width="88"/></span>
@@ -592,7 +594,7 @@ ${t.heroP.map((x) => `      <p>${esc(x)}</p>`).join("\n")}
        <h2>${esc(t.appsH2)}</h2>
        <p>${esc(t.appsSub)}</p>
       </div>
-      <span class="app-count">8 APPS</span>
+      <span class="app-count">${apps.length} APPS</span>
      </div>
      <div class="app-grid">
 ${cards}

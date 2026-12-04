@@ -80,8 +80,8 @@ export default {
       "a": "Keine Sorge: Verpixelung und Schwärzung werden nicht als Objekte, sondern direkt im Bild selbst gespeichert und lassen sich daher nicht wiederherstellen."
     },
     {
-      "q": "Ist Vireluno ein Ersatz für Skitch?",
-      "a": "Vireluno wurde als Alternative zu Skitch entwickelt. Sie nehmen den Bildschirm auf und zeichnen sofort und unkompliziert Pfeile und Text ein."
+      "q": "Ist Vireluno ein Ersatz für Skitch und Snipping Tool?",
+      "a": "Vireluno wurde als Alternative zu Skitch entwickelt. Sie nehmen den Bildschirm auf und zeichnen sofort und unkompliziert Pfeile und Text ein. Außerdem unterstützt es Texterkennung (OCR) und das Lesen von QR-Codes wie im Snipping Tool."
     },
     {
       "q": "Wird die Texterkennung ins Internet gesendet?",

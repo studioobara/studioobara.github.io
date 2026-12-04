@@ -13,8 +13,8 @@ export default {
   ],
   faq: [
     {
-      q: "Czy to zamiennik Skitch?",
-      a: "Robisz zrzut, od razu układasz strzałki albo tekst i później poprawiasz te oznaczenia. Cel jest taki sam jak w Skitch: szybkie adnotacje bez ceregieli.",
+      q: "Czy to zamiennik Skitch i Snipping Tool?",
+      a: "Robisz zrzut, od razu układasz strzałki albo tekst i później poprawiasz te oznaczenia. Cel jest taki sam jak w Skitch: szybkie adnotacje bez ceregieli. Obsługuje też OCR tekstu i odczyt kodów QR, tak jak w Snipping Tool.",
     },
     {
       q: "Czy mogę używać Vireluno jako polecane narzędzie do zrzutów zamiast Narzędzia do wycinania (Snipping Tool)?",

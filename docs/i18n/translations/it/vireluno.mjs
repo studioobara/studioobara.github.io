@@ -80,8 +80,8 @@ export default {
       a: `Puoi stare tranquillo. Pixelatura e oscuramento non sono oggetti separati ma vengono applicati all’immagine stessa, quindi non si possono ripristinare.`,
     },
     {
-      q: `Può sostituire Skitch?`,
-      a: `È nato proprio con l’idea di prendere il posto di Skitch: catturi lo schermo e aggiungi subito frecce e testo in modo semplice.`,
+      q: `Può sostituire Skitch e Snipping Tool?`,
+      a: `È nato proprio con l’idea di prendere il posto di Skitch: catturi lo schermo e aggiungi subito frecce e testo in modo semplice. Supporta anche OCR del testo e lettura dei codici QR, come in Snipping Tool.`,
     },
     {
       q: `Il riconoscimento del testo (OCR) invia dati a internet?`,

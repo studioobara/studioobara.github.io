@@ -21,8 +21,8 @@ export default {
       ],
       "faq": [
         {
-          "q": "Skitch（スキッチ）の代替になりますか？",
-          "a": "画面を撮って、矢印や文字をすぐ配置し、注釈をあとから直せます。Skitch（スキッチ）のように手軽に注釈したい人向けになることを目指しています。"
+          "q": "Skitch（スキッチ）やSnipping Tool の代替になりますか？",
+          "a": "画面を撮って、矢印や文字をすぐ配置し、注釈をあとから直せます。Skitch（スキッチ）のように手軽に注釈したい人向けになることを目指しています。また、Snipping ToolにあるテキストOCRやQRコードの読み取り機能も対応しています。"
         },
         {
           "q": "Windows の「Snipping Tool」（切り取りツール）の代わりになる、おすすめのスクリーンショット（キャプチャ）ツールとして使えますか？",
@@ -71,8 +71,8 @@ export default {
       ],
       "faq": [
         {
-          "q": "Is this a Skitch alternative?",
-          "a": "You capture, place arrows or text right away, and edit those marks later. The aim is the same easy markup as Skitch."
+          "q": "Is this an alternative to Skitch and Snipping Tool?",
+          "a": "You capture, place arrows or text right away, and edit those marks later. The aim is the same easy markup as Skitch. It also supports text OCR and QR code reading, like Snipping Tool."
         },
         {
           "q": "Can I use Vireluno as a recommended screenshot tool instead of Windows Snipping Tool?",

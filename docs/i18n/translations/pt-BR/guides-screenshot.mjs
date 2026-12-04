@@ -14,8 +14,8 @@ export default {
   ],
   faq: [
     {
-      q: "Ele pode substituir o Skitch?",
-      a: "Você captura a tela, coloca setas e texto na hora e corrige as anotações depois. A ideia é atender quem quer anotar com a mesma praticidade do Skitch.",
+      q: "Ele pode substituir o Skitch e o Snipping Tool?",
+      a: "Você captura a tela, coloca setas e texto na hora e corrige as anotações depois. A ideia é atender quem quer anotar com a mesma praticidade do Skitch. Também oferece OCR de texto e leitura de QR code, como no Snipping Tool.",
     },
     {
       q: "Posso usar o Vireluno como ferramenta de captura recomendada no lugar da Ferramenta de Recorte (Snipping Tool)?",

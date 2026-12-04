@@ -80,8 +80,8 @@ export default {
       a: `Rassurez-vous : la pixélisation et le caviardage sont appliqués à l’image elle-même, et non conservés comme objets. Ils ne peuvent donc pas être restaurés.`,
     },
     {
-      q: `Est-ce une alternative à Skitch ?`,
-      a: `Il a été conçu pour prendre sa place : capturez l’écran, puis dessinez aussitôt des flèches et du texte.`,
+      q: `Est-ce une alternative à Skitch et à Snipping Tool ?`,
+      a: `Il a été conçu pour prendre sa place : capturez l’écran, puis dessinez aussitôt des flèches et du texte. Il prend aussi en charge la reconnaissance de texte (OCR) et la lecture de codes QR, comme dans Snipping Tool.`,
     },
     {
       q: `La reconnaissance de texte passe-t-elle par Internet ?`,

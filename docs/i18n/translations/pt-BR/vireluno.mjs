@@ -81,8 +81,8 @@ export default {
       a: "Pode ficar tranquilo. O mosaico e a tarja preta são gravados na própria imagem, não como objetos, então não é possível restaurar o conteúdo original.",
     },
     {
-      q: "Ele pode substituir o Skitch?",
-      a: "Ele foi criado para ocupar esse lugar. Capture a tela e desenhe setas e texto na hora, de forma simples.",
+      q: "Ele pode substituir o Skitch e o Snipping Tool?",
+      a: "Ele foi criado para ocupar esse lugar. Capture a tela e desenhe setas e texto na hora, de forma simples. Também oferece OCR de texto e leitura de QR code, como no Snipping Tool.",
     },
     {
       q: "O reconhecimento de texto envia dados para a internet?",

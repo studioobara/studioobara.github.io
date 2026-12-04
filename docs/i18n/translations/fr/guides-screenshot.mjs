@@ -13,8 +13,8 @@ export default {
   ],
   faq: [
     {
-      q: `Est-ce une alternative à Skitch ?`,
-      a: `Vous capturez l’écran, placez aussitôt des flèches ou du texte, et pouvez modifier les annotations plus tard. Il vise à convenir à ceux qui veulent annoter aussi simplement qu’avec Skitch.`,
+      q: `Est-ce une alternative à Skitch et à Snipping Tool ?`,
+      a: `Vous capturez l’écran, placez aussitôt des flèches ou du texte, et pouvez modifier les annotations plus tard. Il vise à convenir à ceux qui veulent annoter aussi simplement qu’avec Skitch. Il prend aussi en charge la reconnaissance de texte (OCR) et la lecture de codes QR, comme dans Snipping Tool.`,
     },
     {
       q: `Puis-je utiliser Vireluno comme outil de capture recommandé à la place de l’Outil Capture d’écran (Snipping Tool) ?`,

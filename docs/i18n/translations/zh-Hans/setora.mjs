@@ -8,52 +8,52 @@ export default {
   tagline: "Windows 设置，简单更改。",
   lead: "把“有用但有点碍事”的 Windows 行为，从一份清单里轻松切换。",
   note: "本应用不会自行监视或拦截键盘、鼠标输入。打开开关也不能保证症状一定会消失。",
-  heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
+  heroAlt: "Setora 主窗口，「屏幕自己变化或打开」分类及触控板、小组件等行",
   heroCap: "设置项示例",
   featuresIntro: "不必在“设置”里层层查找，轻松切换 Windows 设置。",
   features: [
     {
-      h: "24 rows in one list",
-      p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
+      h: "24 个问题，一份清单",
+      p: "触控板三指、四指手势，小组件，任务栏搜索，“开始”对齐，贴靠布局与贴靠助手，粘滞键/筛选键/切换键提示，Print Screen、Xbox Game Bar、扩展名显示、登录时自动重启应用、开机启动应用整理等。",
       hl: true
     },
     {
-      h: "Restart and sign-out badges",
-      p: "Rows that need a PC restart or sign-out show a badge. You may see a prompt when you exit."
+      h: "需重启或注销的行有标记",
+      p: "需要重启电脑或注销才能生效的行会显示标记，退出时也可能出现提示。"
     },
     {
-      h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
+      h: "不劫持输入",
+      p: "本应用不会安装自己的键盘或鼠标钩子，只更改 Windows 设置。"
     }
   ],
   shots: [
     {
-      alt: "Rows for touchpad gestures, Widgets, and similar—with switches and dropdowns",
-      cap: "Some rows use the same choices as Windows Settings on the button to the right."
+      alt: "触控板手势、小组件等行，带开关和下拉菜单",
+      cap: "部分行可在右侧选择与 Windows“设置”相同的选项。"
     },
     {
-      alt: "Lower rows: file extensions, Start recommendations, apps opening at sign-in",
-      cap: "Rows that need a restart show a badge."
+      alt: "列表下方：扩展名、“开始”推荐、登录时打开的应用",
+      cap: "需要重启后生效的行会显示标记。"
     }
   ],
   faq: [
     {
       q: "打开开关后，现象一定会改善吗？",
-      a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
+      a: "不一定。因电脑或 Windows 版本不同，有些行可能无效；同一现象也可能由鼠标、键盘等其他原因引起。"
     },
     {
-      q: "Does it watch my keyboard or mouse?",
-      a: "No. It only changes built-in Windows settings (including registry values Windows already uses)."
+      q: "会监视键盘或鼠标吗？",
+      a: "不会。只更改 Windows 内置设置（包括 Windows 已在使用的注册表项）。"
     },
     {
-      q: "Does it turn Sticky Keys or Filter Keys off?",
-      a: "No. Those rows only stop the shortcut that shows the confirmation prompt. If you already use Sticky Keys, it keeps working."
+      q: "会关闭粘滞键或筛选键吗？",
+      a: "不会。相关行只是阻止弹出确认提示的快捷键。若您已在用粘滞键，仍可继续使用。"
     }
   ],
   related: [
-    "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
-    "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
-    "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
+    "若想快速显示或隐藏桌面图标，可看看 <a href=\"@iconblind\">IconBlind</a>。",
+    "若要通过屏幕角落呼出 Windows 操作及其他 Studio Obara 应用，可看看 <a href=\"@lazyswitch\">LazySwitch</a>。",
+    "<a href=\"@guides/active-window\">分不清哪个窗口处于活动状态</a>"
   ],
   rowsCatalog: rowsFor["zh-Hans"],
 };

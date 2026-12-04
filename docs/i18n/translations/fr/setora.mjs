@@ -8,52 +8,52 @@ export default {
   tagline: "Modifiez facilement les réglages Windows.",
   lead: "Quand une fonction Windows est utile mais gênante, basculez-la facilement depuis une liste.",
   note: "L’application ne surveille ni n’intercepte le clavier ou la souris. Activer un interrupteur ne garantit pas que le symptôme disparaîtra.",
-  heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
+  heroAlt: "Fenêtre principale de Setora avec la catégorie « L’écran change ou s’ouvre tout seul » et les lignes pour pavé tactile, widgets, etc.",
   heroCap: "Exemple de réglage",
   featuresIntro: "Sans parcourir les menus profonds des Paramètres, changez les réglages Windows facilement.",
   features: [
     {
-      h: "24 rows in one list",
-      p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
+      h: "24 entrées dans une seule liste",
+      p: "Gestes du pavé tactile à trois et quatre doigts, Widgets, Recherche dans la barre des tâches, alignement du menu Démarrer, dispositions Snap et assistance Snap, invites des touches Rémanentes/Filter/Toggle, Impr. écran, Xbox Game Bar, extensions de fichiers, redémarrage des applications à la connexion, applications au démarrage, et plus.",
       hl: true
     },
     {
-      h: "Restart and sign-out badges",
-      p: "Rows that need a PC restart or sign-out show a badge. You may see a prompt when you exit."
+      h: "Badges redémarrage et déconnexion",
+      p: "Les lignes qui exigent un redémarrage du PC ou une déconnexion affichent un badge. Un message peut apparaître à la fermeture."
     },
     {
-      h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
+      h: "Pas d’interception des entrées",
+      p: "Setora n’installe pas ses propres hooks clavier ou souris. Il modifie les réglages Windows."
     }
   ],
   shots: [
     {
-      alt: "Rows for touchpad gestures, Widgets, and similar—with switches and dropdowns",
-      cap: "Some rows use the same choices as Windows Settings on the button to the right."
+      alt: "Lignes pour gestes du pavé tactile, Widgets, etc., avec interrupteurs et menus déroulants",
+      cap: "Certaines lignes reprennent les mêmes choix que les Paramètres Windows à droite."
     },
     {
-      alt: "Lower rows: file extensions, Start recommendations, apps opening at sign-in",
-      cap: "Rows that need a restart show a badge."
+      alt: "Lignes du bas : extensions, recommandations du menu Démarrer, applications à la connexion",
+      cap: "Les lignes nécessitant un redémarrage sont signalées par un badge."
     }
   ],
   faq: [
     {
       q: "Si j’active un interrupteur, le problème sera-t-il toujours corrigé ?",
-      a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
+      a: "Pas toujours. Certaines lignes ne s’appliquent pas à votre PC ou à votre version de Windows, ou le même symptôme peut avoir une autre cause — y compris la souris ou le clavier."
     },
     {
-      q: "Does it watch my keyboard or mouse?",
-      a: "No. It only changes built-in Windows settings (including registry values Windows already uses)."
+      q: "Surveille-t-il le clavier ou la souris ?",
+      a: "Non. Il ne modifie que les réglages intégrés de Windows (y compris des valeurs de registre déjà utilisées par Windows)."
     },
     {
-      q: "Does it turn Sticky Keys or Filter Keys off?",
-      a: "No. Those rows only stop the shortcut that shows the confirmation prompt. If you already use Sticky Keys, it keeps working."
+      q: "Désactive-t-il les touches Rémanentes ou Filtre ?",
+      a: "Non. Ces lignes bloquent seulement le raccourci qui affiche l’invite de confirmation. Si vous utilisez déjà les touches Rémanentes, elles restent actives."
     }
   ],
   related: [
-    "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
-    "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
-    "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
+    "Pour afficher ou masquer rapidement les icônes du Bureau, voyez <a href=\"@iconblind\">IconBlind</a>.",
+    "Pour des coins actifs qui lancent des actions Windows et d’autres apps Studio Obara, voyez <a href=\"@lazyswitch\">LazySwitch</a>.",
+    "<a href=\"@guides/active-window\">On ne sait pas quelle fenêtre est active</a>"
   ],
   rowsCatalog: rowsFor.fr,
 };

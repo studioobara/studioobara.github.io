@@ -80,8 +80,8 @@ export default {
       a: "Nie. Mozaika i zaczernienie są zapisywane w samym obrazie, a nie jako osobne obiekty, więc nie da się ich odtworzyć.",
     },
     {
-      q: "Czy to zamiennik Skitch?",
-      a: "Powstał jako jego zamiennik. Robisz zrzut ekranu i od razu dorysowujesz strzałki oraz tekst.",
+      q: "Czy to zamiennik Skitch i Snipping Tool?",
+      a: "Powstał jako jego zamiennik. Robisz zrzut ekranu i od razu dorysowujesz strzałki oraz tekst. Obsługuje też OCR tekstu i odczyt kodów QR, tak jak w Snipping Tool.",
     },
     {
       q: "Czy rozpoznawanie tekstu korzysta z internetu?",

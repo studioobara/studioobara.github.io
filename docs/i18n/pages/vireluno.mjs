@@ -84,8 +84,8 @@ export default {
           "a": "ご安心ください。モザイクと黒塗りは復元できないように、オブジェクトではなく画像そのものに反映していますので復元されることはありません。"
         },
         {
-          "q": "Skitch（スキッチ）の代替になりますか？",
-          "a": "Skitch（スキッチ）の代替を目指して作成しました。画面をキャプチャして、すぐに矢印や文字を手軽に描けます。"
+          "q": "Skitch（スキッチ）やSnipping Tool の代替になりますか？",
+          "a": "Skitch（スキッチ）の代替を目指して作成しました。画面をキャプチャして、すぐに矢印や文字を手軽に描けます。また、Snipping ToolにあるテキストOCRやQRコードの読み取り機能も対応しています。"
         },
         {
           "q": "文字の読み取りは、インターネットに送りますか？",
@@ -196,8 +196,8 @@ export default {
           "a": "No. Mosaic and blackout are written into the image itself, not kept as objects, so they cannot be restored."
         },
         {
-          "q": "Is this a Skitch alternative?",
-          "a": "It was made to take that place. Capture the screen, then draw arrows and text right away."
+          "q": "Is this an alternative to Skitch and Snipping Tool?",
+          "a": "It was made to take that place. Capture the screen, then draw arrows and text right away. It also supports text OCR and QR code reading, like Snipping Tool."
         },
         {
           "q": "Does text recognition go to the internet?",

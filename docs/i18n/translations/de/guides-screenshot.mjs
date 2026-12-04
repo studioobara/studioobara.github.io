@@ -13,8 +13,8 @@ export default {
   ],
   "faq": [
     {
-      "q": "Ist Vireluno ein Ersatz für Skitch?",
-      "a": "Sie nehmen den Bildschirm auf, fügen sofort Pfeile und Text ein und können die Anmerkungen später noch ändern. Vireluno soll alle ansprechen, die so unkompliziert beschriften möchten wie mit Skitch."
+      "q": "Ist Vireluno ein Ersatz für Skitch und Snipping Tool?",
+      "a": "Sie nehmen den Bildschirm auf, fügen sofort Pfeile und Text ein und können die Anmerkungen später noch ändern. Vireluno soll alle ansprechen, die so unkompliziert beschriften möchten wie mit Skitch. Außerdem unterstützt es Texterkennung (OCR) und das Lesen von QR-Codes wie im Snipping Tool."
     },
     {
       "q": "Kann ich Vireluno als empfohlenes Screenshot-Tool statt des Windows Snipping Tool nutzen?",

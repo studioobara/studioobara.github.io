@@ -8,52 +8,52 @@ export default {
   tagline: "Altere as configurações do Windows com facilidade.",
   lead: "Quando um recurso do Windows é útil, mas atrapalha, alterne-o facilmente em uma lista.",
   note: "O app não monitora nem intercepta teclado ou mouse. Ligar um interruptor não garante que o sintoma pare.",
-  heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
+  heroAlt: "Janela principal do Setora com a categoria « A tela muda ou abre sozinha » e linhas do touchpad, widgets etc.",
   heroCap: "Exemplo de configuração",
   featuresIntro: "Sem percorrer menus profundos das Configurações, altere os ajustes do Windows com facilidade.",
   features: [
     {
-      h: "24 rows in one list",
-      p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
+      h: "24 itens em uma lista",
+      p: "Gestos do touchpad com três e quatro dedos, Widgets, Pesquisa na barra de tarefas, alinhamento do Menu Iniciar, layouts Snap e assistência Snap, avisos de Teclas de aderência/Filtro/Alternância, Print Screen, Xbox Game Bar, extensões de arquivo, reinício de apps ao entrar, apps na inicialização e mais.",
       hl: true
     },
     {
-      h: "Restart and sign-out badges",
-      p: "Rows that need a PC restart or sign-out show a badge. You may see a prompt when you exit."
+      h: "Selos de reinício e encerramento de sessão",
+      p: "Linhas que exigem reiniciar o PC ou encerrar a sessão mostram um selo. Ao sair, pode aparecer um aviso."
     },
     {
-      h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
+      h: "Sem interceptar entrada",
+      p: "O Setora não instala hooks próprios de teclado ou mouse. Ele altera configurações do Windows."
     }
   ],
   shots: [
     {
-      alt: "Rows for touchpad gestures, Widgets, and similar—with switches and dropdowns",
-      cap: "Some rows use the same choices as Windows Settings on the button to the right."
+      alt: "Linhas de gestos do touchpad, Widgets e similares — com interruptores e menus",
+      cap: "Algumas linhas usam as mesmas opções das Configurações do Windows à direita."
     },
     {
-      alt: "Lower rows: file extensions, Start recommendations, apps opening at sign-in",
-      cap: "Rows that need a restart show a badge."
+      alt: "Linhas inferiores: extensões, recomendações do Iniciar, apps ao entrar",
+      cap: "Linhas que precisam de reinício mostram um selo."
     }
   ],
   faq: [
     {
       q: "Se eu ligar um interruptor, o problema sempre some?",
-      a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
+      a: "Nem sempre. Algumas linhas não se aplicam ao seu PC ou versão do Windows, ou o mesmo sintoma pode ter outra causa — inclusive mouse ou teclado."
     },
     {
-      q: "Does it watch my keyboard or mouse?",
-      a: "No. It only changes built-in Windows settings (including registry values Windows already uses)."
+      q: "Ele monitora teclado ou mouse?",
+      a: "Não. Só altera configurações integradas do Windows (incluindo valores de registro que o Windows já usa)."
     },
     {
-      q: "Does it turn Sticky Keys or Filter Keys off?",
-      a: "No. Those rows only stop the shortcut that shows the confirmation prompt. If you already use Sticky Keys, it keeps working."
+      q: "Desliga Teclas de aderência ou Teclas de filtro?",
+      a: "Não. Essas linhas só impedem o atalho que mostra o aviso de confirmação. Se você já usa Teclas de aderência, elas continuam funcionando."
     }
   ],
   related: [
-    "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
-    "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
-    "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
+    "Para mostrar ou ocultar ícones da área de trabalho rapidamente, veja <a href=\"@iconblind\">IconBlind</a>.",
+    "Para cantos ativos que abrem ações do Windows e outros apps Studio Obara, veja <a href=\"@lazyswitch\">LazySwitch</a>.",
+    "<a href=\"@guides/active-window\">Não dá para saber qual janela está ativa</a>"
   ],
   rowsCatalog: rowsFor["pt-BR"],
 };

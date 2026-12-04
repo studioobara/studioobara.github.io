@@ -13,8 +13,8 @@ export default {
   ],
   "faq": [
     {
-      "q": "可以替代 Skitch 吗？",
-      "a": "可以截下屏幕后马上放置箭头和文字，并能事后修改标注。它的目标是成为想像 Skitch 一样轻松加标注的人的选择。"
+      "q": "可以替代 Skitch 和 Snipping Tool 吗？",
+      "a": "可以截下屏幕后马上放置箭头和文字，并能事后修改标注。它的目标是成为想像 Skitch 一样轻松加标注的人的选择。此外也支持 Snipping Tool 中的文字 OCR 和二维码读取功能。"
     },
     {
       "q": "能作为 Windows「截图工具」（Snipping Tool）的替代，推荐用来截图吗？",

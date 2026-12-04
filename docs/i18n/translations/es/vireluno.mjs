@@ -80,8 +80,8 @@ export default {
       "a": "Puedes estar tranquilo. El pixelado y el tapado en negro se aplican a la propia imagen, no como objetos, de modo que no se pueden recuperar."
     },
     {
-      "q": "¿Sirve como alternativa a Skitch?",
-      "a": "Se creó con la idea de ser una alternativa a Skitch. Captura la pantalla y dibuja flechas y texto al instante, sin complicaciones."
+      "q": "¿Sirve como alternativa a Skitch y a Snipping Tool?",
+      "a": "Se creó con la idea de ser una alternativa a Skitch. Captura la pantalla y dibuja flechas y texto al instante, sin complicaciones. Además admite OCR de texto y lectura de códigos QR, como en Snipping Tool."
     },
     {
       "q": "¿El reconocimiento de texto se envía a internet?",

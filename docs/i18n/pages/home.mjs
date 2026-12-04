@@ -83,7 +83,7 @@ export default {
         "<a href=\"@guides/nightveil#blackout\">アプリを動かしたままスクリーンセーバーの代わりに画面を暗くしたい</a>"
       ],
       "langH2": "11言語に対応",
-      "langP": "Studio Obaraのすべてのアプリは、11言語に対応しています。",
+      "langP": "Studio Obaraのすべてのアプリは11言語に対応しています。このウェブサイトも同じ11言語でご覧いただけます。",
       "aboutKicker": "ABOUT STUDIO OBARA",
       "aboutH2": [
         "使う人の目線で、",
@@ -104,7 +104,8 @@ export default {
         "for everyday work."
       ],
       "heroP": [
-        "Studio Obara builds Windows apps around things that get in the way: a cursor you cannot find, a window you cannot tell is active, icons you want out of the way, a desktop you do not want to minimize for, a screenshot you still need to mark up."
+        "At Studio Obara, software starts from everyday frustrations at work and ideas like “it would be handy if we had this feature.”",
+        "We value original thinking that is not bound by established habits, and careful craftsmanship in the details, while pursuing ease of use and practical value."
       ],
       "heroBtn": "See the apps",
       "compassAlt": "Three drawing compasses",

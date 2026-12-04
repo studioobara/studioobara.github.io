@@ -8,52 +8,52 @@ export default {
   tagline: "Łatwa zmiana ustawień Windows.",
   lead: "Gdy funkcja Windows jest przydatna, ale przeszkadza, przełącz ją łatwo z jednej listy.",
   note: "Aplikacja nie monitoruje ani nie przechwytuje klawiatury ani myszy. Włączenie przełącznika nie gwarantuje, że objaw ustąpi.",
-  heroAlt: "Setora main window with the “Screen changes or opens by itself” category and touchpad rows",
+  heroAlt: "Główne okno Setora z kategorią „Ekran sam się zmienia lub otwiera” oraz wierszami touchpada, widżetów itd.",
   heroCap: "Przykładowy wpis ustawienia",
   featuresIntro: "Bez głębokich ścieżek w Ustawieniach łatwo przełączasz ustawienia Windows.",
   features: [
     {
-      h: "24 rows in one list",
-      p: "Touchpad three- and four-finger gestures, Widgets, taskbar Search, Start alignment, Snap layouts and Assist, Sticky/Filter/Toggle Key prompts, Print Screen, Xbox Game Bar, file extensions, sign-in app restart, and more.",
+      h: "24 pozycje na jednej liście",
+      p: "Gesty touchpada trzema i czterema palcami, Widżety, wyszukiwanie na pasku zadań, wyrównanie Menu Start, układy Snap i pomoc Snap, monity Klawiszy trwałych/Filtrujących/Przełączania, Print Screen, Xbox Game Bar, rozszerzenia plików, restart aplikacji przy logowaniu, aplikacje przy starcie i więcej.",
       hl: true
     },
     {
-      h: "Restart and sign-out badges",
-      p: "Rows that need a PC restart or sign-out show a badge. You may see a prompt when you exit."
+      h: "Odznaki restartu i wylogowania",
+      p: "Wiersze wymagające restartu PC lub wylogowania mają odznakę. Przy zamykaniu może pojawić się komunikat."
     },
     {
-      h: "No input hooking",
-      p: "Setora does not install its own keyboard or mouse hooks. It changes Windows settings."
+      h: "Bez przechwytywania wejścia",
+      p: "Setora nie instaluje własnych hooków klawiatury ani myszy. Zmienia ustawienia Windows."
     }
   ],
   shots: [
     {
-      alt: "Rows for touchpad gestures, Widgets, and similar—with switches and dropdowns",
-      cap: "Some rows use the same choices as Windows Settings on the button to the right."
+      alt: "Wiersze gestów touchpada, Widżetów itp. — przełączniki i listy rozwijane",
+      cap: "Niektóre wiersze mają te same opcje co Ustawienia Windows po prawej."
     },
     {
-      alt: "Lower rows: file extensions, Start recommendations, apps opening at sign-in",
-      cap: "Rows that need a restart show a badge."
+      alt: "Dolne wiersze: rozszerzenia, polecenia Start, aplikacje przy logowaniu",
+      cap: "Wiersze wymagające restartu mają odznakę."
     }
   ],
   faq: [
     {
       q: "Czy po włączeniu przełącznika problem zawsze ustąpi?",
-      a: "Not always. Some rows may not apply on your PC or Windows version, or the same symptom may have another cause—including your mouse or keyboard."
+      a: "Nie zawsze. Niektóre wiersze nie działają na Twoim PC lub wersji Windows, albo ten sam objaw ma inną przyczynę — także mysz lub klawiaturę."
     },
     {
-      q: "Does it watch my keyboard or mouse?",
-      a: "No. It only changes built-in Windows settings (including registry values Windows already uses)."
+      q: "Czy monitoruje klawiaturę lub mysz?",
+      a: "Nie. Zmienia tylko wbudowane ustawienia Windows (w tym wartości rejestru, których Windows już używa)."
     },
     {
-      q: "Does it turn Sticky Keys or Filter Keys off?",
-      a: "No. Those rows only stop the shortcut that shows the confirmation prompt. If you already use Sticky Keys, it keeps working."
+      q: "Czy wyłącza Klawisze trwałe lub Filtrujące?",
+      a: "Nie. Te wiersze zatrzymują tylko skrót pokazujący monit potwierdzenia. Jeśli już używasz Klawiszy trwałych, nadal działają."
     }
   ],
   related: [
-    "To show or hide desktop icons quickly, see <a href=\"@iconblind\">IconBlind</a>.",
-    "For hot corners that open Windows actions and other Studio Obara apps, see <a href=\"@lazyswitch\">LazySwitch</a>.",
-    "<a href=\"@guides/active-window\">You cannot tell which window is active</a>"
+    "Aby szybko pokazać lub ukryć ikony pulpitu, zobacz <a href=\"@iconblind\">IconBlind</a>.",
+    "Dla aktywnych narożników uruchamiających akcje Windows i inne aplikacje Studio Obara, zobacz <a href=\"@lazyswitch\">LazySwitch</a>.",
+    "<a href=\"@guides/active-window\">Nie widać, które okno jest aktywne</a>"
   ],
   rowsCatalog: rowsFor.pl,
 };

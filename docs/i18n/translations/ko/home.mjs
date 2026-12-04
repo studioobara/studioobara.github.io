@@ -54,7 +54,7 @@ export default {
       key: `iconblind`,
       meta: `아이콘 표시`,
       p: `바탕 화면 아이콘 표시와 숨기기를 한 번에 전환합니다. 트레이 클릭, 더블 클릭, 단축키 중 편한 방법으로 필요할 때 바로 실행하세요.`,
-    },,
+    },
     {
       key: `setora`,
       meta: `Windows 설정`,

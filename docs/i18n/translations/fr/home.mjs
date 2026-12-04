@@ -53,7 +53,7 @@ export default {
       key: `iconblind`,
       meta: `Icônes du Bureau`,
       p: `Affichez ou masquez les icônes du Bureau d’un geste : clic dans la zone de notification, double-clic ou raccourci clavier, à la demande.`,
-    },,
+    },
     {
       key: `setora`,
       meta: `Paramètres Windows`,

@@ -1,6 +1,6 @@
 export default {
   title: `DeskHarbor | Il desktop a portata di mano, senza cambiare schermata. | Studio Obara`,
-  desc: `Accedi ai file e ai collegamenti del desktop senza ridurre a icona le finestre aperte. Le icone di sempre, in una piccola tavolozza: comodo con più app aperte o con Excel a schermo intero.`,
+  desc: `Accedi a file e collegamenti del desktop senza ridurre a icona le finestre. Le icone di sempre, in una piccola tavolozza, anche con Excel a schermo intero.`,
   category: `Accesso al desktop`,
   tagline: `Il desktop a portata di mano, senza cambiare schermata.`,
   lead: `Accedi ai file e ai collegamenti del desktop senza ridurre a icona le finestre. Le icone di sempre, in una piccola tavolozza.`,

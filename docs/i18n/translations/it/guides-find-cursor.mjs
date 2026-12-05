@@ -1,6 +1,6 @@
 export default {
   title: `Monitor grande, perdo il puntatore del mouse | Studio Obara`,
-  desc: `Perdi il puntatore del mouse su un monitor grande o su più schermi? Scuoti il mouse e CursorBeacon mostra dove si trova. Una scorciatoia lo riporta al centro dello schermo.`,
+  desc: `Perdi il puntatore su un monitor grande o su più schermi? Scuoti il mouse: CursorBeacon mostra dove si trova. Una scorciatoia lo riporta al centro.`,
   h1: `Monitor grande, perdo il puntatore del mouse`,
   body: [
     `Su un monitor grande, uno schermo ultrawide o più monitor è facile perdere il puntatore del mouse. Quando non sai dove si trovi, <a href="@cursorbeacon">CursorBeacon</a> è la soluzione giusta.`,

@@ -1,6 +1,6 @@
 export default {
   "title": "IconBlind | Symbole nur, wenn Sie sie brauchen. | Studio Obara",
-  "desc": "Desktopsymbole mit einem Klick ein- oder ausblenden. Meist sehen Sie Ihr Hintergrundbild ungestört und rufen die Symbole nur bei Bedarf wieder auf – per Infobereich, Doppelklick oder Tastenkombination.",
+  "desc": "Desktopsymbole mit einem Klick ein- oder ausblenden. Hintergrund ungestört, Symbole nur bei Bedarf – per Infobereich, Doppelklick oder Tastenkürzel.",
   "category": "Desktopsymbole",
   "tagline": "Symbole nur, wenn Sie sie brauchen.",
   "lead": "Desktopsymbole mit einem Klick ein- oder ausblenden. Meist zeigt sich das Hintergrundbild aufgeräumt, und die Symbole holen Sie nur bei Bedarf zurück.",

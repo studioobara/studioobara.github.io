@@ -1,6 +1,6 @@
 export default {
   title: `Aprire un’app spostando il mouse negli angoli dello schermo | Studio Obara`,
-  desc: `Angoli attivi per Windows: sposta il mouse in un angolo dello schermo per aprire Visualizzazione attività, mostrare il desktop o avviare un’altra app con LazySwitch. Le app collegate si installano a parte.`,
+  desc: `Angoli attivi per Windows: sposta il mouse in un angolo per aprire Visualizzazione attività, mostrare il desktop o avviare un’app con LazySwitch.`,
   h1: `Aprire un’app spostando il mouse negli angoli dello schermo`,
   body: [
     `Se vuoi eseguire un’azione precisa semplicemente portando il mouse in un angolo dello schermo, <a href="@lazyswitch">LazySwitch</a> è la soluzione giusta. A ciascun angolo puoi assegnare un’azione diversa e gli angoli che non usi si possono disattivare.`,

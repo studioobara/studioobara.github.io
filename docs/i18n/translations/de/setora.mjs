@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Windows-Einstellungen einfach ändern | Studio Obara",
-  desc: "Setora listet integrierte Windows-Einstellungen—Touchpad, Snap, Tastenhinweise, Taskleiste, Start, Dateiendungen und mehr—in 24 Zeilen. Windows 10/11, Microsoft Store.",
+  desc: "Setora listet Windows-Einstellungen—Touchpad, Snap, Tastenhinweise, Taskleiste, Start, Dateiendungen—in 24 Zeilen. Windows 10/11, Microsoft Store.",
   category: "Windows-Einstellungen",
   tagline: "Windows-Einstellungen einfach ändern.",
   lead: "Wenn eine Windows-Funktion nützlich, aber störend ist, schalten Sie sie einfach in einer Liste um.",

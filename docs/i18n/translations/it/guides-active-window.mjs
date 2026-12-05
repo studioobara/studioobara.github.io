@@ -1,6 +1,6 @@
 export default {
   title: `Non capisco qual è la finestra attiva | Studio Obara`,
-  desc: `Con molte finestre aperte, soprattutto Excel e altre app di Office, è difficile capire quale abbia il focus. FocusAura evidenzia la finestra attiva con un alone o un anello neon e può oscurare il resto.`,
+  desc: `Con molte finestre aperte, soprattutto Excel, è difficile capire quale abbia il focus. FocusAura evidenzia la finestra attiva e può oscurare il resto.`,
   h1: `Non capisco qual è la finestra attiva`,
   body: [
     `Quando hai molte finestre aperte, può capitare di non capire qual è la finestra attiva, cioè quale ha il focus. In questi casi <a href="@focusaura">FocusAura</a> è la soluzione giusta.`,

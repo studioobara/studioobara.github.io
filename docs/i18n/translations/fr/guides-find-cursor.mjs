@@ -1,6 +1,6 @@
 export default {
   title: `Je perds le curseur de la souris sur un grand écran | Studio Obara`,
-  desc: `Vous perdez le curseur de la souris sur un grand écran ou avec plusieurs écrans ? Secouez la souris et CursorBeacon montre où il est. Un raccourci le remet au centre de l’écran.`,
+  desc: `Vous perdez le curseur sur un grand écran ou avec plusieurs écrans ? Secouez la souris : CursorBeacon montre où il est. Un raccourci le recentre.`,
   h1: `Je perds le curseur de la souris sur un grand écran`,
   body: [
     `Sur un grand écran, un écran ultralarge ou plusieurs moniteurs, le curseur de la souris disparaît vite. Quand vous ne savez plus où il se trouve, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,

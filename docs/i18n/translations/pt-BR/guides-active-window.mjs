@@ -1,7 +1,7 @@
 // guides-active-window — pt-BR
 export default {
   title: "Não sei qual janela está ativa | Studio Obara",
-  desc: "Com várias janelas abertas, principalmente do Excel e de outros programas do Office, fica difícil saber qual está ativa. O FocusAura destaca a janela ativa com um brilho ou um anel de neon e pode escurecer o restante.",
+  desc: "Com várias janelas abertas, principalmente do Excel, fica difícil saber qual está ativa. O FocusAura destaca a janela ativa e pode escurecer o restante.",
   h1: "Não sei qual janela está ativa",
   body: [
     "Com várias janelas abertas, é fácil perder de vista qual delas está ativa e em qual está o foco. Nesse caso, o <a href=\"@focusaura\">FocusAura</a> ajuda.",

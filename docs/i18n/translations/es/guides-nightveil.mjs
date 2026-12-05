@@ -1,7 +1,7 @@
 // es: guide NightVeil sleep and blackout.
 export default {
   title: "Evitar la suspensión y oscurecer la pantalla | Studio Obara",
-  desc: "Si quieres evitar la suspensión y que se apague la pantalla solo mientras trabajas, NightVeil es práctico. Para poner la pantalla en negro sin cerrar las aplicaciones, utiliza NightVeil.",
+  desc: "Evita la suspensión y el apagado de la pantalla solo mientras trabajas, o pon la pantalla en negro sin cerrar las aplicaciones, con NightVeil.",
   h1: "Evitar la suspensión y oscurecer la pantalla",
   body: [
     { h2: "Evitar la suspensión y que se apague la pantalla solo mientras trabajas", id: "keep-awake" },

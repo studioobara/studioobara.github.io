@@ -51,7 +51,7 @@ export default {
 
     en: {
       title: `FocusAura | Make the window you are using obvious. | Studio Obara`,
-      desc: `FocusAura highlights the active window on Windows 10 and 11 with a soft aura or a neon ring, and can dim everything else on one monitor or all of them. Always see which window you are typing in, even with many windows open.`,
+      desc: `FocusAura highlights the active window on Windows 10 and 11 with a soft aura or a neon ring, and can dim everything else. See which window you are typing in.`,
       category: `Window highlight`,
       tagline: `Make the window you are using obvious.`,
       lead: `An aura or a neon ring around the active window, so you can pick it out when several windows are open.`,
@@ -187,7 +187,7 @@ export default {
 
     fr: {
       title: `FocusAura | Repérez d’un coup d’œil la fenêtre que vous utilisez. | Studio Obara`,
-      desc: `FocusAura entoure la fenêtre active de Windows 10 et 11 d’une aura lumineuse ou d’un anneau néon, et peut assombrir le reste de l’écran sur un ou plusieurs écrans. Retrouvez d’un coup d’œil la fenêtre dans laquelle vous travaillez.`,
+      desc: `FocusAura entoure la fenêtre active d’une aura ou d’un anneau néon, et peut assombrir le reste de l’écran. Retrouvez la fenêtre où vous travaillez.`,
       category: `Mise en évidence de fenêtre`,
       tagline: `Repérez d’un coup d’œil la fenêtre que vous utilisez.`,
       lead: `Une aura ou un anneau néon autour de la fenêtre active pour la retrouver facilement quand plusieurs fenêtres sont ouvertes.`,
@@ -221,7 +221,7 @@ export default {
 
     de: {
       title: `FocusAura | Das Fenster, in dem Sie arbeiten, sofort erkennbar. | Studio Obara`,
-      desc: `FocusAura hebt das aktive Fenster unter Windows 10 und 11 mit einem sanften Leuchten oder einem Neonring hervor und kann den Rest des Bildschirms abdunkeln – auf einem oder allen Monitoren. So behalten Sie den Überblick, auch wenn viele Fenster offen sind.`,
+      desc: `FocusAura hebt das aktive Fenster mit einem Leuchten oder Neonring hervor und kann den Rest abdunkeln. So sehen Sie, welches Fenster den Fokus hat.`,
       category: `Fensterhervorhebung`,
       tagline: `Das Fenster, in dem Sie arbeiten, sofort erkennbar.`,
       lead: `Ein Leuchten oder ein Neonring um das aktive Fenster – damit Sie es auch bei vielen geöffneten Fenstern sofort finden.`,
@@ -255,7 +255,7 @@ export default {
 
     it: {
       title: `FocusAura | La finestra che stai usando, subito riconoscibile. | Studio Obara`,
-      desc: `FocusAura evidenzia la finestra attiva di Windows 10 e 11 con un alone luminoso o un anello neon e può oscurare il resto dello schermo su uno o su tutti i monitor. Trovi subito la finestra in cui stai lavorando, anche con molte finestre aperte.`,
+      desc: `FocusAura evidenzia la finestra attiva con un alone o un anello neon e può oscurare il resto dello schermo. Vedi subito la finestra in cui stai lavorando.`,
       category: `Evidenziazione finestra`,
       tagline: `La finestra che stai usando, subito riconoscibile.`,
       lead: `Un alone o un anello neon attorno alla finestra attiva, per individuarla subito quando hai molte finestre aperte.`,
@@ -289,7 +289,7 @@ export default {
 
     es: {
       title: `FocusAura | Que la ventana que estás usando se note. | Studio Obara`,
-      desc: `FocusAura resalta la ventana activa de Windows 10 y 11 con un halo suave o un anillo de neón, y puede atenuar el resto de la pantalla en un monitor o en todos. Encuentra al instante la ventana en la que trabajas, aunque tengas muchas abiertas.`,
+      desc: `FocusAura resalta la ventana activa con un halo o un anillo de neón y puede atenuar el resto. Encuentra al instante la ventana en la que trabajas.`,
       category: `Resaltado de ventana`,
       tagline: `Que la ventana que estás usando se note.`,
       lead: `Un halo o un anillo de neón alrededor de la ventana activa para distinguirla cuando tienes varias ventanas abiertas.`,
@@ -323,7 +323,7 @@ export default {
 
     "pt-BR": {
       title: `FocusAura | Deixe a janela que você está usando bem visível. | Studio Obara`,
-      desc: `O FocusAura destaca a janela ativa do Windows 10 e 11 com um brilho suave ou um anel de neon e pode escurecer o restante da tela em um ou em todos os monitores. Encontre na hora a janela em que você está trabalhando, mesmo com muitas abertas.`,
+      desc: `O FocusAura destaca a janela ativa com um brilho ou um anel de neon e pode escurecer o restante da tela. Veja na hora em qual janela você está trabalhando.`,
       category: `Destaque de janela`,
       tagline: `Deixe a janela que você está usando bem visível.`,
       lead: `Um brilho ou um anel de neon ao redor da janela ativa, para você encontrá-la facilmente quando houver várias janelas abertas.`,
@@ -357,7 +357,7 @@ export default {
 
     pl: {
       title: `FocusAura | Okno, z którego korzystasz, od razu rzuca się w oczy. | Studio Obara`,
-      desc: `FocusAura wyróżnia aktywne okno w Windows 10 i 11 miękką poświatą lub neonową obwódką, a resztę ekranu może przyciemnić na jednym lub wszystkich monitorach. Od razu zobaczysz, w którym oknie pracujesz, nawet gdy otwartych jest ich wiele.`,
+      desc: `FocusAura wyróżnia aktywne okno poświatą lub neonową obwódką i może przyciemnić resztę ekranu. Od razu widać, w którym oknie pracujesz.`,
       category: `Wyróżnianie okna`,
       tagline: `Okno, z którego korzystasz, od razu rzuca się w oczy.`,
       lead: `Poświata lub neonowa obwódka wokół aktywnego okna pomaga je znaleźć, gdy otwartych jest wiele okien.`,

@@ -83,7 +83,7 @@ export default {
     },
     "en": {
       "title": "DeskHarbor | Reach the desktop without leaving the screen you are on. | Studio Obara",
-      "desc": "Click the real desktop icons without minimizing the window you are using. Useful when several apps are open, or when Excel is maximized. DeskSnap and pinned apps are in the right-click menu.",
+      "desc": "Click the real desktop icons without minimizing the window you are using. Useful when several apps are open, or when Excel is maximized.",
       "category": "Desktop access",
       "tagline": "Reach the desktop without leaving the screen you are on.",
       "lead": "Open desktop files and shortcuts without minimizing. The icons you already use, in a small palette.",

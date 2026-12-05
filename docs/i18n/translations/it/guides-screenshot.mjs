@@ -1,6 +1,6 @@
 export default {
   title: `Aggiungere frecce e testo a uno screenshot | Studio Obara`,
-  desc: `Vuoi disegnare frecce e linee precise su uno screenshot e poterle correggere in un secondo momento? Vireluno è nato per offrire la stessa semplicità di Skitch, su Windows.`,
+  desc: `Frecce e linee precise su uno screenshot, da correggere anche dopo. Vireluno nasce per la stessa semplicità di Skitch, su Windows.`,
   h1: `Aggiungere frecce e testo a uno screenshot`,
   body: [
     `Se ti basta catturare lo schermo, evidenziare qualcosa con la penna e usare subito l’immagine, puoi farlo anche con lo Strumento di cattura di Windows, oppure modificarla con Paint. Ma se vuoi frecce e linee ben fatte e poter correggere in seguito frecce e numeri, <a href="@vireluno">Vireluno</a> è la soluzione giusta.`,

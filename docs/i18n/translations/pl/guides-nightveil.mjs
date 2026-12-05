@@ -1,7 +1,7 @@
 // pl: guide NightVeil sleep and blackout.
 export default {
   title: "Zatrzymanie uśpienia i przyciemnienie ekranu | Studio Obara",
-  desc: "Jeśli chcesz zatrzymać uśpienie i wyłączenie ekranu tylko na czas pracy, NightVeil jest praktyczny. Aby zaciemnić ekran bez zamykania aplikacji, skorzystaj z NightVeil.",
+  desc: "Zatrzymaj uśpienie i wyłączenie ekranu tylko na czas pracy albo zaciemnij ekran bez zamykania aplikacji. Do tego jest NightVeil.",
   h1: "Zatrzymanie uśpienia i przyciemnienie ekranu",
   body: [
     { h2: "Zatrzymać uśpienie i wyłączenie ekranu tylko na czas pracy", id: "keep-awake" },

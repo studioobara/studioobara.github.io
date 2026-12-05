@@ -1,6 +1,6 @@
 export default {
   "title": "Screenshot beschriften: Pfeile und Text einfügen | Studio Obara",
-  "desc": "Saubere Pfeile und Linien zeichnen und Pfeile oder Nummern später noch ändern: Dafür ist Vireluno praktisch. Entwickelt mit dem Ziel, so unkompliziert zu sein wie Skitch.",
+  "desc": "Saubere Pfeile und Linien zeichnen und sie später noch ändern: dafür ist Vireluno da. So unkompliziert wie Skitch, für Windows.",
   "h1": "Screenshot beschriften: Pfeile und Text einfügen",
   "body": [
     "Wenn Sie nur kurz etwas mit dem Stift markieren und den Screenshot dann direkt verwenden möchten, genügt das Snipping Tool von Windows. Auch in einem Zeichenprogramm lässt sich das Bild bearbeiten. Möchten Sie aber saubere Pfeile und Linien zeichnen und Pfeile oder Nummern später noch ändern, ist <a href=\"@vireluno\">Vireluno</a> praktisch.",

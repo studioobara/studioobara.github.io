@@ -1,6 +1,6 @@
 export default {
   "title": "Monitor grande y pierdo el puntero del mouse | Studio Obara",
-  "desc": "¿Pierdes el puntero del mouse en un monitor grande o con varias pantallas? Agita el mouse y CursorBeacon muestra dónde está. Un atajo lo lleva al centro de la pantalla.",
+  "desc": "¿Pierdes el puntero en un monitor grande o con varias pantallas? Agita el mouse: CursorBeacon muestra dónde está. Un atajo lo centra.",
   "h1": "Monitor grande y pierdo el puntero del mouse",
   "body": [
     "En un monitor grande, una pantalla ultrawide o varios monitores, es fácil perder el puntero del mouse. Cuando no sabes dónde está, <a href=\"@cursorbeacon\">CursorBeacon</a> te ayuda a encontrarlo.",

@@ -1,7 +1,7 @@
 // nightveil — pt-BR (distributed on BOOTH and Vector, not Microsoft Store)
 export default {
   title: "NightVeil | Suspensão e tela do seu jeito. | Studio Obara",
-  desc: "Impeça a suspensão do PC, deixe a tela preta ou ative o modo ausente pela área de notificação do Windows. Controle o estado do PC conforme o uso. Disponível no BOOTH e no Vector.",
+  desc: "Impeça a suspensão do PC, deixe a tela preta ou ative o modo ausente pela área de notificação. Controle o estado do PC conforme o uso.",
   category: "Suspensão e tela",
   tagline: "Suspensão e tela do seu jeito.",
   lead: "Impeça a suspensão, deixe a tela preta ou ative o modo ausente pela área de notificação. Controle o estado do PC conforme o uso.",

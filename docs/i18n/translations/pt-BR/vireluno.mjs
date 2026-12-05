@@ -1,7 +1,7 @@
 // vireluno — pt-BR
 export default {
   title: "Vireluno | Capture a tela e crie uma imagem que explica por si só. | Studio Obara",
-  desc: "Capture a tela e anote com setas e texto que você pode editar depois. Mosaico e tarja preta ficam gravados na imagem, o OCR roda no PC e as páginas de PDF são escolhidas por miniaturas.",
+  desc: "Capture a tela e anote com setas e texto que você pode editar depois. Mosaico e tarja preta ficam na imagem, e o OCR roda no PC.",
   category: "Captura e anotações",
   tagline: "Capture a tela e crie uma imagem que explica por si só.",
   lead: "Da captura de tela às anotações, edição de imagem e OCR. O Vireluno PNG continua sendo um PNG comum, e você ainda pode editar as anotações.",

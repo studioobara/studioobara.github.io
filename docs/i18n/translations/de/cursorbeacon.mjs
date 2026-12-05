@@ -1,6 +1,6 @@
 export default {
   "title": "CursorBeacon | Maus schütteln, Zeiger finden. | Studio Obara",
-  "desc": "Mauszeiger verloren? Einfach die Maus schütteln: CursorBeacon zeigt die Position mit einem Effekt an – praktisch auf großen Bildschirmen und bei mehreren Monitoren unter Windows 10 und 11.",
+  "desc": "Mauszeiger verloren? Maus schütteln: CursorBeacon zeigt die Position mit einem Effekt. Praktisch auf großen Bildschirmen und bei mehreren Monitoren.",
   "category": "Mauszeiger finden",
   "tagline": "Maus schütteln, Zeiger finden.",
   "lead": "Wenn Sie die Maus schnell schütteln, zeigt ein visueller Effekt, wo der Mauszeiger ist. Praktisch auf großen Bildschirmen und mit mehreren Monitoren.",

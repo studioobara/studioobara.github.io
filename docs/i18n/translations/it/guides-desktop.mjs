@@ -1,6 +1,6 @@
 export default {
   title: `Icone del desktop | Studio Obara`,
-  desc: `Per nascondere le icone del desktop c’è IconBlind; per usarle senza ridurre a icona l’app su cui lavori, DeskHarbor; per sfruttare gli angoli dello schermo, LazySwitch.`,
+  desc: `Per nascondere le icone del desktop c’è IconBlind; per usarle senza ridurre l’app, DeskHarbor; per gli angoli dello schermo, LazySwitch.`,
   h1: `Icone del desktop`,
   body: [
     { h2: `Voglio nascondere le icone del desktop`, id: `hide` },

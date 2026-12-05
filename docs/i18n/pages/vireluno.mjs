@@ -116,7 +116,7 @@ export default {
     },
     "en": {
       "title": "Vireluno | Capture the screen. Make the picture explain itself. | Studio Obara",
-      "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked into the image. Text recognition stays on the PC, and PDF pages can be picked from thumbnails.",
+      "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked in. Text recognition stays on the PC.",
       "category": "Capture and markup",
       "tagline": "Capture the screen. Make the picture explain itself.",
       "lead": "From capture through markup, image edits, and OCR. A Vireluno PNG is still a normal PNG, and you can edit the annotations again.",

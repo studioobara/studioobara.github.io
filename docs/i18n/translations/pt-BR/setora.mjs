@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Altere as configurações do Windows com facilidade | Studio Obara",
-  desc: "Setora lista configurações internas do Windows—toque, Snap, avisos de teclas, barra de tarefas, Menu Iniciar, extensões—em 24 linhas. Windows 10/11, Microsoft Store.",
+  desc: "Setora lista configurações do Windows—toque, Snap, teclas, barra de tarefas, Menu Iniciar, extensões—em 24 linhas. Windows 10/11, Microsoft Store.",
   category: "Configurações do Windows",
   tagline: "Altere as configurações do Windows com facilidade.",
   lead: "Quando um recurso do Windows é útil, mas atrapalha, alterne-o facilmente em uma lista.",

@@ -1,6 +1,6 @@
 export default {
   title: `IconBlind | Le icone, solo quando servono. | Studio Obara`,
-  desc: `Mostra o nascondi le icone del desktop di Windows con un clic: dall’area di notifica, con un doppio clic o con una scorciatoia. Sfondo pulito, icone solo quando ti servono.`,
+  desc: `Mostra o nascondi le icone del desktop con un clic: area di notifica, doppio clic o scorciatoia. Sfondo pulito, icone solo quando servono.`,
   category: `Icone del desktop`,
   tagline: `Le icone, solo quando servono.`,
   lead: `Mostra o nascondi le icone del desktop con un solo gesto. Di solito lo sfondo resta pulito e richiami le icone solo quando ti servono.`,

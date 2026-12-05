@@ -1,6 +1,6 @@
 export default {
   title: "Chcę otworzyć aplikację, przesuwając mysz w róg ekranu | Studio Obara",
-  desc: "Aktywne rogi w Windows: przesuń mysz w róg ekranu, aby otworzyć Widok zadań, pokazać pulpit albo uruchomić inną aplikację. Powiązane aplikacje instalujesz osobno.",
+  desc: "Aktywne rogi w Windows: przesuń mysz w róg ekranu, aby otworzyć Widok zadań, pokazać pulpit albo uruchomić aplikację.",
   h1: "Chcę otworzyć aplikację, przesuwając mysz w róg ekranu",
   body: [
     `Gdy chcesz wykonać wybraną czynność samym przesunięciem wskaźnika w róg, przyda się <a href="@lazyswitch">LazySwitch</a>. Każdy róg może robić coś innego, a nieużywane rogi da się wyłączyć.`,

@@ -1,7 +1,7 @@
 // guides-find-cursor — pt-BR
 export default {
   title: "Monitor grande e perco o ponteiro do mouse | Studio Obara",
-  desc: "Perde o ponteiro do mouse em um monitor grande ou em várias telas? Balance o mouse e o CursorBeacon mostra onde ele está. Um atalho coloca o ponteiro no centro da tela.",
+  desc: "Perde o ponteiro em um monitor grande ou em várias telas? Balance o mouse: o CursorBeacon mostra onde ele está. Um atalho o centraliza.",
   h1: "Monitor grande e perco o ponteiro do mouse",
   body: [
     "Em um monitor grande, uma tela ultrawide ou vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",

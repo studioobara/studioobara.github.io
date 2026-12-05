@@ -48,7 +48,7 @@ export default {
 
     en: {
       title: `LazySwitch | A screen corner becomes a shortcut. | Studio Obara`,
-      desc: `Add hot corners to Windows: move the mouse into a screen corner to open Task View, show the desktop, show or hide desktop icons, or launch a Studio Obara app. Set the hit area, delay, and optional Ctrl key for each corner.`,
+      desc: `Add hot corners to Windows: move the mouse into a corner to open Task View, show the desktop, or launch an app. Hit area, delay, and Ctrl are per corner.`,
       category: `Hot corners`,
       tagline: `A screen corner becomes a shortcut.`,
       lead: `Move the pointer into a corner to open Task View, show the desktop, show or hide desktop icons, or open a Studio Obara app.`,
@@ -176,7 +176,7 @@ export default {
 
     fr: {
       title: `LazySwitch | Un coin d’écran devient un raccourci. | Studio Obara`,
-      desc: `Ajoutez des coins actifs à Windows : déplacez la souris dans un coin de l’écran pour ouvrir la Vue des tâches, afficher le Bureau, afficher ou masquer les icônes du Bureau, ou lancer une application Studio Obara. Zone, délai et touche Ctrl réglables pour chaque coin.`,
+      desc: `Coins actifs pour Windows : amenez la souris dans un coin pour ouvrir la Vue des tâches, afficher le Bureau ou lancer une app. Zone et délai par coin.`,
       category: `Coins actifs`,
       tagline: `Un coin d’écran devient un raccourci.`,
       lead: `Déplacez le pointeur dans un coin pour ouvrir la Vue des tâches, afficher le Bureau, afficher ou masquer les icônes du Bureau, ou lancer une application Studio Obara.`,
@@ -208,7 +208,7 @@ export default {
 
     de: {
       title: `LazySwitch | Aus einer Bildschirmecke wird ein Shortcut. | Studio Obara`,
-      desc: `Hot Corners für Windows: Mauszeiger in eine Bildschirmecke bewegen und die Aufgabenansicht öffnen, den Desktop anzeigen, Desktopsymbole ein- oder ausblenden oder eine Studio-Obara-App starten. Bereich, Verzögerung und Strg-Taste lassen sich pro Ecke einstellen.`,
+      desc: `Hot Corners für Windows: Maus in eine Ecke bewegen, um die Aufgabenansicht zu öffnen, den Desktop zu zeigen oder eine App zu starten.`,
       category: `Aktive Ecken`,
       tagline: `Aus einer Bildschirmecke wird ein Shortcut.`,
       lead: `Bewegen Sie den Mauszeiger in eine Ecke, um die Aufgabenansicht zu öffnen, den Desktop anzuzeigen, Desktopsymbole ein- oder auszublenden oder eine Studio-Obara-App zu starten.`,
@@ -240,7 +240,7 @@ export default {
 
     it: {
       title: `LazySwitch | Un angolo dello schermo diventa una scorciatoia. | Studio Obara`,
-      desc: `Aggiungi gli angoli attivi a Windows: sposta il mouse in un angolo dello schermo per aprire Visualizzazione attività, mostrare il desktop, mostrare o nascondere le icone del desktop o avviare un’app Studio Obara. Area, ritardo e tasto Ctrl configurabili per ogni angolo.`,
+      desc: `Angoli attivi per Windows: sposta il mouse in un angolo per aprire Visualizzazione attività, mostrare il desktop o avviare un’app.`,
       category: `Angoli attivi`,
       tagline: `Un angolo dello schermo diventa una scorciatoia.`,
       lead: `Sposta il puntatore in un angolo per aprire Visualizzazione attività, mostrare il desktop, mostrare o nascondere le icone del desktop o avviare un’app Studio Obara.`,
@@ -272,7 +272,7 @@ export default {
 
     es: {
       title: `LazySwitch | Una esquina de la pantalla se convierte en un atajo. | Studio Obara`,
-      desc: `Añade esquinas activas a Windows: mueve el ratón a una esquina de la pantalla para abrir la Vista de tareas, mostrar el escritorio, mostrar u ocultar los iconos del escritorio o iniciar una aplicación de Studio Obara. Área, retraso y tecla Ctrl configurables en cada esquina.`,
+      desc: `Esquinas activas en Windows: mueve el ratón a una esquina para abrir la Vista de tareas, mostrar el escritorio o iniciar una app.`,
       category: `Esquinas activas`,
       tagline: `Una esquina de la pantalla se convierte en un atajo.`,
       lead: `Mueve el puntero a una esquina para abrir la Vista de tareas, mostrar el escritorio, mostrar u ocultar los iconos del escritorio o abrir una aplicación de Studio Obara.`,
@@ -304,7 +304,7 @@ export default {
 
     "pt-BR": {
       title: `LazySwitch | Um canto da tela vira um atalho. | Studio Obara`,
-      desc: `Adicione cantos ativos ao Windows: mova o mouse para um canto da tela para abrir a Visão de Tarefas, mostrar a área de trabalho, mostrar ou ocultar os ícones da área de trabalho ou iniciar um aplicativo da Studio Obara. Área, atraso e tecla Ctrl configuráveis em cada canto.`,
+      desc: `Cantos ativos no Windows: mova o mouse para um canto para abrir a Visão de Tarefas, mostrar a área de trabalho ou iniciar um app. Área, atraso e Ctrl por canto.`,
       category: `Cantos ativos`,
       tagline: `Um canto da tela vira um atalho.`,
       lead: `Mova o ponteiro para um canto para abrir a Visão de Tarefas, mostrar a área de trabalho, mostrar ou ocultar os ícones da área de trabalho ou abrir um aplicativo da Studio Obara.`,
@@ -336,7 +336,7 @@ export default {
 
     pl: {
       title: `LazySwitch | Róg ekranu staje się skrótem. | Studio Obara`,
-      desc: `Dodaj aktywne rogi do Windows: przesuń mysz do rogu ekranu, aby otworzyć Widok zadań, pokazać pulpit, pokazać lub ukryć ikony pulpitu albo uruchomić aplikację Studio Obara. Obszar, opóźnienie i klawisz Ctrl ustawisz osobno dla każdego rogu.`,
+      desc: `Aktywne rogi w Windows: przesuń mysz do rogu, aby otworzyć Widok zadań, pokazać pulpit lub uruchomić aplikację. Obszar, opóźnienie i Ctrl dla każdego rogu.`,
       category: `Aktywne rogi`,
       tagline: `Róg ekranu staje się skrótem.`,
       lead: `Przesuń wskaźnik do rogu, aby otworzyć Widok zadań, pokazać pulpit, pokazać lub ukryć ikony pulpitu albo uruchomić aplikację Studio Obara.`,

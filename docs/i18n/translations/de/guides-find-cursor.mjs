@@ -1,6 +1,6 @@
 export default {
   "title": "Großer Monitor, Mauszeiger verloren | Studio Obara",
-  "desc": "Mauszeiger auf einem großen Monitor oder bei mehreren Bildschirmen verloren? CursorBeacon zeigt ihn beim Schütteln. Ein Tastenkürzel holt ihn in die Mitte des Bildschirms zurück.",
+  "desc": "Mauszeiger auf einem großen Monitor oder bei mehreren Bildschirmen verloren? CursorBeacon zeigt ihn beim Schütteln. Ein Kürzel holt ihn in die Mitte.",
   "h1": "Großer Monitor, Mauszeiger verloren",
   "body": [
     "Auf einem großen Monitor, einem Ultrawide-Display oder bei mehreren Bildschirmen verliert man den Mauszeiger leicht aus den Augen. Wenn Sie nicht wissen, wo er ist, hilft <a href=\"@cursorbeacon\">CursorBeacon</a>.",

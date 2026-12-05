@@ -1,6 +1,6 @@
 export default {
   "title": "NightVeil | Bildschirm und Energiesparmodus, ganz nach Ihrem Willen. | Studio Obara",
-  "desc": "Energiesparmodus verhindern, Bildschirm schwarz schalten oder Abwesenheitsmodus aktivieren – alles bequem über den Infobereich. So steuern Sie den Zustand Ihres Windows-PCs je nach Bedarf.",
+  "desc": "Energiesparmodus verhindern, Bildschirm schwarz schalten oder den Abwesenheitsmodus starten – über den Infobereich, je nach Bedarf.",
   "category": "Energiesparmodus und Bildschirm",
   "tagline": "Bildschirm und Energiesparmodus, ganz nach Ihrem Willen.",
   "lead": "Energiesparmodus verhindern, Bildschirm schwarz schalten, Abwesenheitsmodus aktivieren: Alles lässt sich über den Infobereich umschalten, sodass Sie den Zustand Ihres PCs je nach Bedarf steuern.",

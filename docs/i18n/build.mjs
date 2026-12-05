@@ -661,6 +661,10 @@ for (const p of pageList) {
       if (process.env.PARTIAL) continue;
       throw new Error(`${p.key || "(home)"}: missing copy for ${l.code}`);
     }
+    const descLen = [...String(p.langs[l.code].desc || "")].length;
+    if (descLen < 25 || descLen > 160) {
+      throw new Error(`${p.key || "(home)"} [${l.code}] meta description is ${descLen} characters; keep it between 25 and 160`);
+    }
     const file = outFile(l.code, p.key);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, RENDER[typeOf(p)](p, l.code), "utf8");

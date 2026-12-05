@@ -1,6 +1,6 @@
 export default {
   "title": "Aktives Fenster erkennen: Welches Fenster ist aktiv? | Studio Obara",
-  "desc": "Bei vielen offenen Fenstern ist oft unklar, welches Fenster aktiv ist und den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab.",
+  "desc": "Bei vielen offenen Fenstern ist oft unklar, welches den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab.",
   "h1": "Aktives Fenster erkennen: Welches Fenster ist aktiv?",
   "body": [
     "Wenn viele Fenster geöffnet sind, ist manchmal nicht klar, welches Fenster aktiv ist und den Fokus hat. In diesem Fall hilft <a href=\"@focusaura\">FocusAura</a>.",

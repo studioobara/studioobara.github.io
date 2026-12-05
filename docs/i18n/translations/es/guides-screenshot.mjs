@@ -1,6 +1,6 @@
 export default {
   "title": "Añadir flechas y texto a una captura de pantalla | Studio Obara",
-  "desc": "Si quieres dibujar flechas y líneas limpias y poder corregir después las flechas o los números, Vireluno es una buena opción. Con la sencillez de Skitch como objetivo.",
+  "desc": "Dibuja flechas y líneas limpias y corrígelas después. Vireluno busca la sencillez de Skitch, en Windows.",
   "h1": "Añadir flechas y texto a una captura de pantalla",
   "body": [
     "Si te basta con capturar la pantalla, resaltar algo con el lápiz y usar la imagen tal cual, la Herramienta de recortes de Windows lo permite, y también puedes editarla con un programa de dibujo. Pero si quieres dibujar flechas y líneas limpias y poder corregir después las flechas o los números, te recomendamos <a href=\"@vireluno\">Vireluno</a>.",

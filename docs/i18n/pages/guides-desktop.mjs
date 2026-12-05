@@ -51,7 +51,7 @@ export default {
     },
     "en": {
       "title": "Windows Desktop Icons: Hide, Show, and Open Without Minimizing | Studio Obara",
-      "desc": "Hide Windows desktop icons with IconBlind, or click the real icons without minimizing the app you are using with DeskHarbor. LazySwitch can put either one in a screen corner.",
+      "desc": "Hide Windows desktop icons with IconBlind, or click the real icons without minimizing your app with DeskHarbor. LazySwitch can put either in a screen corner.",
       "h1": "Desktop icons",
       "body": [
         {

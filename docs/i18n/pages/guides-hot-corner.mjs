@@ -44,7 +44,7 @@ export default {
     },
     "en": {
       "title": "Open an app by moving the mouse to a screen corner | Studio Obara",
-      "desc": "Hot corners for Windows: move the mouse into a screen corner to open Task View, show the desktop, or launch another app with LazySwitch. DeskHarbor, MemoPalette, and Vireluno are separate installs.",
+      "desc": "Hot corners for Windows: move the mouse into a screen corner to open Task View, show the desktop, or launch an app with LazySwitch.",
       "h1": "Open an app by moving the mouse to a screen corner",
       "body": [
         "When you want a chosen action just by moving the pointer into a corner, <a href=\"@lazyswitch\">LazySwitch</a> is the app for that. Each corner can do something different, and unused corners can be off.",

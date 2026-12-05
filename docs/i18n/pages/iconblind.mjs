@@ -4,7 +4,7 @@ export default {
   "langs": {
     "ja": {
       "title": "IconBlind | アイコンは、必要なときだけ。 | Studio Obara",
-      "desc": "デスクトップアイコンの表示と非表示を、トレイのクリック・デスクトップのダブルクリック・ショートカットでワンタッチ切り替え。Windows 標準の「デスクトップアイコンを表示する」設定を使うため、壁紙をすっきり見せながら必要なときだけアイコンを呼び出せます。約150KBの小さな常駐アプリで、Windows 10/11 に対応します。",
+      "desc": "デスクトップアイコンの表示と非表示を、トレイのクリック・ダブルクリック・ショートカットで切り替え。Windows の「デスクトップアイコンを表示」を使うので、必要なときだけアイコンを出せます。Windows 10/11 に対応します。",
       "category": "アイコン表示",
       "tagline": "アイコンは、必要なときだけ。",
       "lead": "デスクトップアイコンの表示と非表示をワンタッチで切り替えます。普段は壁紙をすっきり見せて、必要なときだけアイコンを呼び出せます。",
@@ -67,7 +67,7 @@ export default {
     },
     "en": {
       "title": "IconBlind | Icons only when you want them. | Studio Obara",
-      "desc": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. It uses the Windows “Show desktop icons” setting, so you see the wallpaper until you want the icons back.",
+      "desc": "Show or hide Windows desktop icons from the tray, a double-click, or a shortcut. The wallpaper stays clear until you want the icons back.",
       "category": "Desktop icons",
       "tagline": "Icons only when you want them.",
       "lead": "Show or hide desktop icons in one step. Keep the wallpaper clear, and bring the icons back when you need them.",

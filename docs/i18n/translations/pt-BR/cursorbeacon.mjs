@@ -1,7 +1,7 @@
 // cursorbeacon — pt-BR
 export default {
   title: "CursorBeacon | Balance o mouse e encontre o ponteiro. | Studio Obara",
-  desc: "Perdeu o ponteiro do mouse? Balance o mouse e um efeito visual mostra onde ele está. Útil em telas grandes e com vários monitores no Windows 10/11, com atalho para chamar o ponteiro.",
+  desc: "Perdeu o ponteiro? Balance o mouse e um efeito mostra onde ele está. Útil em telas grandes e com vários monitores, com atalho para chamar o ponteiro.",
   category: "Ponteiro do mouse",
   tagline: "Balance o mouse e encontre o ponteiro.",
   lead: "Balance o mouse rapidamente e um efeito visual mostra onde está o ponteiro. Ajuda em telas grandes e em configurações com vários monitores.",

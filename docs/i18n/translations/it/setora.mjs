@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Modifica facile delle impostazioni Windows | Studio Obara",
-  desc: "Setora elenca le impostazioni integrate di Windows—touch, Snap, messaggi dei tasti, barra delle applicazioni, Start, estensioni file—in 24 righe. Windows 10/11, Microsoft Store.",
+  desc: "Setora elenca impostazioni di Windows—touch, Snap, tasti, barra delle applicazioni, Start, estensioni—in 24 righe. Windows 10/11, Microsoft Store.",
   category: "Impostazioni Windows",
   tagline: "Modifica facile delle impostazioni Windows.",
   lead: "Quando una funzione di Windows è utile ma di disturbo, cambiala facilmente da un elenco.",

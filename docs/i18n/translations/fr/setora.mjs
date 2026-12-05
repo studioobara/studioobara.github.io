@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Modifiez facilement les réglages Windows | Studio Obara",
-  desc: "Setora réunit les réglages intégrés de Windows (tactile, Snap, invites clavier, barre des tâches, menu Démarrer, extensions de fichiers, etc.) dans une liste de 24 lignes. Windows 10/11, Microsoft Store.",
+  desc: "Setora réunit les réglages Windows (tactile, Snap, clavier, barre des tâches, menu Démarrer, extensions) en 24 lignes. Windows 10/11, Microsoft Store.",
   category: "Paramètres Windows",
   tagline: "Modifiez facilement les réglages Windows.",
   lead: "Quand une fonction Windows est utile mais gênante, basculez-la facilement depuis une liste.",

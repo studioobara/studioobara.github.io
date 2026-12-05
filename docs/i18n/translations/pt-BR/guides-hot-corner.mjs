@@ -1,7 +1,7 @@
 // guides-hot-corner — pt-BR
 export default {
   title: "Como abrir um aplicativo movendo o mouse para um canto da tela | Studio Obara",
-  desc: "Quer cantos ativos (hot corners) no Windows? O LazySwitch faz uma ação ao mover o mouse para um canto da tela. Os aplicativos vinculados precisam ser instalados separadamente.",
+  desc: "Cantos ativos no Windows: o LazySwitch age ao mover o mouse para um canto da tela. Os aplicativos vinculados são instalados à parte.",
   h1: "Como abrir um aplicativo movendo o mouse para um canto da tela",
   body: [
     "Quando você quer executar uma ação só levando o mouse até um canto da tela, o <a href=\"@lazyswitch\">LazySwitch</a> ajuda. Cada um dos quatro cantos pode ter uma ação diferente, e os cantos que você não usa podem ser desativados.",

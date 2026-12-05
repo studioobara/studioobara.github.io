@@ -1,6 +1,6 @@
 export default {
   "title": "Aktive Ecken: Apps per Mausbewegung in die Bildschirmecke öffnen | Studio Obara",
-  "desc": "Aktive Ecken für Windows: Mauszeiger in eine Bildschirmecke bewegen und eine Aktion auslösen – mit LazySwitch. Die verknüpften Apps müssen separat installiert werden.",
+  "desc": "Aktive Ecken für Windows: Mauszeiger in eine Bildschirmecke bewegen und eine Aktion auslösen – mit LazySwitch. Verknüpfte Apps werden separat installiert.",
   "h1": "Aktive Ecken: Apps per Mausbewegung in die Bildschirmecke öffnen",
   "body": [
     "Wenn Sie durch bloßes Bewegen des Mauszeigers in eine Bildschirmecke eine bestimmte Aktion auslösen möchten, ist <a href=\"@lazyswitch\">LazySwitch</a> praktisch. Jede der vier Ecken kann eine eigene Aktion erhalten, und nicht benötigte Ecken lassen sich deaktivieren.",

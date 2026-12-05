@@ -1,6 +1,6 @@
 export default {
   title: `Guides | Studio Obara`,
-  desc: `Guides pour un Bureau Windows plus clair sans perdre en confort : masquer les icônes, retrouver le curseur, repérer la fenêtre active, annoter une capture ou lancer une action depuis un coin d’écran. Apps Studio Obara.`,
+  desc: `Un Bureau Windows plus clair sans perdre en confort : masquer les icônes, retrouver le curseur, repérer la fenêtre active ou annoter une capture.`,
   h1: `Guides`,
   body: [
     {

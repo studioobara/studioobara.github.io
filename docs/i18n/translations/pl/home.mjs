@@ -1,6 +1,6 @@
 export default {
   title: "Studio Obara | Na co dzień trochę wygodniej.",
-  desc: "Małe aplikacje dla Windows, które usuwają drobne uciążliwości w codziennej pracy: znajdź kursor myszy, zobacz aktywne okno, ukryj ikony pulpitu i dodaj adnotacje do zrzutów ekranu.",
+  desc: "Małe aplikacje dla Windows: znajdź kursor myszy, zobacz aktywne okno, ukryj ikony pulpitu i dodaj adnotacje do zrzutów ekranu.",
   h1: [
     "Na co dzień",
     "trochę wygodniej.",

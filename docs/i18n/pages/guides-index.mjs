@@ -43,7 +43,7 @@ export default {
     },
     "en": {
       "title": "Windows How-to Guides for Desktop, Cursor & Screenshots | Studio Obara",
-      "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, annotate a screenshot, or open an app from a screen corner.",
+      "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, or annotate a screenshot.",
       "h1": "Guides",
       "body": [
         {

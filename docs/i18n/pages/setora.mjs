@@ -70,7 +70,7 @@ export default {
     },
     en: {
       title: "Setora | Change Windows settings easily. | Studio Obara",
-      desc: "Setora lists built-in Windows settings—surprise touch and Snap behavior, key prompts, taskbar and Start clutter, hidden file extensions, and more—so you can change them from one list without digging through Settings. 24 rows on Windows 10 and 11. On Microsoft Store.",
+      desc: "Setora lists built-in Windows settings—touch and Snap, key prompts, taskbar and Start, hidden extensions—in 24 rows. Windows 10 and 11, on Microsoft Store.",
       category: "Windows settings",
       tagline: "Change Windows settings easily.",
       lead: "When a built-in Windows feature feels useful but in the way, switch it easily from one list.",

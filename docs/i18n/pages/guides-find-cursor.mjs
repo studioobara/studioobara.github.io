@@ -52,7 +52,7 @@ export default {
     },
     "en": {
       "title": "Lost the Mouse Cursor on a Large Monitor | Studio Obara",
-      "desc": "Lose the mouse cursor on a large monitor or across several screens? Shake the mouse and CursorBeacon shows where it is. A shortcut moves it to the center of the screen.",
+      "desc": "Lose the mouse cursor on a large monitor or across several screens? Shake the mouse and CursorBeacon shows where it is. A shortcut centers it.",
       "h1": "Lost the mouse cursor on a large monitor",
       "body": [
         "On a large monitor, an ultrawide display, or several screens, the pointer is easy to lose. When you cannot tell where it is, <a href=\"@cursorbeacon\">CursorBeacon</a> is the app for that.",

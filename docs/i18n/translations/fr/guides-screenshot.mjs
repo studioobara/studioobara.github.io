@@ -1,6 +1,6 @@
 export default {
   title: `Ajouter des flèches et du texte à une capture d’écran | Studio Obara`,
-  desc: `Tracez des flèches et des traits nets, puis modifiez-les ou renumérotez-les plus tard : c’est le rôle de Vireluno, conçu pour être aussi simple à utiliser que Skitch.`,
+  desc: `Tracez des flèches et des traits nets, puis modifiez-les plus tard : c’est le rôle de Vireluno, aussi simple à utiliser que Skitch.`,
   h1: `Ajouter des flèches et du texte à une capture d’écran`,
   body: [
     `Si vous voulez simplement capturer l’écran, surligner un détail au stylet et utiliser le résultat tel quel, l’Outil Capture d’écran de Windows suffit, tout comme un logiciel de dessin. Mais si vous voulez des flèches et des traits nets, et pouvoir modifier plus tard les flèches ou les numéros, utilisez <a href="@vireluno">Vireluno</a>.`,

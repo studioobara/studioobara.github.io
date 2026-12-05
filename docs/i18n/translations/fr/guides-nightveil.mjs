@@ -1,7 +1,7 @@
 // fr: guide NightVeil sleep and blackout.
 export default {
   title: "Empêcher la veille et assombrir l’écran | Studio Obara",
-  desc: "Pour éviter la mise en veille et l’extinction de l’écran seulement pendant que vous travaillez, NightVeil est pratique. Pour noircir l’écran sans fermer vos applications, utilisez NightVeil.",
+  desc: "Évitez la mise en veille seulement pendant le travail, ou noircissez l’écran sans fermer vos applications. NightVeil sert aux deux.",
   h1: "Empêcher la veille et assombrir l’écran",
   body: [
     { h2: "Empêcher la veille et l’extinction de l’écran pendant que vous travaillez", id: "keep-awake" },

@@ -1,6 +1,6 @@
 export default {
   title: "Nie wiem, które okno jest aktywne | Studio Obara",
-  desc: "Przy wielu oknach, zwłaszcza Excela i innych aplikacji Office, trudno zobaczyć, które ma fokus. FocusAura oznacza aktywne okno aurą albo neonowym pierścieniem i może przyciemnić resztę.",
+  desc: "Przy wielu oknach, zwłaszcza Excela, trudno zobaczyć, które ma fokus. FocusAura oznacza aktywne okno i może przyciemnić resztę.",
   h1: "Nie wiem, które okno jest aktywne",
   body: [
     `Gdy otwartych jest wiele okien, łatwo stracić z oczu, które jest aktywne i które ma fokus. Wtedy przyda się <a href="@focusaura">FocusAura</a>.`,

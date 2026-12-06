@@ -98,7 +98,7 @@ export default {
     },
     {
       q: `바탕 화면 스크린샷을 찍을 때 아이콘이 거슬립니다.`,
-      a: `Vireluno는 아이콘 표시를 바꾸지 않습니다. 촬영 전 <a href="@iconblind">IconBlind</a>으로 숨기면 찍힘을 줄일 수 있습니다. 끝나면 IconBlind로 다시 켤 수 있습니다. <a href="@guides/desktop#hide">바탕 화면 아이콘 숨기기</a> 가이드를 참고하세요.`,
+      a: `설정에서 「촬영 시 바탕 화면 아이콘 숨기기」를 켜면 아이콘이 일시적으로 숨겨집니다. <a href="@iconblind">IconBlind</a>를 설치하면 평소에도 바탕 화면 아이콘을 쉽게 표시하거나 숨길 수 있습니다.`,
     },
     {
       q: `무료로 체험할 수 있나요?`,

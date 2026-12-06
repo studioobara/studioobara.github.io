@@ -97,7 +97,7 @@ export default {
     },
     {
       "q": "Beim Desktop-Screenshot stören die Desktopsymbole.",
-      "a": "Vireluno schaltet Symbole nicht um. Blenden Sie sie vor der Aufnahme mit <a href=\"@iconblind\">IconBlind</a> aus. Siehe <a href=\"@guides/desktop#hide\">Desktopsymbole ausblenden</a>."
+      "a": "Schalten Sie in den Einstellungen „Desktopsymbole beim Aufnehmen ausblenden“ ein. Die Symbole werden dann vorübergehend ausgeblendet. Mit <a href=\"@iconblind\">IconBlind</a> können Sie Desktopsymbole auch im Alltag leicht ein- und ausblenden."
     },
     {
       "q": "Kann ich die App kostenlos testen?",

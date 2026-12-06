@@ -7,7 +7,7 @@ export default {
     `<a href="@vireluno">Vireluno</a> a été conçu pour offrir la même simplicité que Skitch.`,
     `Modes de capture : zone, fenêtre, plein écran, forme libre et défilement automatique. Vous pouvez aussi attendre un instant avant de capturer, et inclure le pointeur de la souris. Côté annotations : flèches, texte, formes, bulles, numérotation, surlignage, tracé à main levée et loupe, sans oublier le recadrage, le redimensionnement, la rotation, la transparence, la pixélisation et le caviardage.`,
     `Un Vireluno PNG est un fichier PNG, un format courant que de nombreuses applications savent afficher : vous pouvez donc l’afficher et le partager avec d’autres logiciels. Rouvrez-le dans Vireluno et vous pourrez modifier de nouveau vos annotations. La lecture par OCR, des codes QR et des principaux codes-barres se fait sur le PC, sans rien envoyer sur Internet. Aucun compte n’est nécessaire. Enregistrement en PNG, JPEG, mais aussi WebP, AVIF, PDF, etc. Pour les PDF, vous choisissez les pages à importer en parcourant les miniatures, et les fichiers protégés par mot de passe peuvent aussi être ouverts. Toutes les fonctions sont disponibles pendant 15 jours à partir du premier lancement. Sans achat à l’issue de cette période, l’application passe en version gratuite : certaines fonctions sont limitées, mais vous pouvez continuer à l’utiliser. La version payante s’achète dans l’application, via le Microsoft Store.`,
-    `Lors d’une capture du Bureau entier ou du fond d’écran, les icônes du Bureau gênent souvent. Masquez-les un instant avec <a href="@iconblind">IconBlind</a> avant de photographier l’écran dans Vireluno, puis réaffichez-les ensuite. Voir aussi le guide <a href="@guides/desktop#hide">masquer les icônes du Bureau</a>.`,
+    `Lors d’une capture du Bureau entier ou du fond d’écran, les icônes du Bureau gênent souvent. Dans les paramètres, activez « Masquer les icônes du bureau pendant la capture » : les icônes sont masquées temporairement. Installez <a href="@iconblind">IconBlind</a> pour afficher ou masquer facilement les icônes du Bureau au quotidien. Voir aussi le guide <a href="@guides/desktop#hide">masquer les icônes du Bureau</a>.`,
     `Vireluno Capture, l’outil de capture, peut aussi se lancer depuis <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">ouvrir une application en amenant la souris dans un coin de l’écran</a>).`,
     `L’Outil Capture d’écran de Windows fait déjà beaucoup de choses, mais Vireluno présente des avantages : les annotations, en particulier la possibilité de les modifier plus tard et de les placer plus proprement, ainsi que la capture avec défilement, la retouche d’image et l’import de PDF, sans inscription et sans communication externe.`,
   ],
@@ -22,7 +22,7 @@ export default {
     },
     {
       q: `Les icônes du Bureau gênent quand je fais une capture d’écran du Bureau.`,
-      a: `Masquez les icônes avec <a href="@iconblind">IconBlind</a> avant la capture pour un Bureau plus propre dans Vireluno. Réaffichez-les ensuite depuis la zone de notification, un double-clic sur le Bureau ou un raccourci.`,
+      a: `Dans les paramètres, activez « Masquer les icônes du bureau pendant la capture » : les icônes sont masquées temporairement. Installez <a href="@iconblind">IconBlind</a> pour afficher ou masquer facilement les icônes du Bureau au quotidien.`,
     },
     {
       q: `Une fois les annotations incrustées dans l’image, ne peut-on plus les modifier ?`,

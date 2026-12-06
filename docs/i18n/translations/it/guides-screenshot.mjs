@@ -7,7 +7,7 @@ export default {
     `<a href="@vireluno">Vireluno</a> è nato con l’obiettivo di offrire la stessa semplicità d’uso di Skitch.`,
     `I metodi di cattura sono: area selezionata, finestra, schermo intero, mano libera e scorrimento automatico. Puoi anche attendere qualche istante prima dello scatto e includere il puntatore del mouse. Tra le annotazioni trovi frecce, testo, forme, fumetti, numeri progressivi, evidenziatore, disegno a mano libera e ingrandimenti, oltre a ritaglio, ridimensionamento, rotazione, trasparenza, pixelatura, oscuramento con riquadri neri e altro ancora.`,
     `Vireluno PNG è un normale file PNG, un formato che moltissime app sanno visualizzare, quindi puoi aprirlo e condividerlo anche con altre app. Riaprendolo con Vireluno puoi modificare di nuovo le annotazioni che hai inserito. OCR, codici QR e principali codici a barre vengono letti sul PC e non inviati a internet; non serve nemmeno un account. Puoi salvare in PNG e JPEG, ma anche in WebP, AVIF, PDF e altri formati. I PDF si importano scegliendo le pagine dalle miniature, e si aprono anche quelli protetti da password. Per 15 giorni dal primo avvio tutte le funzioni sono disponibili. Se al termine non acquisti l’app, continua a funzionare come versione gratuita: alcune funzioni sono limitate, ma puoi continuare a usarla. La versione a pagamento si acquista dall’app tramite il Microsoft Store.`,
-    `Catturando l’intero desktop o lo sfondo, le icone del desktop finiscono spesso nell’immagine. Nascondile per un attimo con <a href="@iconblind">IconBlind</a>, scatta con Vireluno uno schermo pulito e ripristinale al termine. Vedi anche <a href="@guides/desktop#hide">nascondere le icone del desktop</a>.`,
+    `Catturando l’intero desktop o lo sfondo, le icone del desktop finiscono spesso nell’immagine. Nelle impostazioni, attiva «Nascondi le icone del desktop durante l'acquisizione»: le icone vengono nascoste temporaneamente. Con <a href="@iconblind">IconBlind</a> puoi anche mostrare o nascondere facilmente le icone del desktop nell’uso quotidiano. Vedi anche <a href="@guides/desktop#hide">nascondere le icone del desktop</a>.`,
     `Vireluno Capture, la parte dedicata alla cattura, si può avviare anche da <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">voglio aprire un’app spostando il mouse negli angoli dello schermo</a>).`,
     `Anche lo Strumento di cattura di Windows fa molte cose, ma Vireluno ha dalla sua le annotazioni, in particolare la possibilità di correggerle in seguito e di disporle in modo più ordinato, oltre a cattura con scorrimento, modifica delle immagini e importazione di PDF, senza registrazione e senza comunicazioni verso l’esterno.`,
   ],
@@ -22,7 +22,7 @@ export default {
     },
     {
       q: `Le icone del desktop danno fastidio quando faccio uno screenshot del desktop.`,
-      a: `Nascondile con <a href="@iconblind">IconBlind</a> prima della cattura, così Vireluno inquadra uno schermo più pulito. Al termine, ripristinale dal tray, con doppio clic sul desktop o con la scorciatoia.`,
+      a: `Nelle impostazioni, attiva «Nascondi le icone del desktop durante l'acquisizione»: le icone vengono nascoste temporaneamente. Con <a href="@iconblind">IconBlind</a> puoi anche mostrare o nascondere facilmente le icone del desktop nell’uso quotidiano.`,
     },
     {
       q: `Se le annotazioni sono incorporate nell’immagine, non si possono più modificare?`,

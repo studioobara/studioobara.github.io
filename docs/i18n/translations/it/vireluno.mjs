@@ -97,7 +97,7 @@ export default {
     },
     {
       q: `Le icone del desktop danno fastidio quando faccio uno screenshot del desktop.`,
-      a: `Vireluno non cambia la visibilità delle icone. Nascondile con <a href="@iconblind">IconBlind</a> prima di catturare. Vedi <a href="@guides/desktop#hide">nascondere le icone del desktop</a>.`,
+      a: `Nelle impostazioni, attiva «Nascondi le icone del desktop durante l'acquisizione»: le icone vengono nascoste temporaneamente. Con <a href="@iconblind">IconBlind</a> puoi anche mostrare o nascondere facilmente le icone del desktop nell’uso quotidiano.`,
     },
     {
       q: `Posso provarlo gratis?`,

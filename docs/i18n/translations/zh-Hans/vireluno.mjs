@@ -97,7 +97,7 @@ export default {
     },
     {
       "q": "截取桌面截图时，桌面图标很碍事。",
-      "a": "Vireluno 不会切换图标显示。拍摄前用 <a href=\"@iconblind\">IconBlind</a> 隐藏图标即可减少入镜。完成后可用 IconBlind 恢复。参见<a href=\"@guides/desktop#hide\">隐藏桌面图标</a>指南。"
+      "a": "在设置中打开“截图时隐藏桌面图标”，图标会暂时隐藏。安装 <a href=\"@iconblind\">IconBlind</a> 后，平时也能轻松切换桌面图标的显示与隐藏。"
     },
     {
       "q": "可以免费试用吗？",

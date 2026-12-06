@@ -98,7 +98,7 @@ export default {
     },
     {
       q: "Os ícones da área de trabalho atrapalham quando tiro um print da área de trabalho.",
-      a: "O Vireluno não alterna os ícones. Oculte-os com o <a href=\"@iconblind\">IconBlind</a> antes de capturar. Veja <a href=\"@guides/desktop#hide\">ocultar ícones da área de trabalho</a>.",
+      a: "Nas configurações, ative “Ocultar ícones da área de trabalho ao capturar” e os ícones ficam ocultos temporariamente. Com o <a href=\"@iconblind\">IconBlind</a>, você também mostra ou oculta facilmente os ícones da área de trabalho no dia a dia.",
     },
     {
       q: "Posso testar de graça?",

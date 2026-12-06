@@ -97,7 +97,7 @@ export default {
     },
     {
       "q": "Los iconos del escritorio estorban cuando hago una captura del escritorio.",
-      "a": "Vireluno no alterna los iconos. Ocúltalos con <a href=\"@iconblind\">IconBlind</a> antes de capturar. Consulta <a href=\"@guides/desktop#hide\">ocultar iconos del escritorio</a>."
+      "a": "En los ajustes, activa «Ocultar los iconos del escritorio al capturar» y los iconos se ocultan temporalmente. Con <a href=\"@iconblind\">IconBlind</a> también puedes mostrar u ocultar fácilmente los iconos del escritorio en el día a día."
     },
     {
       "q": "¿Puedo probarla gratis?",

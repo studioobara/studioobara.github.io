@@ -97,7 +97,7 @@ export default {
     },
     {
       q: `Les icônes du Bureau gênent quand je fais une capture d’écran du Bureau.`,
-      a: `Vireluno ne bascule pas l’affichage des icônes. Masquez-les avec <a href="@iconblind">IconBlind</a> avant la capture. Guide : <a href="@guides/desktop#hide">masquer les icônes du Bureau</a>.`,
+      a: `Dans les paramètres, activez « Masquer les icônes du bureau pendant la capture » : les icônes sont masquées temporairement. Installez <a href="@iconblind">IconBlind</a> pour afficher ou masquer facilement les icônes du Bureau au quotidien.`,
     },
     {
       q: `Puis-je l’essayer gratuitement ?`,

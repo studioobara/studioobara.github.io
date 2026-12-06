@@ -97,7 +97,7 @@ export default {
     },
     {
       q: "Ikony pulpitu przeszkadzają, gdy robię zrzut pulpitu.",
-      a: "Vireluno nie przełącza ikon. Ukryj je w <a href=\"@iconblind\">IconBlind</a> przed zrzutem. Zobacz <a href=\"@guides/desktop#hide\">ukrywanie ikon pulpitu</a>.",
+      a: "W ustawieniach włącz „Ukryj ikony pulpitu podczas przechwytywania”, a ikony zostaną tymczasowo ukryte. Z <a href=\"@iconblind\">IconBlind</a> możesz też na co dzień łatwo pokazywać i ukrywać ikony pulpitu.",
     },
     {
       q: "Czy mogę wypróbować za darmo?",

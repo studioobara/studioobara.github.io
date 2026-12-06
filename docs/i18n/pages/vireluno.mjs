@@ -101,7 +101,7 @@ export default {
         },
         {
           "q": "デスクトップのスクリーンショットを撮るときにアイコンが邪魔になってしまいます。",
-          "a": "Vireluno 自体はアイコンの表示を切り替えません。撮影前に <a href=\"@iconblind\">IconBlind</a> でアイコンを隠すと、写り込みを防げます。キャプチャと注釈が終わったら IconBlind で表示に戻せます。<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠す</a>ガイドも参照してください。"
+          "a": "設定で「撮影時にデスクトップアイコンを隠す」をONにすると一時的にアイコンが非表示になります。また、<a href=\"@iconblind\">IconBlind</a>を導入すると普段からデスクトップアイコンの表示/非表示を簡単に切り替えることができます。"
         },
         {
           "q": "無料で試せますか？",
@@ -213,7 +213,7 @@ export default {
         },
         {
           "q": "Desktop icons get in the way when I take a screenshot of the desktop.",
-          "a": "Vireluno does not toggle icon visibility. Hide icons with <a href=\"@iconblind\">IconBlind</a> before you capture, then turn them back on when you are done. See <a href=\"@guides/desktop#hide\">hide desktop icons</a>."
+          "a": "Turn on “Hide desktop icons when capturing” in settings and the icons are hidden temporarily. Install <a href=\"@iconblind\">IconBlind</a> and you can also show or hide desktop icons easily in everyday use."
         },
         {
           "q": "Can I try it for free?",

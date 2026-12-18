@@ -4,7 +4,7 @@ export default {
   "category": "Aufnahme und Anmerkung",
   "tagline": "Bildschirm aufnehmen, Bild verständlich machen.",
   "lead": "Von der Bildschirmaufnahme über Anmerkungen und Bildbearbeitung bis zur OCR. Auch „Vireluno PNG“ wird unterstützt: ein normales PNG, dessen Anmerkungen Sie erneut bearbeiten können.",
-  "note": "Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben.",
+  "note": "Bildschirmaufnahme, Anmerkungen wie Pfeile, Rahmen, Text und Mosaik, Texterkennung auf dem PC und das Speichern als Vireluno PNG bleiben ohne Zeitlimit und ohne Wasserzeichen kostenlos. Ab dem ersten Start sind 15 Tage lang auch kostenpflichtige Funktionen wie Scroll-Aufnahme und Lupe zum Ausprobieren dabei. Danach bleiben die kostenlosen Funktionen nutzbar. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
   "heroAlt": "Verständliche Bilder mit Pfeilen und Text erstellen",
   "heroCap": "Verständliche Bilder mit Pfeilen und Text erstellen",
   "featuresIntro": "Von der Aufnahme über Anmerkungen und Bearbeitung bis zur Texterkennung und zum Speichern: Alle Schritte für ein erklärendes Bild erledigen Sie in einem Tool. Das schnelle Hinzufügen von Pfeilen und Text orientiert sich an Skitch.",
@@ -100,7 +100,7 @@ export default {
       "a": "Schalten Sie in den Einstellungen „Desktopsymbole beim Aufnehmen ausblenden“ ein. Die Symbole werden dann vorübergehend ausgeblendet. Mit <a href=\"@iconblind\">IconBlind</a> können Sie Desktopsymbole auch im Alltag leicht ein- und ausblenden."
     },
     {
-      "q": "Kann ich die App kostenlos testen?",
+      "q": "Kann ich die App kostenlos nutzen?",
       "a": "@note"
     }
   ],

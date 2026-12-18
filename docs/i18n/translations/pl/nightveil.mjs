@@ -1,6 +1,6 @@
 export default {
   title: "NightVeil | Ekran i uśpienie pod twoją kontrolą. | Studio Obara",
-  desc: "Blokuj uśpienie, zaczerniaj ekran i włączaj tryb nieobecności z obszaru powiadomień. Dostępne w BOOTH i Vector — nie w Microsoft Store.",
+  desc: "Blokuj uśpienie, zaczerniaj ekran i włączaj tryb nieobecności z obszaru powiadomień. Dostępne w BOOTH i Vector — nie w Microsoft Store. Dla Windows 10 i 11.",
   category: "Uśpienie i ekran",
   tagline: "Ekran i uśpienie pod twoją kontrolą.",
   lead: "Blokowanie uśpienia, czarny ekran, tryb nieobecności i więcej — przełączane z obszaru powiadomień. Dopasuj stan komputera do sytuacji.",

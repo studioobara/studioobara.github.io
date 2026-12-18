@@ -1,7 +1,7 @@
 // ko: guide "desktop icons".
 export default {
   title: `바탕 화면 아이콘 | Studio Obara`,
-  desc: `아이콘 숨기기는 IconBlind, 최소화 없이 바탕 화면 아이콘을 누르려면 DeskHarbor, 화면 모서리는 LazySwitch가 편리합니다.`,
+  desc: `아이콘 숨기기는 IconBlind, 최소화 없이 바탕 화면 아이콘을 누르려면 DeskHarbor, 화면 모서리는 LazySwitch가 편리합니다. Windows 10/11에서 바탕 화면을 정리하면서, 아이콘 숨기기·바로 열기·모서리 조작을 나누어 안내하는 가이드입니다.`,
   h1: `바탕 화면 아이콘`,
   body: [
     {

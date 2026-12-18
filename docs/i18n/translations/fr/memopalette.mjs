@@ -1,6 +1,6 @@
 export default {
   title: `MemoPalette | Une idée ? Notez-la tout de suite. | Studio Obara`,
-  desc: `Un seul fichier texte pour plusieurs notes : classez-les par titres et rouvrez-les à tout moment, sans compte et sans quitter votre travail.`,
+  desc: `Un seul fichier texte pour plusieurs notes : classez-les par titres et rouvrez-les à tout moment, sans compte et sans quitter votre travail. Avec un raccourci.`,
   category: `Notes rapides`,
   tagline: `Une idée ? Notez-la tout de suite.`,
   lead: `Un seul fichier texte, utilisé comme plusieurs notes. Classez par titres et ouvrez le bloc-notes dès que vous en avez besoin.`,

@@ -4,11 +4,11 @@ export default {
   "langs": {
     "ja": {
       "title": "Vireluno | 画面を撮る。伝わる画像に仕上げる。 | Studio Obara",
-      "desc": "画面キャプチャから矢印や文字の注釈、画像編集、OCRまでを一つの Windows アプリで。注釈をあとから直せる「Vireluno PNG」は普通の PNG としても使えます。モザイクや黒塗り、PDF のサムネイル選択にも対応する Vireluno。",
+      "desc": "画面キャプチャから矢印や文字の注釈、画像編集、OCRまでを一つの Windows アプリで。注釈をあとから直せる「Vireluno PNG」は普通の PNG としても使えます。モザイクや黒塗り、PDF のサムネイル選択にも対応する Vireluno。画面キャプチャと注釈を一つのアプリにまとめた機能紹介です。",
       "category": "キャプチャ・画像注釈",
       "tagline": "画面を撮る。伝わる画像に仕上げる。",
       "lead": "画面キャプチャから注釈・画像編集・OCRまで。通常のPNGとして使いながら注釈を再編集できる「Vireluno PNG」にも対応しています。",
-      "note": "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。",
+      "note": "画面キャプチャ、矢印・枠・文字・モザイクなどの注釈、PC内での文字読み取り、Vireluno PNG の保存は、期限も透かしもなく無料で使い続けられます。初回起動から15日間は、スクロールキャプチャや部分拡大などの有料機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。",
       "heroAlt": "矢印・文字で伝わる画像を作成",
       "heroCap": "矢印・文字で伝わる画像を作成",
       "featuresIntro": "撮影から注釈、編集、文字の読み取り、保存まで。説明画像に必要な工程をひとつのツールで扱えます。矢印や文字をすぐ足す使い勝手は、Skitch（スキッチ）を参考にしています。",
@@ -104,7 +104,7 @@ export default {
           "a": "設定で「撮影時にデスクトップアイコンを隠す」をONにすると一時的にアイコンが非表示になります。また、<a href=\"@iconblind\">IconBlind</a>を導入すると普段からデスクトップアイコンの表示/非表示を簡単に切り替えることができます。"
         },
         {
-          "q": "無料で試せますか？",
+          "q": "無料で使えますか？",
           "a": "@note"
         }
       ],
@@ -116,11 +116,11 @@ export default {
     },
     "en": {
       "title": "Vireluno | Capture the screen. Make the picture explain itself. | Studio Obara",
-      "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked in. Text recognition stays on the PC.",
+      "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked in. Text recognition stays on the PC. Still a normal PNG.",
       "category": "Capture and markup",
       "tagline": "Capture the screen. Make the picture explain itself.",
       "lead": "From capture through markup, image edits, and OCR. A Vireluno PNG is still a normal PNG, and you can edit the annotations again.",
-      "note": "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.",
+      "note": "Screen capture, annotations such as arrows, frames, text, and mosaic, on-PC text recognition, and saving a Vireluno PNG stay free, with no time limit and no watermark. For 15 days from the first launch, paid features such as scroll capture and the magnifier are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store.",
       "heroAlt": "A screenshot with arrows and text in Vireluno",
       "heroCap": "Arrows and text on a capture",
       "featuresIntro": "Capture, markup, edits, reading text, and saving, in one tool. Adding arrows and text quickly takes its cue from Skitch.",
@@ -216,7 +216,7 @@ export default {
           "a": "Turn on “Hide desktop icons when capturing” in settings and the icons are hidden temporarily. Install <a href=\"@iconblind\">IconBlind</a> and you can also show or hide desktop icons easily in everyday use."
         },
         {
-          "q": "Can I try it for free?",
+          "q": "Can I use it for free?",
           "a": "@note"
         }
       ],

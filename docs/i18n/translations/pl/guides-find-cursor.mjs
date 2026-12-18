@@ -5,7 +5,7 @@ export default {
   body: [
     `Na dużym monitorze, ultrapanoramicznym ekranie albo przy kilku monitorach łatwo zgubić kursor myszy. Gdy nie wiadomo, gdzie jest, przyda się <a href="@cursorbeacon">CursorBeacon</a>.`,
     `Windows potrafi pokazać położenie wskaźnika po naciśnięciu klawisza Ctrl. CursorBeacon pokazuje je, gdy szybko potrząśniesz myszą.`,
-    `Do wyboru są między innymi impuls, rozbłysk światła i prosty okrąg. Ustawisz kolor, siłę, czułość potrząśnięcia i podążanie za wskaźnikiem. Przez 15 dni od pierwszego uruchomienia możesz wypróbować wszystkie funkcje.`,
+    `Do wyboru są między innymi impuls, rozbłysk światła i prosty okrąg. Ustawisz kolor, siłę, czułość potrząśnięcia i podążanie za wskaźnikiem. Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.`,
     `Jeśli wskaźnik widać, ale <a href="@guides/active-window">nie wiadomo, które okno jest aktywne</a>, przyda się <a href="@focusaura">FocusAura</a>.`,
     {
       h2: "Chcę przenieść kursor myszy na środek ekranu",
@@ -31,8 +31,8 @@ export default {
       a: "Gdy nie wiadomo, które okno jest aktywne, przyda się FocusAura. Gdy gubisz kursor na dużym monitorze, przyda się CursorBeacon.",
     },
     {
-      q: "Czy mogę wypróbować za darmo?",
-      a: "Przez 15 dni od pierwszego uruchomienia działają wszystkie funkcje. Jeśli potem nie kupisz aplikacji, zostaje wersja bezpłatna. Część funkcji jest ograniczona, ale możesz dalej z niej korzystać. Wersję płatną kupisz w aplikacji przez Microsoft Store.",
+      q: "Czy mogę używać jej za darmo?",
+      a: "Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
     },
   ],
   end: {

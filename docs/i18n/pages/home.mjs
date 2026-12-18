@@ -5,7 +5,7 @@ export default {
   "langs": {
     "ja": {
       "title": "Studio Obara | 日常を少し、便利で快適に",
-      "desc": "日常の不便を小さな Windows アプリで。カーソル探索、ウィンドウの強調、デスクトップ整理、スクリーンショット注釈など。CursorBeacon・FocusAura ほか。Studio Obara 公式（Microsoft Store）。",
+      "desc": "日常の不便を小さな Windows アプリで。カーソル探索、ウィンドウの強調、デスクトップ整理、スクリーンショット注釈など。CursorBeacon・FocusAura ほか。Studio Obara 公式（Microsoft Store）。スリープ防止やクイックメモも含み、アプリとこのサイトは11言語に対応します。",
       "h1": [
         "日常を少し、",
         "便利で快適に。"

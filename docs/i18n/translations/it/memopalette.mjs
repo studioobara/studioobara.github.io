@@ -1,6 +1,6 @@
 export default {
   title: `MemoPalette | Ti viene un’idea? Scrivila subito. | Studio Obara`,
-  desc: `Blocco note veloce per Windows, offline e in un solo file di testo. Lo organizzi con i titoli e lo richiami al volo, senza account.`,
+  desc: `Blocco note veloce per Windows, offline e in un solo file di testo. Lo organizzi con i titoli e lo richiami al volo, senza account. Poi in Obsidian o Notion.`,
   category: `Note rapide`,
   tagline: `Ti viene un’idea? Scrivila subito.`,
   lead: `Un solo file di testo da usare come tante note. Organizzi tutto con i titoli e lo apri quando ti serve.`,

@@ -1,6 +1,6 @@
 export default {
   title: `Studio Obara | Ogni giorno un po’ più comodo e piacevole.`,
-  desc: `Piccole app per Windows: trovare il puntatore, riconoscere la finestra attiva, nascondere le icone del desktop e annotare gli screenshot.`,
+  desc: `Piccole app per Windows: trovare il puntatore, riconoscere la finestra attiva, nascondere le icone del desktop e annotare gli screenshot. Sito di Studio Obara.`,
   h1: [
     `Ogni giorno un po’`,
     `più comodo e piacevole.`,

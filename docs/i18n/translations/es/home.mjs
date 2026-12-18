@@ -1,6 +1,6 @@
 export default {
   "title": "Studio Obara | Tu día a día, un poco más cómodo.",
-  "desc": "Pequeñas aplicaciones para Windows: encuentra el puntero, identifica la ventana activa, oculta los iconos y anota tus capturas.",
+  "desc": "Pequeñas aplicaciones para Windows: encuentra el puntero, identifica la ventana activa, oculta los iconos y anota tus capturas. Sitio oficial de Studio Obara.",
   "h1": [
     "Tu día a día,",
     "un poco más cómodo."

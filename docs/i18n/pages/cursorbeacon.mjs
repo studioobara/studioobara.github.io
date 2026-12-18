@@ -8,7 +8,7 @@ export default {
       "category": "カーソル強調",
       "tagline": "マウスを振れば、見つかる。",
       "lead": "マウスをすばやく振ると、カーソルの位置を視覚効果でお知らせ。広い画面や複数モニターでの作業に役立ちます。",
-      "note": "Microsoft Store 版は、初回起動から15日間、全機能を試せます。",
+      "note": "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。",
       "heroAlt": "Pulse、Hole、Beacon flareのエフェクト紹介（イメージ画像）",
       "heroCap": "ホール（残彩）の例",
       "featuresIntro": "カーソルを探す時間を減らすための機能を、効果の種類から呼び出し方法まで細かく設定できます。",
@@ -63,7 +63,7 @@ export default {
           "a": "CursorBeacon はマウスカーソルを見つけるためのアプリです。どのウィンドウがアクティブかわからないときは、FocusAura をご利用ください。"
         },
         {
-          "q": "無料で試せますか？",
+          "q": "無料で使えますか？",
           "a": "@note"
         }
       ],
@@ -74,11 +74,11 @@ export default {
     },
     "en": {
       "title": "CursorBeacon | Shake the mouse, and you find it. | Studio Obara",
-      "desc": "Shake the mouse to find the pointer on a wide Windows desktop. Pulse, light scatter, a circle, or beacon flare. A shortcut can center it.",
+      "desc": "Shake the mouse to find the pointer on a wide Windows desktop. Pulse, light scatter, a circle, or beacon flare. A shortcut can center it. Color and sensitivity.",
       "category": "Cursor highlight",
       "tagline": "Shake the mouse, and you find it.",
       "lead": "Shake the mouse quickly and a visual effect marks the pointer. Useful on a large screen or several monitors.",
-      "note": "The Microsoft Store edition includes every feature for 15 days from the first launch.",
+      "note": "The core features stay free, with no time limit. For 15 days from the first launch, the paid features are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store.",
       "heroAlt": "CursorBeacon effects, including a hole-style trail",
       "heroCap": "Example of the hole-style trail",
       "featuresIntro": "Less time spent hunting for the pointer. The effect, how you call it, and how sensitive a shake has to be are all settings.",
@@ -133,7 +133,7 @@ export default {
           "a": "CursorBeacon finds the mouse pointer. When you cannot tell which window is active, use <a href=\"@focusaura\">FocusAura</a>."
         },
         {
-          "q": "Can I try it for free?",
+          "q": "Can I use it for free?",
           "a": "@note"
         }
       ],

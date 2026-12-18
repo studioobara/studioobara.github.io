@@ -1,6 +1,6 @@
 export default {
   "title": "Guías | Studio Obara",
-  "desc": "Haz que Windows sea más cómodo y práctico: ocultar los iconos del escritorio, encontrar el puntero del mouse, ver la ventana activa y más.",
+  "desc": "Haz que Windows sea más cómodo y práctico: ocultar los iconos del escritorio, encontrar el puntero del mouse, ver la ventana activa y más. Guías de Windows.",
   "h1": "Guías",
   "body": [
     {

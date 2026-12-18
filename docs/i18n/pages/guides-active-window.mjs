@@ -13,7 +13,7 @@ export default {
       "body": [
         "ウィンドウをいくつも開いていると、どれがアクティブか、どのウィンドウにフォーカスがあるのか、わからなくなることがあります。そのようなときは <a href=\"@focusaura\">FocusAura</a> が便利です。",
         "特に Excel など Office 製品をいくつも開いているとどれがアクティブかわかりません。FocusAura は、アクティブなウィンドウのまわりに、オーラやネオンリングを表示します。作業中以外の場所を暗くすることもできます。表示のオンとオフはトレイからも簡単に切り替え可能です。",
-        "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。"
+        "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。"
       ],
       "faq": [
         {
@@ -42,12 +42,12 @@ export default {
     },
     "en": {
       "title": "Which Window Is Active on Windows? FocusAura How-to | Studio Obara",
-      "desc": "With several windows open, especially Excel, it is hard to see which one has focus. FocusAura marks the active window and can dim everything else.",
+      "desc": "With several windows open, especially Excel, it is hard to see which one has focus. FocusAura marks the active window and can dim everything else. On Windows.",
       "h1": "Which window is active?",
       "body": [
         "With several windows open, it is easy to lose track of which one is active, and which one has focus. <a href=\"@focusaura\">FocusAura</a> is the app for that.",
         "This is especially true with several Excel or other Office windows. FocusAura shows an aura or a neon ring around the active window, and it can dim everything else. You can turn the overlay on and off from the tray.",
-        "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store."
+        "The core features stay free, with no time limit. For 15 days from the first launch, the paid features are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store."
       ],
       "faq": [
         {

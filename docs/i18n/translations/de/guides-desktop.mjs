@@ -1,6 +1,6 @@
 export default {
   "title": "Desktopsymbole ausblenden und nutzen | Studio Obara",
-  "desc": "Desktopsymbole ausblenden mit IconBlind, Symbole nutzen ohne Minimieren mit DeskHarbor und die Bildschirmecken praktisch einsetzen mit LazySwitch.",
+  "desc": "Desktopsymbole ausblenden mit IconBlind, Symbole nutzen ohne Minimieren mit DeskHarbor und die Bildschirmecken praktisch einsetzen mit LazySwitch. Für Windows.",
   "h1": "Desktopsymbole ausblenden und nutzen",
   "body": [
     {

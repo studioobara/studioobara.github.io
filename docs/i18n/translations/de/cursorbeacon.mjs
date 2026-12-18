@@ -1,10 +1,10 @@
 export default {
   "title": "CursorBeacon | Maus schütteln, Zeiger finden. | Studio Obara",
-  "desc": "Mauszeiger verloren? Maus schütteln: CursorBeacon zeigt die Position mit einem Effekt. Praktisch auf großen Bildschirmen und bei mehreren Monitoren.",
+  "desc": "Mauszeiger verloren? Maus schütteln: CursorBeacon zeigt die Position mit einem Effekt. Praktisch auf großen Bildschirmen und bei mehreren Monitoren. Win 10/11.",
   "category": "Mauszeiger finden",
   "tagline": "Maus schütteln, Zeiger finden.",
   "lead": "Wenn Sie die Maus schnell schütteln, zeigt ein visueller Effekt, wo der Mauszeiger ist. Praktisch auf großen Bildschirmen und mit mehreren Monitoren.",
-  "note": "Die Version aus dem Microsoft Store bietet ab dem ersten Start 15 Tage lang alle Funktionen zum Testen.",
+  "note": "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
   "heroAlt": "Die Effekte Pulse, Hole und Beacon flare (Beispielbild)",
   "heroCap": "Beispiel für den Effekt „Hole“",
   "featuresIntro": "Weniger Zeit für die Suche nach dem Zeiger: Von der Art des Effekts bis zur Art des Aufrufs lässt sich alles genau einstellen.",
@@ -59,7 +59,7 @@ export default {
       "a": "CursorBeacon dient dazu, den Mauszeiger zu finden. Wenn Sie nicht erkennen, welches Fenster aktiv ist, nutzen Sie FocusAura."
     },
     {
-      "q": "Kann ich die App kostenlos testen?",
+      "q": "Kann ich die App kostenlos nutzen?",
       "a": "@note"
     }
   ],

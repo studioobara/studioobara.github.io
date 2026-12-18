@@ -1,11 +1,11 @@
 export default {
   title: `Monitor grande, perdo il puntatore del mouse | Studio Obara`,
-  desc: `Perdi il puntatore su un monitor grande o su più schermi? Scuoti il mouse: CursorBeacon mostra dove si trova. Una scorciatoia lo riporta al centro.`,
+  desc: `Perdi il puntatore su un monitor grande o su più schermi? Scuoti il mouse: CursorBeacon mostra dove si trova. Una scorciatoia lo riporta al centro. Su Windows.`,
   h1: `Monitor grande, perdo il puntatore del mouse`,
   body: [
     `Su un monitor grande, uno schermo ultrawide o più monitor è facile perdere il puntatore del mouse. Quando non sai dove si trovi, <a href="@cursorbeacon">CursorBeacon</a> è la soluzione giusta.`,
     `Windows ha un’impostazione che mostra la posizione del puntatore quando premi il tasto Ctrl. CursorBeacon la rivela quando scuoti rapidamente il mouse.`,
-    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Per 15 giorni dal primo avvio puoi provare tutte le funzioni.`,
+    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
     `Se il puntatore lo vedi, ma <a href="@guides/active-window">non capisci qual è la finestra attiva</a>, usa <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Riportare il puntatore al centro dello schermo`,
@@ -31,8 +31,8 @@ export default {
       a: `Quando non capisci quale finestra sia attiva, usa FocusAura. Quando perdi il puntatore su un monitor grande, usa CursorBeacon.`,
     },
     {
-      q: `Posso provarlo gratis?`,
-      a: `Per 15 giorni dal primo avvio tutte le funzioni sono disponibili. Se al termine non acquisti l’app, continua a funzionare come versione gratuita: alcune funzioni sono limitate, ma puoi continuare a usarla. La versione a pagamento si acquista dall’app tramite il Microsoft Store.`,
+      q: `Posso usarlo gratis?`,
+      a: `Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
     },
   ],
   end: {

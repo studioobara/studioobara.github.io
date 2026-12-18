@@ -4,7 +4,7 @@ export default {
   category: "Zrzuty i adnotacje",
   tagline: "Zrób zrzut ekranu. Niech obraz sam wszystko wyjaśni.",
   lead: "Od zrzutu ekranu przez adnotacje i edycję obrazu po OCR. Obsługuje też Vireluno PNG — zwykły plik PNG, w którym adnotacje nadal można edytować.",
-  note: "Przez 15 dni od pierwszego uruchomienia dostępne są wszystkie funkcje. Jeśli po tym czasie nie dokonasz zakupu, aplikacja działa jako wersja bezpłatna: niektóre funkcje są ograniczone, ale możesz z niej nadal korzystać. Wersję płatną kupisz w aplikacji w Microsoft Store.",
+  note: "Zrzut ekranu, adnotacje takie jak strzałki, ramki, tekst i mozaika, rozpoznawanie tekstu na komputerze oraz zapis Vireluno PNG zostają bezpłatne, bez limitu czasu i bez znaku wodnego. Przez 15 dni od pierwszego uruchomienia płatne funkcje, takie jak zrzut z przewijaniem i lupa, też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
   heroAlt: "Zrzut ekranu ze strzałkami i tekstem w Vireluno",
   heroCap: "Strzałki i tekst na zrzucie ekranu",
   featuresIntro: "Zrzut, adnotacje, edycja, odczyt tekstu i zapis — w jednym narzędziu. Szybkie dodawanie strzałek i tekstu wzorowano na Skitch.",
@@ -100,7 +100,7 @@ export default {
       a: "W ustawieniach włącz „Ukryj ikony pulpitu podczas przechwytywania”, a ikony zostaną tymczasowo ukryte. Z <a href=\"@iconblind\">IconBlind</a> możesz też na co dzień łatwo pokazywać i ukrywać ikony pulpitu.",
     },
     {
-      q: "Czy mogę wypróbować za darmo?",
+      q: "Czy mogę używać jej za darmo?",
       a: "@note",
     },
   ],

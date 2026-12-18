@@ -4,7 +4,7 @@ export default {
   category: `Capture et annotation`,
   tagline: `Capturez l’écran. Obtenez une image qui se comprend d’un coup d’œil.`,
   lead: `De la capture d’écran aux annotations, à la retouche d’image et à l’OCR. Vireluno PNG reste un PNG ordinaire, tout en gardant vos annotations modifiables.`,
-  note: `Toutes les fonctions sont disponibles pendant 15 jours à partir du premier lancement. Sans achat à l’issue de cette période, l’application passe en version gratuite : certaines fonctions sont limitées, mais vous pouvez continuer à l’utiliser. La version payante s’achète dans l’application, via le Microsoft Store.`,
+  note: `La capture d’écran, les annotations (flèches, cadres, texte, mosaïque), la reconnaissance de texte sur le PC et l’enregistrement d’un Vireluno PNG restent gratuits, sans limite de durée et sans filigrane. Pendant 15 jours à partir du premier lancement, les fonctions payantes comme la capture déroulante et la loupe sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
   heroAlt: `Une capture d’écran avec flèches et texte dans Vireluno`,
   heroCap: `Flèches et texte pour une image qui parle d’elle-même`,
   featuresIntro: `Capture, annotation, retouche, lecture de texte et enregistrement : toutes les étapes d’une image explicative dans un seul outil. L’ajout rapide de flèches et de texte s’inspire de Skitch.`,
@@ -100,7 +100,7 @@ export default {
       a: `Dans les paramètres, activez « Masquer les icônes du bureau pendant la capture » : les icônes sont masquées temporairement. Installez <a href="@iconblind">IconBlind</a> pour afficher ou masquer facilement les icônes du Bureau au quotidien.`,
     },
     {
-      q: `Puis-je l’essayer gratuitement ?`,
+      q: `Puis-je l’utiliser gratuitement ?`,
       a: `@note`,
     },
   ],

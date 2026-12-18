@@ -1,10 +1,10 @@
 export default {
   "title": "CursorBeacon | 晃动鼠标，就能找到。 | Studio Obara",
-  "desc": "在大屏或多显示器上容易找不到鼠标指针时，快速晃动鼠标，CursorBeacon 会以脉冲、光点飞散等视觉特效标出位置。宽屏或多屏工作时很实用，还可把指针用快捷键唤到当前显示器中央。面向 Windows 10/11 桌面工作的 CursorBeacon 产品介绍。",
+  "desc": "在大屏或多显示器上容易找不到鼠标指针时，快速晃动鼠标，CursorBeacon 会以脉冲、光点飞散等视觉特效标出位置。宽屏或多屏工作时很实用，还可把指针用快捷键唤到当前显示器中央。面向 Windows 10/11 桌面工作的 CursorBeacon 产品介绍。还可调整颜色与灵敏度，适合宽屏与多显示器。",
   "category": "鼠标指针高亮",
   "tagline": "晃动鼠标，就能找到。",
   "lead": "快速晃动鼠标，就会用视觉效果提示指针位置。适合在大屏幕或多显示器环境下使用。",
-  "note": "Microsoft Store 版自首次启动起 15 天内，可试用全部功能。",
+  "note": "基本功能没有期限，可以一直免费使用。首次启动后的 15 天内，付费功能也可以免费试用。15 天之后，免费功能仍可继续使用。付费功能通过 Microsoft Store 应用内购买获得。",
   "heroAlt": "Pulse、Hole、Beacon flare 等特效介绍（示意图）",
   "heroCap": "Hole（残彩）效果示例",
   "featuresIntro": "为了减少寻找鼠标指针的时间，从特效类型到呼出方式，都可以细致设置。",
@@ -59,7 +59,7 @@ export default {
       "a": "CursorBeacon 是用来找鼠标指针的应用。分不清哪个窗口是活动窗口时，请使用 FocusAura。"
     },
     {
-      "q": "可以免费试用吗？",
+      "q": "可以免费使用吗？",
       "a": "@note"
     }
   ],

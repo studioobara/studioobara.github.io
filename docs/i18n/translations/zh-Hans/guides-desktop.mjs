@@ -1,6 +1,6 @@
 export default {
   "title": "桌面图标 | Studio Obara",
-  "desc": "想隐藏桌面图标用 IconBlind；不最小化当前应用就点击真实桌面图标用 DeskHarbor；想把常用操作放在屏幕四角用 LazySwitch。在 Windows 上让桌面更整洁好看，又不妨碍日常工作的用法介绍与具体做法。",
+  "desc": "想隐藏桌面图标用 IconBlind；不最小化当前应用就点击真实桌面图标用 DeskHarbor；想把常用操作放在屏幕四角用 LazySwitch。在 Windows 上让桌面更整洁好看，又不妨碍日常工作的用法介绍与具体做法。按隐藏图标、不最小化就点图标、四角操作三种需求，说明具体做法。面向 Windows。",
   "h1": "桌面图标",
   "body": [
     {

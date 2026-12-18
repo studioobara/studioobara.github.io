@@ -1,7 +1,7 @@
 // memopalette — pt-BR
 export default {
   title: "MemoPalette | Teve uma ideia? Anote na hora. | Studio Obara",
-  desc: "Bloco de notas rápido e offline para Windows: um arquivo de texto como várias notas, por títulos e com atalho. Sem conta nem login.",
+  desc: "Bloco de notas rápido e offline para Windows: um arquivo de texto como várias notas, por títulos e com atalho. Sem conta nem login. Depois, para o Obsidian.",
   category: "Notas rápidas",
   tagline: "Teve uma ideia? Anote na hora.",
   lead: "Um único arquivo de texto usado como várias notas. Organize por títulos e abra a nota assim que precisar.",

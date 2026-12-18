@@ -1,10 +1,10 @@
 export default {
   "title": "CursorBeacon | 晃動滑鼠，就能找到游標。 | Studio Obara",
-  "desc": "在大螢幕或多螢幕上容易找不到滑鼠游標時，快速晃動滑鼠，CursorBeacon 會以脈衝、光點飛散等視覺特效顯示位置。寬螢幕或多螢幕工作很實用，還可用快速鍵把游標叫到目前螢幕中央。適用 Windows 10/11 桌面工作的 CursorBeacon 產品介紹。",
+  "desc": "在大螢幕或多螢幕上容易找不到滑鼠游標時，快速晃動滑鼠，CursorBeacon 會以脈衝、光點飛散等視覺特效顯示位置。寬螢幕或多螢幕工作很實用，還可用快速鍵把游標叫到目前螢幕中央。適用 Windows 10/11 桌面工作的 CursorBeacon 產品介紹。還可調整顏色與靈敏度，適合寬螢幕與多螢幕。",
   "category": "游標醒目提示",
   "tagline": "晃動滑鼠，就能找到游標。",
   "lead": "快速晃動滑鼠，就以視覺特效顯示游標位置。使用大螢幕或多螢幕時特別實用。",
-  "note": "Microsoft Store 版自首次啟動起 15 天內，可試用所有功能。",
+  "note": "基本功能沒有期限，可以一直免費使用。自首次啟動起 15 天內，付費功能也可以免費試用。15 天之後，免費功能仍可繼續使用。付費功能透過 Microsoft Store 應用程式內購買取得。",
   "heroAlt": "Pulse、Hole、Beacon flare 特效介紹（示意圖）",
   "heroCap": "Hole（殘影）效果範例",
   "featuresIntro": "為了減少尋找游標的時間，從特效種類到呼叫方式，都能細部設定。",
@@ -59,7 +59,7 @@ export default {
       "a": "CursorBeacon 是用來找到滑鼠游標的應用程式。不確定哪個視窗是使用中時，請使用 FocusAura。"
     },
     {
-      "q": "可以免費試用嗎？",
+      "q": "可以免費使用嗎？",
       "a": "@note"
     }
   ],

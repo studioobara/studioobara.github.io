@@ -1,11 +1,11 @@
 export default {
   "title": "Aktives Fenster erkennen: Welches Fenster ist aktiv? | Studio Obara",
-  "desc": "Bei vielen offenen Fenstern ist oft unklar, welches den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab.",
+  "desc": "Bei vielen offenen Fenstern ist oft unklar, welches den Fokus hat. FocusAura hebt das aktive Fenster hervor und dunkelt auf Wunsch den Rest ab. Auch bei Excel.",
   "h1": "Aktives Fenster erkennen: Welches Fenster ist aktiv?",
   "body": [
     "Wenn viele Fenster geöffnet sind, ist manchmal nicht klar, welches Fenster aktiv ist und den Fokus hat. In diesem Fall hilft <a href=\"@focusaura\">FocusAura</a>.",
     "Besonders bei mehreren geöffneten Excel- oder anderen Office-Fenstern lässt sich kaum erkennen, welches gerade aktiv ist. FocusAura zeigt rund um das aktive Fenster ein Leuchten oder einen Neonring an. Auch der übrige Bereich lässt sich abdunkeln. Die Anzeige schalten Sie bequem über den Infobereich ein und aus.",
-    "Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben."
+    "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store."
   ],
   "faq": [
     {

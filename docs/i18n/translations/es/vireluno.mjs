@@ -1,10 +1,10 @@
 export default {
   "title": "Vireluno | Captura la pantalla. Crea imágenes que se entienden. | Studio Obara",
-  "desc": "Captura de pantalla, anotaciones, edición de imágenes y OCR. Compatible con Vireluno PNG, un PNG normal cuyas anotaciones puedes volver a editar.",
+  "desc": "Captura de pantalla, anotaciones, edición de imágenes y OCR. Compatible con Vireluno PNG, un PNG normal cuyas anotaciones puedes volver a editar. OCR en el PC.",
   "category": "Capturas y anotaciones",
   "tagline": "Captura la pantalla. Crea imágenes que se entienden.",
   "lead": "De la captura de pantalla a las anotaciones, la edición de imágenes y el OCR. Compatible con Vireluno PNG: un PNG normal cuyas anotaciones puedes volver a editar.",
-  "note": "Durante 15 días desde el primer inicio puedes usar todas las funciones. Si no compras la aplicación al terminar ese periodo, funcionará como versión gratuita: algunas funciones quedan limitadas, pero puedes seguir usándola. La versión de pago se adquiere con una compra desde la aplicación en Microsoft Store.",
+  "note": "La captura de pantalla, las anotaciones como flechas, marcos, texto y mosaico, el reconocimiento de texto en el PC y guardar un Vireluno PNG siguen siendo gratis, sin límite de tiempo y sin marca de agua. Durante 15 días desde el primer inicio, las funciones de pago, como la captura con desplazamiento y la lupa, también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store.",
   "heroAlt": "Imagen con flechas y texto creada en Vireluno",
   "heroCap": "Crea imágenes claras con flechas y texto",
   "featuresIntro": "De la captura a las anotaciones, la edición, el reconocimiento de texto y el guardado: todo lo que necesitas para una imagen explicativa, en una sola herramienta. La rapidez para añadir flechas y texto se inspira en Skitch.",
@@ -100,7 +100,7 @@ export default {
       "a": "En los ajustes, activa «Ocultar los iconos del escritorio al capturar» y los iconos se ocultan temporalmente. Con <a href=\"@iconblind\">IconBlind</a> también puedes mostrar u ocultar fácilmente los iconos del escritorio en el día a día."
     },
     {
-      "q": "¿Puedo probarla gratis?",
+      "q": "¿Puedo usarla gratis?",
       "a": "@note"
     }
   ],

@@ -1,11 +1,11 @@
 // vireluno — pt-BR
 export default {
   title: "Vireluno | Capture a tela e crie uma imagem que explica por si só. | Studio Obara",
-  desc: "Capture a tela e anote com setas e texto que você pode editar depois. Mosaico e tarja preta ficam na imagem, e o OCR roda no PC.",
+  desc: "Capture a tela e anote com setas e texto que você pode editar depois. Mosaico e tarja preta ficam na imagem, e o OCR roda no PC. O PNG segue editável.",
   category: "Captura e anotações",
   tagline: "Capture a tela e crie uma imagem que explica por si só.",
   lead: "Da captura de tela às anotações, edição de imagem e OCR. O Vireluno PNG continua sendo um PNG comum, e você ainda pode editar as anotações.",
-  note: "Todos os recursos ficam disponíveis por 15 dias a partir da primeira execução. Se você não comprar ao fim desse período, o aplicativo continua como versão gratuita: alguns recursos ficam limitados, mas você pode continuar usando. A versão paga é adquirida dentro do aplicativo, pela Microsoft Store.",
+  note: "Captura de tela, anotações como setas, molduras, texto e mosaico, reconhecimento de texto no PC e salvar um Vireluno PNG continuam gratuitos, sem prazo e sem marca d’água. Por 15 dias a partir da primeira execução, recursos pagos como captura com rolagem e lupa também ficam incluídos para experimentar. Depois desses 15 dias, os recursos gratuitos continuam. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
   heroAlt: "Imagem com setas e texto criada no Vireluno",
   heroCap: "Setas e texto para uma imagem que se explica",
   featuresIntro: "Captura, anotações, edição, leitura de texto e salvamento: tudo o que uma imagem explicativa precisa em uma única ferramenta. A praticidade de adicionar setas e texto na hora se inspira no Skitch.",
@@ -101,7 +101,7 @@ export default {
       a: "Nas configurações, ative “Ocultar ícones da área de trabalho ao capturar” e os ícones ficam ocultos temporariamente. Com o <a href=\"@iconblind\">IconBlind</a>, você também mostra ou oculta facilmente os ícones da área de trabalho no dia a dia.",
     },
     {
-      q: "Posso testar de graça?",
+      q: "Posso usar de graça?",
       a: "@note",
     },
   ],

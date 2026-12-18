@@ -3,7 +3,7 @@ import { rowsFor } from "../../data/setora-rows.mjs";
 
 export default {
   title: "Setora | Windows 설정을 쉽게 변경. | Studio Obara",
-  desc: "터치·스냅, 키 확인, 작업 표시줄·시작, 확장자 표시 등 Windows 기본 설정을 한 목록에서 전환하는 Setora. 설정 앱을 뒤지지 않고 24개 항목을 일상 언어로 정리합니다. Windows 10/11, Microsoft Store.",
+  desc: "터치·스냅, 키 확인, 작업 표시줄·시작, 확장자 표시 등 Windows 기본 설정을 한 목록에서 전환하는 Setora. 설정 앱을 뒤지지 않고 24개 항목을 일상 언어로 정리합니다. Windows 10/11, Microsoft Store. Windows 10/11용 설정 도구입니다.",
   category: "Windows 설정",
   tagline: "Windows 설정을 쉽게 변경.",
   lead: "편리한데 조금 거슬리는 Windows 동작을 목록에서 쉽게 전환합니다.",

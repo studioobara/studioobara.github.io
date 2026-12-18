@@ -112,7 +112,7 @@ export default {
 
     "zh-Hans": {
       title: `LazySwitch | 屏幕角落，随手触发。 | Studio Obara`,
-      desc: `只需把鼠标移到屏幕四隅，就能打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 是 Windows 10/11 的触发角工具，每个角落可单独设置触发范围、等待时间与 Ctrl 条件，未使用的角落也可关闭以免误触。`,
+      desc: `只需把鼠标移到屏幕四隅，就能打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 应用。LazySwitch 是 Windows 10/11 的触发角工具，每个角落可单独设置触发范围、等待时间与 Ctrl 条件，未使用的角落也可关闭以免误触。适合不想离开键盘区、又想少点几下的日常桌面操作。`,
       category: `触发角`,
       tagline: `屏幕角落，随手触发。`,
       lead: `把鼠标指针移到屏幕角落，即可打开任务视图、显示桌面、显示或隐藏桌面图标，或启动 Studio Obara 的应用。`,
@@ -144,7 +144,7 @@ export default {
 
     "zh-Hant": {
       title: `LazySwitch | 螢幕角落，隨手觸發。 | Studio Obara`,
-      desc: `只要把滑鼠移到螢幕四隅，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 是 Windows 10/11 的熱角工具，每個角落可個別設定觸發範圍、延遲與 Ctrl 條件，未使用的角落也可關閉以免誤觸。`,
+      desc: `只要把滑鼠移到螢幕四隅，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 應用程式。LazySwitch 是 Windows 10/11 的熱角工具，每個角落可個別設定觸發範圍、延遲與 Ctrl 條件，未使用的角落也可關閉以免誤觸。適合不想離開手邊、又想少按幾下的日常桌面操作。`,
       category: `熱角`,
       tagline: `螢幕角落，隨手觸發。`,
       lead: `把滑鼠游標移到螢幕角落，就能開啟工作檢視、顯示桌面、顯示或隱藏桌面圖示，或啟動 Studio Obara 的應用程式。`,
@@ -208,7 +208,7 @@ export default {
 
     de: {
       title: `LazySwitch | Aus einer Bildschirmecke wird ein Shortcut. | Studio Obara`,
-      desc: `Hot Corners für Windows: Maus in eine Ecke bewegen, um die Aufgabenansicht zu öffnen, den Desktop zu zeigen oder eine App zu starten.`,
+      desc: `Hot Corners für Windows: Maus in eine Ecke bewegen, um die Aufgabenansicht zu öffnen, den Desktop zu zeigen oder eine App zu starten. Verzögerung je Ecke.`,
       category: `Aktive Ecken`,
       tagline: `Aus einer Bildschirmecke wird ein Shortcut.`,
       lead: `Bewegen Sie den Mauszeiger in eine Ecke, um die Aufgabenansicht zu öffnen, den Desktop anzuzeigen, Desktopsymbole ein- oder auszublenden oder eine Studio-Obara-App zu starten.`,
@@ -240,7 +240,7 @@ export default {
 
     it: {
       title: `LazySwitch | Un angolo dello schermo diventa una scorciatoia. | Studio Obara`,
-      desc: `Angoli attivi per Windows: sposta il mouse in un angolo per aprire Visualizzazione attività, mostrare il desktop o avviare un’app.`,
+      desc: `Angoli attivi per Windows: sposta il mouse in un angolo per aprire Visualizzazione attività, mostrare il desktop o avviare un’app. Ritardo e Ctrl per angolo.`,
       category: `Angoli attivi`,
       tagline: `Un angolo dello schermo diventa una scorciatoia.`,
       lead: `Sposta il puntatore in un angolo per aprire Visualizzazione attività, mostrare il desktop, mostrare o nascondere le icone del desktop o avviare un’app Studio Obara.`,
@@ -272,7 +272,7 @@ export default {
 
     es: {
       title: `LazySwitch | Una esquina de la pantalla se convierte en un atajo. | Studio Obara`,
-      desc: `Esquinas activas en Windows: mueve el ratón a una esquina para abrir la Vista de tareas, mostrar el escritorio o iniciar una app.`,
+      desc: `Esquinas activas en Windows: mueve el ratón a una esquina para abrir la Vista de tareas, mostrar el escritorio o iniciar una app. Retardo y Ctrl por esquina.`,
       category: `Esquinas activas`,
       tagline: `Una esquina de la pantalla se convierte en un atajo.`,
       lead: `Mueve el puntero a una esquina para abrir la Vista de tareas, mostrar el escritorio, mostrar u ocultar los iconos del escritorio o abrir una aplicación de Studio Obara.`,

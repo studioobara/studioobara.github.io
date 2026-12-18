@@ -15,7 +15,7 @@ export default {
   "langs": {
     "ja": {
       "title": "ガイド | Studio Obara",
-      "desc": "Windows のデスクトップを、不便にせず見やすくするガイド一覧です。アイコンを隠す、カーソルを探す、アクティブなウィンドウを見分ける、スクリーンショットに矢印や文字を付ける、画面の四隅から操作する——よくある困りごとへの解決策を Studio Obara のアプリとあわせて紹介します。",
+      "desc": "Windows のデスクトップを、不便にせず見やすくするガイド一覧です。アイコンを隠す、カーソルを探す、アクティブなウィンドウを見分ける、スクリーンショットに矢印や文字を付ける、画面の四隅から操作する——よくある困りごとへの解決策を Studio Obara のアプリとあわせて紹介します。 Windows 10/11。",
       "h1": "ガイド",
       "body": [
         {
@@ -43,7 +43,7 @@ export default {
     },
     "en": {
       "title": "Windows How-to Guides for Desktop, Cursor & Screenshots | Studio Obara",
-      "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, or annotate a screenshot.",
+      "desc": "A clearer Windows desktop, without making it harder to use. Hide icons, find the cursor, mark the active window, or annotate a screenshot. For Windows 10/11.",
       "h1": "Guides",
       "body": [
         {

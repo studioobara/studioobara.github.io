@@ -1,7 +1,7 @@
 // guides-desktop — pt-BR
 export default {
   title: "Ícones da área de trabalho | Studio Obara",
-  desc: "Para ocultar os ícones da área de trabalho, IconBlind; para usá-los sem minimizar o app, DeskHarbor; para os cantos da tela, LazySwitch.",
+  desc: "Para ocultar os ícones da área de trabalho, IconBlind; para usá-los sem minimizar o app, DeskHarbor; para os cantos da tela, LazySwitch. Guia para o Windows.",
   h1: "Ícones da área de trabalho",
   body: [
     {

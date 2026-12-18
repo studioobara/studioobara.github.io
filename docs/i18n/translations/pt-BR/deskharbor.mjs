@@ -1,11 +1,11 @@
 // deskharbor — pt-BR
 export default {
   title: "DeskHarbor | Acesse a área de trabalho sem sair da tela em que você está. | Studio Obara",
-  desc: "Acesse arquivos e atalhos da área de trabalho sem minimizar a janela em uso. Útil com vários aplicativos abertos ou com o Excel maximizado.",
+  desc: "Acesse arquivos e atalhos da área de trabalho sem minimizar a janela em uso. Útil com vários aplicativos abertos ou com o Excel maximizado. Abra ou copie.",
   category: "Área de trabalho",
   tagline: "Acesse a área de trabalho sem sair da tela em que você está.",
   lead: "Acesse os arquivos e atalhos da área de trabalho sem minimizar janelas. Os ícones de sempre, em uma pequena paleta.",
-  note: "A versão da Microsoft Store permite testar todos os recursos por 15 dias a partir da primeira execução.",
+  note: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
   heroAlt: "Paleta do DeskHarbor sobre uma janela aberta",
   heroCap: "A área de trabalho, sem minimizar nada",
   featuresIntro: "Use a área de trabalho de sempre sem minimizar as janelas. O grande diferencial é que os ícones são exatamente os que já estão nela. Se você não quer quebrar o ritmo do trabalho só para acessar a área de trabalho, principalmente se prefere o teclado, vale experimentar o DeskHarbor uma vez.",
@@ -68,8 +68,8 @@ export default {
       a: "Sim, pelo menu de contexto (botão direito) do painel. Com o DeskSnap, incluído, você salva a disposição dos ícones da área de trabalho e a restaura quando quiser.",
     },
     {
-      q: "Posso testar de graça?",
-      a: "Todos os recursos ficam disponíveis por 15 dias a partir da primeira execução. Se você não comprar ao fim desse período, o aplicativo continua como versão gratuita: alguns recursos ficam limitados, mas você pode continuar usando. A versão paga é adquirida dentro do aplicativo, pela Microsoft Store.",
+      q: "Posso usar de graça?",
+      a: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
     },
   ],
   related: [

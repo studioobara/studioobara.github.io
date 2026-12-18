@@ -1,6 +1,6 @@
 export default {
   title: "Poradniki | Studio Obara",
-  desc: "Czytelniejszy pulpit Windows bez utraty wygody: ukrywanie ikon, szukanie wskaźnika, oznaczanie aktywnego okna albo adnotacje na zrzucie.",
+  desc: "Czytelniejszy pulpit Windows bez utraty wygody: ukrywanie ikon, szukanie wskaźnika, oznaczanie aktywnego okna albo adnotacje na zrzucie. Poradniki Windows.",
   h1: "Poradniki",
   body: [
     {

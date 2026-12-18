@@ -1,10 +1,10 @@
 export default {
   "title": "CursorBeacon | Agita el mouse y lo encuentras. | Studio Obara",
-  "desc": "Agita el mouse para encontrar el puntero en un escritorio de Windows grande. Pulso, destellos, círculo o beacon flare, o llámalo con un atajo.",
+  "desc": "Agita el mouse para encontrar el puntero en un escritorio de Windows grande. Pulso, destellos, círculo o beacon flare, o llámalo con un atajo. En Windows.",
   "category": "Resaltado del puntero",
   "tagline": "Agita el mouse y lo encuentras.",
   "lead": "Agita rápido el mouse y un efecto visual te indica dónde está el puntero. Útil en pantallas grandes y con varios monitores.",
-  "note": "La versión de Microsoft Store incluye todas las funciones durante 15 días desde el primer inicio.",
+  "note": "Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store.",
   "heroAlt": "Efectos de Pulse, Hole y Beacon flare de CursorBeacon (imagen ilustrativa)",
   "heroCap": "Ejemplo del efecto Hole (estela)",
   "featuresIntro": "Menos tiempo buscando el puntero. Desde el tipo de efecto hasta la forma de llamarlo, todo se puede configurar al detalle.",
@@ -59,7 +59,7 @@ export default {
       "a": "CursorBeacon sirve para encontrar el puntero del mouse. Cuando no sepas qué ventana está activa, usa FocusAura."
     },
     {
-      "q": "¿Puedo probarla gratis?",
+      "q": "¿Puedo usarla gratis?",
       "a": "@note"
     }
   ],

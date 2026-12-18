@@ -4,7 +4,7 @@ export default {
   category: "Dostęp do pulpitu",
   tagline: "Pulpit pod ręką, bez opuszczania bieżącego okna.",
   lead: "Pliki i skróty z pulpitu bez minimalizowania okien. Znane ikony w małej palecie.",
-  note: "Wersja z Microsoft Store udostępnia wszystkie funkcje przez 15 dni od pierwszego uruchomienia.",
+  note: "Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
   heroAlt: "Obsługa pulpitu bez minimalizowania okna",
   heroCap: "Obsługa pulpitu bez minimalizowania okna",
   featuresIntro: "Korzystaj ze zwykłego pulpitu bez minimalizowania okien. Największa zaleta: to dokładnie te ikony, które już masz na pulpicie. Jeśli nie chcesz przerywać rytmu pracy tylko po to, by wejść na pulpit, zwłaszcza gdy wolisz klawiaturę, DeskHarbor warto wypróbować choć raz.",
@@ -67,8 +67,8 @@ export default {
       a: "Tak, z menu kontekstowego panelu. Dołączone narzędzie DeskSnap zapisze rozmieszczenie ikon pulpitu i je przywróci.",
     },
     {
-      q: "Czy mogę wypróbować za darmo?",
-      a: "Przez 15 dni od pierwszego uruchomienia dostępne są wszystkie funkcje. Jeśli po tym czasie nie dokonasz zakupu, aplikacja działa jako wersja bezpłatna: niektóre funkcje są ograniczone, ale możesz z niej nadal korzystać. Wersję płatną kupisz w aplikacji w Microsoft Store.",
+      q: "Czy mogę używać jej za darmo?",
+      a: "Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
     },
   ],
   related: [

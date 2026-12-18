@@ -1,7 +1,7 @@
 // home — pt-BR
 export default {
   title: "Studio Obara | Pequenos aplicativos para o seu dia a dia.",
-  desc: "Pequenos aplicativos para Windows: encontrar o ponteiro, ver a janela ativa, ocultar ícones da área de trabalho e anotar capturas de tela.",
+  desc: "Pequenos aplicativos para Windows: encontrar o ponteiro, ver a janela ativa, ocultar ícones da área de trabalho e anotar capturas de tela. Site do Studio Obara.",
   h1: [
     "Pequenos aplicativos",
     "para o seu dia a dia.",

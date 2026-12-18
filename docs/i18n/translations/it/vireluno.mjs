@@ -4,7 +4,7 @@ export default {
   category: `Cattura e annotazioni`,
   tagline: `Cattura lo schermo. Rendi l’immagine chiara.`,
   lead: `Dalla cattura dello schermo alle annotazioni, dalla modifica delle immagini all’OCR. Vireluno PNG è un normale PNG e le annotazioni restano modificabili.`,
-  note: `Per 15 giorni dal primo avvio tutte le funzioni sono disponibili. Se al termine non acquisti l’app, continua a funzionare come versione gratuita: alcune funzioni sono limitate, ma puoi continuare a usarla. La versione a pagamento si acquista dall’app tramite il Microsoft Store.`,
+  note: `Cattura dello schermo, annotazioni come frecce, riquadri, testo e mosaico, riconoscimento del testo sul PC e salvataggio di un Vireluno PNG restano gratuiti, senza limite di tempo e senza filigrana. Per 15 giorni dal primo avvio sono incluse anche funzioni a pagamento come la cattura a scorrimento e la lente. Dopo quei 15 giorni, le funzioni gratuite continuano. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
   heroAlt: `Screenshot con frecce e testo creato con Vireluno`,
   heroCap: `Frecce e testo per un’immagine chiara`,
   featuresIntro: `Cattura, annotazioni, modifica, lettura del testo e salvataggio: tutto quello che serve a un’immagine esplicativa in un unico strumento. La rapidità con cui si aggiungono frecce e testo si ispira a Skitch.`,
@@ -100,7 +100,7 @@ export default {
       a: `Nelle impostazioni, attiva «Nascondi le icone del desktop durante l'acquisizione»: le icone vengono nascoste temporaneamente. Con <a href="@iconblind">IconBlind</a> puoi anche mostrare o nascondere facilmente le icone del desktop nell’uso quotidiano.`,
     },
     {
-      q: `Posso provarlo gratis?`,
+      q: `Posso usarlo gratis?`,
       a: `@note`,
     },
   ],

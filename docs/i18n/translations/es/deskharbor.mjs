@@ -4,7 +4,7 @@ export default {
   "category": "Acceso al escritorio",
   "tagline": "Accede al escritorio sin salir de tu pantalla.",
   "lead": "Accede a los archivos y accesos directos del escritorio sin minimizar las ventanas. Tus iconos de siempre, en una pequeña paleta.",
-  "note": "La versión de Microsoft Store incluye todas las funciones durante 15 días desde el primer inicio.",
+  "note": "Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store.",
   "heroAlt": "Usa el escritorio sin minimizar las ventanas",
   "heroCap": "Usa el escritorio sin minimizar las ventanas",
   "featuresIntro": "Usa tu escritorio de siempre sin minimizar las ventanas. Su mayor virtud es que maneja directamente los iconos que ya tienes en el escritorio. Si no quieres romper el ritmo de tu trabajo solo para acceder al escritorio, sobre todo si trabajas con el teclado, DeskHarbor merece probarlo una vez.",
@@ -67,8 +67,8 @@ export default {
       "a": "Sí, desde el menú contextual (clic derecho) del panel. Con DeskSnap, incluido en la aplicación, puedes guardar la disposición de los iconos del escritorio y restaurarla."
     },
     {
-      "q": "¿Puedo probarla gratis?",
-      "a": "Durante 15 días desde el primer inicio puedes usar todas las funciones. Si no compras la aplicación al terminar ese periodo, funcionará como versión gratuita: algunas funciones quedan limitadas, pero puedes seguir usándola. La versión de pago se adquiere con una compra desde la aplicación en Microsoft Store."
+      "q": "¿Puedo usarla gratis?",
+      "a": "Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store."
     }
   ],
   "related": [

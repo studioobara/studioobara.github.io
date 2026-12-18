@@ -4,7 +4,7 @@ export default {
   "langs": {
     "ja": {
       "title": "MemoPalette | 思いついたら、すぐ書ける。 | Studio Obara",
-      "desc": "1つのテキストファイルを、複数のメモのように使える Windows メモツールです。見出しで整理し、折りたたみやジャンプで必要な部分へすぐ移動。オフラインで動き、アカウント不要。スマートフォンからの参照・追記にも対応する MemoPalette。",
+      "desc": "1つのテキストファイルを、複数のメモのように使える Windows メモツールです。見出しで整理し、折りたたみやジャンプで必要な部分へすぐ移動。オフラインで動き、アカウント不要。スマートフォンからの参照・追記にも対応する MemoPalette。呼び出しキーを変えられ、Obsidian などへ移す前提でも使えます。",
       "category": "クイックメモ",
       "tagline": "思いついたら、すぐ書ける。",
       "lead": "1つのテキストファイルを、複数のメモのように使える。見出しで整理し、必要なときにすぐ呼び出せるメモツールです。",
@@ -96,7 +96,7 @@ export default {
     },
     "en": {
       "title": "MemoPalette | Write it down as soon as you think of it. | Studio Obara",
-      "desc": "A fast offline note for Windows, kept in one text file. No account. Write over your work, then move it to Obsidian, OneNote, or Notion later.",
+      "desc": "A fast offline note for Windows, kept in one text file. No account. Write over your work, then move it to Obsidian, OneNote, or Notion later. With a shortcut.",
       "category": "Quick notes",
       "tagline": "Write it down as soon as you think of it.",
       "lead": "One text file you can use like several notes. Organize with headings, and open it when you need it.",

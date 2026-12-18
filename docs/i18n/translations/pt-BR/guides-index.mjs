@@ -1,7 +1,7 @@
 // guides-index — pt-BR
 export default {
   title: "Guias | Studio Obara",
-  desc: "Deixe o Windows mais prático: ocultar ícones da área de trabalho, encontrar o ponteiro, destacar a janela ativa ou anotar capturas de tela.",
+  desc: "Deixe o Windows mais prático: ocultar ícones da área de trabalho, encontrar o ponteiro, destacar a janela ativa ou anotar capturas de tela. Guias de Windows.",
   h1: "Guias",
   body: [
     {

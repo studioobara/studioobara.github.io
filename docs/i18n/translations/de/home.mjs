@@ -1,6 +1,6 @@
 export default {
   "title": "Studio Obara | Den Alltag etwas bequemer machen.",
-  "desc": "Kleine Windows-Apps für den Alltag: Mauszeiger finden, aktives Fenster erkennen, Desktopsymbole ausblenden und Screenshots beschriften.",
+  "desc": "Kleine Windows-Apps für den Alltag: Mauszeiger finden, aktives Fenster erkennen, Desktopsymbole ausblenden und Screenshots beschriften. Seite von Studio Obara.",
   "h1": [
     "Den Alltag etwas",
     "bequemer machen."

@@ -1,10 +1,10 @@
 export default {
   title: `CursorBeacon | Secouez la souris, retrouvez le curseur. | Studio Obara`,
-  desc: `Secouez la souris et un effet visuel indique où se trouve le curseur. Utile sur un grand écran ou avec plusieurs écrans, sous Windows 10 et 11.`,
+  desc: `Secouez la souris et un effet visuel indique où se trouve le curseur. Utile sur un grand écran ou avec plusieurs écrans, sous Windows 10 et 11. Un raccourci.`,
   category: `Curseur repérable`,
   tagline: `Secouez la souris, retrouvez le curseur.`,
   lead: `Secouez rapidement la souris et un effet visuel signale la position du curseur. Idéal sur un grand écran ou avec plusieurs écrans.`,
-  note: `La version du Microsoft Store donne accès à toutes les fonctions pendant 15 jours à partir du premier lancement.`,
+  note: `Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
   heroAlt: `Présentation des effets Pulse, Hole et Beacon flare (image d’illustration)`,
   heroCap: `Exemple de l’effet Hole`,
   featuresIntro: `Passez moins de temps à chercher le curseur : du type d’effet à la façon de le rappeler, tout se règle en détail.`,
@@ -59,7 +59,7 @@ export default {
       a: `CursorBeacon sert à retrouver le pointeur de la souris. Quand vous ne savez plus quelle fenêtre est active, utilisez FocusAura.`,
     },
     {
-      q: `Puis-je l’essayer gratuitement ?`,
+      q: `Puis-je l’utiliser gratuitement ?`,
       a: `@note`,
     },
   ],

@@ -1,7 +1,7 @@
 // ko: home page copy.
 export default {
   title: `Studio Obara | 일상을 조금 더, 편리하고 쾌적하게.`,
-  desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 아이콘 숨기기, 스크린샷 주석. 일상의 작은 불편을 줄이는 Studio Obara의 Windows 유틸리티입니다.`,
+  desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 아이콘 숨기기, 스크린샷 주석. 일상의 작은 불편을 줄이는 Studio Obara의 Windows 유틸리티입니다. 절전 방지와 핫 코너, 메모도 있습니다. 앱과 이 사이트는 11개 언어를 지원합니다. Microsoft Store의 앱입니다.`,
   h1: [
     `일상을 조금 더`,
     `편리하고 쾌적하게.`,

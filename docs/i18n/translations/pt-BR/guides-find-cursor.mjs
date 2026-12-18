@@ -1,12 +1,12 @@
 // guides-find-cursor — pt-BR
 export default {
   title: "Monitor grande e perco o ponteiro do mouse | Studio Obara",
-  desc: "Perde o ponteiro em um monitor grande ou em várias telas? Balance o mouse: o CursorBeacon mostra onde ele está. Um atalho o centraliza.",
+  desc: "Perde o ponteiro em um monitor grande ou em várias telas? Balance o mouse: o CursorBeacon mostra onde ele está. Um atalho o centraliza. No Windows 10/11.",
   h1: "Monitor grande e perco o ponteiro do mouse",
   body: [
     "Em um monitor grande, uma tela ultrawide ou vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",
     "O Windows tem uma configuração que mostra a localização do ponteiro quando você pressiona a tecla Ctrl. O CursorBeacon faz isso quando você balança o mouse rapidamente.",
-    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. Você pode testar todos os recursos por 15 dias a partir da primeira execução.",
+    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
     "Se o ponteiro está visível, mas <a href=\"@guides/active-window\">você não sabe qual janela está ativa</a>, use o <a href=\"@focusaura\">FocusAura</a>.",
     {
       h2: "Quero colocar o ponteiro do mouse no centro da tela",
@@ -32,8 +32,8 @@ export default {
       a: "Quando você não sabe qual janela está ativa, use o FocusAura. Quando perder o ponteiro em um monitor grande, use o CursorBeacon.",
     },
     {
-      q: "Posso testar de graça?",
-      a: "Todos os recursos ficam disponíveis por 15 dias a partir da primeira execução. Se você não comprar ao fim desse período, o aplicativo continua como versão gratuita: alguns recursos ficam limitados, mas você pode continuar usando. A versão paga é adquirida dentro do aplicativo, pela Microsoft Store.",
+      q: "Posso usar de graça?",
+      a: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
     },
   ],
   end: {

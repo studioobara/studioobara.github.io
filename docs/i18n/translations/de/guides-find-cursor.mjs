@@ -1,11 +1,11 @@
 export default {
   "title": "Großer Monitor, Mauszeiger verloren | Studio Obara",
-  "desc": "Mauszeiger auf einem großen Monitor oder bei mehreren Bildschirmen verloren? CursorBeacon zeigt ihn beim Schütteln. Ein Kürzel holt ihn in die Mitte.",
+  "desc": "Mauszeiger auf einem großen Monitor oder bei mehreren Bildschirmen verloren? CursorBeacon zeigt ihn beim Schütteln. Ein Kürzel holt ihn in die Mitte. Win 10/11.",
   "h1": "Großer Monitor, Mauszeiger verloren",
   "body": [
     "Auf einem großen Monitor, einem Ultrawide-Display oder bei mehreren Bildschirmen verliert man den Mauszeiger leicht aus den Augen. Wenn Sie nicht wissen, wo er ist, hilft <a href=\"@cursorbeacon\">CursorBeacon</a>.",
     "Windows bietet eine Einstellung, mit der die Position des Mauszeigers beim Drücken der Strg-Taste angezeigt wird. CursorBeacon zeigt sie, wenn Sie die Maus schnell schütteln.",
-    "Sie können zwischen verschiedenen Effekten wählen, etwa Pulse, Lichtstreuung und einfachem Kreis. Auch Farbe, Stärke, Empfindlichkeit für die Schüttelgeschwindigkeit und dauerhaftes Mitlaufen lassen sich einstellen. Ab dem ersten Start können Sie 15 Tage lang alle Funktionen testen.",
+    "Sie können zwischen verschiedenen Effekten wählen, etwa Pulse, Lichtstreuung und einfachem Kreis. Auch Farbe, Stärke, Empfindlichkeit für die Schüttelgeschwindigkeit und dauerhaftes Mitlaufen lassen sich einstellen. Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
     "Wenn Sie den Mauszeiger sehen, aber nicht erkennen, <a href=\"@guides/active-window\">welches Fenster aktiv ist</a>, hilft <a href=\"@focusaura\">FocusAura</a>.",
     {
       "h2": "Mauszeiger in die Mitte des Bildschirms zurückholen",
@@ -31,8 +31,8 @@ export default {
       "a": "Wenn Sie nicht erkennen, welches Fenster aktiv ist, hilft FocusAura. Wenn Sie den Mauszeiger auf einem großen Monitor verlieren, hilft CursorBeacon."
     },
     {
-      "q": "Kann ich die App kostenlos testen?",
-      "a": "Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben."
+      "q": "Kann ich die App kostenlos nutzen?",
+      "a": "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store."
     }
   ],
   "end": {

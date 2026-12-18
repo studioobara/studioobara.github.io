@@ -25,7 +25,7 @@ export default {
   "langs": {
     "ja": {
       "title": "NightVeil | 画面とスリープを、思いどおりに。 | Studio Obara",
-      "desc": "スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替える Windows ユーティリティです。作業中だけ画面オフを抑えたり、アプリを動かしたまま画面だけ暗くしたり、対象モニターを選んで状態を管理できます。NightVeil の機能紹介。",
+      "desc": "スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替える Windows ユーティリティです。作業中だけ画面オフを抑えたり、アプリを動かしたまま画面だけ暗くしたり、対象モニターを選んで状態を管理できます。NightVeil の機能紹介。BOOTH と Vector で配布し、MS Store 以外です。",
       "category": "スリープ・画面管理",
       "tagline": "画面とスリープを、思いどおりに。",
       "lead": "スリープ防止、黒画面表示、離席モードなどをタスクトレイから切り替え。用途に応じてPCの状態を管理できます。",
@@ -106,7 +106,7 @@ export default {
     },
     "en": {
       "title": "NightVeil | Sleep and the screen, when you want them. | Studio Obara",
-      "desc": "Keep Windows awake for a while, cover the screen in black, or turn on away mode from the tray. Distributed on BOOTH and Vector, not Microsoft Store.",
+      "desc": "Keep Windows awake for a while, cover the screen in black, or turn on away mode from the tray. Distributed on BOOTH and Vector, not the Microsoft Store.",
       "category": "Sleep and the screen",
       "tagline": "Sleep and the screen, when you want them.",
       "lead": "Prevent sleep, cover the screen in black, or turn on away mode, from the tray.",

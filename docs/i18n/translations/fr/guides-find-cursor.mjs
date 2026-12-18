@@ -1,11 +1,11 @@
 export default {
   title: `Je perds le curseur de la souris sur un grand écran | Studio Obara`,
-  desc: `Vous perdez le curseur sur un grand écran ou avec plusieurs écrans ? Secouez la souris : CursorBeacon montre où il est. Un raccourci le recentre.`,
+  desc: `Vous perdez le curseur sur un grand écran ou avec plusieurs écrans ? Secouez la souris : CursorBeacon montre où il est. Un raccourci le recentre. Réglable.`,
   h1: `Je perds le curseur de la souris sur un grand écran`,
   body: [
     `Sur un grand écran, un écran ultralarge ou plusieurs moniteurs, le curseur de la souris disparaît vite. Quand vous ne savez plus où il se trouve, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,
     `Windows propose un réglage qui indique l’emplacement du pointeur quand vous appuyez sur la touche Ctrl (« Afficher l’emplacement du pointeur lorsque j’appuie sur la touche Ctrl »). CursorBeacon, lui, signale la position du curseur dès que vous secouez rapidement la souris.`,
-    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Toutes les fonctions sont disponibles pendant 15 jours à partir du premier lancement.`,
+    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
     `Si vous voyez bien le curseur mais que vous <a href="@guides/active-window">ne savez pas quelle fenêtre est active</a>, utilisez <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Remettre le curseur au centre de l’écran`,
@@ -31,8 +31,8 @@ export default {
       a: `Quand vous ne savez plus quelle fenêtre est active, utilisez FocusAura. Quand vous perdez le curseur sur un grand écran, utilisez CursorBeacon.`,
     },
     {
-      q: `Puis-je l’essayer gratuitement ?`,
-      a: `Toutes les fonctions sont disponibles pendant 15 jours à partir du premier lancement. Sans achat à l’issue de cette période, l’application passe en version gratuite : certaines fonctions sont limitées, mais vous pouvez continuer à l’utiliser. La version payante s’achète dans l’application, via le Microsoft Store.`,
+      q: `Puis-je l’utiliser gratuitement ?`,
+      a: `Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
     },
   ],
   end: {

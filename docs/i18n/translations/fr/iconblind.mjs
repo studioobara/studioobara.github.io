@@ -1,6 +1,6 @@
 export default {
   title: `IconBlind | Des icônes seulement quand il le faut. | Studio Obara`,
-  desc: `Affichez ou masquez les icônes du Bureau d’un geste. Gardez un fond d’écran dégagé au quotidien, et rappelez les icônes seulement quand il le faut.`,
+  desc: `Affichez ou masquez les icônes du Bureau d’un geste. Gardez un fond d’écran dégagé au quotidien, et rappelez les icônes seulement quand il le faut. Très léger.`,
   category: `Icônes du Bureau`,
   tagline: `Des icônes seulement quand il le faut.`,
   lead: `Affichez ou masquez les icônes du Bureau d’un geste. Gardez un fond d’écran dégagé au quotidien, et rappelez les icônes seulement quand il le faut.`,

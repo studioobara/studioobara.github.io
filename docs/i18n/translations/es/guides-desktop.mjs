@@ -1,6 +1,6 @@
 export default {
   "title": "Iconos del escritorio | Studio Obara",
-  "desc": "Para ocultar los iconos del escritorio, IconBlind; para usarlos sin minimizar, DeskHarbor; para las esquinas de la pantalla, LazySwitch.",
+  "desc": "Para ocultar los iconos del escritorio, IconBlind; para usarlos sin minimizar, DeskHarbor; para las esquinas de la pantalla, LazySwitch. Guía para Windows.",
   "h1": "Iconos del escritorio",
   "body": [
     {

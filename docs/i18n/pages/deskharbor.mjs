@@ -4,11 +4,11 @@ export default {
   "langs": {
     "ja": {
       "title": "DeskHarbor | いまの画面をそのままに、デスクトップへ。 | Studio Obara",
-      "desc": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセスできる Windows ツールです。いつものデスクトップアイコンを小さなパレットから起動・コピー・名前変更。仮想デスクトップや複数モニターにも対応する DeskHarbor。",
+      "desc": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセスできる Windows ツールです。いつものデスクトップアイコンを小さなパレットから起動・コピー・名前変更。仮想デスクトップや複数モニターにも対応する DeskHarbor。最大化した Excel からでも、起動やコピーができます。",
       "category": "デスクトップアクセス",
       "tagline": "いまの画面をそのままに、デスクトップへ。",
       "lead": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。",
-      "note": "Microsoft Store 版は、初回起動から15日間、全機能を試せます。",
+      "note": "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。",
       "heroAlt": "デスクトップを最小化せずに操作",
       "heroCap": "デスクトップを最小化せずに操作",
       "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。デスクトップにアクセスするために作業のリズムを崩したくない方、特にキーボード派の方にはぜひ一度お試しいただきたいアプリです。",
@@ -71,8 +71,8 @@ export default {
           "a": "パネルの右クリックメニューから行えます。付属の DeskSnap で、デスクトップアイコンの配置を保存して、戻せます。"
         },
         {
-          "q": "無料で試せますか？",
-          "a": "初回起動から15日間、すべての機能が使えます。期間後で未購入の場合は無料版として動作します。無料版は一部機能が制限されますが、引き続きご利用いただけます。有料版は Microsoft Store でアプリ内購入できます。"
+          "q": "無料で使えますか？",
+          "a": "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。"
         }
       ],
       "related": [
@@ -83,11 +83,11 @@ export default {
     },
     "en": {
       "title": "DeskHarbor | Reach the desktop without leaving the screen you are on. | Studio Obara",
-      "desc": "Click the real desktop icons without minimizing the window you are using. Useful when several apps are open, or when Excel is maximized.",
+      "desc": "Click the real desktop icons without minimizing the window you are using. Useful when several apps are open, or when Excel is maximized. Open, copy, or rename.",
       "category": "Desktop access",
       "tagline": "Reach the desktop without leaving the screen you are on.",
       "lead": "Open desktop files and shortcuts without minimizing. The icons you already use, in a small palette.",
-      "note": "Every feature works for 15 days from the first launch. If you do not buy after that, the app stays as a free version. Some features are limited, and you can keep using it. The paid version is an in-app purchase on Microsoft Store.",
+      "note": "The core features stay free, with no time limit. For 15 days from the first launch, the paid features are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store.",
       "heroAlt": "DeskHarbor palette over an open window",
       "heroCap": "The desktop, without minimizing",
       "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop. If you do not want to break your work rhythm just to reach the desktop, especially if you work from the keyboard, DeskHarbor is worth trying once.",
@@ -150,7 +150,7 @@ export default {
           "a": "Yes, from the palette’s right-click menu. DeskSnap, included with DeskHarbor, saves the layout and puts it back."
         },
         {
-          "q": "Can I try it for free?",
+          "q": "Can I use it for free?",
           "a": "@note"
         }
       ],

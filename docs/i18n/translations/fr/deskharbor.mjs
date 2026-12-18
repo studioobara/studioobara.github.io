@@ -1,10 +1,10 @@
 export default {
   title: `DeskHarbor | Le Bureau, sans quitter l’écran en cours. | Studio Obara`,
-  desc: `Accédez aux fichiers et raccourcis du Bureau sans réduire vos fenêtres. Vos icônes habituelles, dans une petite palette.`,
+  desc: `Accédez aux fichiers et raccourcis du Bureau sans réduire vos fenêtres. Vos icônes habituelles, dans une petite palette. Ouvrez, copiez ou renommez-les.`,
   category: `Accès au Bureau`,
   tagline: `Le Bureau, sans quitter l’écran en cours.`,
   lead: `Accédez aux fichiers et raccourcis du Bureau sans réduire vos fenêtres. Vos icônes habituelles, dans une petite palette.`,
-  note: `La version du Microsoft Store donne accès à toutes les fonctions pendant 15 jours à partir du premier lancement.`,
+  note: `Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
   heroAlt: `Utiliser le Bureau sans réduire les fenêtres`,
   heroCap: `Utiliser le Bureau sans réduire les fenêtres`,
   featuresIntro: `Utilisez votre Bureau habituel sans réduire vos fenêtres. Son grand atout : il manipule directement les icônes déjà présentes sur le Bureau. Si vous ne voulez pas casser votre rythme de travail pour accéder au Bureau, surtout si vous êtes plutôt clavier, DeskHarbor vaut le coup d’être essayé une fois.`,
@@ -67,8 +67,8 @@ export default {
       a: `Oui, depuis le menu contextuel (clic droit) du panneau. DeskSnap, fourni avec l’application, enregistre la disposition des icônes du Bureau et la rétablit.`,
     },
     {
-      q: `Puis-je l’essayer gratuitement ?`,
-      a: `Toutes les fonctions sont disponibles pendant 15 jours à partir du premier lancement. Sans achat à l’issue de cette période, l’application passe en version gratuite : certaines fonctions sont limitées, mais vous pouvez continuer à l’utiliser. La version payante s’achète dans l’application, via le Microsoft Store.`,
+      q: `Puis-je l’utiliser gratuitement ?`,
+      a: `Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
     },
   ],
   related: [

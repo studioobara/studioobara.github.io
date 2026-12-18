@@ -1,11 +1,11 @@
 export default {
   title: "Nie wiem, które okno jest aktywne | Studio Obara",
-  desc: "Przy wielu oknach, zwłaszcza Excela, trudno zobaczyć, które ma fokus. FocusAura oznacza aktywne okno i może przyciemnić resztę.",
+  desc: "Przy wielu oknach, zwłaszcza Excela, trudno zobaczyć, które ma fokus. FocusAura oznacza aktywne okno i może przyciemnić resztę. Przy wielu oknach Excela.",
   h1: "Nie wiem, które okno jest aktywne",
   body: [
     `Gdy otwartych jest wiele okien, łatwo stracić z oczu, które jest aktywne i które ma fokus. Wtedy przyda się <a href="@focusaura">FocusAura</a>.`,
     `Szczególnie przy kilku oknach Excela albo innych aplikacji Office nie widać, które jest aktywne. FocusAura pokazuje aurę albo neonowy pierścień wokół aktywnego okna i może przyciemnić wszystko poza nim. Włączanie i wyłączanie jest też w obszarze powiadomień.`,
-    `Przez 15 dni od pierwszego uruchomienia działają wszystkie funkcje. Jeśli potem nie kupisz aplikacji, zostaje wersja bezpłatna. Część funkcji jest ograniczona, ale możesz dalej z niej korzystać. Wersję płatną kupisz w aplikacji przez Microsoft Store.`,
+    `Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.`,
   ],
   faq: [
     {

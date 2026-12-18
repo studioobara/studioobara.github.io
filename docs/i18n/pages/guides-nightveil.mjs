@@ -49,7 +49,7 @@ export default {
     },
     "en": {
       "title": "Stop Sleep and Black Out the Screen While You Work (Windows) | Studio Obara",
-      "desc": "Keep sleep and the display from turning off only while you work, or black out the screen with your apps still running. NightVeil does both.",
+      "desc": "Keep sleep and the display from turning off only while you work, or black out the screen with your apps still running. NightVeil does both. From the tray.",
       "h1": "Sleep prevention and screen blackout",
       "body": [
         {

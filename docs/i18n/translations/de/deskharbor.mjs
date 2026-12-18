@@ -4,7 +4,7 @@ export default {
   "category": "Desktop-Zugriff",
   "tagline": "Zum Desktop, ohne den aktuellen Bildschirm zu verlassen.",
   "lead": "Zugriff auf Dateien und Verknüpfungen vom Desktop, ohne Fenster zu minimieren. Die gewohnten Desktopsymbole in einer kleinen Palette.",
-  "note": "Die Version aus dem Microsoft Store bietet ab dem ersten Start 15 Tage lang alle Funktionen zum Testen.",
+  "note": "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
   "heroAlt": "Den Desktop bedienen, ohne Fenster zu minimieren",
   "heroCap": "Den Desktop bedienen, ohne Fenster zu minimieren",
   "featuresIntro": "Bedienen Sie Ihren gewohnten Desktop, ohne Fenster zu minimieren. Das Beste daran: Die Desktopsymbole werden genau so übernommen, wie sie sind. Wenn Sie Ihren Arbeitsrhythmus nicht nur für den Desktop unterbrechen möchten, vor allem wenn Sie lieber mit der Tastatur arbeiten, probieren Sie DeskHarbor einmal aus.",
@@ -67,8 +67,8 @@ export default {
       "a": "Ja, über das Kontextmenü der Palette. Mit dem enthaltenen DeskSnap speichern Sie die Anordnung der Desktopsymbole und stellen sie wieder her."
     },
     {
-      "q": "Kann ich die App kostenlos testen?",
-      "a": "Ab dem ersten Start stehen 15 Tage lang alle Funktionen zur Verfügung. Wer danach nicht kauft, nutzt die kostenlose Version: Einige Funktionen sind eingeschränkt, die App lässt sich aber weiterhin verwenden. Die Vollversion wird als In-App-Kauf im Microsoft Store erworben."
+      "q": "Kann ich die App kostenlos nutzen?",
+      "a": "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store."
     }
   ],
   "related": [

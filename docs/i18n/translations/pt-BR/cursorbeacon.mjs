@@ -1,11 +1,11 @@
 // cursorbeacon — pt-BR
 export default {
   title: "CursorBeacon | Balance o mouse e encontre o ponteiro. | Studio Obara",
-  desc: "Perdeu o ponteiro? Balance o mouse e um efeito mostra onde ele está. Útil em telas grandes e com vários monitores, com atalho para chamar o ponteiro.",
+  desc: "Perdeu o ponteiro? Balance o mouse e um efeito mostra onde ele está. Útil em telas grandes e com vários monitores, com atalho para chamar o ponteiro. Visível.",
   category: "Ponteiro do mouse",
   tagline: "Balance o mouse e encontre o ponteiro.",
   lead: "Balance o mouse rapidamente e um efeito visual mostra onde está o ponteiro. Ajuda em telas grandes e em configurações com vários monitores.",
-  note: "A versão da Microsoft Store permite testar todos os recursos por 15 dias a partir da primeira execução.",
+  note: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
   heroAlt: "Efeitos do CursorBeacon: Pulse, Hole e Beacon flare (imagem ilustrativa)",
   heroCap: "Exemplo do efeito Hole (rastro)",
   featuresIntro: "Menos tempo procurando o ponteiro: do tipo de efeito à forma de chamá-lo, tudo pode ser configurado em detalhes.",
@@ -60,7 +60,7 @@ export default {
       a: "O CursorBeacon serve para encontrar o ponteiro do mouse. Quando você não sabe qual janela está ativa, use o FocusAura.",
     },
     {
-      q: "Posso testar de graça?",
+      q: "Posso usar de graça?",
       a: "@note",
     },
   ],

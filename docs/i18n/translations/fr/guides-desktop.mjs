@@ -1,6 +1,6 @@
 export default {
   title: `Les icônes du Bureau | Studio Obara`,
-  desc: `Pour masquer les icônes du Bureau, IconBlind ; pour les utiliser sans réduire vos fenêtres, DeskHarbor ; pour les coins de l’écran, LazySwitch.`,
+  desc: `Pour masquer les icônes du Bureau, IconBlind ; pour les utiliser sans réduire vos fenêtres, DeskHarbor ; pour les coins de l’écran, LazySwitch. Plus net.`,
   h1: `Les icônes du Bureau`,
   body: [
     {

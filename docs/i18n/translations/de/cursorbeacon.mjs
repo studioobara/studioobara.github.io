@@ -4,7 +4,7 @@ export default {
   "category": "Mauszeiger finden",
   "tagline": "Maus schütteln, Zeiger finden.",
   "lead": "Wenn Sie die Maus schnell schütteln, zeigt ein visueller Effekt, wo der Mauszeiger ist. Praktisch auf großen Bildschirmen und mit mehreren Monitoren.",
-  "note": "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
+  "note": "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen.",
   "heroAlt": "Die Effekte Pulse, Hole und Beacon flare (Beispielbild)",
   "heroCap": "Beispiel für den Effekt „Hole“",
   "featuresIntro": "Weniger Zeit für die Suche nach dem Zeiger: Von der Art des Effekts bis zur Art des Aufrufs lässt sich alles genau einstellen.",

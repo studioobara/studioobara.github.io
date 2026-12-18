@@ -5,7 +5,7 @@ export default {
   body: [
     `Su un monitor grande, uno schermo ultrawide o più monitor è facile perdere il puntatore del mouse. Quando non sai dove si trovi, <a href="@cursorbeacon">CursorBeacon</a> è la soluzione giusta.`,
     `Windows ha un’impostazione che mostra la posizione del puntatore quando premi il tasto Ctrl. CursorBeacon la rivela quando scuoti rapidamente il mouse.`,
-    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
     `Se il puntatore lo vedi, ma <a href="@guides/active-window">non capisci qual è la finestra attiva</a>, usa <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Riportare il puntatore al centro dello schermo`,
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: `Posso usarlo gratis?`,
-      a: `Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+      a: `Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
     },
   ],
   end: {

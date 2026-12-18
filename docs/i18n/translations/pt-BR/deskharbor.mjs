@@ -5,7 +5,7 @@ export default {
   category: "Área de trabalho",
   tagline: "Acesse a área de trabalho sem sair da tela em que você está.",
   lead: "Acesse os arquivos e atalhos da área de trabalho sem minimizar janelas. Os ícones de sempre, em uma pequena paleta.",
-  note: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+  note: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
   heroAlt: "Paleta do DeskHarbor sobre uma janela aberta",
   heroCap: "A área de trabalho, sem minimizar nada",
   featuresIntro: "Use a área de trabalho de sempre sem minimizar as janelas. O grande diferencial é que os ícones são exatamente os que já estão nela. Se você não quer quebrar o ritmo do trabalho só para acessar a área de trabalho, principalmente se prefere o teclado, vale experimentar o DeskHarbor uma vez.",
@@ -69,7 +69,7 @@ export default {
     },
     {
       q: "Posso usar de graça?",
-      a: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+      a: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
     },
   ],
   related: [

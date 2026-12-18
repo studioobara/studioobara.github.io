@@ -6,7 +6,7 @@ export default {
   body: [
     "Em um monitor grande, uma tela ultrawide ou vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",
     "O Windows tem uma configuração que mostra a localização do ponteiro quando você pressiona a tecla Ctrl. O CursorBeacon faz isso quando você balança o mouse rapidamente.",
-    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
     "Se o ponteiro está visível, mas <a href=\"@guides/active-window\">você não sabe qual janela está ativa</a>, use o <a href=\"@focusaura\">FocusAura</a>.",
     {
       h2: "Quero colocar o ponteiro do mouse no centro da tela",
@@ -33,7 +33,7 @@ export default {
     },
     {
       q: "Posso usar de graça?",
-      a: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+      a: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
     },
   ],
   end: {

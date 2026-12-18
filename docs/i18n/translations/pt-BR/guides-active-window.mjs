@@ -6,7 +6,7 @@ export default {
   body: [
     "Com várias janelas abertas, é fácil perder de vista qual delas está ativa e em qual está o foco. Nesse caso, o <a href=\"@focusaura\">FocusAura</a> ajuda.",
     "Isso é ainda mais comum com várias janelas do Excel ou de outros programas do Office. O FocusAura exibe um brilho ou um anel de neon ao redor da janela ativa e também pode escurecer tudo o que está fora dela. Você ativa ou desativa o efeito com facilidade pela área de notificação.",
-    "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+    "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
   ],
   faq: [
     {

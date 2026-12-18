@@ -5,7 +5,7 @@ export default {
   "body": [
     "Con muchas ventanas abiertas, a veces cuesta saber cuál es la ventana activa o cuál tiene el foco. Para esos casos, te recomendamos <a href=\"@focusaura\">FocusAura</a>.",
     "Es habitual sobre todo con varias ventanas de Excel y otros programas de Office. FocusAura muestra un halo o un anillo de neón alrededor de la ventana activa, y también puede atenuar todo lo que no estás usando. Puedes activar o desactivar el efecto fácilmente desde el área de notificaciones.",
-    "Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store."
+    "Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta."
   ],
   "faq": [
     {

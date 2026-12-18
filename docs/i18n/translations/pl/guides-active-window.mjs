@@ -5,7 +5,7 @@ export default {
   body: [
     `Gdy otwartych jest wiele okien, łatwo stracić z oczu, które jest aktywne i które ma fokus. Wtedy przyda się <a href="@focusaura">FocusAura</a>.`,
     `Szczególnie przy kilku oknach Excela albo innych aplikacji Office nie widać, które jest aktywne. FocusAura pokazuje aurę albo neonowy pierścień wokół aktywnego okna i może przyciemnić wszystko poza nim. Włączanie i wyłączanie jest też w obszarze powiadomień.`,
-    `Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.`,
+    `Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.`,
   ],
   faq: [
     {

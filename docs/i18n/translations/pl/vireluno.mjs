@@ -4,7 +4,7 @@ export default {
   category: "Zrzuty i adnotacje",
   tagline: "Zrób zrzut ekranu. Niech obraz sam wszystko wyjaśni.",
   lead: "Od zrzutu ekranu przez adnotacje i edycję obrazu po OCR. Obsługuje też Vireluno PNG — zwykły plik PNG, w którym adnotacje nadal można edytować.",
-  note: "Zrzut ekranu, adnotacje takie jak strzałki, ramki, tekst i mozaika, rozpoznawanie tekstu na komputerze oraz zapis Vireluno PNG zostają bezpłatne, bez limitu czasu i bez znaku wodnego. Przez 15 dni od pierwszego uruchomienia płatne funkcje, takie jak zrzut z przewijaniem i lupa, też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
+  note: "Zrzut ekranu oraz strzałki, ramki, tekst i mozaika to funkcje podstawowe i są bezpłatne. Na obrazie nie ma znaku wodnego. OCR i zapis Vireluno PNG też są bezpłatne. Zrzut z przewijaniem i lupa, czyli funkcje zaawansowane, można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna.",
   heroAlt: "Zrzut ekranu ze strzałkami i tekstem w Vireluno",
   heroCap: "Strzałki i tekst na zrzucie ekranu",
   featuresIntro: "Zrzut, adnotacje, edycja, odczyt tekstu i zapis — w jednym narzędziu. Szybkie dodawanie strzałek i tekstu wzorowano na Skitch.",

@@ -4,7 +4,7 @@ export default {
   category: `Accesso al desktop`,
   tagline: `Il desktop a portata di mano, senza cambiare schermata.`,
   lead: `Accedi ai file e ai collegamenti del desktop senza ridurre a icona le finestre. Le icone di sempre, in una piccola tavolozza.`,
-  note: `Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+  note: `Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
   heroAlt: `Usare il desktop senza ridurre a icona le finestre`,
   heroCap: `Il desktop, senza ridurre a icona nulla`,
   featuresIntro: `Usi il desktop di sempre senza ridurre a icona le finestre. Il punto di forza: le icone sono esattamente quelle del tuo desktop. Se non vuoi interrompere il ritmo di lavoro solo per raggiungere il desktop, soprattutto se preferisci la tastiera, vale la pena provare DeskHarbor almeno una volta.`,
@@ -68,7 +68,7 @@ export default {
     },
     {
       q: `Posso usarlo gratis?`,
-      a: `Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+      a: `Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
     },
   ],
   related: [

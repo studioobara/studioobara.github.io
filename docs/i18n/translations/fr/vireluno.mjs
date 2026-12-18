@@ -4,7 +4,7 @@ export default {
   category: `Capture et annotation`,
   tagline: `Capturez l’écran. Obtenez une image qui se comprend d’un coup d’œil.`,
   lead: `De la capture d’écran aux annotations, à la retouche d’image et à l’OCR. Vireluno PNG reste un PNG ordinaire, tout en gardant vos annotations modifiables.`,
-  note: `La capture d’écran, les annotations (flèches, cadres, texte, mosaïque), la reconnaissance de texte sur le PC et l’enregistrement d’un Vireluno PNG restent gratuits, sans limite de durée et sans filigrane. Pendant 15 jours à partir du premier lancement, les fonctions payantes comme la capture déroulante et la loupe sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
+  note: `Capturer l’écran et y ajouter des flèches, des cadres, du texte ou une mosaïque : ces fonctions de base sont gratuites. La version gratuite les comprend, et l’image ne porte pas de filigrane. L’OCR et l’enregistrement d’un Vireluno PNG sont également gratuits. La capture avec défilement et la loupe, des fonctions plus avancées, sont proposées à l’essai sans frais pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
   heroAlt: `Une capture d’écran avec flèches et texte dans Vireluno`,
   heroCap: `Flèches et texte pour une image qui parle d’elle-même`,
   featuresIntro: `Capture, annotation, retouche, lecture de texte et enregistrement : toutes les étapes d’une image explicative dans un seul outil. L’ajout rapide de flèches et de texte s’inspire de Skitch.`,

@@ -5,7 +5,7 @@ export default {
   "body": [
     "En un monitor grande, una pantalla ultrawide o varios monitores, es fácil perder el puntero del mouse. Cuando no sabes dónde está, <a href=\"@cursorbeacon\">CursorBeacon</a> te ayuda a encontrarlo.",
     "Windows tiene una opción para mostrar la ubicación del puntero al pulsar la tecla Ctrl. CursorBeacon muestra dónde está cuando agitas rápido el mouse.",
-    "Puedes elegir el tipo de efecto: pulso, destellos de luz, círculo simple y más. También se pueden configurar el color, la intensidad, la sensibilidad a la velocidad con que agitas y el seguimiento permanente. Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store.",
+    "Puedes elegir el tipo de efecto: pulso, destellos de luz, círculo simple y más. También se pueden configurar el color, la intensidad, la sensibilidad a la velocidad con que agitas y el seguimiento permanente. Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta.",
     "Si ves el puntero, pero <a href=\"@guides/active-window\">no sabes qué ventana está activa</a>, te recomendamos <a href=\"@focusaura\">FocusAura</a>.",
     {
       "h2": "Quiero llevar el puntero del mouse al centro de la pantalla",
@@ -32,7 +32,7 @@ export default {
     },
     {
       "q": "¿Puedo usarla gratis?",
-      "a": "Las funciones básicas siguen siendo gratis, sin límite de tiempo. Durante 15 días desde el primer inicio, las funciones de pago también están incluidas para probarlas. Pasados esos 15 días, las funciones gratuitas siguen disponibles. Las de pago se adquieren dentro de la aplicación, a través de Microsoft Store."
+      "a": "Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta."
     }
   ],
   "end": {

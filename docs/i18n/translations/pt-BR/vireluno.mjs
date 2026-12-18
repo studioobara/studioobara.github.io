@@ -5,7 +5,7 @@ export default {
   category: "Captura e anotações",
   tagline: "Capture a tela e crie uma imagem que explica por si só.",
   lead: "Da captura de tela às anotações, edição de imagem e OCR. O Vireluno PNG continua sendo um PNG comum, e você ainda pode editar as anotações.",
-  note: "Captura de tela, anotações como setas, molduras, texto e mosaico, reconhecimento de texto no PC e salvar um Vireluno PNG continuam gratuitos, sem prazo e sem marca d’água. Por 15 dias a partir da primeira execução, recursos pagos como captura com rolagem e lupa também ficam incluídos para experimentar. Depois desses 15 dias, os recursos gratuitos continuam. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+  note: "Capturar a tela e adicionar setas, molduras, texto ou mosaico: essas funções básicas são gratuitas. A versão gratuita já inclui isso, e a imagem não leva marca d’água. OCR e salvar um Vireluno PNG também são gratuitos. Captura com rolagem e lupa, as funções avançadas, podem ser experimentadas de graça por 15 dias. Nesse período, veja se a versão paga faz falta para você.",
   heroAlt: "Imagem com setas e texto criada no Vireluno",
   heroCap: "Setas e texto para uma imagem que se explica",
   featuresIntro: "Captura, anotações, edição, leitura de texto e salvamento: tudo o que uma imagem explicativa precisa em uma única ferramenta. A praticidade de adicionar setas e texto na hora se inspira no Skitch.",

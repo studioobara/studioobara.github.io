@@ -4,7 +4,7 @@ export default {
   category: "Wyróżnianie kursora",
   tagline: "Potrząśnij myszą, a kursor się znajdzie.",
   lead: "Szybko potrząśnij myszą, a efekt wizualny pokaże, gdzie jest kursor. Przydatne na dużym ekranie i przy wielu monitorach.",
-  note: "Podstawowe funkcje zostają bezpłatne, bez limitu czasu. Przez 15 dni od pierwszego uruchomienia płatne funkcje też są dostępne na próbę. Po tych 15 dniach bezpłatne funkcje nadal działają. Funkcje płatne kupisz w aplikacji w Microsoft Store.",
+  note: "Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.",
   heroAlt: "Efekty Pulse, Hole i Beacon flare w CursorBeacon (obraz poglądowy)",
   heroCap: "Przykład efektu Hole",
   featuresIntro: "Mniej czasu na szukanie kursora. Rodzaj efektu i sposób wywołania ustawisz dokładnie tak, jak chcesz.",

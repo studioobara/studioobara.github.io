@@ -5,7 +5,7 @@ export default {
   body: [
     `Sur un grand écran, un écran ultralarge ou plusieurs moniteurs, le curseur de la souris disparaît vite. Quand vous ne savez plus où il se trouve, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,
     `Windows propose un réglage qui indique l’emplacement du pointeur quand vous appuyez sur la touche Ctrl (« Afficher l’emplacement du pointeur lorsque j’appuie sur la touche Ctrl »). CursorBeacon, lui, signale la position du curseur dès que vous secouez rapidement la souris.`,
-    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
+    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
     `Si vous voyez bien le curseur mais que vous <a href="@guides/active-window">ne savez pas quelle fenêtre est active</a>, utilisez <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Remettre le curseur au centre de l’écran`,
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: `Puis-je l’utiliser gratuitement ?`,
-      a: `Les fonctions de base restent gratuites, sans limite de durée. Pendant 15 jours à partir du premier lancement, les fonctions payantes sont incluses pour les essayer. Après ces 15 jours, les fonctions gratuites continuent de fonctionner. Les fonctions payantes s’achètent dans l’application, via le Microsoft Store.`,
+      a: `Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
     },
   ],
   end: {

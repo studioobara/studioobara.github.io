@@ -4,7 +4,7 @@ export default {
   category: `Evidenzia puntatore`,
   tagline: `Scuoti il mouse e lo ritrovi.`,
   lead: `Scuoti rapidamente il mouse e un effetto visivo segnala la posizione del puntatore. Utile con schermi grandi o più monitor.`,
-  note: `Le funzioni di base restano gratuite, senza limite di tempo. Per 15 giorni dal primo avvio sono incluse anche le funzioni a pagamento, da provare. Dopo quei 15 giorni, le funzioni gratuite continuano a funzionare. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+  note: `Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
   heroAlt: `Effetti di CursorBeacon: impulso, foro e beacon flare (immagine illustrativa)`,
   heroCap: `Esempio dell’effetto «foro» (scia residua)`,
   featuresIntro: `Meno tempo a cercare il puntatore. Dal tipo di effetto al modo di richiamarlo, ogni aspetto è configurabile nel dettaglio.`,

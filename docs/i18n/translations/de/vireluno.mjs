@@ -4,7 +4,7 @@ export default {
   "category": "Aufnahme und Anmerkung",
   "tagline": "Bildschirm aufnehmen, Bild verständlich machen.",
   "lead": "Von der Bildschirmaufnahme über Anmerkungen und Bildbearbeitung bis zur OCR. Auch „Vireluno PNG“ wird unterstützt: ein normales PNG, dessen Anmerkungen Sie erneut bearbeiten können.",
-  "note": "Bildschirmaufnahme, Anmerkungen wie Pfeile, Rahmen, Text und Mosaik, Texterkennung auf dem PC und das Speichern als Vireluno PNG bleiben ohne Zeitlimit und ohne Wasserzeichen kostenlos. Ab dem ersten Start sind 15 Tage lang auch kostenpflichtige Funktionen wie Scroll-Aufnahme und Lupe zum Ausprobieren dabei. Danach bleiben die kostenlosen Funktionen nutzbar. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store.",
+  "note": "Bildschirm aufnehmen und Pfeile, Rahmen, Text oder Mosaik einfügen: diese Grundfunktionen sind kostenlos. Diese Funktionen sind in der kostenlosen Version enthalten, und das Bild erhält kein Wasserzeichen. OCR und das Speichern als Vireluno PNG sind ebenfalls kostenlos. Scroll-Aufnahme und Lupe, die erweiterten Funktionen, können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie die kostenpflichtige Version brauchen.",
   "heroAlt": "Verständliche Bilder mit Pfeilen und Text erstellen",
   "heroCap": "Verständliche Bilder mit Pfeilen und Text erstellen",
   "featuresIntro": "Von der Aufnahme über Anmerkungen und Bearbeitung bis zur Texterkennung und zum Speichern: Alle Schritte für ein erklärendes Bild erledigen Sie in einem Tool. Das schnelle Hinzufügen von Pfeilen und Text orientiert sich an Skitch.",

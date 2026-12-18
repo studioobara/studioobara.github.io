@@ -5,7 +5,7 @@ export default {
   category: "Ponteiro do mouse",
   tagline: "Balance o mouse e encontre o ponteiro.",
   lead: "Balance o mouse rapidamente e um efeito visual mostra onde está o ponteiro. Ajuda em telas grandes e em configurações com vários monitores.",
-  note: "Os recursos básicos continuam gratuitos, sem prazo. Por 15 dias a partir da primeira execução, os recursos pagos também ficam incluídos para você experimentar. Depois desses 15 dias, os recursos gratuitos continuam funcionando. Os recursos pagos são uma compra no aplicativo, pela Microsoft Store.",
+  note: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
   heroAlt: "Efeitos do CursorBeacon: Pulse, Hole e Beacon flare (imagem ilustrativa)",
   heroCap: "Exemplo do efeito Hole (rastro)",
   featuresIntro: "Menos tempo procurando o ponteiro: do tipo de efeito à forma de chamá-lo, tudo pode ser configurado em detalhes.",

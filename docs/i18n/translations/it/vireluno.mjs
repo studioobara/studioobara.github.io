@@ -4,7 +4,7 @@ export default {
   category: `Cattura e annotazioni`,
   tagline: `Cattura lo schermo. Rendi l’immagine chiara.`,
   lead: `Dalla cattura dello schermo alle annotazioni, dalla modifica delle immagini all’OCR. Vireluno PNG è un normale PNG e le annotazioni restano modificabili.`,
-  note: `Cattura dello schermo, annotazioni come frecce, riquadri, testo e mosaico, riconoscimento del testo sul PC e salvataggio di un Vireluno PNG restano gratuiti, senza limite di tempo e senza filigrana. Per 15 giorni dal primo avvio sono incluse anche funzioni a pagamento come la cattura a scorrimento e la lente. Dopo quei 15 giorni, le funzioni gratuite continuano. Le funzioni a pagamento si acquistano dall’app tramite il Microsoft Store.`,
+  note: `Catturare lo schermo e aggiungere frecce, riquadri, testo o mosaico: queste funzioni di base sono gratuite. La versione gratuita le include, e sull’immagine non compare la filigrana. Anche l’OCR e il salvataggio di un Vireluno PNG sono gratuiti. Cattura a scorrimento e lente, le funzioni avanzate, si possono provare gratis per 15 giorni. In questo periodo valuta se ti serve la versione a pagamento.`,
   heroAlt: `Screenshot con frecce e testo creato con Vireluno`,
   heroCap: `Frecce e testo per un’immagine chiara`,
   featuresIntro: `Cattura, annotazioni, modifica, lettura del testo e salvataggio: tutto quello che serve a un’immagine esplicativa in un unico strumento. La rapidità con cui si aggiungono frecce e testo si ispira a Skitch.`,

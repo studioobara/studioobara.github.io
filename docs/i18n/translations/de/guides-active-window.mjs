@@ -5,7 +5,7 @@ export default {
   "body": [
     "Wenn viele Fenster geöffnet sind, ist manchmal nicht klar, welches Fenster aktiv ist und den Fokus hat. In diesem Fall hilft <a href=\"@focusaura\">FocusAura</a>.",
     "Besonders bei mehreren geöffneten Excel- oder anderen Office-Fenstern lässt sich kaum erkennen, welches gerade aktiv ist. FocusAura zeigt rund um das aktive Fenster ein Leuchten oder einen Neonring an. Auch der übrige Bereich lässt sich abdunkeln. Die Anzeige schalten Sie bequem über den Infobereich ein und aus.",
-    "Die Grundfunktionen bleiben ohne Zeitlimit kostenlos. Ab dem ersten Start sind 15 Tage lang auch die kostenpflichtigen Funktionen zum Ausprobieren dabei. Danach lassen sich die kostenlosen Funktionen weiter nutzen. Die kostenpflichtigen Funktionen gibt es als In-App-Kauf im Microsoft Store."
+    "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen."
   ],
   "faq": [
     {

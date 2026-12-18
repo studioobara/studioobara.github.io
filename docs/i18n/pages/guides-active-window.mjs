@@ -13,7 +13,7 @@ export default {
       "body": [
         "ウィンドウをいくつも開いていると、どれがアクティブか、どのウィンドウにフォーカスがあるのか、わからなくなることがあります。そのようなときは <a href=\"@focusaura\">FocusAura</a> が便利です。",
         "特に Excel など Office 製品をいくつも開いているとどれがアクティブかわかりません。FocusAura は、アクティブなウィンドウのまわりに、オーラやネオンリングを表示します。作業中以外の場所を暗くすることもできます。表示のオンとオフはトレイからも簡単に切り替え可能です。",
-        "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。"
+        "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。"
       ],
       "faq": [
         {
@@ -47,7 +47,7 @@ export default {
       "body": [
         "With several windows open, it is easy to lose track of which one is active, and which one has focus. <a href=\"@focusaura\">FocusAura</a> is the app for that.",
         "This is especially true with several Excel or other Office windows. FocusAura shows an aura or a neon ring around the active window, and it can dim everything else. You can turn the overlay on and off from the tray.",
-        "The core features stay free, with no time limit. For 15 days from the first launch, the paid features are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store."
+        "The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version."
       ],
       "faq": [
         {

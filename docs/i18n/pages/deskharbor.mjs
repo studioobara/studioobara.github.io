@@ -8,7 +8,7 @@ export default {
       "category": "デスクトップアクセス",
       "tagline": "いまの画面をそのままに、デスクトップへ。",
       "lead": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。",
-      "note": "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。",
+      "note": "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。",
       "heroAlt": "デスクトップを最小化せずに操作",
       "heroCap": "デスクトップを最小化せずに操作",
       "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。デスクトップにアクセスするために作業のリズムを崩したくない方、特にキーボード派の方にはぜひ一度お試しいただきたいアプリです。",
@@ -72,7 +72,7 @@ export default {
         },
         {
           "q": "無料で使えますか？",
-          "a": "基本の機能は、期限なく無料で使い続けられます。初回起動から15日間は、有料の機能も追加料金なしで試せます。15日を過ぎても、無料の機能はそのまま使えます。有料機能は Microsoft Store のアプリ内購入です。"
+          "a": "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。"
         }
       ],
       "related": [
@@ -87,7 +87,7 @@ export default {
       "category": "Desktop access",
       "tagline": "Reach the desktop without leaving the screen you are on.",
       "lead": "Open desktop files and shortcuts without minimizing. The icons you already use, in a small palette.",
-      "note": "The core features stay free, with no time limit. For 15 days from the first launch, the paid features are included to try. After those 15 days, the free features keep working. Paid features are an in-app purchase on Microsoft Store.",
+      "note": "The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version.",
       "heroAlt": "DeskHarbor palette over an open window",
       "heroCap": "The desktop, without minimizing",
       "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop. If you do not want to break your work rhythm just to reach the desktop, especially if you work from the keyboard, DeskHarbor is worth trying once.",

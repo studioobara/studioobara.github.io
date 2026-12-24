@@ -172,12 +172,20 @@ export default {
     "shotsHeading": "Android screenshots",
     "shots": [
       {
-        "alt": "Vireluno on a smartphone, with simple markup on the screen",
-        "cap": "Turn the features you care about into a clear picture with simple controls."
+        "alt": "Vireluno for Android edit screen",
+        "cap": "Place text and shapes, then move and resize what you selected."
       },
       {
-        "alt": "Editing Vireluno PNG annotations as objects",
-        "cap": "Images created in the Windows app can be reopened in Vireluno so annotations stay editable objects."
+        "alt": "Editing annotations on an image created in Vireluno for Windows",
+        "cap": "Open an image from the Windows app in Vireluno and the annotations stay editable objects."
+      },
+      {
+        "alt": "Markup on an email screenshot in Vireluno for Android",
+        "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, highlight, and numbered steps."
+      },
+      {
+        "alt": "Annotated Vireluno product page on a phone",
+        "cap": "Turn the features you care about into a clear picture with simple controls."
       }
     ]
   }

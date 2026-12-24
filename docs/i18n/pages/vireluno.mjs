@@ -151,8 +151,16 @@ export default {
             "cap": "文字や図形を置き、選択して位置と大きさを変えられます。"
           },
           {
-            "alt": "Vireluno PNG の注釈をオブジェクトとして編集する例",
+            "alt": "Windows版 Vireluno で作った注釈付き画像を、開いてオブジェクトとして編集する例",
             "cap": "Windows版で作成した画像も、Vireluno で開き直せば注釈をオブジェクトとして編集できます。"
+          },
+          {
+            "alt": "Android版 Vireluno でメール画面に注釈を加えた例",
+            "cap": "スクリーンショットや写真を開き、矢印・枠・ハイライト・連番で伝えたい箇所を示せます。"
+          },
+          {
+            "alt": "スマートフォンで Vireluno の紹介ページに注釈を加えた例",
+            "cap": "欲しい機能を、シンプルな操作で伝わる画像に。"
           }
         ],
         "faqHeading": "Android版についてよくある質問",
@@ -334,8 +342,16 @@ export default {
             "cap": "Place text and shapes, then move and resize what you selected."
           },
           {
-            "alt": "Editing Vireluno PNG annotations as objects",
-            "cap": "Images created in the Windows app can be reopened in Vireluno so annotations stay editable objects."
+            "alt": "Editing annotations on an image created in Vireluno for Windows",
+            "cap": "Open an image from the Windows app in Vireluno and the annotations stay editable objects."
+          },
+          {
+            "alt": "Markup on an email screenshot in Vireluno for Android",
+            "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, highlight, and numbered steps."
+          },
+          {
+            "alt": "Annotated Vireluno product page on a phone",
+            "cap": "Turn the features you care about into a clear picture with simple controls."
           }
         ],
         "faqHeading": "Android FAQ",
@@ -396,6 +412,8 @@ export default {
   ],
   "androidShots": [
     { "src": "vireluno-android-editor.webp" },
-    { "src": "vireluno-android-objects.webp" }
+    { "src": "vireluno-android-objects.webp" },
+    { "src": "vireluno-android-mail.webp" },
+    { "src": "vireluno-android-markup-site.webp" }
   ]
 };

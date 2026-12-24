@@ -1586,6 +1586,19 @@ body {
 .platform-shots {
   margin-bottom: 8px;
 }
+.platform-shots-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.platform-shots-grid .shot-card img {
+  object-fit: contain;
+  background: #f6f7f9;
+}
+@media (max-width: 720px) {
+  .platform-shots-grid {
+    grid-template-columns: 1fr;
+  }
+}
 .platform-faq-title {
   margin: 42px 0 20px;
   font-size: 20px;

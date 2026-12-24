@@ -426,7 +426,7 @@ ${featureItems(t.android.features, code)}
 ${
         p.androidShots?.length && t.android.shots?.length
           ? `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>
-     <div class="shot-grid two-up platform-shots">
+     <div class="shot-grid platform-shots${p.androidShots.length === 2 ? " two-up" : " platform-shots-grid"}">
 ${p.androidShots.map((s, i) => figure(s.src, t.android.shots[i], { primary: i === 0, size: s })).join("\n")}
      </div>`
           : ""

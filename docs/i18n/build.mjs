@@ -302,23 +302,30 @@ ${items}
    </section>`;
 };
 
-const figure = (src, s, { primary = false, size, mediaBox = false } = {}) => {
+const figure = (src, s, { primary = false, size, mediaBox = false, mediaClass = "" } = {}) => {
   const dim = size?.w ? ` height="${size.h}" width="${size.w}"` : "";
   const img = `       <img alt="${esc(s.alt)}"${dim} loading="lazy" src="/assets/screenshots/${src}"/>`;
-  const visual = mediaBox ? `       <div class="shot-media">\n${img}\n       </div>` : img;
+  const mediaCls = mediaClass ? ` shot-media-${mediaClass}` : "";
+  const visual = mediaBox ? `       <div class="shot-media${mediaCls}">\n${img}\n       </div>` : img;
   return `      <figure class="shot-card${primary ? " shot-primary" : ""}">
 ${visual}
        <figcaption>${esc(s.cap)}</figcaption>
       </figure>`;
 };
 
-/** Android: mixed portrait/landscape — equal 2-column grid, fixed media box (not Windows two-up). */
+/** Android: one row; portrait / landscape slots (see androidShots[].layout). */
 const androidShotsSection = (p, t) => {
   const shots = p.androidShots;
   const labels = t.android.shots;
   if (!shots?.length || !labels?.length) return "";
   const card = (s, i, opts = {}) =>
-    figure(s.src, labels[i], { primary: i === 0, size: s, mediaBox: true, ...opts });
+    figure(s.src, labels[i], {
+      primary: i === 0,
+      size: s,
+      mediaBox: true,
+      mediaClass: s.layout === "landscape" ? "landscape" : "portrait",
+      ...opts,
+    });
   let html = `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>\n`;
   if (shots.length === 1) {
     html += `     <div class="shot-grid platform-shots-android platform-shots-android-single">\n${card(shots[0], 0)}\n     </div>`;

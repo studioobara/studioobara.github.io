@@ -180,10 +180,6 @@ export default {
         "cap": "Open an image from the Windows app in Vireluno and the annotations stay editable objects."
       },
       {
-        "alt": "Markup on an email screenshot in Vireluno for Android",
-        "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, highlight, and numbered steps."
-      },
-      {
         "alt": "Annotated Vireluno product page on a phone",
         "cap": "The features you want, with simple controls."
       }

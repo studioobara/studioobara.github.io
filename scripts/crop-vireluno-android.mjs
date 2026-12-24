@@ -21,12 +21,6 @@ const SRC = [
     maxW: 520,
   },
   {
-    in: path.join(BASE, "Vireluno-1798117466320-00752ddf-abcc-43ff-b475-67f8c348e7d1.png"),
-    out: "vireluno-android-mail.webp",
-    crop: { left: 0.008, top: 0.03, width: 0.984, height: 0.94 },
-    maxW: 520,
-  },
-  {
     in: path.join(BASE, "Vireluno-1798118257901__1_-1877696f-4d2d-4e08-92d5-3975f0abb9f2.png"),
     out: "vireluno-android-markup-site.webp",
     crop: { left: 0.03, top: 0.075, width: 0.94, height: 0.83 },

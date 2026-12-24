@@ -155,10 +155,6 @@ export default {
             "cap": "Windows版で作成した画像も、Vireluno で開き直せば注釈をオブジェクトとして編集できます。"
           },
           {
-            "alt": "Android版 Vireluno でメール画面に注釈を加えた例",
-            "cap": "スクリーンショットや写真を開き、矢印・枠・ハイライト・連番で伝えたい箇所を示せます。"
-          },
-          {
             "alt": "スマートフォンで Vireluno の紹介ページに注釈を加えた例",
             "cap": "欲しい機能を、シンプルな操作で。"
           }
@@ -346,10 +342,6 @@ export default {
             "cap": "Open an image from the Windows app in Vireluno and the annotations stay editable objects."
           },
           {
-            "alt": "Markup on an email screenshot in Vireluno for Android",
-            "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, highlight, and numbered steps."
-          },
-          {
             "alt": "Annotated Vireluno product page on a phone",
             "cap": "The features you want, with simple controls."
           }
@@ -411,9 +403,8 @@ export default {
     }
   ],
   "androidShots": [
-    { "src": "vireluno-android-editor.webp" },
-    { "src": "vireluno-android-objects.webp" },
-    { "src": "vireluno-android-mail.webp" },
-    { "src": "vireluno-android-markup-site.webp" }
+    { "src": "vireluno-android-editor.webp", "layout": "portrait" },
+    { "src": "vireluno-android-objects.webp", "layout": "landscape" },
+    { "src": "vireluno-android-markup-site.webp", "layout": "portrait" }
   ]
 };

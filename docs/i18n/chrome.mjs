@@ -23,6 +23,9 @@ export const CHROME = {
     home: "HOME",
     privacy: "Privacy",
     contact: "Contact",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "プラットフォーム",
   },
   en: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -44,6 +47,9 @@ export const CHROME = {
     home: "Home",
     privacy: "Privacy",
     contact: "Contact",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Platform",
   },
   ko: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -65,6 +71,9 @@ export const CHROME = {
     home: "홈",
     privacy: "개인정보 처리방침",
     contact: "문의",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "플랫폼",
   },
   "zh-Hans": {
     brandSub: "SOFTWARE PRODUCTS",
@@ -86,6 +95,9 @@ export const CHROME = {
     home: "首页",
     privacy: "隐私政策",
     contact: "联系我们",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "平台",
   },
   "zh-Hant": {
     brandSub: "SOFTWARE PRODUCTS",
@@ -107,6 +119,9 @@ export const CHROME = {
     home: "首頁",
     privacy: "隱私權政策",
     contact: "聯絡我們",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "平台",
   },
   fr: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -128,6 +143,9 @@ export const CHROME = {
     home: "Accueil",
     privacy: "Confidentialité",
     contact: "Contact",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Plateforme",
   },
   de: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -149,6 +167,9 @@ export const CHROME = {
     home: "Startseite",
     privacy: "Datenschutz",
     contact: "Kontakt",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Plattform",
   },
   it: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -170,6 +191,9 @@ export const CHROME = {
     home: "Home",
     privacy: "Privacy",
     contact: "Contatti",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Piattaforma",
   },
   es: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -191,6 +215,9 @@ export const CHROME = {
     home: "Inicio",
     privacy: "Privacidad",
     contact: "Contacto",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Plataforma",
   },
   "pt-BR": {
     brandSub: "SOFTWARE PRODUCTS",
@@ -212,6 +239,9 @@ export const CHROME = {
     home: "Início",
     privacy: "Privacidade",
     contact: "Contato",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Plataforma",
   },
   pl: {
     brandSub: "SOFTWARE PRODUCTS",
@@ -233,6 +263,9 @@ export const CHROME = {
     home: "Strona główna",
     privacy: "Prywatność",
     contact: "Kontakt",
+    platformWindows: "Windows",
+    platformAndroid: "Android",
+    platformNavAria: "Platforma",
   },
 };
 

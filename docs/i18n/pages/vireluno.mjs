@@ -4,10 +4,12 @@ export default {
   "langs": {
     "ja": {
       "title": "Vireluno | 画面を撮る。伝わる画像に仕上げる。 | Studio Obara",
-      "desc": "画面キャプチャから矢印や文字の注釈、画像編集、OCRまでを一つの Windows アプリで。注釈をあとから直せる「Vireluno PNG」は普通の PNG としても使えます。モザイクや黒塗り、PDF のサムネイル選択にも対応する Vireluno。画面キャプチャと注釈を一つのアプリにまとめた機能紹介です。",
+      "desc": "Windowsでは画面キャプチャから注釈・OCR・PDFまで（Windows 10/11）。Androidでは写真やスクショに矢印や文字を足して共有できます。Vireluno PNGでPCとスマホをつなぎ、注釈をあとから直せます。アカウント不要。Android版はGoogle Playで近日公開です。",
       "category": "キャプチャ・画像注釈",
       "tagline": "画面を撮る。伝わる画像に仕上げる。",
-      "lead": "画面キャプチャから注釈・画像編集・OCRまで。通常のPNGとして使いながら注釈を再編集できる「Vireluno PNG」にも対応しています。",
+      "lead": "Windows では画面キャプチャから、スマートフォンでは写真やスクリーンショットから。説明用の矢印や文字を足し、普通の PNG のまま注釈だけあとから直せる「Vireluno PNG」で、PC と Android を行き来できます。",
+      "heroNote": "Windows版は Microsoft Store で配信中です。Android版は Google Play で近日公開予定です。",
+      "windowsHeading": "Windows版の機能",
       "note": "画面を撮って、矢印や枠、文字、モザイクを入れるといった、基本操作はすべて無料です。OCRやVireluno PNG の保存も無料で、画像に透かしも入りません。スクロールキャプチャ、部分拡大、スマートガイドによる注釈の整列・等間隔配置（スマートガイド自体は無料）、ICOやPDFの読み込み、WebP・AVIF・PDFでの保存、コンパクトキャプチャバーも、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。",
       "heroAlt": "矢印・文字で伝わる画像を作成",
       "heroCap": "矢印・文字で伝わる画像を作成",
@@ -108,6 +110,76 @@ export default {
           "a": "@note"
         }
       ],
+      "android": {
+        "heading": "Android版",
+        "status": "Google Play で近日公開",
+        "jumpLabel": "Android版の詳細",
+        "lead": "写真やスクリーンショットを開き、矢印や文字・連番・モザイクなどを足して、そのまま共有できます。Windows 版と同じ Vireluno PNG なら、PC で付けた注釈をスマホで直したり、逆に Android で書き込んだ注釈を PC で続きから編集したりできます。",
+        "note": "編集は端末内で行います。アカウントは不要で、画像を開発者のサーバーへ送りません。広告やアクセス解析も使いません。写真フォルダ全体へのアクセスは求めず、選んだ画像か、他のアプリから「共有」で渡された画像だけを開きます。保存先はギャラリーの Pictures/Vireluno で、Vireluno PNG・通常の PNG・JPEG から選べます。共有・コピーは Vireluno PNG です。料金や配布形態は、公開時の Google Play の掲載に従います。",
+        "featuresIntro": "スマホでも、説明用の画像を仕上げるまでの一連の操作を Vireluno ひとつで扱えます。",
+        "features": [
+          {
+            "h": "写真・スクショを開く",
+            "p": "端末の画像を選んで開けます（カメラの HEIC にも対応）。他のアプリから画像を共有して Vireluno を起動することもできます。"
+          },
+          {
+            "h": "Windows版と Vireluno PNG でつなぐ",
+            "p": "Windows 版で保存した Vireluno PNG を開き、注釈を直せます。Android で付けた注釈も、Vireluno PNG として保存すれば Windows 版で編集を続けられます。",
+            "hl": true
+          },
+          {
+            "h": "注釈ツール",
+            "p": "矢印、直線、矩形、楕円、ペン、文字、連番、蛍光ペン、モザイク、黒塗り。選択して移動・サイズ変更、前面／背面、削除もできます。"
+          },
+          {
+            "h": "トリミングと回転",
+            "p": "90 度回転とトリミングに対応。元に戻す・やり直しもあります。"
+          },
+          {
+            "h": "共有・保存・コピー",
+            "p": "共有とクリップボードへのコピーは Vireluno PNG（あとから注釈を直せる形式）です。ギャラリーへは Vireluno PNG、通常の PNG、JPEG から選んで保存できます。"
+          },
+          {
+            "h": "端末内で完結",
+            "p": "Android 10 以降。表示言語は端末に合わせます（日本語、英語、韓国語、中国語（簡体字・繁体字）、フランス語、ドイツ語、イタリア語、スペイン語、ポルトガル語（ブラジル）、ポーランド語）。"
+          }
+        ],
+        "privacyLine": "Android版のプライバシー要約はアプリ内にあり、全文（英語）は <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a> です。",
+        "shotsHeading": "Android版の画面",
+        "shots": [
+          {
+            "alt": "Android版 Vireluno でメール画面に注釈を加えた例",
+            "cap": "スクリーンショットや写真を開き、矢印・枠・連番などで伝えたい箇所を示せます。"
+          },
+          {
+            "alt": "Vireluno PNG の注釈をオブジェクトとして編集する例",
+            "cap": "Windows版で作成した画像も、Vireluno で開き直せば注釈をオブジェクトとして編集できます。"
+          }
+        ],
+        "faqHeading": "Android版についてよくある質問",
+        "faq": [
+          {
+            "q": "Android版でも画面キャプチャできますか？",
+            "a": "組み込みの画面キャプチャ機能はありません。スクリーンショットや写真を開くか、他のアプリから「共有」で画像を渡してください。"
+          },
+          {
+            "q": "Windows版との違いは何ですか？",
+            "a": "画面キャプチャ（スクロールキャプチャ含む）、OCR、PDF の取り込みなどは Windows 版のみです。注釈の描き方と Vireluno PNG による再編集は、両方で共通です。"
+          },
+          {
+            "q": "PC で付けた絵文字や部分拡大は、Android でも編集できますか？",
+            "a": "Android では新しく置けない種類の注釈も、開いたときは表示されます。Vireluno PNG として保存すれば、そのまま残ります。"
+          },
+          {
+            "q": "モザイクや黒塗りは、相手に送っても戻せませんか？",
+            "a": "はい。モザイクと黒塗りは画像に焼き込まれるため、隠した部分はもとに戻せません。"
+          },
+          {
+            "q": "読み込める画像形式は？",
+            "a": "JPEG、PNG、WebP、GIF、BMP、HEIC（端末が読める場合）、および Vireluno PNG です。"
+          }
+        ]
+      },
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a>のホットコーナーから、撮影用の Vireluno Capture を開けます。",
         "<a href=\"@iconblind\">IconBlind</a>でアイコンを隠してから、すっきりしたデスクトップをキャプチャできます。",
@@ -116,10 +188,12 @@ export default {
     },
     "en": {
       "title": "Vireluno | Capture the screen. Make the picture explain itself. | Studio Obara",
-      "desc": "Annotate a Windows screenshot with arrows and text you can edit again. Mosaic and blackout are baked in. Text recognition stays on the PC. Still a normal PNG.",
+      "desc": "On Windows: screen capture, markup, OCR, and PDF. On Android: annotate photos or screenshots. Vireluno PNG links PC and phone. No account. Google Play soon.",
       "category": "Capture and markup",
       "tagline": "Capture the screen. Make the picture explain itself.",
-      "lead": "From capture through markup, image edits, and OCR. A Vireluno PNG is still a normal PNG, and you can edit the annotations again.",
+      "lead": "On Windows, start from a screen capture. On your phone, open a photo or screenshot. Add arrows and text, then keep the annotations editable in a normal PNG—Vireluno PNG works on both PC and Android.",
+      "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+      "windowsHeading": "Windows features",
       "note": "Capturing the screen and adding arrows, frames, text, or mosaic is free. OCR and saving a Vireluno PNG are free too, and images have no watermark. Scroll capture, the magnifier, aligning and spacing annotations with smart guides (the guides themselves are free), importing ICO and PDF, saving as WebP, AVIF, or PDF, and the compact capture bar are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription.",
       "heroAlt": "A screenshot with arrows and text in Vireluno",
       "heroCap": "Arrows and text on a capture",
@@ -220,6 +294,76 @@ export default {
           "a": "@note"
         }
       ],
+      "android": {
+        "heading": "Android",
+        "status": "Coming soon on Google Play",
+        "jumpLabel": "Android details",
+        "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
+        "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+        "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+        "features": [
+          {
+            "h": "Open photos and screenshots",
+            "p": "Pick an image on the device (including HEIC when supported). Other apps can send an image to Vireluno through Android Share."
+          },
+          {
+            "h": "Linked with Windows through Vireluno PNG",
+            "p": "Open a Vireluno PNG from Windows and edit the annotations. Save from Android as Vireluno PNG and continue on the PC.",
+            "hl": true
+          },
+          {
+            "h": "Markup tools",
+            "p": "Arrows, lines, rectangles, ellipses, pen, text, numbered steps, highlight, mosaic, and blackout. Select, move, resize, reorder, and delete."
+          },
+          {
+            "h": "Crop and rotate",
+            "p": "Rotate in 90° steps and crop. Undo and redo are included."
+          },
+          {
+            "h": "Share, save, copy",
+            "p": "Share and clipboard copy use Vireluno PNG so annotations stay editable. Gallery save lets you choose Vireluno PNG, plain PNG, or JPEG."
+          },
+          {
+            "h": "On the device",
+            "p": "Android 10 or later. UI language follows the device (Japanese, English, Korean, simplified and traditional Chinese, French, German, Italian, Spanish, Brazilian Portuguese, Polish)."
+          }
+        ],
+        "privacyLine": "A short summary is in the app. The full policy (English) is the <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a>.",
+        "shotsHeading": "Android screenshots",
+        "shots": [
+          {
+            "alt": "Markup on an email screenshot in Vireluno for Android",
+            "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, and numbered steps."
+          },
+          {
+            "alt": "Editing Vireluno PNG annotations as objects",
+            "cap": "Images created in the Windows app can be reopened in Vireluno so annotations stay editable objects."
+          }
+        ],
+        "faqHeading": "Android FAQ",
+        "faq": [
+          {
+            "q": "Does the Android app capture the screen?",
+            "a": "There is no built-in capture. Open a screenshot or photo, or send an image from another app with Share."
+          },
+          {
+            "q": "How is it different from Windows?",
+            "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
+          },
+          {
+            "q": "Can Android edit emoji or magnifier marks from the PC?",
+            "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+          },
+          {
+            "q": "If I send mosaic or blackout, can someone undo it?",
+            "a": "No. Mosaic and blackout are baked into the image."
+          },
+          {
+            "q": "Which image formats can it open?",
+            "a": "JPEG, PNG, WebP, GIF, BMP, HEIC when the device supports it, and Vireluno PNG."
+          }
+        ]
+      },
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a> can open Vireluno Capture from a hot corner.",
         "<a href=\"@iconblind\">IconBlind</a> can hide icons before you capture a clean desktop.",
@@ -251,5 +395,9 @@ export default {
     {
       "src": "vireluno-ocr.png"
     }
+  ],
+  "androidShots": [
+    { "src": "vireluno-android-editor.webp" },
+    { "src": "vireluno-android-objects.webp" }
   ]
 };

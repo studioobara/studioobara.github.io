@@ -154,6 +154,23 @@ const faqNode = (faq, note) => ({
   })),
 });
 
+const featureItems = (features, code) =>
+  features
+    .map((f, i) => `      <li${f.hl ? ' class="feature-highlight"' : ""}>
+       <span class="feature-index">${String(i + 1).padStart(2, "0")}</span>
+       <h3>${esc(f.h)}</h3>
+       <p>${linkify(f.p, code)}</p>
+      </li>`)
+    .join("\n");
+
+const faqListHtml = (faq, code, note) =>
+  faq
+    .map((f) => `      <li>
+       <h3>${esc(f.q)}</h3>
+       <p>${linkify(f.a === "@note" ? note : f.a, code)}</p>
+      </li>`)
+    .join("\n");
+
 function head(page, code, { title, desc, ld, image, extraHead = "" }) {
   const lang = byCode[code];
   const url = ORIGIN + urlPath(code, page.key);
@@ -303,6 +320,13 @@ function renderProduct(p, code) {
   const storeUrl = p.storeUrl || `https://apps.microsoft.com/detail/${p.storeId}`;
   const storeLabel = booth ? c.booth : c.store;
 
+  const multi = Boolean(t.android);
+  const androidFaqSet = multi ? new Set(t.android.faq) : null;
+  const allFaq = multi ? [...t.faq, ...t.android.faq] : t.faq;
+  const faqAnswer = (f) => {
+    if (f.a === "@note") return androidFaqSet?.has(f) ? t.android.note : t.note;
+    return f.a;
+  };
   const ld = [
     orgNode(code),
     {
@@ -312,7 +336,7 @@ function renderProduct(p, code) {
       operatingSystem: "Windows 10, Windows 11",
       inLanguage: code,
       description: t.desc,
-      url,
+      url: multi ? `${url}#windows` : url,
       image: `${ORIGIN}/assets/icons/${p.icon}`,
       author: { "@id": `${ORIGIN}/#org` },
       publisher: { "@id": `${ORIGIN}/#org` },
@@ -322,6 +346,23 @@ function renderProduct(p, code) {
         ...(t.rowsCatalog ? rowCatalogItems(t.rowsCatalog).map((i) => i.h) : []),
       ],
     },
+    ...(multi
+      ? [
+          {
+            "@type": "SoftwareApplication",
+            name: `${name} (Android)`,
+            applicationCategory: "UtilitiesApplication",
+            operatingSystem: "Android 10+",
+            inLanguage: code,
+            description: t.android.lead,
+            url: `${url}#android`,
+            image: `${ORIGIN}/assets/icons/${p.icon}`,
+            author: { "@id": `${ORIGIN}/#org` },
+            publisher: { "@id": `${ORIGIN}/#org` },
+            featureList: t.android.features.map((f) => f.h),
+          },
+        ]
+      : []),
     {
       "@type": "BreadcrumbList",
       itemListElement: [
@@ -329,7 +370,10 @@ function renderProduct(p, code) {
         { "@type": "ListItem", position: 2, name, item: url },
       ],
     },
-    faqNode(t.faq, t.note),
+    faqNode(
+      allFaq.map((f) => ({ q: f.q, a: faqAnswer(f) })),
+      ""
+    ),
     ...(t.rowsCatalog
       ? [
           {
@@ -364,13 +408,36 @@ ${card.p.map((x) => `       <p>${linkify(x, code)}</p>`).join("\n")}
    </section>`
     : "";
 
-  const features = t.features
-    .map((f, i) => `      <li${f.hl ? ' class="feature-highlight"' : ""}>
-       <span class="feature-index">${String(i + 1).padStart(2, "0")}</span>
-       <h3>${esc(f.h)}</h3>
-       <p>${linkify(f.p, code)}</p>
-      </li>`)
-    .join("\n");
+  const features = featureItems(t.features, code);
+
+  const androidSection = multi
+    ? `
+   <section class="features-section platform-section" id="android" aria-labelledby="android-title">
+    <div class="container">
+     <div class="section-kicker">ANDROID</div>
+     <h2 id="android-title">${esc(t.android.heading)}</h2>
+     <p class="platform-status"><span class="button platform-soon">${esc(t.android.status)}</span></p>
+     <p class="features-intro">${esc(t.android.lead)}</p>
+     <ul class="feature-list rich-features">
+${featureItems(t.android.features, code)}
+     </ul>
+     <p class="platform-note">${esc(t.android.note)}</p>
+     <p class="platform-privacy">${linkify(t.android.privacyLine, code)}</p>
+${
+        p.androidShots?.length && t.android.shots?.length
+          ? `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>
+     <div class="shot-grid two-up platform-shots">
+${p.androidShots.map((s, i) => figure(s.src, t.android.shots[i], { primary: i === 0, size: s })).join("\n")}
+     </div>`
+          : ""
+      }
+     <h3 class="platform-faq-title" id="faq-android-title">${esc(t.android.faqHeading)}</h3>
+     <ul class="feature-list rich-features">
+${faqListHtml(t.android.faq, code, t.android.note)}
+     </ul>
+    </div>
+   </section>`
+    : "";
 
   const shots = p.shots.map((s, i) => figure(s.src, t.shots[i], { primary: i === 0, size: s })).join("\n");
   const gallery = p.gallery
@@ -404,18 +471,35 @@ ${t.related.map((r) => `      <li>${linkify(r, code)}</li>`).join("\n")}
        <span class="detail-icon">
         <img alt="${esc(c.iconAlt(name))}" height="88" loading="lazy" src="/assets/icons/${p.icon}" width="88"/>
        </span>
-       <span class="detail-category">${esc(t.category)} <span class="os-badge os-badge-detail">Windows 10 / 11</span></span>
+       <span class="detail-category">${esc(t.category)}${
+         multi
+           ? ` <span class="os-badge os-badge-detail">Windows 10 / 11</span><span class="os-badge os-badge-detail">Android 10+</span>`
+           : ` <span class="os-badge os-badge-detail">Windows 10 / 11</span>`
+       }</span>
       </div>
       <h1>${name}</h1>
       <h2>${esc(t.tagline)}</h2>
       <p class="detail-lead">${esc(t.lead)}</p>
+      ${multi ? `<p class="platform-note hero-platform-note">${esc(t.heroNote)}</p>` : ""}
       <div class="detail-buttons">
        <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
-       ${p.altLink
-         ? `<a class="quiet-link" href="${p.altLink}" rel="noopener noreferrer" target="_blank">${esc(c.vector)} ${ARROW}</a>`
-         : `<a class="quiet-link" href="#features">${esc(c.features)} &darr;</a>`}
+       ${
+         multi
+           ? `<a class="button platform-outline" href="#android">${esc(t.android.jumpLabel)} &darr;</a>`
+           : p.altLink
+             ? `<a class="quiet-link" href="${p.altLink}" rel="noopener noreferrer" target="_blank">${esc(c.vector)} ${ARROW}</a>`
+             : `<a class="quiet-link" href="#${multi ? "windows" : "features"}">${esc(c.features)} &darr;</a>`
+       }
       </div>
-      <p class="detail-note">${esc(t.note)}</p>
+      ${
+        multi
+          ? `<nav class="platform-jump" aria-label="${esc(c.platformNavAria)}">
+       <a href="#windows">${esc(c.platformWindows)}</a>
+       <a href="#android">${esc(c.platformAndroid)}</a>
+      </nav>`
+          : ""
+      }
+      ${multi ? "" : `<p class="detail-note">${esc(t.note)}</p>`}
      </div>
      <div class="detail-art">
       <figure class="detail-preview">
@@ -425,16 +509,17 @@ ${t.related.map((r) => `      <li>${linkify(r, code)}</li>`).join("\n")}
      </div>
     </div>
    </section>${concept}
-   <section class="features-section" id="features">
+   <section class="features-section" id="${multi ? "windows" : "features"}"${multi ? ' aria-labelledby="windows-title"' : ""}>
     <div class="container">
-     <div class="section-kicker">WHAT IT DOES</div>
-     <h2>${esc(c.featuresH2(name))}</h2>
+     <div class="section-kicker">${multi ? "WINDOWS" : "WHAT IT DOES"}</div>
+     <h2 id="${multi ? "windows-title" : "features-title"}">${multi ? esc(t.windowsHeading) : esc(c.featuresH2(name))}</h2>
      <p class="features-intro">${esc(t.featuresIntro)}</p>
      <ul class="feature-list rich-features">
 ${features}
      </ul>
+     ${multi ? `<p class="platform-note">${esc(t.note)}</p>` : ""}
     </div>
-   </section>${rowsCatalogSection(t)}
+   </section>${androidSection}${rowsCatalogSection(t)}
    <section class="screenshot-section">
     <div class="container">
      <div class="section-kicker">PRODUCT PREVIEW</div>
@@ -451,7 +536,10 @@ ${faqSection(t, c, code, { relatedHtml: related })}
       <h2>${esc(c.endTitle(name))}</h2>
       <p>${esc(c.endText)}</p>
      </div>
-     <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
+     <div class="end-buttons">
+      <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
+      ${multi ? `<span class="button platform-soon">${esc(t.android.status)}</span>` : ""}
+     </div>
     </div>
    </section>`;
 

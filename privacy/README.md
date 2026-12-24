@@ -13,7 +13,8 @@ Use lowercase slugs in Store and partner listings (`iconblind`, not `IconBlind`)
 - **DeskHarbor** — https://studioobara.github.io/privacy/deskharbor
 - **LazySwitch** — https://studioobara.github.io/privacy/lazyswitch
 - **MemoPalette (MemoPal)** — https://studioobara.github.io/privacy/memopalette
-- **Vireluno** — https://studioobara.github.io/privacy/vireluno
+- **Vireluno (Windows)** — https://studioobara.github.io/privacy/vireluno
+- **Vireluno (Android)** — https://studioobara.github.io/privacy/vireluno-android
 - **CursorBeacon** — https://studioobara.github.io/privacy/cursorbeacon
 - **FocusAura** — https://studioobara.github.io/privacy/focusaura
 - **IconBlind** — https://studioobara.github.io/privacy/iconblind

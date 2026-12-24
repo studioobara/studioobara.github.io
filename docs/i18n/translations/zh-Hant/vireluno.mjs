@@ -146,7 +146,6 @@ export default {
         "p": "Android 10 or later. UI language follows the device (Japanese, English, Korean, simplified and traditional Chinese, French, German, Italian, Spanish, Brazilian Portuguese, Polish)."
       }
     ],
-    "privacyLine": "A short summary is in the app. The full policy (English) is the <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a>.",
     "faqHeading": "Android FAQ",
     "faq": [
       {
@@ -173,8 +172,8 @@ export default {
     "shotsHeading": "Android screenshots",
     "shots": [
       {
-        "alt": "Markup on an email screenshot in Vireluno for Android",
-        "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, and numbered steps."
+        "alt": "Vireluno on a smartphone, with simple markup on the screen",
+        "cap": "Turn the features you care about into a clear picture with simple controls."
       },
       {
         "alt": "Editing Vireluno PNG annotations as objects",

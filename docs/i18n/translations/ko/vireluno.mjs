@@ -146,7 +146,6 @@ export default {
         "p": "Android 10 이상. UI 언어는 기기에 맞춥니다(일본어, 영어, 한국어, 중국어 간·번체, 프랑스어, 독일어, 이탈리아어, 스페인어, 브라질 포르투갈어, 폴란드어)."
       }
     ],
-    "privacyLine": "A short summary is in the app. The full policy (English) is the <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a>.",
     "faqHeading": "Android 버전 FAQ",
     "faq": [
       {
@@ -173,8 +172,8 @@ export default {
     "shotsHeading": "Android 버전 화면",
     "shots": [
       {
-        "alt": "Android Vireluno에서 메일 화면에 주석을 넣은 예",
-        "cap": "스크린샷이나 사진을 열고 화살표·테두리·연번으로 전달할 부분을 표시할 수 있습니다."
+        "alt": "스마트폰에서 Vireluno(주석이 있는 화면)",
+        "cap": "필요한 기능을 단순한 조작으로 전달되는 이미지로."
       },
       {
         "alt": "Vireluno PNG 주석을 오브젝트로 편집하는 예",

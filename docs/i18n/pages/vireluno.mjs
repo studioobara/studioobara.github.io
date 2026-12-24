@@ -144,12 +144,11 @@ export default {
             "p": "Android 10 以降。表示言語は端末に合わせます（日本語、英語、韓国語、中国語（簡体字・繁体字）、フランス語、ドイツ語、イタリア語、スペイン語、ポルトガル語（ブラジル）、ポーランド語）。"
           }
         ],
-        "privacyLine": "Android版のプライバシー要約はアプリ内にあり、全文（英語）は <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a> です。",
         "shotsHeading": "Android版の画面",
         "shots": [
           {
-            "alt": "Android版 Vireluno でメール画面に注釈を加えた例",
-            "cap": "スクリーンショットや写真を開き、矢印・枠・連番などで伝えたい箇所を示せます。"
+            "alt": "Android版 Vireluno の編集画面",
+            "cap": "文字や図形を置き、選択して位置と大きさを変えられます。"
           },
           {
             "alt": "Vireluno PNG の注釈をオブジェクトとして編集する例",
@@ -328,12 +327,11 @@ export default {
             "p": "Android 10 or later. UI language follows the device (Japanese, English, Korean, simplified and traditional Chinese, French, German, Italian, Spanish, Brazilian Portuguese, Polish)."
           }
         ],
-        "privacyLine": "A short summary is in the app. The full policy (English) is the <a href=\"https://studioobara.github.io/privacy/vireluno-android\">Vireluno (Android) privacy policy</a>.",
         "shotsHeading": "Android screenshots",
         "shots": [
           {
-            "alt": "Markup on an email screenshot in Vireluno for Android",
-            "cap": "Open a screenshot or photo and point out what matters with arrows, boxes, and numbered steps."
+            "alt": "Vireluno for Android edit screen",
+            "cap": "Place text and shapes, then move and resize what you selected."
           },
           {
             "alt": "Editing Vireluno PNG annotations as objects",

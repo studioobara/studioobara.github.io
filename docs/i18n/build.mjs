@@ -422,7 +422,7 @@ ${card.p.map((x) => `       <p>${linkify(x, code)}</p>`).join("\n")}
 ${featureItems(t.android.features, code)}
      </ul>
      <p class="platform-note">${esc(t.android.note)}</p>
-     <p class="platform-privacy">${linkify(t.android.privacyLine, code)}</p>
+     ${t.android.privacyLine ? `<p class="platform-privacy">${linkify(t.android.privacyLine, code)}</p>` : ""}
 ${
         p.androidShots?.length && t.android.shots?.length
           ? `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>

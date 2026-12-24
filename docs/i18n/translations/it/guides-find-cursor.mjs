@@ -5,7 +5,7 @@ export default {
   body: [
     `Su un monitor grande, uno schermo ultrawide o più monitor è facile perdere il puntatore del mouse. Quando non sai dove si trovi, <a href="@cursorbeacon">CursorBeacon</a> è la soluzione giusta.`,
     `Windows ha un’impostazione che mostra la posizione del puntatore quando premi il tasto Ctrl. CursorBeacon la rivela quando scuoti rapidamente il mouse.`,
-    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
+    `Puoi scegliere il tipo di effetto: impulso, scintille di luce, cerchio semplice e altri. Si possono impostare anche colore, intensità, sensibilità dello scuotimento e la scia che segue sempre il puntatore. Trovare il puntatore scuotendo il mouse, con un cerchio semplice o un foro, si può fare nella versione gratuita. Anche la sensibilità dello scuotimento e l’avvio con Windows sono gratuiti. Altri effetti, come impulso e fascio, il cambio di colore o intensità e il cambio della scorciatoia si possono provare gratis per 15 giorni dal primo avvio. In questo periodo valuta se ti serve la versione a pagamento. Dopo 15 giorni le funzioni di base restano gratuite. Per continuare a usare queste funzioni basta un acquisto unico sul Microsoft Store. Non è un abbonamento.`,
     `Se il puntatore lo vedi, ma <a href="@guides/active-window">non capisci qual è la finestra attiva</a>, usa <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Riportare il puntatore al centro dello schermo`,
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: `Posso usarlo gratis?`,
-      a: `Le funzioni di base sono nella versione gratuita. Anche quelle a pagamento si possono provare gratis per 15 giorni. In questo periodo valuta se ti servono.`,
+      a: `Trovare il puntatore scuotendo il mouse, con un cerchio semplice o un foro, si può fare nella versione gratuita. Anche la sensibilità dello scuotimento e l’avvio con Windows sono gratuiti. Altri effetti, come impulso e fascio, il cambio di colore o intensità e il cambio della scorciatoia si possono provare gratis per 15 giorni dal primo avvio. In questo periodo valuta se ti serve la versione a pagamento. Dopo 15 giorni le funzioni di base restano gratuite. Per continuare a usare queste funzioni basta un acquisto unico sul Microsoft Store. Non è un abbonamento.`,
     },
   ],
   end: {

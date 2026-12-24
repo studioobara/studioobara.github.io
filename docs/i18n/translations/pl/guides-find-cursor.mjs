@@ -5,7 +5,7 @@ export default {
   body: [
     `Na dużym monitorze, ultrapanoramicznym ekranie albo przy kilku monitorach łatwo zgubić kursor myszy. Gdy nie wiadomo, gdzie jest, przyda się <a href="@cursorbeacon">CursorBeacon</a>.`,
     `Windows potrafi pokazać położenie wskaźnika po naciśnięciu klawisza Ctrl. CursorBeacon pokazuje je, gdy szybko potrząśniesz myszą.`,
-    `Do wyboru są między innymi impuls, rozbłysk światła i prosty okrąg. Ustawisz kolor, siłę, czułość potrząśnięcia i podążanie za wskaźnikiem. Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.`,
+    `Do wyboru są między innymi impuls, rozbłysk światła i prosty okrąg. Ustawisz kolor, siłę, czułość potrząśnięcia i podążanie za wskaźnikiem. Znalezienie wskaźnika przez potrząśnięcie myszą, z prostym kołem albo z efektem Hole, jest dostępne w wersji bezpłatnej. Czułość potrząśnięcia i uruchamianie razem z Windows też są bezpłatne. Inne efekty, takie jak impuls i Beacon flare, zmiana koloru lub siły oraz zmiana skrótu można wypróbować bez opłat przez 15 dni od pierwszego uruchomienia. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna. Po 15 dniach funkcje podstawowe nadal są bezpłatne. Aby dalej korzystać z tych funkcji, wystarczy jednorazowy zakup w Microsoft Store. To nie jest subskrypcja.`,
     `Jeśli wskaźnik widać, ale <a href="@guides/active-window">nie wiadomo, które okno jest aktywne</a>, przyda się <a href="@focusaura">FocusAura</a>.`,
     {
       h2: "Chcę przenieść kursor myszy na środek ekranu",
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: "Czy mogę używać jej za darmo?",
-      a: "Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.",
+      a: "Znalezienie wskaźnika przez potrząśnięcie myszą, z prostym kołem albo z efektem Hole, jest dostępne w wersji bezpłatnej. Czułość potrząśnięcia i uruchamianie razem z Windows też są bezpłatne. Inne efekty, takie jak impuls i Beacon flare, zmiana koloru lub siły oraz zmiana skrótu można wypróbować bez opłat przez 15 dni od pierwszego uruchomienia. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna. Po 15 dniach funkcje podstawowe nadal są bezpłatne. Aby dalej korzystać z tych funkcji, wystarczy jednorazowy zakup w Microsoft Store. To nie jest subskrypcja.",
     },
   ],
   end: {

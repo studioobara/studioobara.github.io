@@ -4,7 +4,7 @@ export default {
   "category": "Resaltado del puntero",
   "tagline": "Agita el mouse y lo encuentras.",
   "lead": "Agita rápido el mouse y un efecto visual te indica dónde está el puntero. Útil en pantallas grandes y con varios monitores.",
-  "note": "Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta.",
+  "note": "Encontrar el puntero agitando el ratón, con un círculo simple o Hole, se puede hacer en la versión gratuita. La sensibilidad del agitado y el inicio con Windows también son gratis. Otros efectos, como el pulso y beacon flare, cambiar el color o la intensidad, y cambiar el atajo, se pueden probar sin coste durante 15 días desde el primer inicio. En ese tiempo, valora si te hace falta la versión de pago. Pasados los 15 días, las funciones básicas siguen siendo gratis. Para seguir usando estas funciones, basta una compra única en Microsoft Store. No es una suscripción.",
   "heroAlt": "Efectos de Pulse, Hole y Beacon flare de CursorBeacon (imagen ilustrativa)",
   "heroCap": "Ejemplo del efecto Hole (estela)",
   "featuresIntro": "Menos tiempo buscando el puntero. Desde el tipo de efecto hasta la forma de llamarlo, todo se puede configurar al detalle.",

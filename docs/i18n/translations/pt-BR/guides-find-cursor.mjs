@@ -6,7 +6,7 @@ export default {
   body: [
     "Em um monitor grande, uma tela ultrawide ou vários monitores, é comum perder o ponteiro do mouse de vista. Quando você não sabe onde ele está, o <a href=\"@cursorbeacon\">CursorBeacon</a> ajuda.",
     "O Windows tem uma configuração que mostra a localização do ponteiro quando você pressiona a tecla Ctrl. O CursorBeacon faz isso quando você balança o mouse rapidamente.",
-    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
+    "Escolha o tipo de efeito: pulso, faíscas de luz, círculo simples e outros. Cor, intensidade, sensibilidade à velocidade do balanço e acompanhamento contínuo também podem ser configurados. Encontrar o ponteiro balançando o mouse, com um círculo simples ou Hole, dá para fazer na versão gratuita. A sensibilidade do balanço e iniciar com o Windows também são gratuitos. Outros efeitos, como pulso e Beacon flare, mudar a cor ou a intensidade e mudar o atalho podem ser experimentados de graça por 15 dias a partir da primeira abertura. Nesse período, veja se a versão paga faz falta para você. Depois de 15 dias, as funções básicas continuam gratuitas. Para continuar usando esses recursos, basta uma compra única na Microsoft Store. Não é assinatura.",
     "Se o ponteiro está visível, mas <a href=\"@guides/active-window\">você não sabe qual janela está ativa</a>, use o <a href=\"@focusaura\">FocusAura</a>.",
     {
       h2: "Quero colocar o ponteiro do mouse no centro da tela",
@@ -33,7 +33,7 @@ export default {
     },
     {
       q: "Posso usar de graça?",
-      a: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
+      a: "Encontrar o ponteiro balançando o mouse, com um círculo simples ou Hole, dá para fazer na versão gratuita. A sensibilidade do balanço e iniciar com o Windows também são gratuitos. Outros efeitos, como pulso e Beacon flare, mudar a cor ou a intensidade e mudar o atalho podem ser experimentados de graça por 15 dias a partir da primeira abertura. Nesse período, veja se a versão paga faz falta para você. Depois de 15 dias, as funções básicas continuam gratuitas. Para continuar usando esses recursos, basta uma compra única na Microsoft Store. Não é assinatura.",
     },
   ],
   end: {

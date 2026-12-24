@@ -4,7 +4,7 @@ export default {
   "category": "Mauszeiger finden",
   "tagline": "Maus schütteln, Zeiger finden.",
   "lead": "Wenn Sie die Maus schnell schütteln, zeigt ein visueller Effekt, wo der Mauszeiger ist. Praktisch auf großen Bildschirmen und mit mehreren Monitoren.",
-  "note": "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen.",
+  "note": "Den Mauszeiger durch Schütteln mit einem einfachen Kreis oder Hole zu finden, ist in der kostenlosen Version möglich. Die Schüttelempfindlichkeit und der Start mit Windows sind ebenfalls kostenlos. Andere Effekte wie Puls und Beacon flare, das Ändern von Farbe oder Stärke und das Ändern des Tastenkürzels können Sie ab dem ersten Start 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie die kostenpflichtige Version brauchen. Nach 15 Tagen bleiben die Grundfunktionen kostenlos. Wenn Sie diese Funktionen weiter nutzen möchten, genügt ein einmaliger Kauf im Microsoft Store. Es ist kein Abonnement.",
   "heroAlt": "Die Effekte Pulse, Hole und Beacon flare (Beispielbild)",
   "heroCap": "Beispiel für den Effekt „Hole“",
   "featuresIntro": "Weniger Zeit für die Suche nach dem Zeiger: Von der Art des Effekts bis zur Art des Aufrufs lässt sich alles genau einstellen.",

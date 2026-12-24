@@ -4,7 +4,7 @@ export default {
   "category": "Desktop-Zugriff",
   "tagline": "Zum Desktop, ohne den aktuellen Bildschirm zu verlassen.",
   "lead": "Zugriff auf Dateien und Verknüpfungen vom Desktop, ohne Fenster zu minimieren. Die gewohnten Desktopsymbole in einer kleinen Palette.",
-  "note": "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen.",
+  "note": "Dateien auf dem Desktop aus der Palette öffnen und kopieren, ohne das aktuelle Fenster zu minimieren, ist in der kostenlosen Version möglich. Das Aufrufen der Palette mit der Maus ist ebenfalls kostenlos. Das Aufrufen über die Tastatur, das Öffnen mit einem Linksklick auf das Infobereich-Symbol und das Umschalten der angezeigten Desktopsymbole können Sie ab dem ersten Start 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie die kostenpflichtige Version brauchen. Nach 15 Tagen bleiben die Grundfunktionen kostenlos. Wenn Sie diese Funktionen weiter nutzen möchten, genügt ein einmaliger Kauf im Microsoft Store. Es ist kein Abonnement.",
   "heroAlt": "Den Desktop bedienen, ohne Fenster zu minimieren",
   "heroCap": "Den Desktop bedienen, ohne Fenster zu minimieren",
   "featuresIntro": "Bedienen Sie Ihren gewohnten Desktop, ohne Fenster zu minimieren. Das Beste daran: Die Desktopsymbole werden genau so übernommen, wie sie sind. Wenn Sie Ihren Arbeitsrhythmus nicht nur für den Desktop unterbrechen möchten, vor allem wenn Sie lieber mit der Tastatur arbeiten, probieren Sie DeskHarbor einmal aus.",
@@ -68,7 +68,7 @@ export default {
     },
     {
       "q": "Kann ich die App kostenlos nutzen?",
-      "a": "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen."
+      "a": "Dateien auf dem Desktop aus der Palette öffnen und kopieren, ohne das aktuelle Fenster zu minimieren, ist in der kostenlosen Version möglich. Das Aufrufen der Palette mit der Maus ist ebenfalls kostenlos. Das Aufrufen über die Tastatur, das Öffnen mit einem Linksklick auf das Infobereich-Symbol und das Umschalten der angezeigten Desktopsymbole können Sie ab dem ersten Start 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie die kostenpflichtige Version brauchen. Nach 15 Tagen bleiben die Grundfunktionen kostenlos. Wenn Sie diese Funktionen weiter nutzen möchten, genügt ein einmaliger Kauf im Microsoft Store. Es ist kein Abonnement."
     }
   ],
   "related": [

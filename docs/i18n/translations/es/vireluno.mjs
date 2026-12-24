@@ -4,7 +4,7 @@ export default {
   "category": "Capturas y anotaciones",
   "tagline": "Captura la pantalla. Crea imágenes que se entienden.",
   "lead": "De la captura de pantalla a las anotaciones, la edición de imágenes y el OCR. Compatible con Vireluno PNG: un PNG normal cuyas anotaciones puedes volver a editar.",
-  "note": "Capturar la pantalla y añadir flechas, marcos, texto o mosaico: esas funciones básicas son gratis. La versión gratuita las incluye, y la imagen no lleva marca de agua. El OCR y guardar un Vireluno PNG también son gratis. La captura con desplazamiento y la lupa, las funciones avanzadas, se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hace falta la versión de pago.",
+  "note": "Capturar la pantalla y añadir flechas, marcos, texto o mosaico: esas funciones básicas son gratis. El OCR y guardar un Vireluno PNG también son gratis, y la imagen no lleva marca de agua. La captura con desplazamiento, la lupa, alinear y espaciar las anotaciones con las guías inteligentes (las guías en sí son gratis), importar ICO y PDF, guardar en WebP, AVIF o PDF, y la barra de captura compacta se pueden probar sin coste durante 15 días desde el primer inicio. En ese tiempo, valora si te hace falta la versión de pago. Pasados los 15 días, las funciones básicas siguen siendo gratis. Para seguir usando estas funciones, basta una compra única en Microsoft Store. No es una suscripción.",
   "heroAlt": "Imagen con flechas y texto creada en Vireluno",
   "heroCap": "Crea imágenes claras con flechas y texto",
   "featuresIntro": "De la captura a las anotaciones, la edición, el reconocimiento de texto y el guardado: todo lo que necesitas para una imagen explicativa, en una sola herramienta. La rapidez para añadir flechas y texto se inspira en Skitch.",

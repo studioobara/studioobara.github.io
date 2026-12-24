@@ -4,7 +4,7 @@ export default {
   category: `Accès au Bureau`,
   tagline: `Le Bureau, sans quitter l’écran en cours.`,
   lead: `Accédez aux fichiers et raccourcis du Bureau sans réduire vos fenêtres. Vos icônes habituelles, dans une petite palette.`,
-  note: `Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
+  note: `Ouvrir et copier les fichiers du Bureau depuis la palette, sans réduire la fenêtre en cours, est possible dans la version gratuite. L’appel de la palette à la souris est également gratuit. L’appel au clavier, l’ouverture par un clic gauche sur l’icône de la zone de notification, et le choix des icônes du Bureau affichées sont proposés à l’essai sans frais pendant 15 jours à partir du premier lancement. Pendant cette période, voyez si la version payante vous est utile. Après 15 jours, les fonctions de base restent gratuites. Pour continuer à utiliser ces fonctions, un achat unique sur le Microsoft Store suffit. Ce n’est pas un abonnement.`,
   heroAlt: `Utiliser le Bureau sans réduire les fenêtres`,
   heroCap: `Utiliser le Bureau sans réduire les fenêtres`,
   featuresIntro: `Utilisez votre Bureau habituel sans réduire vos fenêtres. Son grand atout : il manipule directement les icônes déjà présentes sur le Bureau. Si vous ne voulez pas casser votre rythme de travail pour accéder au Bureau, surtout si vous êtes plutôt clavier, DeskHarbor vaut le coup d’être essayé une fois.`,
@@ -68,7 +68,7 @@ export default {
     },
     {
       q: `Puis-je l’utiliser gratuitement ?`,
-      a: `Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
+      a: `Ouvrir et copier les fichiers du Bureau depuis la palette, sans réduire la fenêtre en cours, est possible dans la version gratuite. L’appel de la palette à la souris est également gratuit. L’appel au clavier, l’ouverture par un clic gauche sur l’icône de la zone de notification, et le choix des icônes du Bureau affichées sont proposés à l’essai sans frais pendant 15 jours à partir du premier lancement. Pendant cette période, voyez si la version payante vous est utile. Après 15 jours, les fonctions de base restent gratuites. Pour continuer à utiliser ces fonctions, un achat unique sur le Microsoft Store suffit. Ce n’est pas un abonnement.`,
     },
   ],
   related: [

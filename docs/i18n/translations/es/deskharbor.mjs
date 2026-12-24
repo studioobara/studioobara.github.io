@@ -4,7 +4,7 @@ export default {
   "category": "Acceso al escritorio",
   "tagline": "Accede al escritorio sin salir de tu pantalla.",
   "lead": "Accede a los archivos y accesos directos del escritorio sin minimizar las ventanas. Tus iconos de siempre, en una pequeña paleta.",
-  "note": "Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta.",
+  "note": "Abrir y copiar archivos del escritorio desde la paleta, sin minimizar la ventana en uso, se puede hacer en la versión gratuita. Llamar la paleta con el ratón también es gratis. Llamarla con el teclado, abrirla con un clic izquierdo en el icono de la bandeja y cambiar qué iconos del escritorio se muestran se pueden probar sin coste durante 15 días desde el primer inicio. En ese tiempo, valora si te hace falta la versión de pago. Pasados los 15 días, las funciones básicas siguen siendo gratis. Para seguir usando estas funciones, basta una compra única en Microsoft Store. No es una suscripción.",
   "heroAlt": "Usa el escritorio sin minimizar las ventanas",
   "heroCap": "Usa el escritorio sin minimizar las ventanas",
   "featuresIntro": "Usa tu escritorio de siempre sin minimizar las ventanas. Su mayor virtud es que maneja directamente los iconos que ya tienes en el escritorio. Si no quieres romper el ritmo de tu trabajo solo para acceder al escritorio, sobre todo si trabajas con el teclado, DeskHarbor merece probarlo una vez.",
@@ -68,7 +68,7 @@ export default {
     },
     {
       "q": "¿Puedo usarla gratis?",
-      "a": "Las funciones básicas están en la versión gratuita. Las de pago también se pueden probar sin coste durante 15 días. En ese tiempo, valora si te hacen falta."
+      "a": "Abrir y copiar archivos del escritorio desde la paleta, sin minimizar la ventana en uso, se puede hacer en la versión gratuita. Llamar la paleta con el ratón también es gratis. Llamarla con el teclado, abrirla con un clic izquierdo en el icono de la bandeja y cambiar qué iconos del escritorio se muestran se pueden probar sin coste durante 15 días desde el primer inicio. En ese tiempo, valora si te hace falta la versión de pago. Pasados los 15 días, las funciones básicas siguen siendo gratis. Para seguir usando estas funciones, basta una compra única en Microsoft Store. No es una suscripción."
     }
   ],
   "related": [

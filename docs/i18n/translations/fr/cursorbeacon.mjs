@@ -4,7 +4,7 @@ export default {
   category: `Curseur repérable`,
   tagline: `Secouez la souris, retrouvez le curseur.`,
   lead: `Secouez rapidement la souris et un effet visuel signale la position du curseur. Idéal sur un grand écran ou avec plusieurs écrans.`,
-  note: `Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
+  note: `Retrouver le pointeur en secouant la souris, avec un cercle simple ou Hole, est possible dans la version gratuite. La sensibilité de la secousse et le lancement avec Windows sont également gratuits. Les autres effets, comme la pulsation et Beacon flare, le changement de couleur ou d’intensité, et le changement du raccourci, sont proposés à l’essai sans frais pendant 15 jours à partir du premier lancement. Pendant cette période, voyez si la version payante vous est utile. Après 15 jours, les fonctions de base restent gratuites. Pour continuer à utiliser ces fonctions, un achat unique sur le Microsoft Store suffit. Ce n’est pas un abonnement.`,
   heroAlt: `Présentation des effets Pulse, Hole et Beacon flare (image d’illustration)`,
   heroCap: `Exemple de l’effet Hole`,
   featuresIntro: `Passez moins de temps à chercher le curseur : du type d’effet à la façon de le rappeler, tout se règle en détail.`,

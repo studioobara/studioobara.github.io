@@ -8,7 +8,7 @@ export default {
       "category": "デスクトップアクセス",
       "tagline": "いまの画面をそのままに、デスクトップへ。",
       "lead": "ウィンドウを最小化しなくても、デスクトップのファイルやショートカットにアクセス。いつものアイコンを小さなパレットで扱えます。",
-      "note": "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。",
+      "note": "ウィンドウを最小化せず、パレットからデスクトップのファイルを開いたりコピーしたりする操作は、無料版でお使いいただけます。マウスでの呼び出しも無料です。キーボードでの呼び出し、トレイアイコンの左クリック、表示するアイコンの切り替えも、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本の操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。",
       "heroAlt": "デスクトップを最小化せずに操作",
       "heroCap": "デスクトップを最小化せずに操作",
       "featuresIntro": "ウィンドウを最小化せず、いつものデスクトップを操作。デスクトップのアイコンをそのまま扱えることが最大の特長です。デスクトップにアクセスするために作業のリズムを崩したくない方、特にキーボード派の方にはぜひ一度お試しいただきたいアプリです。",
@@ -72,7 +72,7 @@ export default {
         },
         {
           "q": "無料で使えますか？",
-          "a": "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。"
+          "a": "ウィンドウを最小化せず、パレットからデスクトップのファイルを開いたりコピーしたりする操作は、無料版でお使いいただけます。マウスでの呼び出しも無料です。キーボードでの呼び出し、トレイアイコンの左クリック、表示するアイコンの切り替えも、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本の操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。"
         }
       ],
       "related": [
@@ -87,7 +87,7 @@ export default {
       "category": "Desktop access",
       "tagline": "Reach the desktop without leaving the screen you are on.",
       "lead": "Open desktop files and shortcuts without minimizing. The icons you already use, in a small palette.",
-      "note": "The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version.",
+      "note": "Opening and copying desktop files from the palette, without minimizing the window you are using, is free. Calling the palette with the mouse is free too. Calling it from the keyboard, opening it with a left click on the tray icon, and switching which desktop icons are shown are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription.",
       "heroAlt": "DeskHarbor palette over an open window",
       "heroCap": "The desktop, without minimizing",
       "featuresIntro": "Use the real desktop without minimizing. The point is that the icons are the ones already on the desktop. If you do not want to break your work rhythm just to reach the desktop, especially if you work from the keyboard, DeskHarbor is worth trying once.",

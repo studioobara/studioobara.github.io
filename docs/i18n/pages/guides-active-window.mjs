@@ -13,7 +13,7 @@ export default {
       "body": [
         "ウィンドウをいくつも開いていると、どれがアクティブか、どのウィンドウにフォーカスがあるのか、わからなくなることがあります。そのようなときは <a href=\"@focusaura\">FocusAura</a> が便利です。",
         "特に Excel など Office 製品をいくつも開いているとどれがアクティブかわかりません。FocusAura は、アクティブなウィンドウのまわりに、オーラやネオンリングを表示します。作業中以外の場所を暗くすることもできます。表示のオンとオフはトレイからも簡単に切り替え可能です。",
-        "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。"
+        "操作中のウィンドウを、青いオーラや細いネオンリング、弱い暗転で示す使い方は、無料版でお使いいただけます。オーラの種類や色、グラデーション、ネオンの太さ、暗転の強さなども、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本の操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。"
       ],
       "faq": [
         {
@@ -47,7 +47,7 @@ export default {
       "body": [
         "With several windows open, it is easy to lose track of which one is active, and which one has focus. <a href=\"@focusaura\">FocusAura</a> is the app for that.",
         "This is especially true with several Excel or other Office windows. FocusAura shows an aura or a neon ring around the active window, and it can dim everything else. You can turn the overlay on and off from the tray.",
-        "The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version."
+        "Marking the window you are using with a blue aura, a thin neon ring, or a light dimming of the screen is free. Other aura types and colors, gradients, neon thickness, and stronger dimming are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription."
       ],
       "faq": [
         {

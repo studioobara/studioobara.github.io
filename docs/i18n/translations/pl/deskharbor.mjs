@@ -4,7 +4,7 @@ export default {
   category: "Dostęp do pulpitu",
   tagline: "Pulpit pod ręką, bez opuszczania bieżącego okna.",
   lead: "Pliki i skróty z pulpitu bez minimalizowania okien. Znane ikony w małej palecie.",
-  note: "Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.",
+  note: "Otwieranie i kopiowanie plików pulpitu z palety, bez minimalizowania używanego okna, jest dostępne w wersji bezpłatnej. Wywołanie palety myszą też jest bezpłatne. Wywołanie z klawiatury, otwarcie lewym przyciskiem ikony w zasobniku i przełączanie wyświetlanych ikon pulpitu można wypróbować bez opłat przez 15 dni od pierwszego uruchomienia. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna. Po 15 dniach funkcje podstawowe nadal są bezpłatne. Aby dalej korzystać z tych funkcji, wystarczy jednorazowy zakup w Microsoft Store. To nie jest subskrypcja.",
   heroAlt: "Obsługa pulpitu bez minimalizowania okna",
   heroCap: "Obsługa pulpitu bez minimalizowania okna",
   featuresIntro: "Korzystaj ze zwykłego pulpitu bez minimalizowania okien. Największa zaleta: to dokładnie te ikony, które już masz na pulpicie. Jeśli nie chcesz przerywać rytmu pracy tylko po to, by wejść na pulpit, zwłaszcza gdy wolisz klawiaturę, DeskHarbor warto wypróbować choć raz.",
@@ -68,7 +68,7 @@ export default {
     },
     {
       q: "Czy mogę używać jej za darmo?",
-      a: "Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.",
+      a: "Otwieranie i kopiowanie plików pulpitu z palety, bez minimalizowania używanego okna, jest dostępne w wersji bezpłatnej. Wywołanie palety myszą też jest bezpłatne. Wywołanie z klawiatury, otwarcie lewym przyciskiem ikony w zasobniku i przełączanie wyświetlanych ikon pulpitu można wypróbować bez opłat przez 15 dni od pierwszego uruchomienia. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna. Po 15 dniach funkcje podstawowe nadal są bezpłatne. Aby dalej korzystać z tych funkcji, wystarczy jednorazowy zakup w Microsoft Store. To nie jest subskrypcja.",
     },
   ],
   related: [

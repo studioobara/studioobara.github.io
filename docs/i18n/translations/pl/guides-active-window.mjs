@@ -5,7 +5,7 @@ export default {
   body: [
     `Gdy otwartych jest wiele okien, łatwo stracić z oczu, które jest aktywne i które ma fokus. Wtedy przyda się <a href="@focusaura">FocusAura</a>.`,
     `Szczególnie przy kilku oknach Excela albo innych aplikacji Office nie widać, które jest aktywne. FocusAura pokazuje aurę albo neonowy pierścień wokół aktywnego okna i może przyciemnić wszystko poza nim. Włączanie i wyłączanie jest też w obszarze powiadomień.`,
-    `Podstawowe funkcje są w wersji bezpłatnej. Funkcje płatne też można wypróbować bez opłat przez 15 dni. W tym czasie sprawdź, czy są ci potrzebne.`,
+    `Oznaczenie używanego okna niebieską aurą, cienkim pierścieniem neonowym albo lekkim przyciemnieniem ekranu jest dostępne w wersji bezpłatnej. Inne rodzaje i kolory aury, gradienty, grubość neonu i mocniejsze przyciemnienie można wypróbować bez opłat przez 15 dni od pierwszego uruchomienia. W tym czasie sprawdź, czy wersja płatna jest ci potrzebna. Po 15 dniach funkcje podstawowe nadal są bezpłatne. Aby dalej korzystać z tych funkcji, wystarczy jednorazowy zakup w Microsoft Store. To nie jest subskrypcja.`,
   ],
   faq: [
     {

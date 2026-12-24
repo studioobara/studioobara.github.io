@@ -5,7 +5,7 @@ export default {
   category: "Área de trabalho",
   tagline: "Acesse a área de trabalho sem sair da tela em que você está.",
   lead: "Acesse os arquivos e atalhos da área de trabalho sem minimizar janelas. Os ícones de sempre, em uma pequena paleta.",
-  note: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
+  note: "Abrir e copiar arquivos da área de trabalho pela paleta, sem minimizar a janela em uso, dá para fazer na versão gratuita. Chamar a paleta com o mouse também é gratuito. Chamá-la pelo teclado, abri-la com um clique esquerdo no ícone da bandeja e escolher quais ícones da área de trabalho aparecem podem ser experimentados de graça por 15 dias a partir da primeira abertura. Nesse período, veja se a versão paga faz falta para você. Depois de 15 dias, as funções básicas continuam gratuitas. Para continuar usando esses recursos, basta uma compra única na Microsoft Store. Não é assinatura.",
   heroAlt: "Paleta do DeskHarbor sobre uma janela aberta",
   heroCap: "A área de trabalho, sem minimizar nada",
   featuresIntro: "Use a área de trabalho de sempre sem minimizar as janelas. O grande diferencial é que os ícones são exatamente os que já estão nela. Se você não quer quebrar o ritmo do trabalho só para acessar a área de trabalho, principalmente se prefere o teclado, vale experimentar o DeskHarbor uma vez.",
@@ -69,7 +69,7 @@ export default {
     },
     {
       q: "Posso usar de graça?",
-      a: "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
+      a: "Abrir e copiar arquivos da área de trabalho pela paleta, sem minimizar a janela em uso, dá para fazer na versão gratuita. Chamar a paleta com o mouse também é gratuito. Chamá-la pelo teclado, abri-la com um clique esquerdo no ícone da bandeja e escolher quais ícones da área de trabalho aparecem podem ser experimentados de graça por 15 dias a partir da primeira abertura. Nesse período, veja se a versão paga faz falta para você. Depois de 15 dias, as funções básicas continuam gratuitas. Para continuar usando esses recursos, basta uma compra única na Microsoft Store. Não é assinatura.",
     },
   ],
   related: [

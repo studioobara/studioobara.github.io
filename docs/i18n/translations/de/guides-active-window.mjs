@@ -5,7 +5,7 @@ export default {
   "body": [
     "Wenn viele Fenster geöffnet sind, ist manchmal nicht klar, welches Fenster aktiv ist und den Fokus hat. In diesem Fall hilft <a href=\"@focusaura\">FocusAura</a>.",
     "Besonders bei mehreren geöffneten Excel- oder anderen Office-Fenstern lässt sich kaum erkennen, welches gerade aktiv ist. FocusAura zeigt rund um das aktive Fenster ein Leuchten oder einen Neonring an. Auch der übrige Bereich lässt sich abdunkeln. Die Anzeige schalten Sie bequem über den Infobereich ein und aus.",
-    "Die Grundfunktionen sind in der kostenlosen Version nutzbar. Die kostenpflichtigen Funktionen können Sie 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie sie brauchen."
+    "Das aktuelle Fenster mit einer blauen Aura, einem dünnen Neonring oder einer leichten Abdunkelung zu kennzeichnen, ist in der kostenlosen Version möglich. Andere Auratypen und Farben, Verläufe, die Neonstärke und eine stärkere Abdunkelung können Sie ab dem ersten Start 15 Tage lang ohne Aufpreis ausprobieren. Entscheiden Sie in dieser Zeit, ob Sie die kostenpflichtige Version brauchen. Nach 15 Tagen bleiben die Grundfunktionen kostenlos. Wenn Sie diese Funktionen weiter nutzen möchten, genügt ein einmaliger Kauf im Microsoft Store. Es ist kein Abonnement."
   ],
   "faq": [
     {

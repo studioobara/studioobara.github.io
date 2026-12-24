@@ -5,7 +5,7 @@ export default {
   body: [
     `Sur un grand écran, un écran ultralarge ou plusieurs moniteurs, le curseur de la souris disparaît vite. Quand vous ne savez plus où il se trouve, utilisez <a href="@cursorbeacon">CursorBeacon</a>.`,
     `Windows propose un réglage qui indique l’emplacement du pointeur quand vous appuyez sur la touche Ctrl (« Afficher l’emplacement du pointeur lorsque j’appuie sur la touche Ctrl »). CursorBeacon, lui, signale la position du curseur dès que vous secouez rapidement la souris.`,
-    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
+    `Vous choisissez le type d’effet : pulsation, dispersion lumineuse, cercle simple, etc. Couleur, intensité, sensibilité à la vitesse de secousse et suivi permanent se règlent aussi. Retrouver le pointeur en secouant la souris, avec un cercle simple ou Hole, est possible dans la version gratuite. La sensibilité de la secousse et le lancement avec Windows sont également gratuits. Les autres effets, comme la pulsation et Beacon flare, le changement de couleur ou d’intensité, et le changement du raccourci, sont proposés à l’essai sans frais pendant 15 jours à partir du premier lancement. Pendant cette période, voyez si la version payante vous est utile. Après 15 jours, les fonctions de base restent gratuites. Pour continuer à utiliser ces fonctions, un achat unique sur le Microsoft Store suffit. Ce n’est pas un abonnement.`,
     `Si vous voyez bien le curseur mais que vous <a href="@guides/active-window">ne savez pas quelle fenêtre est active</a>, utilisez <a href="@focusaura">FocusAura</a>.`,
     {
       h2: `Remettre le curseur au centre de l’écran`,
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: `Puis-je l’utiliser gratuitement ?`,
-      a: `Les fonctions de base sont dans la version gratuite. Les fonctions payantes sont elles aussi proposées à l’essai, sans frais, pendant 15 jours. Pendant cette période, voyez si la version payante vous est utile.`,
+      a: `Retrouver le pointeur en secouant la souris, avec un cercle simple ou Hole, est possible dans la version gratuite. La sensibilité de la secousse et le lancement avec Windows sont également gratuits. Les autres effets, comme la pulsation et Beacon flare, le changement de couleur ou d’intensité, et le changement du raccourci, sont proposés à l’essai sans frais pendant 15 jours à partir du premier lancement. Pendant cette période, voyez si la version payante vous est utile. Après 15 jours, les fonctions de base restent gratuites. Pour continuer à utiliser ces fonctions, un achat unique sur le Microsoft Store suffit. Ce n’est pas un abonnement.`,
     },
   ],
   end: {

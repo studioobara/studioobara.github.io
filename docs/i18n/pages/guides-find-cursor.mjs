@@ -13,7 +13,7 @@ export default {
       "body": [
         "大きいモニターやウルトラワイド、複数のモニターだと、マウスカーソルを見失うことがあります。どこにあるのかわからないときは、<a href=\"@cursorbeacon\">CursorBeacon</a> が便利です。",
         "Windows には、Ctrl キーを押すとマウスカーソルの位置がわかる設定があります。CursorBeacon は、マウスを素早く振ったときに位置がわかるようにします。",
-        "パルス、光の飛散、シンプルサークルなど、エフェクトの種類を選べます。色や強さ、振る速さの感度、常時追従も設定できます。基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。",
+        "パルス、光の飛散、シンプルサークルなど、エフェクトの種類を選べます。色や強さ、振る速さの感度、常時追従も設定できます。マウスを振って、シンプルサークルやホールでカーソルの位置を知る操作は、無料版でお使いいただけます。振る速さの感度や、Windowsの起動時に実行する設定も無料です。パルスやビーコン・フレアなどのほかのエフェクト、色や強さの変更、ショートカットの変更なども、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本の操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。",
         "マウスカーソルは見えていて、<a href=\"@guides/active-window\">どのウィンドウがアクティブかわからない</a>ときは <a href=\"@focusaura\">FocusAura</a> が便利です。",
         {
           "h2": "マウスカーソルを画面の中央に戻したい",
@@ -40,7 +40,7 @@ export default {
         },
         {
           "q": "無料で使えますか？",
-          "a": "基本の操作は、無料版でお使いいただけます。有料の機能も、15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。"
+          "a": "マウスを振って、シンプルサークルやホールでカーソルの位置を知る操作は、無料版でお使いいただけます。振る速さの感度や、Windowsの起動時に実行する設定も無料です。パルスやビーコン・フレアなどのほかのエフェクト、色や強さの変更、ショートカットの変更なども、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本の操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。"
         }
       ],
       "end": {
@@ -57,7 +57,7 @@ export default {
       "body": [
         "On a large monitor, an ultrawide display, or several screens, the pointer is easy to lose. When you cannot tell where it is, <a href=\"@cursorbeacon\">CursorBeacon</a> is the app for that.",
         "Windows can show the pointer when you press Ctrl. CursorBeacon shows it when you shake the mouse quickly.",
-        "Choose the effect: pulse, light scatter, a simple circle, and others. Color, strength, shake sensitivity, and always-follow are settings. The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version.",
+        "Choose the effect: pulse, light scatter, a simple circle, and others. Color, strength, shake sensitivity, and always-follow are settings. Finding the pointer by shaking the mouse, with a simple circle or a hole, is free. Shake sensitivity and starting with Windows are free too. Other effects such as pulse and beacon flare, changing the color or strength, and changing the shortcut are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription.",
         "If you can see the pointer but <a href=\"@guides/active-window\">cannot tell which window is active</a>, <a href=\"@focusaura\">FocusAura</a> is the app for that.",
         {
           "h2": "Move the mouse cursor to the center of the screen",
@@ -84,7 +84,7 @@ export default {
         },
         {
           "q": "Can I use it for free?",
-          "a": "The basic tools are free. The paid features are also free to try for 15 days. Use that time to decide whether you need the paid version."
+          "a": "Finding the pointer by shaking the mouse, with a simple circle or a hole, is free. Shake sensitivity and starting with Windows are free too. Other effects such as pulse and beacon flare, changing the color or strength, and changing the shortcut are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription."
         }
       ],
       "end": {

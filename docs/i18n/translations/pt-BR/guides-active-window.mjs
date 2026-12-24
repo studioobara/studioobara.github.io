@@ -6,7 +6,7 @@ export default {
   body: [
     "Com várias janelas abertas, é fácil perder de vista qual delas está ativa e em qual está o foco. Nesse caso, o <a href=\"@focusaura\">FocusAura</a> ajuda.",
     "Isso é ainda mais comum com várias janelas do Excel ou de outros programas do Office. O FocusAura exibe um brilho ou um anel de neon ao redor da janela ativa e também pode escurecer tudo o que está fora dela. Você ativa ou desativa o efeito com facilidade pela área de notificação.",
-    "As funções básicas estão na versão gratuita. As funções pagas também podem ser experimentadas de graça por 15 dias. Nesse período, veja se elas fazem falta para você.",
+    "Marcar a janela em uso com uma aura azul, um anel neon fino ou um escurecimento leve da tela dá para fazer na versão gratuita. Outros tipos e cores de aura, degradês, a espessura do neon e um escurecimento mais forte podem ser experimentados de graça por 15 dias a partir da primeira abertura. Nesse período, veja se a versão paga faz falta para você. Depois de 15 dias, as funções básicas continuam gratuitas. Para continuar usando esses recursos, basta uma compra única na Microsoft Store. Não é assinatura.",
   ],
   faq: [
     {

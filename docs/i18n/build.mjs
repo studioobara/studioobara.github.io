@@ -302,29 +302,29 @@ ${items}
    </section>`;
 };
 
-const figure = (src, s, { primary = false, size } = {}) => {
+const figure = (src, s, { primary = false, size, mediaBox = false } = {}) => {
   const dim = size?.w ? ` height="${size.h}" width="${size.w}"` : "";
+  const img = `       <img alt="${esc(s.alt)}"${dim} loading="lazy" src="/assets/screenshots/${src}"/>`;
+  const visual = mediaBox ? `       <div class="shot-media">\n${img}\n       </div>` : img;
   return `      <figure class="shot-card${primary ? " shot-primary" : ""}">
-       <img alt="${esc(s.alt)}"${dim} loading="lazy" src="/assets/screenshots/${src}"/>
+${visual}
        <figcaption>${esc(s.cap)}</figcaption>
       </figure>`;
 };
 
-/** Android shots: main pair like Windows two-up, more shots in a row below. */
+/** Android: mixed portrait/landscape — equal 2-column grid, fixed media box (not Windows two-up). */
 const androidShotsSection = (p, t) => {
   const shots = p.androidShots;
   const labels = t.android.shots;
   if (!shots?.length || !labels?.length) return "";
-  const card = (s, i, { primary = false } = {}) => figure(s.src, labels[i], { primary, size: s });
+  const card = (s, i, opts = {}) =>
+    figure(s.src, labels[i], { primary: i === 0, size: s, mediaBox: true, ...opts });
   let html = `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>\n`;
   if (shots.length === 1) {
-    html += `     <div class="shot-grid platform-shots platform-shots-single">\n${card(shots[0], 0, { primary: true })}\n     </div>`;
+    html += `     <div class="shot-grid platform-shots-android platform-shots-android-single">\n${card(shots[0], 0)}\n     </div>`;
     return html;
   }
-  html += `     <div class="shot-grid two-up platform-shots platform-shots-main">\n${card(shots[0], 0, { primary: true })}\n${card(shots[1], 1)}\n     </div>`;
-  if (shots.length > 2) {
-    html += `     <div class="platform-shots-extra">\n      <div class="shot-grid extra-shots">\n${shots.slice(2).map((s, j) => card(s, j + 2)).join("\n")}\n      </div>\n     </div>`;
-  }
+  html += `     <div class="shot-grid platform-shots-android">\n${shots.map((s, i) => card(s, i)).join("\n")}\n     </div>`;
   return html;
 };
 

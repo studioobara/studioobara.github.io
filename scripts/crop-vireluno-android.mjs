@@ -12,25 +12,25 @@ const SRC = [
     in: path.join(BASE, "Screenshot_20261224-222155-3896b7a5-092d-49a4-9385-e0e6026dd381.png"),
     out: "vireluno-android-editor.webp",
     crop: { left: 0, top: 0.015, width: 1, height: 0.985 },
-    maxW: 900,
+    maxW: 480,
   },
   {
     in: path.join(BASE, "Vireluno-1798117407551-9cdd4a4b-735a-4bc3-a703-de937bf44def.jpg"),
     out: "vireluno-android-objects.webp",
     crop: { left: 0.1, top: 0.03, width: 0.78, height: 0.7 },
-    maxW: 1100,
+    maxW: 640,
   },
   {
     in: path.join(BASE, "Vireluno-1798117466320-00752ddf-abcc-43ff-b475-67f8c348e7d1.png"),
     out: "vireluno-android-mail.webp",
     crop: { left: 0.008, top: 0.03, width: 0.984, height: 0.94 },
-    maxW: 1400,
+    maxW: 720,
   },
   {
     in: path.join(BASE, "Vireluno-1798118257901__1_-1877696f-4d2d-4e08-92d5-3975f0abb9f2.png"),
     out: "vireluno-android-markup-site.webp",
     crop: { left: 0.03, top: 0.075, width: 0.94, height: 0.83 },
-    maxW: 900,
+    maxW: 480,
   },
 ];
 

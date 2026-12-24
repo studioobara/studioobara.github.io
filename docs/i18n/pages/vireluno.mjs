@@ -160,7 +160,7 @@ export default {
           },
           {
             "alt": "スマートフォンで Vireluno の紹介ページに注釈を加えた例",
-            "cap": "欲しい機能を、シンプルな操作で伝わる画像に。"
+            "cap": "欲しい機能を、シンプルな操作で。"
           }
         ],
         "faqHeading": "Android版についてよくある質問",
@@ -351,7 +351,7 @@ export default {
           },
           {
             "alt": "Annotated Vireluno product page on a phone",
-            "cap": "Turn the features you care about into a clear picture with simple controls."
+            "cap": "The features you want, with simple controls."
           }
         ],
         "faqHeading": "Android FAQ",

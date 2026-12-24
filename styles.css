@@ -1583,20 +1583,42 @@ body {
   font-size: 20px;
   letter-spacing: -.03em;
 }
-.platform-shots {
-  margin-bottom: 8px;
+.platform-shots-main {
+  margin-bottom: 0;
 }
-.platform-shots-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
+.platform-shots-single {
+  max-width: 420px;
 }
-.platform-shots-grid .shot-card img {
+.platform-shots-main .shot-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(40vh, 340px);
+  object-fit: contain;
+  object-position: top center;
+  background: #f6f7f9;
+}
+.platform-shots-main .shot-card figcaption {
+  min-height: 0;
+}
+.platform-shots-extra {
+  margin-top: 22px;
+}
+.platform-shots-extra .extra-shots .shot-card img {
+  height: auto;
+  max-height: 240px;
   object-fit: contain;
   background: #f6f7f9;
 }
-@media (max-width: 720px) {
-  .platform-shots-grid {
+.platform-shots-extra .extra-shots .shot-card figcaption {
+  min-height: 0;
+}
+@media (max-width: 780px) {
+  .platform-shots-main.shot-grid.two-up {
     grid-template-columns: 1fr;
+  }
+  .platform-shots-single {
+    max-width: none;
   }
 }
 .platform-faq-title {

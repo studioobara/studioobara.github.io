@@ -310,6 +310,24 @@ const figure = (src, s, { primary = false, size } = {}) => {
       </figure>`;
 };
 
+/** Android shots: main pair like Windows two-up, more shots in a row below. */
+const androidShotsSection = (p, t) => {
+  const shots = p.androidShots;
+  const labels = t.android.shots;
+  if (!shots?.length || !labels?.length) return "";
+  const card = (s, i, { primary = false } = {}) => figure(s.src, labels[i], { primary, size: s });
+  let html = `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>\n`;
+  if (shots.length === 1) {
+    html += `     <div class="shot-grid platform-shots platform-shots-single">\n${card(shots[0], 0, { primary: true })}\n     </div>`;
+    return html;
+  }
+  html += `     <div class="shot-grid two-up platform-shots platform-shots-main">\n${card(shots[0], 0, { primary: true })}\n${card(shots[1], 1)}\n     </div>`;
+  if (shots.length > 2) {
+    html += `     <div class="platform-shots-extra">\n      <div class="shot-grid extra-shots">\n${shots.slice(2).map((s, j) => card(s, j + 2)).join("\n")}\n      </div>\n     </div>`;
+  }
+  return html;
+};
+
 // ---------- product page ----------
 function renderProduct(p, code) {
   const t = p.langs[code];
@@ -423,14 +441,7 @@ ${featureItems(t.android.features, code)}
      </ul>
      <p class="platform-note">${esc(t.android.note)}</p>
      ${t.android.privacyLine ? `<p class="platform-privacy">${linkify(t.android.privacyLine, code)}</p>` : ""}
-${
-        p.androidShots?.length && t.android.shots?.length
-          ? `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>
-     <div class="shot-grid platform-shots${p.androidShots.length === 2 ? " two-up" : " platform-shots-grid"}">
-${p.androidShots.map((s, i) => figure(s.src, t.android.shots[i], { primary: i === 0, size: s })).join("\n")}
-     </div>`
-          : ""
-      }
+${androidShotsSection(p, t)}
      <h3 class="platform-faq-title" id="faq-android-title">${esc(t.android.faqHeading)}</h3>
      <ul class="feature-list rich-features">
 ${faqListHtml(t.android.faq, code, t.android.note)}

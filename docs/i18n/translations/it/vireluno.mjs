@@ -185,7 +185,7 @@ export default {
       },
       {
         "alt": "Annotated Vireluno product page on a phone",
-        "cap": "Turn the features you care about into a clear picture with simple controls."
+        "cap": "The features you want, with simple controls."
       }
     ]
   }

@@ -328,10 +328,10 @@ const androidShotsSection = (p, t) => {
     });
   let html = `     <h3 class="platform-shots-title">${esc(t.android.shotsHeading)}</h3>\n`;
   if (shots.length === 1) {
-    html += `     <div class="shot-grid platform-shots-android platform-shots-android-single">\n${card(shots[0], 0)}\n     </div>`;
+    html += `     <div class="platform-shots-android platform-shots-android-single">\n${card(shots[0], 0)}\n     </div>`;
     return html;
   }
-  html += `     <div class="shot-grid platform-shots-android">\n${shots.map((s, i) => card(s, i)).join("\n")}\n     </div>`;
+  html += `     <div class="platform-shots-android">\n${shots.map((s, i) => card(s, i)).join("\n")}\n     </div>`;
   return html;
 };
 
@@ -800,6 +800,7 @@ const PRIVACY_SLUGS = [
   "lazyswitch",
   "memopalette",
   "vireluno",
+  "vireluno-android",
   "cursorbeacon",
   "focusaura",
   "iconblind",
@@ -834,12 +835,19 @@ const xml =
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), xml, "utf8");
 
 for (const slug of PRIVACY_SLUGS) {
-  const src = path.join(ROOT, "privacy", `${slug}.html`);
-  if (fs.existsSync(src)) mirrorTrailingSlash(src);
+  const htmlPath = path.join(ROOT, "privacy", `${slug}.html`);
+  const indexPath = path.join(ROOT, "privacy", slug, "index.html");
+  if (!fs.existsSync(htmlPath) && fs.existsSync(indexPath)) {
+    fs.copyFileSync(indexPath, htmlPath);
+  }
+  if (fs.existsSync(htmlPath)) mirrorTrailingSlash(htmlPath);
 }
 
-/** memopal only (case differs); PascalCase Store URLs → scripts/publish-privacy-case-aliases.mjs on GitHub. */
-const PRIVACY_ALIASES = [["memopal", "memopalette"]];
+/** Alternate paths → canonical lowercase slug (memopal, Store PascalCase). */
+const PRIVACY_ALIASES = [
+  { alias: "memopal", slug: "memopalette" },
+  { alias: "Vireluno-android", slug: "vireluno-android" },
+];
 function privacyRedirectHtml(slug) {
   const url = `${ORIGIN}/privacy/${slug}`;
   return `<!DOCTYPE html>
@@ -851,11 +859,15 @@ function privacyRedirectHtml(slug) {
 <title>Privacy Policy | Studio Obara</title>
 </head><body><p><a href="${url}">Privacy policy</a></p></body></html>`;
 }
-for (const [alias, slug] of PRIVACY_ALIASES) {
+for (const { alias, slug } of PRIVACY_ALIASES) {
   const canon = path.join(ROOT, "privacy", `${slug}.html`);
   if (!fs.existsSync(canon)) continue;
+  const redirect = privacyRedirectHtml(slug);
+  if (alias.toLowerCase() === slug.toLowerCase() && alias !== slug) {
+    continue;
+  }
   const aliasFile = path.join(ROOT, "privacy", `${alias}.html`);
-  fs.writeFileSync(aliasFile, privacyRedirectHtml(slug), "utf8");
+  fs.writeFileSync(aliasFile, redirect, "utf8");
   mirrorTrailingSlash(aliasFile);
 }
 

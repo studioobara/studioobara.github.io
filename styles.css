@@ -1583,16 +1583,18 @@ body {
   font-size: 20px;
   letter-spacing: -.03em;
 }
-/* Vireluno Android: one row — side portraits, center landscape wider */
-.shot-grid.platform-shots-android {
+/* Vireluno Android: always one horizontal row (no shot-grid — avoids 2-col / stack rules) */
+.platform-shots-android {
+  display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr) minmax(0, 0.85fr);
   gap: 16px;
   margin-top: 0;
   align-items: start;
 }
 .platform-shots-android-single {
-  max-width: min(100%, 380px);
+  display: grid;
   grid-template-columns: 1fr;
+  max-width: min(100%, 380px);
 }
 .platform-shots-android .shot-card figcaption {
   min-height: 0;
@@ -1625,12 +1627,20 @@ body {
   object-fit: contain;
   object-position: center center;
 }
-@media (max-width: 820px) {
-  .shot-grid.platform-shots-android {
-    grid-template-columns: 1fr;
+@media (max-width: 720px) {
+  .platform-shots-android {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .platform-shots-android .shot-card figcaption {
+    font-size: 10px;
+    padding: 10px 10px 12px;
+  }
+  .platform-shots-android .shot-media-portrait img {
+    max-height: 180px;
   }
   .platform-shots-android .shot-media-landscape img {
-    max-height: 200px;
+    max-height: 180px;
   }
 }
 .platform-faq-title {

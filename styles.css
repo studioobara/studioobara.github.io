@@ -801,40 +801,40 @@ body {
 .app-grid {
   grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 16px;
+  align-items: stretch;
 }
 .app-card,.app-card:nth-child(4),.app-card:nth-child(5),.app-card:nth-child(6),.app-card:nth-child(7),.app-card:nth-child(8) {
   grid-column: auto;
-  min-height: 176px;
-  display: grid;
-  grid-template-columns: 82px minmax(0,1fr);
-  column-gap: 17px;
-  align-content: start;
-  padding: 25px 22px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 17px;
+  min-height: 0;
+  height: auto;
+  padding: 22px 20px 24px;
   border-radius: 16px;
   box-shadow: 0 6px 21px rgba(46,65,88,.04);
   background: #fff;
+  overflow: visible;
 }
 .app-card.featured {
   background: #fff;
-  min-height: 176px;
+  min-height: 0;
 }
 .app-icon,.featured .app-icon {
-  grid-column: 1;
-  grid-row: 1;
+  flex: 0 0 82px;
   width: 82px;
   height: 82px;
   background: #f8f9fb;
   border: 1px solid #f0f1f4;
   border-radius: 17px;
-  align-self: start;
 }
 .app-icon img,.featured .app-icon img {
   width: 70px;
   height: 70px;
 }
 .app-card-body {
-  grid-column: 2;
-  grid-row: 1;
+  flex: 1;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -864,20 +864,20 @@ body {
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
-  margin-top: 6px;
+  margin-top: 5px;
 }
 .card-platforms .os-badge-card {
   margin-left: 0;
 }
 .card-meta {
   font-size: 11px;
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   color: #8290a0;
 }
 .app-card-body p {
   font-size: 12px;
-  line-height: 1.9;
-  margin: 9px 0 0;
+  line-height: 1.75;
+  margin: 8px 0 0;
   color: #667588;
   min-width: 0;
 }
@@ -949,12 +949,13 @@ body {
     grid-column: 1 !important;
     width: auto !important;
     justify-self: stretch !important;
-    min-height: 155px;
-    grid-template-columns: 66px minmax(0,1fr);
-    column-gap: 13px;
-    padding: 20px 16px;
+    min-height: 0;
+    flex-direction: row;
+    gap: 13px;
+    padding: 18px 16px 20px;
   }
   .app-icon,.featured .app-icon {
+    flex: 0 0 65px;
     width: 65px;
     height: 65px;
   }

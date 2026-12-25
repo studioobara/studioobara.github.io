@@ -647,7 +647,7 @@ function homeOsBadges(appKey, c) {
   const and = hasAndroid
     ? `<span class="os-badge os-badge-card">${esc(c.platformAndroid)}</span>`
     : "";
-  return ` ${win}${and}`;
+  return `${win}${and}`;
 }
 
 // ---------- home page ----------
@@ -678,8 +678,9 @@ function renderHome(p, code) {
         <span class="app-icon"><img alt="${esc(c.iconAlt(APP_NAMES[a.key]))}" height="88" loading="lazy" src="/assets/icons/${a.key}.png" width="88"/></span>
         <span aria-hidden="true" class="card-arrow">${ARROW}</span>
        </div>
+       <h3>${APP_NAMES[a.key]}</h3>
+       <div class="card-platforms">${homeOsBadges(a.key, c)}</div>
        <div class="card-meta">${esc(a.meta)}</div>
-       <h3>${APP_NAMES[a.key]}${homeOsBadges(a.key, c)}</h3>
        <p>${esc(a.p)}</p>
        <span class="card-cta">${esc(c.learnMore)} <span aria-hidden="true">&rarr;</span></span>
       </a>`)

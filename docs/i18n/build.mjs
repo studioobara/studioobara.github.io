@@ -674,14 +674,16 @@ function renderHome(p, code) {
 
   const cards = apps
     .map((a) => `      <a class="app-card${a.key === "vireluno" || a.key === "deskharbor" ? " featured" : ""}" href="${href(code, a.key)}">
-       <div class="app-head">
-        <span class="app-icon"><img alt="${esc(c.iconAlt(APP_NAMES[a.key]))}" height="88" loading="lazy" src="/assets/icons/${a.key}.png" width="88"/></span>
-        <span aria-hidden="true" class="card-arrow">${ARROW}</span>
+       <span class="app-icon"><img alt="${esc(c.iconAlt(APP_NAMES[a.key]))}" height="88" loading="lazy" src="/assets/icons/${a.key}.png" width="88"/></span>
+       <div class="app-card-body">
+        <div class="app-card-title-row">
+         <h3>${APP_NAMES[a.key]}</h3>
+         <span aria-hidden="true" class="card-arrow">${ARROW}</span>
+        </div>
+        <div class="card-platforms">${homeOsBadges(a.key, c)}</div>
+        <div class="card-meta">${esc(a.meta)}</div>
+        <p>${esc(a.p)}</p>
        </div>
-       <h3>${APP_NAMES[a.key]}</h3>
-       <div class="card-platforms">${homeOsBadges(a.key, c)}</div>
-       <div class="card-meta">${esc(a.meta)}</div>
-       <p>${esc(a.p)}</p>
        <span class="card-cta">${esc(c.learnMore)} <span aria-hidden="true">&rarr;</span></span>
       </a>`)
     .join("\n");

@@ -806,8 +806,7 @@ body {
   grid-column: auto;
   min-height: 176px;
   display: grid;
-  grid-template-columns: 82px minmax(0,1fr) 28px;
-  grid-template-rows: auto auto 25px auto;
+  grid-template-columns: 82px minmax(0,1fr);
   column-gap: 17px;
   align-content: start;
   padding: 25px 22px;
@@ -819,12 +818,9 @@ body {
   background: #fff;
   min-height: 176px;
 }
-.app-head {
-  display: contents;
-}
 .app-icon,.featured .app-icon {
   grid-column: 1;
-  grid-row: 1/5;
+  grid-row: 1;
   width: 82px;
   height: 82px;
   background: #f8f9fb;
@@ -836,53 +832,54 @@ body {
   width: 70px;
   height: 70px;
 }
-.card-arrow {
-  grid-column: 3;
-  grid-row: 1;
-  justify-self: end;
-  font-size: 15px;
-  width: 29px;
-  height: 29px;
-}
-.app-card h3 {
+.app-card-body {
   grid-column: 2;
   grid-row: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.app-card-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.app-card-title-row h3 {
   font-size: 19px;
   margin: 0;
   letter-spacing: -.035em;
   line-height: 1.45;
+  flex: 1;
   min-width: 0;
-  align-self: end;
+}
+.card-arrow {
+  flex-shrink: 0;
+  font-size: 15px;
+  width: 29px;
+  height: 29px;
 }
 .card-platforms {
-  grid-column: 2;
-  grid-row: 2;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
   align-items: center;
-  min-width: 0;
-  margin-top: 4px;
+  margin-top: 6px;
 }
 .card-platforms .os-badge-card {
   margin-left: 0;
 }
 .card-meta {
-  grid-column: 2;
-  grid-row: 3;
   font-size: 11px;
-  margin: 0;
+  margin: 8px 0 0;
   color: #8290a0;
-  align-self: center;
 }
-.app-card p {
-  grid-column: 2/4;
-  grid-row: 4;
+.app-card-body p {
   font-size: 12px;
   line-height: 1.9;
   margin: 9px 0 0;
   color: #667588;
-  max-width: 340px;
+  min-width: 0;
 }
 .card-cta {
   display: none;
@@ -953,7 +950,7 @@ body {
     width: auto !important;
     justify-self: stretch !important;
     min-height: 155px;
-    grid-template-columns: 66px minmax(0,1fr) 26px;
+    grid-template-columns: 66px minmax(0,1fr);
     column-gap: 13px;
     padding: 20px 16px;
   }

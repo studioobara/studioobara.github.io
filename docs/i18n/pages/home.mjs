@@ -5,7 +5,7 @@ export default {
   "langs": {
     "ja": {
       "title": "Studio Obara | 日常を少し、便利で快適に",
-      "desc": "日常の不便を小さな Windows アプリで。カーソル探索、ウィンドウの強調、デスクトップ整理、スクリーンショット注釈など。CursorBeacon・FocusAura ほか。Studio Obara 公式（Microsoft Store）。スリープ防止やクイックメモも含み、アプリとこのサイトは11言語に対応します。",
+      "desc": "日常の小さな不便に向けたアプリ。Windowsではカーソル探索やデスクトップ整理、VirelunoはAndroidでも写真注釈。CursorBeacon・FocusAuraほか。スリープ防止やクイックメモも。Microsoft StoreとGoogle Play。Studio Obara公式。11言語対応。",
       "h1": [
         "日常を少し、",
         "便利で快適に。"
@@ -16,7 +16,7 @@ export default {
       ],
       "heroBtn": "アプリを見る",
       "compassAlt": "製図用の3本のコンパス",
-      "appsH2": "Windowsアプリ一覧",
+      "appsH2": "アプリ一覧",
       "appsSub": "小さな工夫で、いつもの作業をもっと快適に。",
       "apps": [
         {
@@ -32,7 +32,7 @@ export default {
         {
           "key": "vireluno",
           "meta": "キャプチャ・画像注釈",
-          "p": "画面キャプチャ、矢印や連番などの注釈、画像編集、OCR、PDFの読み込みまで対応。Vireluno PNGなら保存後も注釈を再編集できます。"
+          "p": "Windowsでは画面キャプチャから注釈・OCR・PDFまで。Androidでは写真やスクショに矢印などを足し、Vireluno PNGでPCとスマホをつなげます。"
         },
         {
           "key": "deskharbor",
@@ -92,15 +92,15 @@ export default {
       "aboutP": [
         "Studio Obaraは、日本・新潟県長岡市を拠点に活動する個人開発者M.Obaraによるソフトウェア制作のブランドです。",
         "企画から設計、開発、公開後の改善まで、一人で取り組んでいます。自分自身が使いたいと思えるものを大切にしながら、機能や操作性を少しずつ磨き続けています。",
-        "Windows向けアプリのほか、秀丸エディタ用マクロやExcelマクロ、ブラウザゲームなどを開発しており、Microsoft Store、Vector、BOOTHなどで公開しています。"
+        "Windows向けアプリとAndroid版 Virelunoのほか、秀丸エディタ用マクロやExcelマクロ、ブラウザゲームなどを開発し、Microsoft Store、Google Play、Vector、BOOTHなどで公開しています。"
       ],
       "disclaimer": "Microsoft、Windows、Excel、秀丸エディタなど、記載されている各社の製品名・サービス名は、それぞれの所有者の商標または登録商標です。"
     },
     "en": {
-      "title": "Studio Obara | Small Windows utilities for everyday work.",
-      "desc": "Small Windows utilities for everyday friction: find the cursor, highlight the active window, tidy the desktop, annotate screenshots. Studio Obara official site.",
+      "title": "Studio Obara | Small apps for everyday work.",
+      "desc": "Studio Obara apps for Windows and Android: cursor, windows, desktop, Vireluno markup. Microsoft Store, Google Play. Apps and this site in 11 languages.",
       "h1": [
-        "Small Windows utilities",
+        "Small apps",
         "for everyday work."
       ],
       "heroP": [
@@ -109,7 +109,7 @@ export default {
       ],
       "heroBtn": "See the apps",
       "compassAlt": "Three drawing compasses",
-      "appsH2": "Windows apps",
+      "appsH2": "Apps",
       "appsSub": "Nine utilities. Each one does a narrow job.",
       "apps": [
         {
@@ -125,7 +125,7 @@ export default {
         {
           "key": "vireluno",
           "meta": "Capture and markup",
-          "p": "Screen capture, arrows and numbers, image edits, OCR, and PDF import. A Vireluno PNG stays editable after you save it."
+          "p": "On Windows: capture, markup, OCR, and PDF. On Android: annotate photos and screenshots. Vireluno PNG links your PC and phone."
         },
         {
           "key": "deskharbor",
@@ -183,7 +183,7 @@ export default {
       ],
       "aboutP": [
         "Studio Obara is the software brand of M.Obara, an independent developer in Nagaoka, Niigata, Japan. Planning, design, development, and later fixes are done by one person. On Microsoft Store the publisher name is M.Obara.",
-        "Besides the Windows apps, there are Hidemaru Editor macros, Excel macros, and browser games. They are published on Microsoft Store, Vector, and BOOTH.",
+        "Besides Windows apps and Vireluno for Android, there are Hidemaru Editor macros, Excel macros, and browser games. Published on Microsoft Store, Google Play, Vector, and BOOTH.",
         "Publisher page: <a href=\"https://apps.microsoft.com/search/publisher?name=M.Obara\">Microsoft Store</a>"
       ]
     }

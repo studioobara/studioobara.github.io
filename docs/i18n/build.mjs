@@ -638,6 +638,18 @@ ${copy}
   return page(p, code, body, { title: t.title, desc: t.desc, ld, image: "/assets/brand/compass-complete.png" });
 }
 
+/** Home app cards: short OS labels (detail pages use Windows 10 / 11). */
+function homeOsBadges(appKey, c) {
+  const prod = pages[appKey];
+  const hasAndroid =
+    prod && LANGS.some((l) => Boolean(prod.langs[l.code]?.android));
+  const win = `<span class="os-badge os-badge-card">${esc(c.platformWindows)}</span>`;
+  const and = hasAndroid
+    ? `<span class="os-badge os-badge-card">${esc(c.platformAndroid)}</span>`
+    : "";
+  return ` ${win}${and}`;
+}
+
 // ---------- home page ----------
 function renderHome(p, code) {
   const t = p.langs[code];
@@ -667,7 +679,7 @@ function renderHome(p, code) {
         <span aria-hidden="true" class="card-arrow">${ARROW}</span>
        </div>
        <div class="card-meta">${esc(a.meta)}</div>
-       <h3>${APP_NAMES[a.key]}</h3>
+       <h3>${APP_NAMES[a.key]}${homeOsBadges(a.key, c)}</h3>
        <p>${esc(a.p)}</p>
        <span class="card-cta">${esc(c.learnMore)} <span aria-hidden="true">&rarr;</span></span>
       </a>`)

@@ -1,6 +1,6 @@
 export default {
   title: "Studio Obara | Na co dzień trochę wygodniej.",
-  desc: "Małe aplikacje dla Windows: znajdź kursor myszy, zobacz aktywne okno, ukryj ikony pulpitu i dodaj adnotacje do zrzutów ekranu. Oficjalna strona Studio Obara.",
+  desc: "Aplikacje Studio Obara: Windows i Android — kursor, okno, pulpit, Vireluno. Microsoft Store i Google Play. Jedenastu języków w aplikacjach i na tej stronie.",
   h1: [
     "Na co dzień",
     "trochę wygodniej.",
@@ -11,7 +11,7 @@ export default {
   ],
   heroBtn: "Zobacz aplikacje",
   compassAlt: "Trzy cyrkle kreślarskie",
-  appsH2: "Aplikacje dla Windows",
+  appsH2: "Aplikacje",
   appsSub: "Drobne usprawnienia, dzięki którym codzienna praca idzie sprawniej.",
   apps: [
     {
@@ -27,7 +27,7 @@ export default {
     {
       key: "vireluno",
       meta: "Zrzuty i adnotacje",
-      p: "Zrzuty ekranu, adnotacje (strzałki, numeracja), edycja obrazów, OCR i import plików PDF. W formacie Vireluno PNG adnotacje można edytować także po zapisaniu.",
+      p: "W Windows: zrzuty, adnotacje, OCR i PDF. W Androidzie: zdjęcia i zrzuty z adnotacjami. Vireluno PNG łączy PC i telefon.",
     },
     {
       key: "deskharbor",
@@ -87,7 +87,7 @@ export default {
   aboutP: [
     "Studio Obara to marka oprogramowania niezależnego twórcy M.Obara z Nagaoki w prefekturze Niigata w Japonii.",
     "Od pomysłu, przez projekt i programowanie, po rozwój po premierze — wszystkim zajmuje się jedna osoba. Tworzę rzeczy, z których sam chciałbym korzystać, i stopniowo dopracowuję funkcje oraz wygodę obsługi.",
-    "Oprócz aplikacji dla Windows powstają makra do edytora Hidemaru Editor, makra do Excela i gry przeglądarkowe, które są dostępne m.in. w Microsoft Store, Vector i BOOTH.",
+    "Oprócz aplikacji na Windows i Vireluno na Androida powstają makra Hidemaru Editor, makra Excel i gry przeglądarkowe w Microsoft Store, Google Play, Vector, BOOTH i innych kanałach.",
   ],
   disclaimer: "Microsoft, Windows, Excel, Hidemaru Editor i inne wymienione nazwy produktów oraz usług są znakami towarowymi lub zastrzeżonymi znakami towarowymi ich właścicieli.",
 };

@@ -1,6 +1,6 @@
 export default {
   "title": "Studio Obara | Den Alltag etwas bequemer machen.",
-  "desc": "Kleine Windows-Apps für den Alltag: Mauszeiger finden, aktives Fenster erkennen, Desktopsymbole ausblenden und Screenshots beschriften. Seite von Studio Obara.",
+  "desc": "Studio-Obara-Apps für Windows und Android: Mauszeiger, Fenster, Desktop, Vireluno. Microsoft Store und Google Play. Auch Notizen und Schlafmodus. Elf Sprachen.",
   "h1": [
     "Den Alltag etwas",
     "bequemer machen."
@@ -11,7 +11,7 @@ export default {
   ],
   "heroBtn": "Apps ansehen",
   "compassAlt": "Drei Zirkel aus dem technischen Zeichnen",
-  "appsH2": "Windows-Apps",
+  "appsH2": "Apps",
   "appsSub": "Kleine Hilfen, damit die gewohnte Arbeit leichter von der Hand geht.",
   "apps": [
     {
@@ -27,7 +27,7 @@ export default {
     {
       "key": "vireluno",
       "meta": "Aufnahme",
-      "p": "Bildschirmaufnahme, Pfeile und Nummern, Bildbearbeitung, OCR und PDF-Import. Ein Vireluno PNG bleibt nach dem Speichern weiter bearbeitbar."
+      "p": "Unter Windows: Aufnahme, Markierung, OCR und PDF. Unter Android: Fotos und Screenshots annotieren. Vireluno PNG verbindet PC und Smartphone."
     },
     {
       "key": "deskharbor",
@@ -87,7 +87,7 @@ export default {
   "aboutP": [
     "Studio Obara ist die Marke, unter der der unabhängige Entwickler M.Obara Software macht, mit Sitz in Nagaoka in der Präfektur Niigata, Japan.",
     "Von der Idee über Entwurf und Entwicklung bis zu den Verbesserungen nach der Veröffentlichung macht das eine Person. Im Mittelpunkt steht, was er selbst benutzen möchte, und Funktionen wie Bedienung werden nach und nach verfeinert.",
-    "Neben den Windows-Apps entstehen Makros für den Hidemaru Editor, Excel-Makros und Browserspiele. Veröffentlicht wird auf Microsoft Store, Vector, BOOTH und weiteren Kanälen."
+    "Neben Windows-Apps und Vireluno für Android entstehen Makros für den Hidemaru Editor, Excel-Makros und Browserspiele. Veröffentlicht auf Microsoft Store, Google Play, Vector, BOOTH und weiteren Kanälen."
   ],
   "disclaimer": "Microsoft, Windows, Excel, Hidemaru Editor und die übrigen genannten Produkt- und Dienstnamen sind Marken oder eingetragene Marken der jeweiligen Inhaber."
 };

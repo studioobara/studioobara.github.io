@@ -1,7 +1,7 @@
 // home — pt-BR
 export default {
   title: "Studio Obara | Pequenos aplicativos para o seu dia a dia.",
-  desc: "Pequenos aplicativos para Windows: encontrar o ponteiro, ver a janela ativa, ocultar ícones da área de trabalho e anotar capturas de tela. Site do Studio Obara.",
+  desc: "Apps Studio Obara para Windows e Android: ponteiro, janela ativa, área de trabalho, Vireluno. Microsoft Store e Google Play. Onze idiomas nos apps e no site.",
   h1: [
     "Pequenos aplicativos",
     "para o seu dia a dia.",
@@ -12,7 +12,7 @@ export default {
   ],
   heroBtn: "Ver os aplicativos",
   compassAlt: "Três compassos de desenho técnico",
-  appsH2: "Aplicativos para Windows",
+  appsH2: "Aplicativos",
   appsSub: "Pequenos detalhes que deixam as tarefas de sempre mais confortáveis.",
   apps: [
     {
@@ -28,7 +28,7 @@ export default {
     {
       key: "vireluno",
       meta: "Captura e anotações",
-      p: "Captura de tela, anotações com setas e números, edição de imagem, OCR e importação de PDF. Com o Vireluno PNG, você edita as anotações de novo mesmo depois de salvar.",
+      p: "No Windows: captura, anotações, OCR e PDF. No Android: fotos e capturas anotadas. O Vireluno PNG liga o PC e o celular.",
     },
     {
       key: "deskharbor",
@@ -88,7 +88,7 @@ export default {
   aboutP: [
     "A Studio Obara é a marca de software de M.Obara, desenvolvedor independente de Nagaoka, na província de Niigata, no Japão.",
     "Tudo é feito por uma só pessoa: do planejamento ao design, do desenvolvimento às melhorias após o lançamento. Valorizo criar o que eu mesmo gostaria de usar e sigo aprimorando recursos e usabilidade aos poucos.",
-    "Além de aplicativos para Windows, desenvolvo macros para o Hidemaru Editor, macros para Excel e jogos de navegador, publicados na Microsoft Store, no Vector, no BOOTH e em outros lugares.",
+    "Além de apps para Windows e Vireluno para Android, desenvolvo macros do Hidemaru Editor, do Excel e jogos de navegador, publicados na Microsoft Store, Google Play, Vector, BOOTH e outros.",
   ],
   disclaimer: "Microsoft, Windows, Excel, Hidemaru Editor e os demais nomes de produtos e serviços citados são marcas comerciais ou marcas registradas de seus respectivos proprietários.",
 };

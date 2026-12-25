@@ -1,6 +1,6 @@
 export default {
   title: `Studio Obara | Le quotidien, un peu plus simple et confortable.`,
-  desc: `Petites applications Windows : retrouver le curseur de la souris, repérer la fenêtre active, masquer les icônes du Bureau, annoter vos captures d’écran.`,
+  desc: `Apps Studio Obara pour Windows et Android : curseur, fenêtre, Bureau, Vireluno. Microsoft Store et Google Play. Onze langues pour les apps et ce site.`,
   h1: [
     `Le quotidien, un peu`,
     `plus simple et confortable.`,
@@ -11,7 +11,7 @@ export default {
   ],
   heroBtn: `Découvrir les applications`,
   compassAlt: `Trois compas de dessin technique`,
-  appsH2: `Applications Windows`,
+  appsH2: `Applications`,
   appsSub: `De petites idées pour rendre vos tâches habituelles plus confortables.`,
   apps: [
     {
@@ -27,7 +27,7 @@ export default {
     {
       key: `vireluno`,
       meta: `Capture et annotation`,
-      p: `Capture d’écran, annotations (flèches, numéros…), retouche d’image, OCR et import de PDF. Avec Vireluno PNG, vos annotations restent modifiables après l’enregistrement.`,
+      p: `Sous Windows : capture, annotations, OCR et PDF. Sous Android : photos et captures annotées. Le PNG Vireluno relie PC et téléphone.`,
     },
     {
       key: `deskharbor`,
@@ -87,7 +87,7 @@ export default {
   aboutP: [
     `Studio Obara est la marque de logiciels de M. Obara, développeur indépendant installé à Nagaoka, dans la préfecture de Niigata, au Japon.`,
     `De la conception au développement, puis aux améliorations après la publication, tout est réalisé par une seule personne. L’objectif : créer ce que l’on aurait soi-même envie d’utiliser, et peaufiner peu à peu les fonctions et la prise en main.`,
-    `Outre les applications Windows, M. Obara développe des macros pour Hidemaru Editor, des macros Excel et des jeux de navigateur, publiés notamment sur le Microsoft Store, Vector et BOOTH.`,
+    `Outre les applications Windows et Vireluno pour Android, M. Obara développe des macros Hidemaru Editor, Excel et des jeux navigateur, publiés sur Microsoft Store, Google Play, Vector et BOOTH.`,
   ],
   disclaimer: `Microsoft, Windows, Excel, Hidemaru Editor et les autres noms de produits et de services mentionnés sont des marques ou des marques déposées de leurs propriétaires respectifs.`,
 };

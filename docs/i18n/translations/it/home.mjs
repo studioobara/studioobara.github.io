@@ -1,6 +1,6 @@
 export default {
   title: `Studio Obara | Ogni giorno un po’ più comodo e piacevole.`,
-  desc: `Piccole app per Windows: trovare il puntatore, riconoscere la finestra attiva, nascondere le icone del desktop e annotare gli screenshot. Sito di Studio Obara.`,
+  desc: `App Studio Obara per Windows e Android: puntatore, finestra attiva, desktop, annotazioni Vireluno. Microsoft Store e Google Play. Undici lingue per app e sito.`,
   h1: [
     `Ogni giorno un po’`,
     `più comodo e piacevole.`,
@@ -11,7 +11,7 @@ export default {
   ],
   heroBtn: `Scopri le app`,
   compassAlt: `Tre compassi da disegno tecnico`,
-  appsH2: `App per Windows`,
+  appsH2: `App`,
   appsSub: `Piccoli accorgimenti per rendere più comodo il lavoro di sempre.`,
   apps: [
     {
@@ -27,7 +27,7 @@ export default {
     {
       key: `vireluno`,
       meta: `Cattura e annotazioni`,
-      p: `Cattura dello schermo, annotazioni come frecce e numeri, modifica delle immagini, OCR e importazione di PDF. Con Vireluno PNG le annotazioni restano modificabili anche dopo il salvataggio.`,
+      p: `Su Windows: cattura, annotazioni, OCR e PDF. Su Android: foto e screenshot annotati. Vireluno PNG collega PC e telefono.`,
     },
     {
       key: `deskharbor`,
@@ -87,7 +87,7 @@ export default {
   aboutP: [
     `Studio Obara è il marchio con cui lo sviluppatore indipendente M.Obara realizza software, con base a Nagaoka, nella prefettura di Niigata, in Giappone.`,
     `Dall’ideazione alla progettazione, dallo sviluppo ai miglioramenti dopo la pubblicazione, segue tutto da solo. Punta su ciò che vorrebbe usare per primo, e continua a perfezionare poco alla volta funzioni e facilità d’uso.`,
-    `Oltre alle app per Windows sviluppa macro per Hidemaru Editor, macro per Excel e giochi per browser, pubblicati su Microsoft Store, Vector, BOOTH e altri canali.`,
+    `Oltre alle app Windows e Vireluno per Android sviluppa macro Hidemaru Editor, macro Excel e giochi browser, pubblicati su Microsoft Store, Google Play, Vector, BOOTH e altri canali.`,
   ],
   disclaimer: `Microsoft, Windows, Excel, Hidemaru Editor e gli altri nomi di prodotti e servizi citati sono marchi o marchi registrati dei rispettivi proprietari.`,
 };

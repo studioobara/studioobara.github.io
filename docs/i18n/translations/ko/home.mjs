@@ -1,7 +1,7 @@
 // ko: home page copy.
 export default {
   title: `Studio Obara | 일상을 조금 더, 편리하고 쾌적하게.`,
-  desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 아이콘 숨기기, 스크린샷 주석. 일상의 작은 불편을 줄이는 Studio Obara의 Windows 유틸리티입니다. 절전 방지와 핫 코너, 메모도 있습니다. 앱과 이 사이트는 11개 언어를 지원합니다. Microsoft Store의 앱입니다.`,
+  desc: `마우스 커서 찾기, 활성 창 강조, 바탕 화면 정리, 스크린샷·사진 주석(Vireluno). Windows·Android로 일상의 작은 불편을 줄이는 Studio Obara 앱입니다. 절전 방지·핫 코너·메모. Microsoft Store·Google Play. 11개 언어.`,
   h1: [
     `일상을 조금 더`,
     `편리하고 쾌적하게.`,
@@ -12,7 +12,7 @@ export default {
   ],
   heroBtn: `앱 보기`,
   compassAlt: `제도용 컴퍼스 3개`,
-  appsH2: `Windows 앱 목록`,
+  appsH2: `앱 목록`,
   appsSub: `작은 아이디어 하나로, 늘 하던 작업을 더 쾌적하게.`,
   apps: [
     {
@@ -28,7 +28,7 @@ export default {
     {
       key: `vireluno`,
       meta: `화면 캡처·이미지 주석`,
-      p: `화면 캡처, 화살표와 번호 같은 주석, 이미지 편집, OCR, PDF 가져오기까지 지원합니다. Vireluno PNG로 저장하면 나중에도 주석을 다시 편집할 수 있습니다.`,
+      p: `Windows에서는 화면 캡처·주석·OCR·PDF까지. Android에서는 사진·스크린샷에 화살표 등을 더하고, Vireluno PNG로 PC와 연결합니다.`,
     },
     {
       key: `deskharbor`,
@@ -88,7 +88,7 @@ export default {
   aboutP: [
     `Studio Obara는 일본 니가타현 나가오카시를 거점으로 활동하는 개인 개발자 M.Obara의 소프트웨어 제작 브랜드입니다.`,
     `기획부터 설계, 개발, 출시 후 개선까지 혼자서 하고 있습니다. 스스로 쓰고 싶다고 느끼는 것을 소중히 여기며, 기능과 사용성을 조금씩 다듬어 가고 있습니다.`,
-    `Windows용 앱 외에도 Hidemaru Editor용 매크로, Excel 매크로, 브라우저 게임 등을 개발하며 Microsoft Store, Vector, BOOTH 등에서 공개하고 있습니다.`,
+    `Windows용 앱과 Android용 Vireluno 외에도 Hidemaru Editor용 매크로, Excel 매크로, 브라우저 게임 등을 개발하며 Microsoft Store, Google Play, Vector, BOOTH 등에서 공개합니다.`,
   ],
   disclaimer: `Microsoft, Windows, Excel, Hidemaru Editor 등 본문에 기재된 각 회사의 제품명과 서비스명은 해당 소유자의 상표 또는 등록 상표입니다.`,
 };

@@ -1,6 +1,6 @@
 export default {
   "title": "Studio Obara | 让日常多一点，便利与舒适。",
-  "desc": "把日常使用电脑时感到不便的小事，做成小巧实用的 Windows 应用：找鼠标指针、分清活动窗口、隐藏桌面图标、截图加标注等。CursorBeacon、FocusAura、IconBlind、Vireluno 等让 Windows 桌面稍微更舒适，日常办公与整理桌面皆可使用。Studio Obara 官方网站。",
+  "desc": "Studio Obara 的 Windows 与 Android 应用：找指针、分活动窗口、整理桌面；Vireluno 可在手机为照片与截图加标注。CursorBeacon、FocusAura 等实用工具。Microsoft Store、Google Play。应用与本官方网站均支持 11 种语言。",
   "h1": [
     "让日常多一点",
     "便利与舒适。"
@@ -11,7 +11,7 @@ export default {
   ],
   "heroBtn": "查看应用",
   "compassAlt": "三支制图圆规",
-  "appsH2": "Windows 应用一览",
+  "appsH2": "应用一览",
   "appsSub": "一点小小的巧思，让每天的操作更舒服。",
   "apps": [
     {
@@ -27,7 +27,7 @@ export default {
     {
       "key": "vireluno",
       "meta": "截图与图片标注",
-      "p": "支持屏幕截图、箭头和序号等标注、图片编辑、OCR，还能导入 PDF。保存为 Vireluno PNG，之后仍可重新编辑标注。"
+      "p": "Windows 端：截图、标注、OCR 与 PDF。Android 端：为照片与截图加标注。Vireluno PNG 可在电脑与手机间延续编辑。"
     },
     {
       "key": "deskharbor",
@@ -87,7 +87,7 @@ export default {
   "aboutP": [
     "Studio Obara 是个人开发者 M.Obara 的软件品牌，据点位于日本新潟县长冈市。",
     "从策划、设计、开发到发布后的改进，全部由一个人完成。我们重视“自己也想用”的产品，一点一点打磨功能与操作体验。",
-    "除了 Windows 应用，也开发秀丸编辑器（Hidemaru Editor）宏、Excel 宏和浏览器游戏等，并通过 Microsoft Store、Vector、BOOTH 等平台发布。"
+    "除 Windows 应用与 Android 版 Vireluno 外，也开发秀丸编辑器（Hidemaru Editor）宏、Excel 宏和浏览器游戏等，并通过 Microsoft Store、Google Play、Vector、BOOTH 等平台发布。"
   ],
   "disclaimer": "Microsoft、Windows、Excel、秀丸编辑器（Hidemaru Editor）等文中提及的各公司产品名称和服务名称，均为其各自所有者的商标或注册商标。"
 };

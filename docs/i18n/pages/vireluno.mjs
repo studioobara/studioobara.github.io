@@ -162,10 +162,6 @@ export default {
         "faqHeading": "Android版についてよくある質問",
         "faq": [
           {
-            "q": "Android版でも画面キャプチャできますか？",
-            "a": "組み込みの画面キャプチャ機能はありません。スクリーンショットや写真を開くか、他のアプリから「共有」で画像を渡してください。"
-          },
-          {
             "q": "Windows版との違いは何ですか？",
             "a": "画面キャプチャ（スクロールキャプチャ含む）、OCR、PDF の取り込みなどは Windows 版のみです。注釈の描き方と Vireluno PNG による再編集は、両方で共通です。"
           },
@@ -356,10 +352,6 @@ export default {
         ],
         "faqHeading": "Android FAQ",
         "faq": [
-          {
-            "q": "Does the Android app capture the screen?",
-            "a": "There is no built-in capture. Open a screenshot or photo, or send an image from another app with Share."
-          },
           {
             "q": "How is it different from Windows?",
             "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."

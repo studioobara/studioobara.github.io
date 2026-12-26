@@ -149,10 +149,6 @@ export default {
     "faqHeading": "Android FAQ",
     "faq": [
       {
-        "q": "Does the Android app capture the screen?",
-        "a": "There is no built-in capture. Open a screenshot or photo, or send an image from another app with Share."
-      },
-      {
         "q": "How is it different from Windows?",
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },

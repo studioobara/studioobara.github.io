@@ -149,10 +149,6 @@ export default {
     "faqHeading": "Android 버전 FAQ",
     "faq": [
       {
-        "q": "Android에서도 화면 캡처가 되나요?",
-        "a": "내장 캡처 기능은 없습니다. 스크린샷이나 사진을 열거나, 다른 앱에서 ‘공유’로 이미지를 보내 주세요."
-      },
-      {
         "q": "Windows 버전과 무엇이 다른가요?",
         "a": "화면 캡처(스크롤 포함), OCR, PDF 가져오기는 Windows 전용입니다. 주석과 Vireluno PNG 재편집은 양쪽 공통입니다."
       },

@@ -9,6 +9,7 @@ export default {
         `<a href="@memopalette">Chcę od razu zapisać to, co przyszło mi do głowy</a>`,
         `<a href="@guides/desktop#open">Chcę od razu kliknąć ikonę na pulpicie</a>`,
         `<a href="@guides/screenshot">Chcę dodać strzałki i tekst do zrzutu ekranu</a>`,
+        `<a href="@guides/android-screenshot">Chcę dodać strzałki lub mozaikę do zdjęcia albo zrzutu na Androidzie</a>`,
         `<a href="@guides/find-cursor#center">Chcę przenieść kursor myszy na środek ekranu</a>`,
         `<a href="@guides/nightveil#keep-awake">Chcę zatrzymać uśpienie i wyłączenie ekranu tylko na czas pracy</a>`,
         `<a href="@guides/nightveil#blackout">Chcę przyciemnić ekran zamiast wygaszacza, z działającymi aplikacjami</a>`,

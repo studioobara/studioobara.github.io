@@ -108,7 +108,8 @@ export default {
   "related": [
     "Desde las esquinas activas de <a href=\"@lazyswitch\">LazySwitch</a> puedes abrir Vireluno Capture para hacer capturas.",
     "<a href=\"@iconblind\">IconBlind</a> puede ocultar iconos antes de capturar un escritorio limpio.",
-    "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>"
+    "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>",
+    "<a href=\"@guides/android-screenshot\">Añadir flechas o mosaico a una foto o captura en Android</a>"
   ],
   "heroNote": "La versión de Windows está en Microsoft Store. La beta de Android está en note (en japonés). Google Play sigue en preparación.",
   "windowsHeading": "Windows features",

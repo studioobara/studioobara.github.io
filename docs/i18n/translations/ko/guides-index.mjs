@@ -10,6 +10,7 @@ export default {
         `<a href="@memopalette">떠오른 생각을 바로 메모하고 싶어요</a>`,
         `<a href="@guides/desktop#open">지금 바로 바탕 화면 아이콘을 클릭하고 싶어요</a>`,
         `<a href="@guides/screenshot">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>`,
+        `<a href="@guides/android-screenshot">Android에서 사진이나 스크린샷에 화살표나 모자이크를 넣고 싶어요</a>`,
         `<a href="@guides/find-cursor#center">마우스 커서를 화면 중앙으로 되돌리고 싶어요</a>`,
         `<a href="@guides/nightveil#keep-awake">작업하는 동안만 절전(화면이 꺼지는 것)을 막고 싶어요</a>`,
         `<a href="@guides/nightveil#blackout">앱은 계속 실행한 채 화면만 어둡게 하고 싶어요</a>`,

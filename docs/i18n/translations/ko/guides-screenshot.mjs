@@ -11,6 +11,7 @@ export default {
     `바탕 화면 전체나 배경 화면을 캡처할 때 바탕 화면 아이콘이 그대로 찍혀 거슬릴 수 있습니다. 설정에서 「촬영 시 바탕 화면 아이콘 숨기기」를 켜면 아이콘이 일시적으로 숨겨집니다. <a href="@iconblind">IconBlind</a>를 설치하면 평소에도 바탕 화면 아이콘을 쉽게 표시하거나 숨길 수 있습니다. <a href="@guides/desktop#hide">바탕 화면 아이콘 숨기기</a> 가이드도 참고해 주세요.`,
     `캡처용 Vireluno Capture는 <a href="@lazyswitch">LazySwitch</a>(<a href="@guides/hot-corner">마우스를 화면 모서리로 옮기기만 해서 앱을 열고 싶어요</a>)에서도 실행할 수 있습니다.`,
     `Windows의 캡처 도구로도 많은 일을 할 수 있지만, 주석 기능, 특히 주석을 나중에 고칠 수 있다는 점과 더 깔끔하게 배치할 수 있다는 점, 그리고 스크롤 캡처, 이미지 편집, PDF 가져오기를 가입 없이, 외부 통신 없이 할 수 있다는 점이 Vireluno를 쓰는 장점입니다.`,
+    `Android의 사진이나 스크린샷에 화살표나 모자이크를 넣고 싶다면 <a href="@guides/android-screenshot">Android에서 사진이나 스크린샷에 화살표나 모자이크를 넣고 싶어요</a>를 보세요.`,
   ],
   faq: [
     {

@@ -108,7 +108,8 @@ export default {
   "related": [
     "Über die Aktiven Ecken von <a href=\"@lazyswitch\">LazySwitch</a> lässt sich Vireluno Capture für Aufnahmen öffnen.",
     "<a href=\"@iconblind\">IconBlind</a> blendet Symbole aus, bevor Sie einen sauberen Desktop in Vireluno erfassen.",
-    "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>"
+    "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>",
+    "<a href=\"@guides/android-screenshot\">Pfeile oder Mosaik auf Fotos oder Screenshots unter Android setzen</a>"
   ],
   "heroNote": "Die Windows-App ist im Microsoft Store. Die Android-Beta gibt es auf note (auf Japanisch). Google Play ist noch in Vorbereitung.",
   "windowsHeading": "Windows features",

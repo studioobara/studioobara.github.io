@@ -37,6 +37,7 @@ const pageList = [
     "guides/active-window",
     "guides/desktop",
     "guides/screenshot",
+    "guides/android-screenshot",
     "guides/hot-corner",
   ]
     .filter((k) => pages[k])

@@ -108,7 +108,8 @@ export default {
   "related": [
     "從 <a href=\"@lazyswitch\">LazySwitch</a> 的熱角，就能開啟用來擷取畫面的 Vireluno Capture。",
     "可先用 <a href=\"@iconblind\">IconBlind</a> 隱藏圖示，再擷取乾淨的桌面。",
-    "<a href=\"@guides/screenshot\">想在截圖上加箭頭和文字</a>"
+    "<a href=\"@guides/screenshot\">想在截圖上加箭頭和文字</a>",
+    "<a href=\"@guides/android-screenshot\">想在 Android 上為照片或截圖加上箭頭或馬賽克</a>"
   ],
   "heroNote": "Windows 版已在 Microsoft Store 上架。Android 測試版在 note 公開（日文）。Google Play 仍在準備中。",
   "windowsHeading": "Windows features",

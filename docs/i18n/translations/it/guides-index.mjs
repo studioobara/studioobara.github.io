@@ -9,6 +9,7 @@ export default {
         `<a href="@memopalette">Voglio appuntare subito quello che mi viene in mente</a>`,
         `<a href="@guides/desktop#open">Voglio cliccare subito su un’icona del desktop</a>`,
         `<a href="@guides/screenshot">Voglio aggiungere frecce e testo a uno screenshot</a>`,
+        `<a href="@guides/android-screenshot">Voglio aggiungere frecce o mosaico a foto o screenshot su Android</a>`,
         `<a href="@guides/find-cursor#center">Riportare il puntatore al centro dello schermo</a>`,
         `<a href="@guides/nightveil#keep-awake">Voglio evitare la sospensione e lo spegnimento dello schermo solo mentre lavoro</a>`,
         `<a href="@guides/nightveil#blackout">Voglio oscurare lo schermo al posto del salvaschermo, con le app ancora in esecuzione</a>`,

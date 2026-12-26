@@ -108,7 +108,8 @@ export default {
   "related": [
     "Z aktywnego rogu w <a href=\"@lazyswitch\">LazySwitch</a> otworzysz Vireluno Capture do robienia zrzutów.",
     "<a href=\"@iconblind\">IconBlind</a> może ukryć ikony przed czystym zrzutem pulpitu.",
-    "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>"
+    "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>",
+    "<a href=\"@guides/android-screenshot\">Dodać strzałki lub mozaikę do zdjęcia albo zrzutu na Androidzie</a>"
   ],
   "heroNote": "Wersja na Windows jest w Microsoft Store. Beta na Androida jest na note (po japońsku). Google Play jest jeszcze w przygotowaniu.",
   "windowsHeading": "Windows features",

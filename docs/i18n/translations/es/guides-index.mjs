@@ -9,6 +9,7 @@ export default {
         "<a href=\"@memopalette\">Quiero anotar al instante lo que se me ocurre</a>",
         "<a href=\"@guides/desktop#open\">Quiero hacer clic ya mismo en un icono del escritorio</a>",
         "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>",
+        "<a href=\"@guides/android-screenshot\">Quiero añadir flechas o mosaico a una foto o captura en Android</a>",
         "<a href=\"@guides/find-cursor#center\">Quiero llevar el puntero del mouse al centro de la pantalla</a>",
         "<a href=\"@guides/nightveil#keep-awake\">Quiero evitar la suspensión y que se apague la pantalla solo mientras trabajo</a>",
         "<a href=\"@guides/nightveil#blackout\">Quiero oscurecer la pantalla en lugar del salvapantallas, con las aplicaciones en ejecución</a>",

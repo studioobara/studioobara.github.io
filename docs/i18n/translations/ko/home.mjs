@@ -70,6 +70,7 @@ export default {
     `<a href="@guides/desktop#open">지금 바로 바탕 화면 아이콘을 클릭하고 싶어요</a>`,
     `<a href="@guides/desktop#hide">아이콘에 가리지 않고 배경 화면을 감상하고 싶어요</a>`,
     `<a href="@guides/screenshot">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>`,
+    `<a href="@guides/android-screenshot">Android에서 사진이나 스크린샷에 화살표나 모자이크를 넣고 싶어요</a>`,
     `<a href="@guides/find-cursor#center">마우스 커서를 화면 중앙으로 되돌리고 싶어요</a>`,
     `<a href="@guides/hot-corner">마우스를 화면 모서리로 옮기기만 해서 앱을 열고 싶어요</a>`,
     `<a href="@memopalette">떠오른 생각을 바로 메모하고 싶어요</a>`,

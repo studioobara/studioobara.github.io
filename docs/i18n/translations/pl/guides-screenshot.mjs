@@ -10,6 +10,7 @@ export default {
     `Przy zrzucie całego pulpitu lub tapety ikony pulpitu często przeszkadzają na obrazie. W ustawieniach włącz „Ukryj ikony pulpitu podczas przechwytywania”, a ikony zostaną tymczasowo ukryte. Z <a href="@iconblind">IconBlind</a> możesz też na co dzień łatwo pokazywać i ukrywać ikony pulpitu. Zobacz też <a href="@guides/desktop#hide">ukrywanie ikon pulpitu</a>.`,
     `Vireluno Capture, część do przechwytywania, uruchomisz też z <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">otwieranie aplikacji przez przesunięcie myszy w róg ekranu</a>).`,
     `Narzędzie do wycinania już wiele potrafi. Vireluno ma sens, gdy chcesz adnotacje, które da się później poprawić i równo ułożyć, a do tego przechwytywanie ze przewijaniem, obróbkę obrazu i import PDF, bez konta i bez wysyłania danych na zewnątrz.`,
+    `Aby dodać strzałki lub mozaikę do zdjęcia albo zrzutu na Androidzie, zobacz <a href="@guides/android-screenshot">Dodać strzałki lub mozaikę do zdjęcia albo zrzutu na Androidzie</a>.`,
   ],
   faq: [
     {

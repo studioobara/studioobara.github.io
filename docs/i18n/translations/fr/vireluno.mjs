@@ -108,7 +108,8 @@ export default {
   "related": [
     "Avec les coins actifs de <a href=\"@lazyswitch\">LazySwitch</a>, vous pouvez ouvrir Vireluno Capture d’un geste de souris.",
     "<a href=\"@iconblind\">IconBlind</a> peut masquer les icônes avant une capture propre du Bureau.",
-    "<a href=\"@guides/screenshot\">Ajouter des flèches et du texte à une capture d’écran</a>"
+    "<a href=\"@guides/screenshot\">Ajouter des flèches et du texte à une capture d’écran</a>",
+    "<a href=\"@guides/android-screenshot\">Ajouter des flèches ou une mosaïque à une photo ou capture sur Android</a>"
   ],
   "heroNote": "La version Windows est sur le Microsoft Store. La bêta Android est sur note (en japonais). Google Play est encore en préparation.",
   "windowsHeading": "Windows features",

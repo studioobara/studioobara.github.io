@@ -70,6 +70,7 @@ export default {
     "<a href=\"@guides/desktop#open\">Preciso clicar agora em um ícone da área de trabalho</a>",
     "<a href=\"@guides/desktop#hide\">Quero curtir o papel de parede sem ícones atrapalhando</a>",
     "<a href=\"@guides/screenshot\">Quero desenhar setas e escrever texto em uma captura de tela</a>",
+    "<a href=\"@guides/android-screenshot\">Quero colocar setas ou mosaico em foto ou captura no Android</a>",
     "<a href=\"@guides/find-cursor#center\">Quero colocar o ponteiro do mouse no centro da tela</a>",
     "<a href=\"@guides/hot-corner\">Quero abrir um aplicativo só movendo o mouse para um canto da tela</a>",
     "<a href=\"@memopalette\">Quero anotar uma ideia na hora</a>",

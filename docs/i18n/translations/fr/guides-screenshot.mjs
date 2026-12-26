@@ -10,6 +10,7 @@ export default {
     `Lors d’une capture du Bureau entier ou du fond d’écran, les icônes du Bureau gênent souvent. Dans les paramètres, activez « Masquer les icônes du bureau pendant la capture » : les icônes sont masquées temporairement. Installez <a href="@iconblind">IconBlind</a> pour afficher ou masquer facilement les icônes du Bureau au quotidien. Voir aussi le guide <a href="@guides/desktop#hide">masquer les icônes du Bureau</a>.`,
     `Vireluno Capture, l’outil de capture, peut aussi se lancer depuis <a href="@lazyswitch">LazySwitch</a> (<a href="@guides/hot-corner">ouvrir une application en amenant la souris dans un coin de l’écran</a>).`,
     `L’Outil Capture d’écran de Windows fait déjà beaucoup de choses, mais Vireluno présente des avantages : les annotations, en particulier la possibilité de les modifier plus tard et de les placer plus proprement, ainsi que la capture avec défilement, la retouche d’image et l’import de PDF, sans inscription et sans communication externe.`,
+    `Pour ajouter des flèches ou une mosaïque à une photo ou une capture sur Android, voir <a href="@guides/android-screenshot">Ajouter des flèches ou une mosaïque à une photo ou capture sur Android</a>.`,
   ],
   faq: [
     {

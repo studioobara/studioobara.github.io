@@ -108,7 +108,8 @@ export default {
   "related": [
     "<a href=\"@lazyswitch\">LazySwitch</a>의 핫 코너에서 캡처용 Vireluno Capture를 열 수 있습니다.",
     "<a href=\"@iconblind\">IconBlind</a>으로 아이콘을 숨긴 뒤 깔끔한 바탕 화면을 캡처할 수 있습니다.",
-    "<a href=\"@guides/screenshot\">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>"
+    "<a href=\"@guides/screenshot\">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>",
+    "<a href=\"@guides/android-screenshot\">Android에서 사진이나 스크린샷에 화살표나 모자이크를 넣고 싶어요</a>"
   ],
   "heroNote": "Windows 버전은 Microsoft Store에서 제공 중입니다. Android 베타는 note에서 공개 중입니다(일본어). Google Play 공개는 준비 중입니다.",
   "windowsHeading": "Windows 버전 기능",

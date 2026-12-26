@@ -69,6 +69,7 @@ export default {
     "<a href=\"@guides/desktop#open\">Jetzt ein Desktopsymbol anklicken</a>",
     "<a href=\"@guides/desktop#hide\">Das Hintergrundbild ohne Symbole genießen</a>",
     "<a href=\"@guides/screenshot\">Pfeile und Text auf einen Screenshot setzen</a>",
+    "<a href=\"@guides/android-screenshot\">Pfeile oder Mosaik auf Fotos oder Screenshots unter Android setzen</a>",
     "<a href=\"@guides/find-cursor#center\">Mauszeiger in die Mitte des Bildschirms zurückholen</a>",
     "<a href=\"@guides/hot-corner\">Eine App öffnen, indem die Maus in eine Bildschirmecke wandert</a>",
     "<a href=\"@memopalette\">Einen Gedanken sofort notieren</a>",

@@ -17,7 +17,8 @@ export default {
         "Vireluno PNG は PNG ファイルという多くのアプリケーションで表示可能な一般的な形式ですので、ほかのアプリでも表示や共有ができます。Vireluno で開き直すと、入れた注釈をまた編集できます。OCR や QR コード、主なバーコードの読み取りは PC の中で行い、インターネットへは送りません。アカウントも必要ありません。保存は PNG、JPEG のほか、WebP、AVIF、PDF などです。PDF はサムネイルを見ながらページを選んで取り込め、パスワード付きも開けます。画面を撮って、矢印や枠、文字、モザイクを入れるといった、基本操作はすべて無料です。OCRやVireluno PNG の保存も無料で、画像に透かしも入りません。スクロールキャプチャ、部分拡大、スマートガイドによる注釈の整列・等間隔配置（スマートガイド自体は無料）、ICOやPDFの読み込み、WebP・AVIF・PDFでの保存、コンパクトキャプチャバーも、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。",
         "デスクトップ全体や壁紙を含めてキャプチャすると、デスクトップのアイコンが写り込んで邪魔になることがあります。設定で「撮影時にデスクトップアイコンを隠す」をONにすると一時的にアイコンが非表示になります。また、<a href=\"@iconblind\">IconBlind</a>を導入すると普段からデスクトップアイコンの表示/非表示を簡単に切り替えることができます。<a href=\"@guides/desktop#hide\">デスクトップのアイコンを隠す</a>ガイドもあわせてご覧ください。",
         "キャプチャ用の Vireluno Capture は、<a href=\"@lazyswitch\">LazySwitch</a> (<a href=\"@guides/hot-corner\">画面の四隅にマウスを移動するだけでアプリを開きたい</a>) からも実行できます。",
-        "Windows の切り取りツールでも多くのことはできますが、注釈機能、特に注釈をあとから直せることや、より綺麗に配置できること、また、スクロールキャプチャ、画像の加工、PDF の取り込みを、登録なし・外部通信なしでおこなえるところは Vireluno を使うメリットです。"
+        "Windows の切り取りツールでも多くのことはできますが、注釈機能、特に注釈をあとから直せることや、より綺麗に配置できること、また、スクロールキャプチャ、画像の加工、PDF の取り込みを、登録なし・外部通信なしでおこなえるところは Vireluno を使うメリットです。",
+        "Android の写真やスクショに矢印やモザイクを入れたいときは、<a href=\"@guides/android-screenshot\">Androidで写真やスクショに矢印やモザイクを入れたい</a> をご覧ください。"
       ],
       "faq": [
         {
@@ -67,7 +68,8 @@ export default {
         "A Vireluno PNG is an ordinary PNG, so other apps can show it and you can share it. Open it again in Vireluno and the marks are still editable. OCR, QR codes, and common barcodes are read on the PC and are not sent to the internet. No account is required. Save as PNG or JPEG, and also WebP, AVIF, PDF, and others. Pick PDF pages from thumbnails, including password-protected files. Capturing the screen and adding arrows, frames, text, or mosaic is free. OCR and saving a Vireluno PNG are free too, and images have no watermark. Scroll capture, the magnifier, aligning and spacing annotations with smart guides (the guides themselves are free), importing ICO and PDF, saving as WebP, AVIF, or PDF, and the compact capture bar are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription.",
         "When you capture the whole desktop or the wallpaper, desktop icons often get in the way. Turn on “Hide desktop icons when capturing” in settings and the icons are hidden temporarily. Install <a href=\"@iconblind\">IconBlind</a> and you can also show or hide desktop icons easily in everyday use. See also <a href=\"@guides/desktop#hide\">hide desktop icons</a>.",
         "Vireluno Capture can also be opened from <a href=\"@lazyswitch\">LazySwitch</a> (<a href=\"@guides/hot-corner\">open an app by moving the mouse to a screen corner</a>).",
-        "Snipping Tool already does a lot. Vireluno is worth it when you want marks you can edit later, cleaner placement, scrolling capture, image edits, and PDF import, with no account and nothing sent off the PC."
+        "Snipping Tool already does a lot. Vireluno is worth it when you want marks you can edit later, cleaner placement, scrolling capture, image edits, and PDF import, with no account and nothing sent off the PC.",
+        "To add arrows or mosaic to a photo or screenshot on Android, see <a href=\"@guides/android-screenshot\">Add arrows or mosaic to a photo or screenshot on Android</a>."
       ],
       "faq": [
         {

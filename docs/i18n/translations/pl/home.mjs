@@ -69,6 +69,7 @@ export default {
     "<a href=\"@guides/desktop#open\">Chcę od razu kliknąć ikonę na pulpicie</a>",
     "<a href=\"@guides/desktop#hide\">Chcę cieszyć się tapetą bez ikon na wierzchu</a>",
     "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>",
+    "<a href=\"@guides/android-screenshot\">Chcę dodać strzałki lub mozaikę do zdjęcia albo zrzutu na Androidzie</a>",
     "<a href=\"@guides/find-cursor#center\">Chcę przenieść kursor myszy na środek ekranu</a>",
     "<a href=\"@guides/hot-corner\">Chcę otwierać aplikację, przesuwając mysz do rogu ekranu</a>",
     "<a href=\"@memopalette\">Chcę od razu zapisać to, co przyszło mi do głowy</a>",

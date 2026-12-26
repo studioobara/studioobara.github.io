@@ -108,7 +108,8 @@ export default {
   "related": [
     "Pelos cantos ativos do <a href=\"@lazyswitch\">LazySwitch</a>, você abre o Vireluno Capture para fazer capturas.",
     "O <a href=\"@iconblind\">IconBlind</a> pode ocultar ícones antes de capturar uma área de trabalho limpa.",
-    "<a href=\"@guides/screenshot\">Como escrever setas e texto em uma captura de tela</a>"
+    "<a href=\"@guides/screenshot\">Como escrever setas e texto em uma captura de tela</a>",
+    "<a href=\"@guides/android-screenshot\">Colocar setas ou mosaico em foto ou captura no Android</a>"
   ],
   "heroNote": "A versão para Windows está na Microsoft Store. A beta para Android está no note (em japonês). O Google Play ainda está em preparação.",
   "windowsHeading": "Windows features",

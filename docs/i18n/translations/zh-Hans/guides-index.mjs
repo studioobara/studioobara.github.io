@@ -9,6 +9,7 @@ export default {
         "<a href=\"@memopalette\">想有灵感时马上记下来</a>",
         "<a href=\"@guides/desktop#open\">想马上点一下桌面上的图标</a>",
         "<a href=\"@guides/screenshot\">想在截图上画箭头、加文字</a>",
+        "<a href=\"@guides/android-screenshot\">想在 Android 上给照片或截图加箭头或马赛克</a>",
         "<a href=\"@guides/find-cursor#center\">想把鼠标指针移回屏幕中央</a>",
         "<a href=\"@guides/nightveil#keep-awake\">只想在工作时防止睡眠（屏幕熄灭）</a>",
         "<a href=\"@guides/nightveil#blackout\">想在应用继续运行时将屏幕变暗，代替屏幕保护程序</a>",

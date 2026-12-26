@@ -69,6 +69,7 @@ export default {
     `<a href="@guides/desktop#open">Voglio cliccare subito su un’icona del desktop</a>`,
     `<a href="@guides/desktop#hide">Voglio godermi lo sfondo senza icone che lo coprono</a>`,
     `<a href="@guides/screenshot">Voglio aggiungere frecce e testo a uno screenshot</a>`,
+    `<a href="@guides/android-screenshot">Voglio aggiungere frecce o mosaico a foto o screenshot su Android</a>`,
     `<a href="@guides/find-cursor#center">Riportare il puntatore al centro dello schermo</a>`,
     `<a href="@guides/hot-corner">Voglio aprire un’app spostando il mouse negli angoli dello schermo</a>`,
     `<a href="@memopalette">Voglio appuntare subito quello che mi viene in mente</a>`,

@@ -190,7 +190,8 @@ export default {
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a>のホットコーナーから、撮影用の Vireluno Capture を開けます。",
         "<a href=\"@iconblind\">IconBlind</a>でアイコンを隠してから、すっきりしたデスクトップをキャプチャできます。",
-        "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>"
+        "<a href=\"@guides/screenshot\">キャプチャした画像に矢印や文字を書き込みたい</a>",
+        "<a href=\"@guides/android-screenshot\">Androidで写真やスクショに矢印やモザイクを入れたい</a>"
       ]
     },
     "en": {
@@ -381,7 +382,8 @@ export default {
       "related": [
         "<a href=\"@lazyswitch\">LazySwitch</a> can open Vireluno Capture from a hot corner.",
         "<a href=\"@iconblind\">IconBlind</a> can hide icons before you capture a clean desktop.",
-        "<a href=\"@guides/screenshot\">Add arrows and text to a screenshot</a>"
+        "<a href=\"@guides/screenshot\">Add arrows and text to a screenshot</a>",
+        "<a href=\"@guides/android-screenshot\">Add arrows or mosaic to a photo or screenshot on Android</a>"
       ]
     }
   },

@@ -9,6 +9,7 @@ export default {
         "<a href=\"@memopalette\">Einfälle sofort notieren</a>",
         "<a href=\"@guides/desktop#open\">Jetzt sofort auf ein Desktopsymbol klicken</a>",
         "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>",
+        "<a href=\"@guides/android-screenshot\">Pfeile oder Mosaik auf Fotos oder Screenshots unter Android setzen</a>",
         "<a href=\"@guides/find-cursor#center\">Mauszeiger in die Mitte des Bildschirms zurückholen</a>",
         "<a href=\"@guides/nightveil#keep-awake\">Energiesparmodus und Bildschirmabschaltung nur während der Arbeit verhindern</a>",
         "<a href=\"@guides/nightveil#blackout\">Bildschirm wie ein Bildschirmschoner abdunkeln, während Apps laufen</a>",

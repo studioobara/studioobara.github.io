@@ -69,6 +69,7 @@ export default {
     "<a href=\"@guides/desktop#open\">想立刻點選桌面上的圖示</a>",
     "<a href=\"@guides/desktop#hide\">想欣賞桌布，不想被圖示擋住</a>",
     "<a href=\"@guides/screenshot\">想在截圖上加箭頭和文字</a>",
+    "<a href=\"@guides/android-screenshot\">想在 Android 上為照片或截圖加上箭頭或馬賽克</a>",
     "<a href=\"@guides/find-cursor#center\">想把滑鼠游標移回畫面中央</a>",
     "<a href=\"@guides/hot-corner\">想把滑鼠移到螢幕四角就開啟應用程式</a>",
     "<a href=\"@memopalette\">想到什麼就立刻記下來</a>",

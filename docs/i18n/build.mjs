@@ -384,6 +384,7 @@ function renderProduct(p, code) {
             image: `${ORIGIN}/assets/icons/${p.icon}`,
             author: { "@id": `${ORIGIN}/#org` },
             publisher: { "@id": `${ORIGIN}/#org` },
+            ...(p.androidBetaUrl ? { installUrl: p.androidBetaUrl } : {}),
             featureList: t.android.features.map((f) => f.h),
           },
         ]
@@ -435,13 +436,19 @@ ${card.p.map((x) => `       <p>${linkify(x, code)}</p>`).join("\n")}
 
   const features = featureItems(t.features, code);
 
+  const androidStatus = !multi
+    ? ""
+    : p.androidBetaUrl
+      ? `<a class="button platform-outline" href="${esc(p.androidBetaUrl)}" rel="noopener noreferrer" target="_blank">${esc(t.android.status)} ${ARROW}</a>`
+      : `<span class="button platform-soon">${esc(t.android.status)}</span>`;
+
   const androidSection = multi
     ? `
    <section class="features-section platform-section" id="android" aria-labelledby="android-title">
     <div class="container">
      <div class="section-kicker">ANDROID</div>
      <h2 id="android-title">${esc(t.android.heading)}</h2>
-     <p class="platform-status"><span class="button platform-soon">${esc(t.android.status)}</span></p>
+     <p class="platform-status">${androidStatus}</p>
      <p class="features-intro">${esc(t.android.lead)}</p>
      ${t.android.featuresIntro ? `<p class="features-intro">${esc(t.android.featuresIntro)}</p>` : ""}
      <ul class="feature-list rich-features">
@@ -557,7 +564,7 @@ ${faqSection(t, c, code, { relatedHtml: related })}
      </div>
      <div class="end-buttons">
       <a class="button primary" href="${storeUrl}" rel="noopener noreferrer" target="_blank">${esc(storeLabel)} ${ARROW}</a>
-      ${multi ? `<span class="button platform-soon">${esc(t.android.status)}</span>` : ""}
+      ${multi ? androidStatus : ""}
      </div>
     </div>
    </section>`;

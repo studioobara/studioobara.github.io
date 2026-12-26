@@ -1,7 +1,7 @@
 // ko: Vireluno page copy.
 export default {
   "title": "Vireluno | 화면을 캡처하고, 전달되는 이미지로 완성하세요. | Studio Obara",
-  "desc": "Windows(10/11)에서는 화면 캡처부터 주석·OCR·PDF까지. Android에서는 사진과 스크린샷에 화살표와 글자를 더해 공유합니다. Vireluno PNG로 PC와 폰을 연결하고 주석을 다시 고칩니다. 처리는 기기 안에서. 계정 불필요. Google Play에 곧 공개.",
+  "desc": "Windows(10/11)에서는 화면 캡처부터 주석·OCR·PDF까지. Android에서는 사진과 스크린샷에 화살표와 글자를 더해 공유합니다. Vireluno PNG로 PC와 폰을 연결하고 주석을 다시 고칩니다. 처리는 기기 안에서. 계정 불필요. 베타는 note에서 공개 중.",
   "category": "화면 캡처·이미지 주석",
   "tagline": "화면을 캡처하고, 전달되는 이미지로 완성하세요.",
   "lead": "Windows에서는 화면 캡처부터, 스마트폰에서는 사진이나 스크린샷부터. 설명용 화살표와 글자를 더하고, 일반 PNG 그대로 주석만 다시 고칠 수 있는 Vireluno PNG로 PC와 Android를 오갈 수 있습니다.",
@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a>으로 아이콘을 숨긴 뒤 깔끔한 바탕 화면을 캡처할 수 있습니다.",
     "<a href=\"@guides/screenshot\">캡처한 이미지에 화살표와 글자를 넣고 싶어요</a>"
   ],
-  "heroNote": "Windows 버전은 Microsoft Store에서 제공 중입니다. Android 버전은 Google Play에 곧 공개 예정입니다.",
+  "heroNote": "Windows 버전은 Microsoft Store에서 제공 중입니다. Android 베타는 note에서 공개 중입니다(일본어). Google Play 공개는 준비 중입니다.",
   "windowsHeading": "Windows 버전 기능",
   "android": {
     "heading": "Android",
-    "status": "Google Play에 곧 공개",
+    "status": "note에서 Android 베타 보기",
     "jumpLabel": "Android 버전 자세히",
     "lead": "사진이나 스크린샷을 열어 화살표·글자·연번·모자이크 등을 더한 뒤 공유할 수 있습니다. Windows와 같은 Vireluno PNG라면 PC에서 넣은 주석을 폰에서 고치거나, Android에서 쓴 주석을 PC에서 이어서 편집할 수 있습니다.",
-    "note": "편집은 기기 안에서 이루어집니다. 계정이 필요 없고, 이미지를 개발자 서버로 보내지 않습니다. 광고와 액세스 분석도 쓰지 않습니다. 사진 폴더 전체 권한 없이, 고른 이미지나 다른 앱의 ‘공유’로 받은 이미지만 엽니다. 갤러리 저장은 Pictures/Vireluno에 Vireluno PNG·일반 PNG·JPEG 중에서 고를 수 있습니다. 공유·복사는 Vireluno PNG입니다. 요금은 Google Play 공개 시 안내됩니다.",
+    "note": "편집은 기기 안에서 이루어집니다. 계정이 필요 없고, 이미지를 개발자 서버로 보내지 않습니다. 광고와 액세스 분석도 쓰지 않습니다. 사진 폴더 전체 권한 없이, 고른 이미지나 다른 앱의 ‘공유’로 받은 이미지만 엽니다. 갤러리 저장은 Pictures/Vireluno에 Vireluno PNG·일반 PNG·JPEG 중에서 고를 수 있습니다. 공유·복사는 Vireluno PNG입니다. 베타는 note에서 공개합니다. Google Play 공개는 준비 중입니다.",
     "featuresIntro": "중요하게 생각한 것은, 일상에서 스트레스 없이 쓰는 단순함입니다. Android 버전은 스마트폰 사용 방식에 맞춰 화면 캡처 기능은 두지 않고, 쓰기·가공·공유에 집중했습니다. 스크린샷을 찍어 자르고 표시한 뒤 메신저로 보내기. 스크린샷을 열어 글자를 넣고 그대로 공유하기. 이런 일상 조작을 불필요한 기능이나 광고에 방해받지 않고 할 수 있게 했습니다.",
     "features": [
       {

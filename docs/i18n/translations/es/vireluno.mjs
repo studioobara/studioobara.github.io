@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a> puede ocultar iconos antes de capturar un escritorio limpio.",
     "<a href=\"@guides/screenshot\">Quiero añadir flechas y texto a una captura de pantalla</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "La versión de Windows está en Microsoft Store. La beta de Android está en note (en japonés). Google Play sigue en preparación.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Beta de Android en note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "Lo que nos importa es una sencillez sin fricción en el uso diario. La app de Android se adapta al uso del móvil: no incluye captura de pantalla y se centra en anotar, retocar y compartir. Hacer una captura, recortarla, marcarla y enviarla por chat. Abrir una captura, añadir texto y compartirla tal cual. Esos gestos cotidianos deben poder hacerse sin funciones de más ni anuncios.",
     "features": [
       {

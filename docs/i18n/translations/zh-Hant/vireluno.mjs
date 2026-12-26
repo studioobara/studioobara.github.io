@@ -110,14 +110,14 @@ export default {
     "可先用 <a href=\"@iconblind\">IconBlind</a> 隱藏圖示，再擷取乾淨的桌面。",
     "<a href=\"@guides/screenshot\">想在截圖上加箭頭和文字</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "Windows 版已在 Microsoft Store 上架。Android 測試版在 note 公開（日文）。Google Play 仍在準備中。",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "在 note 查看 Android 測試版",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "我們在意的是日常使用時沒有多餘負擔的簡單。Android 版配合手機的用法，不提供畫面擷取，專注於標註、加工和分享。截一張圖，裁切、做標記，再傳到聊天裡。打開截圖，加上文字，直接分享。這類日常操作，希望不被多餘功能和廣告打斷。",
     "features": [
       {

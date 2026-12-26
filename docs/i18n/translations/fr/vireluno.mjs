@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a> peut masquer les icônes avant une capture propre du Bureau.",
     "<a href=\"@guides/screenshot\">Ajouter des flèches et du texte à une capture d’écran</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "La version Windows est sur le Microsoft Store. La bêta Android est sur note (en japonais). Google Play est encore en préparation.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Bêta Android sur note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "Ce à quoi nous tenons, c’est une simplicité sans friction au quotidien. L’application Android suit l’usage du téléphone : elle n’intègre pas de capture d’écran et se concentre sur l’annotation, la retouche et le partage. Faire une capture, la recadrer, la marquer et l’envoyer dans une messagerie. Ouvrir une capture, ajouter du texte et la partager telle quelle. Ces gestes du quotidien doivent pouvoir se faire sans fonctions superflues ni publicités.",
     "features": [
       {

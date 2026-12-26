@@ -4,11 +4,11 @@ export default {
   "langs": {
     "ja": {
       "title": "Vireluno | 画面を撮る。伝わる画像に仕上げる。 | Studio Obara",
-      "desc": "Windowsでは画面キャプチャから注釈・OCR・PDFまで（Windows 10/11）。Androidでは写真やスクショに矢印や文字を足して共有できます。Vireluno PNGでPCとスマホをつなぎ、注釈をあとから直せます。アカウント不要。Android版はGoogle Playで近日公開です。",
+      "desc": "Windowsでは画面キャプチャから注釈・OCR・PDFまで（Windows 10/11）。Androidでは写真やスクショに矢印や文字を足して共有できます。Vireluno PNGでPCとスマホをつなぎ、注釈をあとから直せます。アカウント不要です。Android版は note でベータ公開中です。",
       "category": "キャプチャ・画像注釈",
       "tagline": "画面を撮る。伝わる画像に仕上げる。",
       "lead": "Windows では画面キャプチャから、スマートフォンでは写真やスクリーンショットから。説明用の矢印や文字を足し、普通の PNG のまま注釈だけあとから直せる「Vireluno PNG」で、PC と Android を行き来できます。",
-      "heroNote": "Windows版は Microsoft Store で配信中です。Android版は Google Play で近日公開予定です。",
+      "heroNote": "Windows版は Microsoft Store で配信中です。Android版は note でベータ公開中です。Google Play での公開は準備中です。",
       "windowsHeading": "Windows版の機能",
       "note": "画面を撮って、矢印や枠、文字、モザイクを入れるといった、基本操作はすべて無料です。OCRやVireluno PNG の保存も無料で、画像に透かしも入りません。スクロールキャプチャ、部分拡大、スマートガイドによる注釈の整列・等間隔配置（スマートガイド自体は無料）、ICOやPDFの読み込み、WebP・AVIF・PDFでの保存、コンパクトキャプチャバーも、初回起動から15日間は料金なしでお試しいただけます。この期間で、有料版が必要かどうかご検討ください。15日を過ぎても、基本操作は変わらず無料でお使いいただけます。これらの機能を続けて使う場合は、Microsoft Storeの買い切りです。サブスクリプションではありません。",
       "heroAlt": "矢印・文字で伝わる画像を作成",
@@ -112,10 +112,10 @@ export default {
       ],
       "android": {
         "heading": "Android版",
-        "status": "Google Play で近日公開",
+        "status": "ベータ版を note で見る",
         "jumpLabel": "Android版の詳細",
         "lead": "写真やスクリーンショットを開き、矢印や文字・連番・モザイクなどを足して、そのまま共有できます。Windows 版と同じ Vireluno PNG なら、PC で付けた注釈をスマホで直したり、逆に Android で書き込んだ注釈を PC で続きから編集したりできます。",
-        "note": "編集は端末内で行います。アカウントは不要で、画像を開発者のサーバーへ送りません。広告やアクセス解析も使いません。写真フォルダ全体へのアクセスは求めず、選んだ画像か、他のアプリから「共有」で渡された画像だけを開きます。保存先はギャラリーの Pictures/Vireluno で、Vireluno PNG・通常の PNG・JPEG から選べます。共有・コピーは Vireluno PNG です。料金や配布形態は、公開時の Google Play の掲載に従います。",
+        "note": "編集は端末内で行います。アカウントは不要で、画像を開発者のサーバーへ送りません。広告やアクセス解析も使いません。写真フォルダ全体へのアクセスは求めず、選んだ画像か、他のアプリから「共有」で渡された画像だけを開きます。保存先はギャラリーの Pictures/Vireluno で、Vireluno PNG・通常の PNG・JPEG から選べます。共有・コピーは Vireluno PNG です。ベータ版は note で公開しています。Google Play での公開は準備中です。",
         "featuresIntro": "こだわったのは、普段使いでストレスなく使えるシンプルさです。Android版はスマートフォンの使い方に合わせ、画面キャプチャ機能は持たず、書き込み・加工・共有に絞っています。スクリーンショットを撮ってトリミングし、印を付けてLINEで送る。スクリーンショットを開いて文字を入れ、そのまま共有する。こうした日常の操作を、余計な機能や広告に邪魔されずに行えるようにしました。",
         "features": [
           {
@@ -195,11 +195,11 @@ export default {
     },
     "en": {
       "title": "Vireluno | Capture the screen. Make the picture explain itself. | Studio Obara",
-      "desc": "On Windows: screen capture, markup, OCR, and PDF. On Android: annotate photos or screenshots. Vireluno PNG links PC and phone. No account. Google Play soon.",
+      "desc": "On Windows: screen capture, markup, OCR, and PDF. On Android: annotate photos or screenshots. Vireluno PNG links PC and phone. No account. Android beta on note.",
       "category": "Capture and markup",
       "tagline": "Capture the screen. Make the picture explain itself.",
       "lead": "On Windows, start from a screen capture. On your phone, open a photo or screenshot. Add arrows and text, then keep the annotations editable in a normal PNG—Vireluno PNG works on both PC and Android.",
-      "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+      "heroNote": "The Windows app is on the Microsoft Store. The Android beta is on note (Japanese). Google Play is still in preparation.",
       "windowsHeading": "Windows features",
       "note": "Capturing the screen and adding arrows, frames, text, or mosaic is free. OCR and saving a Vireluno PNG are free too, and images have no watermark. Scroll capture, the magnifier, aligning and spacing annotations with smart guides (the guides themselves are free), importing ICO and PDF, saving as WebP, AVIF, or PDF, and the compact capture bar are free to try for 15 days from the first launch. Use that time to decide whether you need the paid version. After 15 days, the basics stay free. To keep using these features, buy a one-time add-on on the Microsoft Store. It is not a subscription.",
       "heroAlt": "A screenshot with arrows and text in Vireluno",
@@ -303,10 +303,10 @@ export default {
       ],
       "android": {
         "heading": "Android",
-        "status": "Coming soon on Google Play",
+        "status": "Android beta on note",
         "jumpLabel": "Android details",
         "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-        "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+        "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
         "featuresIntro": "What we focused on is simple everyday use, without extra friction. The Android app follows how phones are used: it has no built-in screen capture, and concentrates on markup, edits, and sharing. Take a screenshot, crop it, mark it up, and send it in a chat. Open a screenshot, add text, and share it as it is. Everyday steps like these should work without extra features or ads getting in the way.",
         "features": [
           {
@@ -387,6 +387,7 @@ export default {
   },
   "name": "Vireluno",
   "storeId": "9PM26F4ZD4M9",
+  "androidBetaUrl": "https://note.com/makobara/n/n591ed3de5082",
   "icon": "vireluno.png",
   "hero": {
     "src": "vireluno-editor.webp"

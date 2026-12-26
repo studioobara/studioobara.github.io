@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a> może ukryć ikony przed czystym zrzutem pulpitu.",
     "<a href=\"@guides/screenshot\">Chcę dodać strzałki i tekst do zrzutu ekranu</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "Wersja na Windows jest w Microsoft Store. Beta na Androida jest na note (po japońsku). Google Play jest jeszcze w przygotowaniu.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Beta Androida na note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "Zależało nam na prostocie bez zbędnego wysiłku w codziennym użyciu. Aplikacja na Androida jest dopasowana do telefonu: nie ma wbudowanego zrzutu ekranu i skupia się na adnotacjach, obróbce i udostępnianiu. Zrób zrzut, przytnij, oznacz i wyślij na czacie. Otwórz zrzut, dodaj tekst i udostępnij go od razu. Takie codzienne kroki mają działać bez zbędnych funkcji i reklam.",
     "features": [
       {

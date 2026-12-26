@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a> blendet Symbole aus, bevor Sie einen sauberen Desktop in Vireluno erfassen.",
     "<a href=\"@guides/screenshot\">Pfeile und Text in einen Screenshot einzeichnen</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "Die Windows-App ist im Microsoft Store. Die Android-Beta gibt es auf note (auf Japanisch). Google Play ist noch in Vorbereitung.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Android-Beta auf note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "Worauf wir Wert gelegt haben, ist eine einfache Nutzung im Alltag ohne unnötigen Aufwand. Die Android-App folgt der Nutzung am Smartphone: Sie hat keine eingebaute Bildschirmaufnahme und konzentriert sich auf Markieren, Bearbeiten und Teilen. Einen Screenshot machen, zuschneiden, markieren und im Chat senden. Einen Screenshot öffnen, Text einfügen und so teilen. Solche alltäglichen Schritte sollen ohne Extrafunktionen oder Werbung möglich sein.",
     "features": [
       {

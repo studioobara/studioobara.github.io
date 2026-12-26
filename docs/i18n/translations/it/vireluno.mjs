@@ -110,14 +110,14 @@ export default {
     "<a href=\"@iconblind\">IconBlind</a> può nascondere le icone prima di catturare un desktop pulito.",
     "<a href=\"@guides/screenshot\">Voglio aggiungere frecce e testo a uno screenshot</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "La versione Windows è sul Microsoft Store. La beta Android è su note (in giapponese). Google Play è ancora in preparazione.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Beta Android su note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "Ciò a cui teniamo è una semplicità senza attrito nell’uso di tutti i giorni. L’app Android segue l’uso dello smartphone: non include la cattura dello schermo e si concentra su annotazioni, ritocchi e condivisione. Fare uno screenshot, ritagliarlo, evidenziarlo e inviarlo in chat. Aprire uno screenshot, aggiungere testo e condividerlo così com’è. Questi gesti quotidiani devono poter avvenire senza funzioni extra né pubblicità.",
     "features": [
       {

@@ -110,14 +110,14 @@ export default {
     "O <a href=\"@iconblind\">IconBlind</a> pode ocultar ícones antes de capturar uma área de trabalho limpa.",
     "<a href=\"@guides/screenshot\">Como escrever setas e texto em uma captura de tela</a>"
   ],
-  "heroNote": "The Windows app is on the Microsoft Store. The Android app is coming soon on Google Play.",
+  "heroNote": "A versão para Windows está na Microsoft Store. A beta para Android está no note (em japonês). O Google Play ainda está em preparação.",
   "windowsHeading": "Windows features",
   "android": {
     "heading": "Android",
-    "status": "Coming soon on Google Play",
+    "status": "Beta Android no note",
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
-    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
+    "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. The beta is on note. Google Play is still in preparation.",
     "featuresIntro": "O que priorizamos é uma simplicidade sem atrito no uso do dia a dia. O app Android segue o uso do celular: não inclui captura de tela e se concentra em anotar, editar e compartilhar. Tirar um print, recortar, marcar e enviar no chat. Abrir um print, colocar texto e compartilhar do jeito que está. Esses gestos do dia a dia devem funcionar sem funções extras nem anúncios.",
     "features": [
       {

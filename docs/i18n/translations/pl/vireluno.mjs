@@ -118,7 +118,7 @@ export default {
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
     "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-    "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+    "featuresIntro": "Zależało nam na prostocie bez zbędnego wysiłku w codziennym użyciu. Aplikacja na Androida jest dopasowana do telefonu: nie ma wbudowanego zrzutu ekranu i skupia się na adnotacjach, obróbce i udostępnianiu. Zrób zrzut, przytnij, oznacz i wyślij na czacie. Otwórz zrzut, dodaj tekst i udostępnij go od razu. Takie codzienne kroki mają działać bez zbędnych funkcji i reklam.",
     "features": [
       {
         "h": "Open photos and screenshots",
@@ -157,8 +157,16 @@ export default {
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },
       {
+        "q": "Dlaczego minimalna i maksymalna grubość strzałek i podobnych oznaczeń wydaje się różnić w zależności od obrazu?",
+        "a": "Minimalna i maksymalna grubość strzałek i linii zmienia się wraz z rozmiarem obrazu. Dzięki temu na każdym obrazie oznaczenia mają grubość do niego dopasowaną."
+      },
+      {
         "q": "Can Android edit emoji or magnifier marks from the PC?",
         "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+      },
+      {
+        "q": "Czy aplikacja na Androida nie obsługuje emoji z wersji na Windows?",
+        "a": "Na razie nie. Jeśli zgłoszeń będzie dużo, rozważymy dodanie tej funkcji. Obecnie zalecamy wpisywanie samego emoji narzędziem tekstowym."
       },
       {
         "q": "If I send mosaic or blackout, can someone undo it?",

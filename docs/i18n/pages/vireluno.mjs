@@ -116,7 +116,7 @@ export default {
         "jumpLabel": "Android版の詳細",
         "lead": "写真やスクリーンショットを開き、矢印や文字・連番・モザイクなどを足して、そのまま共有できます。Windows 版と同じ Vireluno PNG なら、PC で付けた注釈をスマホで直したり、逆に Android で書き込んだ注釈を PC で続きから編集したりできます。",
         "note": "編集は端末内で行います。アカウントは不要で、画像を開発者のサーバーへ送りません。広告やアクセス解析も使いません。写真フォルダ全体へのアクセスは求めず、選んだ画像か、他のアプリから「共有」で渡された画像だけを開きます。保存先はギャラリーの Pictures/Vireluno で、Vireluno PNG・通常の PNG・JPEG から選べます。共有・コピーは Vireluno PNG です。料金や配布形態は、公開時の Google Play の掲載に従います。",
-        "featuresIntro": "スマホでも、説明用の画像を仕上げるまでの一連の操作を Vireluno ひとつで扱えます。",
+        "featuresIntro": "こだわったのは、普段使いでストレスなく使えるシンプルさです。Android版はスマートフォンの使い方に合わせ、画面キャプチャ機能は持たず、書き込み・加工・共有に絞っています。スクリーンショットを撮ってトリミングし、印を付けてLINEで送る。スクリーンショットを開いて文字を入れ、そのまま共有する。こうした日常の操作を、余計な機能や広告に邪魔されずに行えるようにしました。",
         "features": [
           {
             "h": "写真・スクショを開く",
@@ -170,8 +170,16 @@ export default {
             "a": "画面キャプチャ（スクロールキャプチャ含む）、OCR、PDF の取り込みなどは Windows 版のみです。注釈の描き方と Vireluno PNG による再編集は、両方で共通です。"
           },
           {
+            "q": "画像によって、矢印などの太さの範囲が違うように見えるのはなぜですか？",
+            "a": "矢印や線などの太さの最小値と最大値は、画像の大きさに合わせて変わります。どの画像でも、その画像に対してちょうどよい太さで描けるようにするためです。"
+          },
+          {
             "q": "PC で付けた絵文字や部分拡大は、Android でも編集できますか？",
             "a": "Android では新しく置けない種類の注釈も、開いたときは表示されます。Vireluno PNG として保存すれば、そのまま残ります。"
+          },
+          {
+            "q": "パソコン版にある「絵文字」には対応していないのですか？",
+            "a": "現時点では対応していません。ご要望が多い場合は、対応を検討します。現状は、文字ツールで絵文字だけを入力してお使いいただく方法をお勧めします。"
           },
           {
             "q": "モザイクや黒塗りは、相手に送っても戻せませんか？",
@@ -303,7 +311,7 @@ export default {
         "jumpLabel": "Android details",
         "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
         "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-        "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+        "featuresIntro": "What we focused on is simple everyday use, without extra friction. The Android app follows how phones are used: it has no built-in screen capture, and concentrates on markup, edits, and sharing. Take a screenshot, crop it, mark it up, and send it in a chat. Open a screenshot, add text, and share it as it is. Everyday steps like these should work without extra features or ads getting in the way.",
         "features": [
           {
             "h": "Open photos and screenshots",
@@ -357,8 +365,16 @@ export default {
             "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
           },
           {
+            "q": "Why do the minimum and maximum thickness of arrows and similar marks seem to change from image to image?",
+            "a": "The minimum and maximum thickness of arrows and lines change with the size of the image. This keeps the marks at a thickness that fits each image."
+          },
+          {
             "q": "Can Android edit emoji or magnifier marks from the PC?",
             "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+          },
+          {
+            "q": "Does the Android app support the emoji marks from the Windows app?",
+            "a": "Not at this time. If there is enough demand, we will consider adding them. For now, we recommend entering emoji on their own with the text tool."
           },
           {
             "q": "If I send mosaic or blackout, can someone undo it?",

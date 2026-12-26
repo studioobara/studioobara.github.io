@@ -118,7 +118,7 @@ export default {
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
     "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-    "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+    "featuresIntro": "Ce à quoi nous tenons, c’est une simplicité sans friction au quotidien. L’application Android suit l’usage du téléphone : elle n’intègre pas de capture d’écran et se concentre sur l’annotation, la retouche et le partage. Faire une capture, la recadrer, la marquer et l’envoyer dans une messagerie. Ouvrir une capture, ajouter du texte et la partager telle quelle. Ces gestes du quotidien doivent pouvoir se faire sans fonctions superflues ni publicités.",
     "features": [
       {
         "h": "Open photos and screenshots",
@@ -157,8 +157,16 @@ export default {
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },
       {
+        "q": "Pourquoi l’épaisseur minimale et maximale des flèches et des traits semble-t-elle changer d’une image à l’autre ?",
+        "a": "L’épaisseur minimale et maximale des flèches et des traits s’adapte à la taille de l’image. Ainsi, sur chaque image, les marques restent à une épaisseur adaptée."
+      },
+      {
         "q": "Can Android edit emoji or magnifier marks from the PC?",
         "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+      },
+      {
+        "q": "L’application Android ne prend-elle pas en charge les emoji de la version Windows ?",
+        "a": "Pas pour le moment. Si les demandes sont nombreuses, nous envisagerons de les ajouter. En attendant, nous recommandons de saisir uniquement un emoji avec l’outil texte."
       },
       {
         "q": "If I send mosaic or blackout, can someone undo it?",

@@ -118,7 +118,7 @@ export default {
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
     "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-    "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+    "featuresIntro": "O que priorizamos é uma simplicidade sem atrito no uso do dia a dia. O app Android segue o uso do celular: não inclui captura de tela e se concentra em anotar, editar e compartilhar. Tirar um print, recortar, marcar e enviar no chat. Abrir um print, colocar texto e compartilhar do jeito que está. Esses gestos do dia a dia devem funcionar sem funções extras nem anúncios.",
     "features": [
       {
         "h": "Open photos and screenshots",
@@ -157,8 +157,16 @@ export default {
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },
       {
+        "q": "Por que a espessura mínima e máxima das setas e marcas parecidas parece mudar de uma imagem para outra?",
+        "a": "A espessura mínima e máxima das setas e linhas muda conforme o tamanho da imagem. Assim, em cada imagem, as marcas ficam com uma espessura adequada."
+      },
+      {
         "q": "Can Android edit emoji or magnifier marks from the PC?",
         "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+      },
+      {
+        "q": "O app Android não oferece suporte aos emoji da versão para Windows?",
+        "a": "Por enquanto, não. Se houver demanda suficiente, vamos considerar incluir. Por ora, recomendamos inserir apenas um emoji com a ferramenta de texto."
       },
       {
         "q": "If I send mosaic or blackout, can someone undo it?",

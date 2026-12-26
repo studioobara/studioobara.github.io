@@ -118,7 +118,7 @@ export default {
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
     "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-    "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+    "featuresIntro": "Worauf wir Wert gelegt haben, ist eine einfache Nutzung im Alltag ohne unnötigen Aufwand. Die Android-App folgt der Nutzung am Smartphone: Sie hat keine eingebaute Bildschirmaufnahme und konzentriert sich auf Markieren, Bearbeiten und Teilen. Einen Screenshot machen, zuschneiden, markieren und im Chat senden. Einen Screenshot öffnen, Text einfügen und so teilen. Solche alltäglichen Schritte sollen ohne Extrafunktionen oder Werbung möglich sein.",
     "features": [
       {
         "h": "Open photos and screenshots",
@@ -157,8 +157,16 @@ export default {
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },
       {
+        "q": "Warum scheinen die minimale und maximale Stärke von Pfeilen und ähnlichen Markierungen je nach Bild unterschiedlich zu sein?",
+        "a": "Die minimale und maximale Stärke von Pfeilen und Linien richtet sich nach der Bildgröße. So bleiben die Markierungen auf jedem Bild in einer passenden Stärke."
+      },
+      {
         "q": "Can Android edit emoji or magnifier marks from the PC?",
         "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+      },
+      {
+        "q": "Unterstützt die Android-App die Emoji-Markierungen der Windows-Version nicht?",
+        "a": "Derzeit nicht. Wenn es genügend Nachfrage gibt, prüfen wir eine Unterstützung. Bis dahin empfehlen wir, Emoji allein mit dem Textwerkzeug einzugeben."
       },
       {
         "q": "If I send mosaic or blackout, can someone undo it?",

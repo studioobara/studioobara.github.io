@@ -443,6 +443,7 @@ ${card.p.map((x) => `       <p>${linkify(x, code)}</p>`).join("\n")}
      <h2 id="android-title">${esc(t.android.heading)}</h2>
      <p class="platform-status"><span class="button platform-soon">${esc(t.android.status)}</span></p>
      <p class="features-intro">${esc(t.android.lead)}</p>
+     ${t.android.featuresIntro ? `<p class="features-intro">${esc(t.android.featuresIntro)}</p>` : ""}
      <ul class="feature-list rich-features">
 ${featureItems(t.android.features, code)}
      </ul>

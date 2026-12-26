@@ -118,7 +118,7 @@ export default {
     "jumpLabel": "Android details",
     "lead": "Open a photo or screenshot, add arrows, text, numbered steps, mosaic, and more, then share. With the same Vireluno PNG as on Windows, you can fix PC markup on your phone—or keep editing on the PC after annotating on Android.",
     "note": "Edits stay on the device. No account, no uploading images to the developer, and no ads or analytics. The app does not ask for your whole photo library—only images you pick or receive through Share. Gallery saves go to Pictures/Vireluno as Vireluno PNG, plain PNG, or JPEG. Share and copy use Vireluno PNG. Pricing will be listed on Google Play at launch.",
-    "featuresIntro": "On your phone, Vireluno covers open → markup → save or share in one app.",
+    "featuresIntro": "我们在意的是日常使用时没有多余负担的简单。Android 版配合手机的用法，不提供画面截取，专注于标注、加工和分享。截一张图，裁剪、做标记，再发到聊天里。打开截图，加上文字，直接分享。这类日常操作，希望不被多余功能和广告打断。",
     "features": [
       {
         "h": "Open photos and screenshots",
@@ -157,8 +157,16 @@ export default {
         "a": "Screen capture (including scroll capture), OCR, and PDF import are Windows-only. Markup and Vireluno PNG re-editing work the same on both."
       },
       {
+        "q": "为什么不同图片上，箭头等标记的粗细范围看起来不一样？",
+        "a": "箭头、线条等的最小粗细和最大粗细会随图片尺寸变化。这样无论打开哪张图，都能用适合该图的粗细来画。"
+      },
+      {
         "q": "Can Android edit emoji or magnifier marks from the PC?",
         "a": "Some mark types cannot be added anew on Android, but they still show when you open the file. Saving as Vireluno PNG keeps them."
+      },
+      {
+        "q": "Android 版不支持电脑版的「表情符号」吗？",
+        "a": "目前还不支持。如果需求较多，我们会考虑加入。现在建议用文字工具只输入表情符号来使用。"
       },
       {
         "q": "If I send mosaic or blackout, can someone undo it?",
